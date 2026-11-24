@@ -41,7 +41,7 @@ event184-02 第１話: 合間の撮影DAY
 あこ: あ、りんりんたち終わったみたい！ みんな、お疲れ～！
 友希那: まったく、騒いではダメだと言ったのに
 晴海: ふふっ
-(Black cut)
+(Black transition)
 (Background change)
 
 [撮影後]

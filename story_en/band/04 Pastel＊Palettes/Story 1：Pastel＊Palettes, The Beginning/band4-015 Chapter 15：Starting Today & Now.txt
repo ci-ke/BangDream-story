@@ -15,44 +15,36 @@ Staff: Thanks to you, we've had all kinds of positive responses from people in t
 Staff: We're all so lucky to have you in the band, Chisato-san~.
 Chisato: ... It was Aya-chan who put in all the work selling tickets yesterday. I didn't do anything at all.
 Staff: Oh, don't be so modest. All of the staff and all of your fellow band members should all be so grateful for your help~.
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Comments: Aya-chan has always been a real hard worker, ever since she was a trainee. It's so nice to see her back to her old self again.
 Eve: The fans can see how hard you are working, Aya-san! It really was all worth it!
 Maya: Your fighting spirit really reached their hearts!
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Chisato: ... I'm not the only member of Pastel＊Palettes, you know.
 Chisato: ... As I said, please take care of the seating issue.
 Staff: Ah, Chisato-san. Where are you going?
 Chisato: ... I just remembered I have to be somewhere.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency - Hallway]
 
 Chisato: (What am I doing...? Why would I ever try to protect them like that? I've never even cared about them before.)
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Staff: Oh, don't be so modest. All of the staff and all of your fellow band members should all be so grateful for your help~.
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Chisato: (Hearing those words made me so angry... Not because the staff are incompetent themselves...)
 Chisato: (No... It was the complete disregard for how much effort the other members are all putting in...)
 Chisato: ... Maybe I am coming down with something after all.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency - Rehearsal Studio]
@@ -68,15 +60,15 @@ Chisato: Oh, are you... not doing any extra classes today, or...?
 Aya: N-no, we are! Yeah, we're just about to start!
 Hina: You've been acting real strange recently~. Doing all kinds of things the real Chisato-chan would never do~.
 Chisato: Well our show is drawing closer. I thought maybe I could improve my performance, too... I'm sorry I couldn't join until now. I hope you'll all- Kya?!
-(White cut)
-(CG insert: card_normal_79)
+(White transition)
+(Illustration: card_normal_79)
 Eve: Chisato-san! I know you're really busy, but thank you so much for coming to join us!
 Chisato: Eve-chan...! I... I just...
 Eve: This is my hug of true love! Chisato-san~!!
 Chisato: Eve-chan... Thank you... but it's a little tight...!
 Eve: Ah! Sorry! I was just so happy...
 Chisato: Don't worry about it. To be honest, I wasn't expecting such a positive response.
-(White cut)
+(White transition)
 (Background change)
 Maya: I'm really glad you came too, Chisato-san. After, you know... everything that happened... I thought you'd probably hate all this.
 Maya: By all this I mean, you know, rehearsals and lessons and... I dunno, I'm sorry... Maybe I just thought wrong, I guess.

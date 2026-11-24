@@ -43,7 +43,7 @@ LAYER (Rei): Do you need towels or anything? I brought a few extra.
 LOCK (Rokka): Ah, sorry! I’ll get ready now!
 PAREO (Reona): Oh! CHU²-sama, let me reapply your sunscreen! I brought a really strong one just for you. One moment.
 CHU² (Chiyu): Ah, yeah, yeah. Do whatever you want.
-(Black cut)
+(Black transition)
 (Background change)
 
 [River near the Cottage]

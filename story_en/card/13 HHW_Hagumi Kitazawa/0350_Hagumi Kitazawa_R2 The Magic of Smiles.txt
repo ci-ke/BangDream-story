@@ -61,7 +61,7 @@ Hagumi: Oh, so that's what this effect pedal does! What about this one?
 Hagumi: Oh, okay. I see... It adds a warbling effect... Hmm~... 'Warbling'? What does that even mean...?!
 Hagumi: Ah, this is cute! Maybe I'll go with this one!
 Hagumi: Interesting, this one has time effects. So we can use this in our songs? Alright, I'll buy it!
-(Black cut)
+(Black transition)
 Hagumi: Phew, I think we got some good shopping done. I'm glad you were there, {{userName}}-san!
 Hagumi: If I were by myself, I wouldn't have had a clue which effect pedal to go with!
 Hagumi: After I told my older brother we were getting new costumes, he said maybe I should get another effect pedal too. That's why I came to look.

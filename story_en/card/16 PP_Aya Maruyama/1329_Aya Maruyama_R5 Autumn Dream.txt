@@ -26,14 +26,14 @@ Aya: I wonder where I should rest~. Oh yeah, Chisato-chan should be taking her b
 Aya: Ah, there she is on the stairs.
 Aya: Hi, Chisato-chan. Really nice view, isn't it?
 Chisato: Aya-chan...
-(White cut)
+(White transition)
 (Background change)
 Aya: A-ah!
 Chisato: In your hair. There was a leaf.
 Aya: O-oh! Ahaha!
 Chisato: Fufu, were you expecting a pat on the head?
 Aya: Huh? Um~...
-(White cut)
+(White transition)
 (Background change)
 Aya: A-anyway, what're you doing?
 Chisato: Just enjoying the view. It feels like autumn already, doesn't it?
@@ -69,5 +69,5 @@ Maya: It's almost time for all five of us to be filmed~!
 Chisato & Aya: ...
 Chisato: Shall we get back to work?
 Aya: Yeah! Let's do our best on this job!
-(Black cut)
+(Black transition)
 (Background change)

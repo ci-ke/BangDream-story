@@ -27,7 +27,7 @@ PAREO (Reona): ... Nanami-san, I believe you were about to say something a momen
 Nanami: Oh no, it was nothing. Forget about it~.
 PAREO (Reona): Oh? If you have noticed something, even if it is a small something, please let us know!
 Nanami: S-sure, okay. I will~...
-(Black cut)
+(Black transition)
 
 [A Few Minutes Later]
 
@@ -44,16 +44,12 @@ PAREO (Reona): That is a good point. It would not be that easy, would it...?
 Arisa: I'm sorry. Maybe I've been looking too carefully...
 PAREO (Reona): N-no, no! We can still turn things around, so let's not be hasty! I am sure we will be fine...!
 Nanami: PAREO-chan...
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 PAREO (Reona): I know it is extremely forward of me to ask this of you, but I absolutely must take a picture with Hina-chan! Please help me!
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Nanami: ... U-umm~... I'm not one hundred percent sure, but I feel like there's something about the pilot's seat...
 PAREO (Reona): You and I searched it, though...
@@ -62,7 +58,7 @@ Nanami: Ah, well~, I guess you could call it~... a hunch?
 Nanami: B-but my hunches are usually right, so I think we should check it out~.
 PAREO (Reona): Understood! The place where the answer was found by the other group is blocked now, so let's go look at the pilot's seat first!
 Nanami: Okay...! Thanks, PAREO-chan.
-(Black cut)
+(Black transition)
 PAREO (Reona): We are at the pilot's seat, but... Ah! There is alien writing on the control panel!
 Arisa: Let's see, the first symbol matches. The second one does too... Th-this is it, Nanami-chan!
 Nanami: No way~. Really~? I'm glad my hunch was right~.
@@ -92,5 +88,5 @@ Nanami: You're worried about PAREO-chan?
 Arisa: Yeah. It feels like she's really trying to hold back for us... From what LOCK's told me, I thought she'd be way more excited about Pastel＊Palettes-related stuff.
 PAREO (Reona): Arisa-san, Nanami-san, I found a door that looks like it will fit our key card~!
 Arisa: Ah, okay! We're coming!
-(Black cut)
+(Black transition)
 (Background change)

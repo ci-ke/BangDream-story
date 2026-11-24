@@ -28,9 +28,9 @@ Gacha phrase: え、えっと…… こ、こんな感じでどうかな？
 つぐみ: え、えっと……こ、こんな感じでどうかな？
 蘭: うん、いいんじゃない？
 ひまり: よーし、カメラは私に任せて！ それじゃ撮るよ～！
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 
 
@@ -57,4 +57,4 @@ Gacha phrase: え、えっと…… こ、こんな感じでどうかな？
 つぐみ: Afterglowフレーバー…… ふふっ、きっとそういうことです！
 日菜: そっかー。 ありがと、普通に美味しかったよ！
 つぐみ: いいえ、こちらこそ。 ありがとうございます、日菜先輩
-(Black cut)
+(Black transition)

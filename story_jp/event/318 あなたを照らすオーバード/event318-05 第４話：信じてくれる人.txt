@@ -13,7 +13,7 @@ event318-05 第４話: 信じてくれる人
 つくし: （もしかしたら、探そうとしてない答えがあるのかな……）
 ？？？: う～ん……
 つくし: ……ましろちゃん？
-(Black cut)
+(Black transition)
 (Background change)
 ましろ: ……ううん、やっぱりこの言葉じゃない。 もっとふさわしい言葉があるはず……
 つくし: ましろちゃん、大丈夫？
@@ -25,7 +25,7 @@ event318-05 第４話: 信じてくれる人
 つくし: もう！　そういうときは１人で抱え込んじゃダメ！
 つくし: 遅くまで残ってると、るいさんとか 生徒会の人が困っちゃうから、一緒に帰ろう？
 ましろ: う、うん……
-(Black cut)
+(Black transition)
 (Background change)
 
 [帰り道]
@@ -52,20 +52,16 @@ event318-05 第４話: 信じてくれる人
 つくし: え……？
 ましろ: 進んだ先に何もなかった、勘違いだった…… そう思った時に、そんなことないよって言ってくれて……
 ましろ: 私が諦めそうになった時に、 いつも支えてくれる人がいたから
-(White cut)
-
-(Memory cut-in)
-
-(CG insert: card_normal_1314)
+(White transition)
+(Flashback in)
+(Illustration: card_normal_1314)
 つくし: 大丈夫！　ちゃんと前に進んでるよ！ ましろちゃんも、私も！　みんなも！
-(White cut)
+(White transition)
 (Background change)
 つくし: 間違いじゃない…… あのときの、ましろちゃんの気持ちは間違ってないよっ
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 つくし: あ……
 ましろ: だから、そうやって言ってくれた言葉を…… 言葉をかけてもらえた自分を、信じて進んでいけるんだ
 つくし: …………
@@ -73,41 +69,33 @@ event318-05 第４話: 信じてくれる人
 つくし: ううん、やっぱりましろちゃんは眩しいなって
 ましろ: ……？
 つくし: ふふ、こっちの話！
-(Black cut)
+(Black transition)
 (Background change)
 
 [二葉家 つくしの部屋]
 
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 ましろ: ……でも、実際にはそうじゃないから、 結局は、今の自分にできることをするしかないんだよね
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 つくし: （……私は、 ましろちゃんみたいに作詞ができるわけじゃない）
 つくし: （……るいさんみたいに作曲ができるわけでもない）
 つくし: （……ななみちゃんみたいに 難しいパートをさらっと弾けるわけでもない）
 つくし: （……透子ちゃんみたいに、 人目を引くような演奏ができるわけでもない）
 つくし: （じゃあ、私にできることは……）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 ましろ: それに……みんなが私の歌詞をいいと言ってくれるなら、 私もそれを信じて進みたいって思うから
-(White cut)
+(White transition)
 (Background change)
 七深: あのね、るいるいも、私も。 それにとーこちゃんも、しろちゃんも
 七深: みんな、つーちゃんのこと、つーちゃんのドラムのこと、 すごく信頼してるよ
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 つくし: （……みんながくれた言葉や信頼と、向き合うこと）
 つくし: （みんなが信じてくれた私を、信じてあげること……）

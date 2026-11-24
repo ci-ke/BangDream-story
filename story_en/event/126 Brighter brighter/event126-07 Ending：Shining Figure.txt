@@ -23,7 +23,7 @@ Trainee A: Okay, we'll see you aft-
 Maya: Um! Can you wait for just a bit? There's going to be an opening act before yours today.
 Trainees: ...?
 Maya: Watch the screen at the back of the stage.
-(White cut)
+(White transition)
 (Background change)
 Aya: Hello to everyone here at the venue~! We are...
 All: Pastel＊Palettes!
@@ -42,7 +42,7 @@ Aya: We would be so happy if everyone in the audience enjoys themselves along wi
 Eve: We will also be partying with all our might just offstage!
 Aya: ... With that said, that's all from Pastel＊Palettes!
 Hina: See everyone later!
-(Black cut)
+(Black transition)
 (Background change)
 Chisato: ... This is the girl's third and final song...
 Chisato: It seems like our extra efforts paid off.
@@ -74,11 +74,11 @@ Maya: Great, I'm glad to hear that!
 Staff: Pastel＊Palettes, you're on!
 Chisato: Well then, from here on out, it's our turn.
 Aya: Yeah. Everyone... Watch us sparkle from where you are!
-(White cut)
+(White transition)
 (Background change)
 Aya: Hello, everyone~! We are...
 All: Pastel＊Palettes!
 Aya: To start off our show today, we'll be premiering our newest song!
 Aya: So Maya-chan... Hit it!
-(Black cut)
+(Black transition)
 (Background change)

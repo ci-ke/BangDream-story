@@ -11,7 +11,7 @@ Hagumi: Yeah! We can't let them outshine us!
 Kaoru: Fufu... Now that the lost princess has been found, shall we begin our preparations as well?
 Kanon: Fuee... I'm sorry. I hadn't been here in a while and got lost...
 Kokoro: ...Oh?
-(Black cut)
+(Black transition)
 Misono's Butler: All arrangements have been made, milady.
 Charlotte: Good work. You may step back until further notice.
 Hagumi: Chari-rin! So this is where you were!
@@ -27,32 +27,24 @@ Kokoro: It’s all muddled and confusing, and I just can’t figure it out.
 Charlotte: ...I knew it. You’re never going to understand someone else’s feelings in the first place.
 Charlotte: I didn’t know what to do. It hurt...
 Kokoro: ...!
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Kokoro: Does that mean this weird feeling is what happens when you worry?
 Kokoro: If she has that kind of weight on her chest, I wanna help make her smile.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Charlotte: Everyone left me, and I ended up all alone...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Kokoro: I don't know... I should be able to think up lots of fun ideas.
 Kokoro: But all I can think about is fun stuff I can do with Hello, Happy World!
 Kokoro: The more I think about it, the more my chest feels funny. It's a really weird feeling.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Charlotte: There’s no way you could understand how I feel...
 Kokoro: .........
 Kokoro: I get it now.
@@ -66,7 +58,7 @@ Kokoro: No, I don’t understand.
 Charlotte: ...What?
 Kokoro: Because that’s a different feeling from this heaviness I’m feeling now.
 Charlotte: Ugh, seriously... Then what the heck do you think you understand about me?
-(White cut)
+(White transition)
 (Background change)
 Kokoro: You were lonely, weren’t you, Charley?
 Charlotte: ............!
@@ -76,7 +68,7 @@ Kokoro: So Charley... I know it’s late, but let me apologize.
 Kokoro: I’m sorry I couldn’t be there for you back then.
 Charlotte: ............
 Charlotte: ...Why—
-(Black cut)
+(Black transition)
 (Background change)
 Student Council Member: Hello, Happy World!, please head to the waiting room!
 Charlotte: ...
@@ -86,5 +78,5 @@ Misaki: ...Misono-san...
 Charlotte: ...Just go already.
 Misaki: ...Okay. Got it.
 Charlotte: ............
-(Black cut)
+(Black transition)
 (Background change)

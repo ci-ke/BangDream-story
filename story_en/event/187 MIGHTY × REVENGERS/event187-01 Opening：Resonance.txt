@@ -40,7 +40,7 @@ MASKING (Masuki): See? Told ya.
 LAYER (Rei): Ahaha. You sure called it, alright.
 CHU² (Chiyu): What?! Wh-why are you laughing?!
 PAREO (Reona): What is it, what is it? Please tell us~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shrine]
@@ -77,4 +77,4 @@ LOCK (Rokka): ... Hrm? There's something on the ground next to the hand-washing 
 LOCK (Rokka): Is this... a good luck charm? Maybe someone dropped it...
 MASKING (Masuki): LOCK~! Whatcha doin'?! Pick up the pace!
 LOCK (Rokka): W-wait for me! I'm coming~!
-(Black cut)
+(Black transition)

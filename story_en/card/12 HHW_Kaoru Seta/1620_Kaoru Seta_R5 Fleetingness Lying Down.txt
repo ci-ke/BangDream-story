@@ -24,7 +24,7 @@ Kanon: Oh, no. We forgot to buy drinks...
 Hagumi: I'll go buy some for everyone! There's a store over there!
 Kaoru: Five drinks for one kitten would be far too much a burden. Let me accompany you.
 Hagumi: Thanks, Kaoru-kun!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Path]
@@ -64,11 +64,11 @@ Kaoru: Fufu... You honor me with your words.
 Hagumi: Oh, I've got an idea! As thanks, I'll teach you one of my favorite things about fall, too!
 Hagumi: Uh~, let' see~... Ah! Over there!
 Kaoru: Hagumi? Where art thou headed?
-(Black cut)
+(Black transition)
 Hagumi: Found some~! Okay, get ready, aaand~...! Jump~!
 Hagumi: Yaaay~! It's so soft~!
 Kaoru: Fufu... What a mischievous kitten you are. But come now, you will dirty your clothes. Can you rise?
-(White cut)
+(White transition)
 (Background change)
 Hagumi: C'mon, Kaoru-kun! You too!
 Kaoru: Huh? Wha- Wh-whoa?!
@@ -76,14 +76,14 @@ Hagumi: See? Doesn't this feel good?!
 Kaoru: ... Yes. Yes, it does. Fufufu.
 Hagumi: If you lie down like this on a nice soft bed of leaves, it really makes it feel like fall's here!
 Kaoru: Indeed... It is almost as if one is experiencing autumn's presence with the whole of their body.
-(White cut)
+(White transition)
 (Background change)
 Kaoru: The gentle caress of the sun's rays... The sea of blue sky above... it all feels for some reason greater, vaster than when we were simply strolling around.
 Hagumi: Yeah! It's nice and cushiony, like we're floating in the sky.
 Kaoru: Yes... It's quite invigorating... I've not experienced this side of autumn before.
 Kaoru: Fufu. Being with you makes autumn much more enjoyable for me, as well.
 Hagumi: Really?! Ehehe, that makes me really happy to hear~!
-(White cut)
+(White transition)
 (Background change)
 Misaki: C'mon you two~, what are you doi-... Whoa, what're you lying there for?! That's the ground, you know?!
 Kaoru: Why, we are experiencing autumn together. Would you care to join us?
@@ -91,7 +91,7 @@ Kokoro: Oh, that sounds great! Sure, I'm in! Yay~!
 Hagumi: Wow, all the leaves are falling down like snow! Come on, Kano-chan-senpai! You too!
 Kanon: Ah, Hagumi-chan, don't pul-... F-fuee...!
 Misaki: H-hey, Kanon-san, are you alrig-... Wahh?!
-(White cut)
+(White transition)
 (Background change)
 Kokoro: You were right! Looking up at the sky together with everyone like this is a lot of fun!
 Kaoru: Fufu. Kokoro, it seems a strikingly crimson leaf has found its way atop your precious little nose.
@@ -100,4 +100,4 @@ Misaki: Pfft. What the-... Ahaha!
 Hagumi: Kokoron, you look like a reindeer!
 Kanon: Fufu... You really do.
 Kaoru: Ah... Truly, autumn is many times more pleasant when I am with all of you.
-(Black cut)
+(Black transition)

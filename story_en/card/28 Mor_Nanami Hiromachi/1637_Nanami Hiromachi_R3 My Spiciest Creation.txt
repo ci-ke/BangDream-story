@@ -13,7 +13,7 @@ Nanami: Out of all the items in my collection, this was the hardest to get~.
 Nanami: Getting this Red Mushroom was especially troublesome... I never thought I'd find one all alone at the bottom of a cliff like that...
 Nanami: ... Ah, it's almost noon! The Phantom Butterflies will visit the forest soon!
 Nanami: You can only see them for five minutes, so I better hurry!
-(Black cut)
+(Black transition)
 Toko: Nanami, you here~? I've got some clothes I wanna make~. Help me gather some materials... Huh? I wonder if she's out.
 Mashiro: Ah, Toko-chan. Look at that sign. It says, "I'm out at the moment. Please have a look at my treasured collection until I get back."
 Toko: Oh~. I guess I'll wait a little, then. It looks like her collection has grown since the last time I was here.
@@ -110,5 +110,5 @@ Marina: ...!!
 Nanami: H-hrm...?
 Marina: W-water... I need water... Crash...
 Nanami: ... Marina-san? Oh my gosh, hang in there~!
-(Black cut)
+(Black transition)
 (Background change)

@@ -32,7 +32,7 @@ Aya: Aura...
 Chisato: Aya-chan?
 Aya: Oh, no. It's nothing...
 Chisato: ...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]
@@ -97,7 +97,7 @@ Chisato: So I was hoping you might come with me, Aya-chan... What do you think?
 Aya: ...Fufu, I see. In that case, I'd be happy to join you.
 Chisato: It's settled, then. I'll message you the location. See you soon.
 Aya: Yeah. Thanks, Chisato-chan.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Café]
@@ -105,20 +105,20 @@ Aya: Yeah. Thanks, Chisato-chan.
 Aya: Phew...
 Aya: (I've still got some time before I'm meeting up with Chisato-chan...)
 Aya: (Come to think of it, Chisato-chan did say she's always conscious of people watching her...)
-(White cut)
+(White transition)
 (Background change)
 Aya: (My bangs... Maybe they'd look cuter this way.)
 Aya: (No, maybe I should just put it all up...)
 Aya: (Huh? This might look kinda weird now... Better put it back...)
 Aya: Huh? Huh?! It won't go back at all... What do I do~?!
 ???: Aya-chan, what have you been doing this whole time...?
-(White cut)
+(White transition)
 (Background change)
 Aya: Ch-Chisato-chan...?! How long have you been there...?
 Chisato: For a little while now. But still... I see you've started wearing your hair in a very unique style.
 Aya: Oh, no, this is, um...!
 Aya: Ugh~~ Don't look~~~~!
-(Black cut)
+(Black transition)
 Chisato: There, all fixed.
 Aya: Thanks, Chisato-chan...
 Chisato: So? How did your hair end up like that?

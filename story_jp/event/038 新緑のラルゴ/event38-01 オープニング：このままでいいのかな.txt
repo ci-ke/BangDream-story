@@ -32,7 +32,7 @@ event38-01 オープニング: このままでいいのかな
 燐子: うん……ありがとう、あこちゃん
 燐子: （……部活、かぁ……）
 紗夜: ……
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌日 放課後]

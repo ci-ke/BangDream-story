@@ -12,18 +12,14 @@ Mashiro: Umm, I should hold my plate and glass in my left hand... and start from
 Mashiro: Sigh~... I wonder if I'll be okay at tomorrow's Christmas party.
 Mashiro: Thanks to the notebook Tsukushi-chan made me, I've learned some formal manners... but I'm still so nervous...
 Mashiro: (I'll need to stay close to Tsukushi-chan tomorrow... Ah, but...)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Toko: Listen~, Shiro, if you start thinking you can always rely on Fusuke when you're in trouble...
 Toko: ... Then one day, she's gonna get tired of taking care of you, and you'll have to help yourself.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Mashiro: ...
 Mashiro: (Maybe she's right... Deep down, I've felt Tsukushi-chan would always be there to help me.)
 Mashiro: (Even now, I was thinking of relying on her again... But if she's busy looking after me, she won't be able to enjoy the Christmas party as much...)
@@ -31,7 +27,7 @@ Mashiro: ... I'm going to do my best tomorrow...
 Mashiro: So Tsukushi-chan can... No, so we can enjoy Christmas together.
 Mashiro: Ah, someone sent a message... It's from Tsukushi-chan. Let's see, she said...
 Mashiro: ... Huh?
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -72,7 +68,7 @@ Nanami: Okay~. Let's check out the food... Whoa~, everything looks amazing~!
 Mashiro: Wow! There's even roast beef and beef stew...!
 Nanami: You love those. And since it's a buffet, we can eat as much as we want~.
 Mashiro: A-all right~. I hold my plate and glass in my left hand... and start filling my plate from the left of the buffet...
-(Black cut)
+(Black transition)
 Nanami: Shiro-chan, you did it! You took the food exactly the right way.
 Mashiro: Thank you... It took me some time, but I'm glad I didn't make a mistake...
 Mashiro: Ah, Rui-san is over there...
@@ -81,5 +77,5 @@ Nanami: And some for Toko-chan too. She has seemed pretty busy since the party s
 Mashiro: By the way, didn't she say there would be a special event during the party? I don't see her anywhere... Maybe she's getting ready for the event.
 Nanami: She probably is. Would you help me get some food for Rui-rui and Toko-chan?
 Mashiro: Sure!
-(Black cut)
+(Black transition)
 (Background change)

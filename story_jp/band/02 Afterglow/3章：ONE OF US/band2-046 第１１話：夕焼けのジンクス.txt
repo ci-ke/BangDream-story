@@ -43,9 +43,9 @@ band2-046 第１１話: 夕焼けのジンクス
 ひまり: モカは特に厳しい〜〜〜！
 巴・つぐみ: あははは！！
 つぐみ: あ、みんな見て……！
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 ひまり: 夕焼け……
 巴: なんだか久しぶりにこんな夕焼け見たな
@@ -56,6 +56,6 @@ band2-046 第１１話: 夕焼けのジンクス
 モカ・つぐみ: …………
 巴・ひまり: …………
 ひまり: だね……！
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)

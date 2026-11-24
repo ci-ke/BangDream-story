@@ -6,7 +6,7 @@ At the end of a hectic day, Charlotte watches as Kokoro and the girls leave...
 
 [Park]
 
-(Black cut)
+(Black transition)
 
 [After The Show]
 
@@ -36,7 +36,7 @@ Charlotte: All the chatting we did showed me that Kokoro-chan now has so many pe
 Misaki: O-oh? Well, I'm glad you're not mad or anything.
 Misaki: You know... I had no idea you and I were thinking so similarly, Misono-san.
 Misaki: Kokoro, us, we're all gradually changing... It is what it is, huh?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]
@@ -51,7 +51,7 @@ Charlotte: I really do look forward to spending more time together.
 Kokoro: Me too! Let's look for tons of fun things~!
 Charlotte: ... Phew. Maintaining a fake smile is a lot more taxing than I expected...
 Charlotte: No point dwelling on the past...? As if you would know.
-(White cut)
+(White transition)
 (Background change)
 Kokoro: What are you doing here?
 Kokoro: My name's Kokoro Tsurumaki! What's your name?
@@ -62,7 +62,7 @@ Charlotte: ... I'm waiting for my mommy and daddy.
 Kokoro: If you're going to wait anyway, we should do something fun! There's a huge pond over there!
 Kokoro: I'm sure it's filled with lots of fishies! Let's go look!
 Charlotte: What? Fishies...? W-wait! Stop pulling...
-(White cut)
+(White transition)
 (Background change)
 Charlotte: You're just as pushy and overbearing as I remember... You haven't changed at all...
 Charlotte: ... No. If anything, you've become worse.
@@ -70,5 +70,5 @@ Charlotte: You may be surrounded by friends now, but the time will come when you
 Charlotte: A time when people... will turn their backs on you...
 Charlotte: Kokoro Tsurumaki...
 Charlotte: I'll never forgive you for taking away my ability to smile...!
-(Black cut)
+(Black transition)
 (Background change)

@@ -18,7 +18,7 @@ Anon: Well, we'll find out when we get back from buying drinks quickly! Now then
 Rana: Of course.
 Taki: （... This rain.)
 Taki: （I wonder if the two of them remember the same thing.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Nagasaki Residence - Living Room]
@@ -36,11 +36,11 @@ Soyo: …
 Tomori: …
 Soyo: (The rain is so loud.)
 Soyo: (... I hate it. I can't help remembering that day.)
-(White cut)
+(White transition)
 (Background change)
 Sakiko: I came here today because I have something to say.
 Sakiko: ... I'm going to quit CRYCHIC.
-(White cut)
+(White transition)
 (Background change)
 Soyo: (It was raining heavily that day too. We were shocked by the suddenness of it, and our voices gradually became more distant...)
 Soyo: (Only the sound of the rain was so loud...)
@@ -77,5 +77,5 @@ Soyo: I don't know. Wouldn't Anon-chan just buy a seasonal limited drink or some
 Tomori: I see.
 Soyo: What are you laughing at?
 Tomori: No, it's just... Fufufu.
-(Black cut)
+(Black transition)
 (Background change)

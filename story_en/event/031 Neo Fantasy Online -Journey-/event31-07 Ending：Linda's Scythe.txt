@@ -14,27 +14,24 @@ Yukina: Hm? So this is where you all were.
 Demon Princess Ako (Ako): Ah~! Yukina-san!!
 Lisa: Yukina!! Thank goodness~. We thought you might've gotten lost again!
 Yukina: I'm not the type to let that happen more than once.
-(White cut)
+(White transition)
 RinRin (Rinko): Wait...
 Demon Princess Ako (Ako): Yukina-san! That thing sparkling in your hand! Is that...?!
 Yukina: Oh... This...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
+(Flashback in)
 
 [Deep Within Rogolo Mine]
 
 Yukina: Looks like everyone left me behind, yet again...
 Yukina: Why are they always so quick to take off?
 Yukina: Well... At least that big monster changed course. That's the only reason I made it out of there alive.
-(White cut)
+(White transition)
 Yukina: Is that the... Luminous Lepus... that Ako was looking for earlier...?
 Yukina: ...!
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 RinRin (Rinko): So while the boss was busy coming after us, you defeated the Luminous Lepus...?
 Sayo: Which means that the thing you're holding is...
@@ -47,7 +44,7 @@ Lisa: That's great, Ako☆
 Demon Princess Ako (Ako): Mhm! And thank you too, Lisa-nee! Thanks, everyone~!
 Sayo: Now, shall we head back to the village? We still have to deliver that letter to Jake-san, right?
 RinRin (Rinko): That's right. Let's go (○ ' ω '○)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Departure Village]
@@ -89,4 +86,4 @@ RinRin (Rinko): You seem so eager to play now, Ako-chan (ﾉ`ω´)ﾉ
 Demon Princess Ako (Ako): Of course I am! With everyone's help, not only was I able to get this weapon, but I was also able to get the Luminous Lepus Tail! I'm gonna pay you guys back by playing as hard as I can!
 Sayo: Having to play this game was kind of roundabout, but if it means that Udagawa-san is more motivated, it might end up being beneficial to our band.
 Yukina: I wonder... We'll have to see what happens during rehearsal later.
-(Black cut)
+(Black transition)

@@ -11,13 +11,13 @@ Tsugumi: (Sayo-san's taking her cookie cutting so seriously. She's being really 
 Sayo: ... Phew. Done. Hazawa-san, what should I do with the dough, now that I've cut it?
 Tsugumi: Line the pieces up on this cookie sheet. Once you've done that, you can put them in the oven to bake!
 Sayo: Understood. Alright, I'll place them on the sheet and then in the oven.
-(Black cut)
+(Black transition)
 Sayo: I'm back. I put them in the oven and set the timer. Was 170 degrees Celsius for 20 minutes okay?
 Tsugumi: Yes, that works! Okay, it's time to wash the dishes while we wait for them for bake!
 Sayo: Understood.
 Tsugumi: I'll help too!
 Sayo: Okay, yeah. If you don't mind.
-(Black cut)
+(Black transition)
 Tsugumi: Sayo-san, no need to rush, okay? We have 20 minutes, so let's take our time washing these!
 Sayo: Okay... Uhm, Hazawa-san. Thank you.
 Tsugumi: Huh?! Wh-why are you thanking me?
@@ -41,7 +41,7 @@ Tsugumi: That makes me... really happy... I guess...? Or embarrassed... maybe...
 Sayo: Hey, Hazawa-san. We still have some time until the cookies are done. Why don't we talk a little bit more?
 Sayo: I want you to tell me more about yourself.
 Tsugumi: Yeah, I'd love to! I want to know more about you too!
-(Black cut)
+(Black transition)
 Tsugumi: Everyone in Afterglow is amazing!
 Tsugumi: Ran-chan writes all of the lyrics for us, and Moca-chan can copy a melody just by hearing it...
 Tsugumi: Tomoe-chan is always watching over us and supporting us in many different ways, while Himari-chan is the source of our energy...

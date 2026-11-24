@@ -27,7 +27,7 @@ Hagumi: My tummy's rumbling too! Come on, Kaa-kun! Let's go to my place and get 
 Kasumi: Ah, wait a minute! I should have just the thing for times like this in my wallet... Found it!
 Kasumi: Ta-da~! A coupon for Yamabuki Bakery! I got it when I bought some bread the other day! Wanna use it together?
 Hagumi: Huh, are you sure?! I was just thinking about how I wanted bread from Saya's place! Let's go!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yamabuki Bakery]
@@ -45,7 +45,7 @@ Hagumi: And I'll do the same!
 Kasumi: Let's see... I'll get a cream roll, a croissant... and melon bread!
 Hagumi: And I'll get this curry bread, yakisoba bread, and... this croquette bun!
 Kasumi: Saya, we're ready~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]
@@ -59,7 +59,7 @@ Hagumi: Yep~. The downtown area's doing a raffle for Tanabata right now! The gra
 Kasumi: Huh, really?! I wanna go to the hot springs!
 Hagumi: You need ten tickets for one spin, so we can spin it once!
 Kasumi: Yay~! So where are they doing the raffle?! Hurry, let's go!
-(Black cut)
+(Black transition)
 
 [Downtown - Raffle]
 

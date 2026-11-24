@@ -24,18 +24,14 @@ Afterglowはどうなるのか？ 不安に揺れる巴たちに、ひまりは�
 巴: アタシさ、Afterglowは ずーっと終わらないものだと思ってた
 巴: あ、もちろん終わらせるつもりはないぞ？ でも……解散の話を聞いたとき改めて気づかされた
 巴: 何かには終わりがくるんだなって。 だから、アタシは――
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 巴: あぁ。 アタシたちはこれからもずっとAfterglowだ！
 ひまり: うんうんっ！　Afterglowは永遠だもん！
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 巴: 終わりが来ないように、ずっと続くって 自分に言い聞かせてたのかもしれない……
 モカ: トモちん……考えすぎだよ
 巴: …………あと、『２回』
@@ -74,5 +70,5 @@ Afterglowはどうなるのか？ 不安に揺れる巴たちに、ひまりは�
 モカ: さすが、ひまリーダー。天候を操る力に目覚めたみたいだね～。 これで世界はAfterglowのものだよ～
 ひまり: そんなわけないでしょ～！ もぉ～、モカはこんなときまでふざけるんだから
 つぐみ: ふふふ……
-(Black cut)
+(Black transition)
 (Background change)

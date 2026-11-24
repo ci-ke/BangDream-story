@@ -14,7 +14,7 @@ Eve: Good morning, Kaoru-san. Uhm... I was just watching the lake.
 Kaoru: What a pleasant way to spend the dawn of a new day. May I join you?
 Eve: Of course! Sigh... It's so beautiful...
 Kaoru: Sigh... So fleeting...
-(Black cut)
+(Black transition)
 
 [Ten Minutes Later]
 
@@ -25,7 +25,7 @@ Rimi: Good morning. You look wonderful today, Kaoru-san. As always.
 Tomoe: We're trying to figure out what we want to do today. We all ended up going to bed last night before we decided.
 Eve: Fufu, you're right. Horseback riding was so tiring. I slept so well!
 Kaoru: Alright, then... Why don't we go for a stroll, enjoy this refreshing morning air, and discuss our plans?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Meadow]

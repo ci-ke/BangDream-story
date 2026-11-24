@@ -13,7 +13,7 @@ Arisa & Tae: Y-yeah! Yeah!
 LOCK (Rokka): Okay, Poppin'Party, good luck out there!
 Kasumi: Thanks, LOCK! Make sure you really listen to our new song, got it?!
 LOCK (Rokka): G-got it!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Galaxy - Stage]
@@ -31,7 +31,7 @@ LOCK (Rokka): (Poppin'Party... made this song... for me...?! They're performing 
 LOCK (Rokka): ...
 LOCK (Rokka): (Do what I want... without a second thought... I...)
 LOCK (Rokka): I want to be in a band!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Studio]
@@ -51,8 +51,8 @@ CHU² (Chiyu): Fine... However... This is your last chance.
 LOCK (Rokka): ... Hmph.
 LOCK (Rokka): ...
 LOCK (Rokka): Here I go!
-(White cut)
-(CG insert: card_normal_966)
+(White transition)
+(Illustration: card_normal_966)
 LOCK (Rokka): (I don't want to leave with any regrets... So...)
 LOCK (Rokka): (I just have to give it my all... and play!)
 All: ...!
@@ -62,7 +62,7 @@ LAYER (Rei): She makes me want to sing.
 MASKING (Masuki): ... Jeez.
 LOCK (Rokka): ... ?!
 LOCK (Rokka): (Everyone...?!)
-(White cut)
+(White transition)
 (Background change)
 LOCK (Rokka): Huff... Puff...
 LAYER (Rei): Rokka-chan, you and your guitar really got carried away.

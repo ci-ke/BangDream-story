@@ -50,7 +50,7 @@ Hina: Uh, okay... You're acting weird, you know?
 Sayo: By the way, we still haven't watched the show you recorded for me, have we?
 Sayo: If you'd like, what do you think about watching it right now?
 Hina: Ah, the doggie show? Yeah, I wanna watch!
-(White cut)
+(White transition)
 (Background change)
 
 [Hikawa Residence - Living Room]
@@ -63,5 +63,5 @@ Sayo: Just how long do you plan to keep on going? I'm taking the remote.
 Hina: Hey, I recorded it, so I want to be the one to press play~!
 Sayo: It's your fault for taking so long. Now then...
 Sayo: Play...
-(Black cut)
+(Black transition)
 (Background change)

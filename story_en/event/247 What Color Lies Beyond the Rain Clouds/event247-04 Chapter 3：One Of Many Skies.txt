@@ -26,7 +26,7 @@ Tomoe: Time has flown since we formed Afterglow.
 Tomoe: That's how I feel after 4 years, so I feel like two stages are just a blink of an eye.
 Moca: Yeah... I'm sure it's just a blink of an eye. If you blink, it's already over.
 Tomoe: …
-(Black cut)
+(Black transition)
 (Background change)
 Tomoe: Hey, Moca?
 Moca: Hmm? What?
@@ -41,7 +41,7 @@ Tomoe: The sky has sunny days, rainy days, cloudy days, windy days... the sunset
 Tomoe: That's why it was so special, it looked so dazzling and shining. I finally realized that.
 Tomoe: It's too late for that, right? I wonder why I'm only realizing this now...
 Moca: Hey, hey, Tomo-chin~. Are you free after this~?
-(Black cut)
+(Black transition)
 (Background change)
 Tomoe: What? Oh, yeah, until my part-time job starts.
 Moca: Then let's go to Yamabuki Bakery~.
@@ -63,7 +63,7 @@ Tomoe: Moca... Thanks.
 Moca: No problem~... I don't know what's going to happen in the future, but we'll figure it out together and try our best.
 Tomoe: Yeah.
 Moca: Well then, Moca-chan is headed this way~ Farewell~
-(Black cut)
+(Black transition)
 (Background change)
 Tomoe: ... It's not going to stop raining. The sunset should be spreading on the other side of those clouds by now.
 Tomoe: (Afterglow is a place created for the five of us to be together. In that sense, it's served its purpose.)
@@ -73,4 +73,4 @@ Tomoe: (When I noticed it, it was dazzling and shining like a “sunset”)
 Tomoe: ... I'll think it over.
 Tomoe: (There's no time to be depressed. If we don't want to lose it, we have to reach out for it.)
 Tomoe: (To cherish our special things forever --.)
-(White cut)
+(White transition)

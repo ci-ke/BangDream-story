@@ -25,15 +25,11 @@ Himari: Gosh, Ran, can't you just dream~?
 Ran: I'm just saying it looks like a pain to live in...
 Moca: Ran is a realist~. Well then, what's on the next page...? Oh, a snowy mountain.
 Himari: (Huh...? This mountain looks...)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Moca: It's a mountain range called the Alps. Hmm, I wonder how fun climbing a snow-covered mountain would be~.
 Ran: It doesn't interest me, but this looks right up Himari and Tomoe's alley...
@@ -59,16 +55,12 @@ Himari: (Ah! I've definitely seen this!)
 Moca: Looks good. I'd love to take a leisurely camel ride to an oasis~.
 Ran: Really...? I'd shrivel up from the heat in a place like this...
 Himari: (Intense heat... Wait!)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Himari: (Desert... water... and buns...!)
 Himari: There's no way I can eat a stack of buns in the desert...!
 Ran: Himari...? Buns in the desert...? What are you talking about?
@@ -80,7 +72,7 @@ Moca: You actually are hungry, aren't you? I knew it. In that case, our next des
 Ran: Good grief... Come on, Himari.
 Himari: Ah, okay...!
 Himari: (... What was that vision that popped into my head?)
-(Black cut)
+(Black transition)
 
 
 <Prophetic Dreams>

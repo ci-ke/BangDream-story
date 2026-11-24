@@ -26,8 +26,8 @@ Tsukushi: ... Do you remember what you said, Rui-san?
 Tsukushi: You wanted to play with us so you could learn what prioritizing emotion over logic might result in.
 Tsukushi: You wanted to find something that you haven't been able to discover yet...
 Tsukushi: So why quit now...?
-(White cut)
-(CG insert: card_normal_1311)
+(White transition)
+(Illustration: card_normal_1311)
 Rui: Because I found it.
 Tsukushi: Huh...?
 Rui: The result of prioritizing emotion over logic. What it leads to is "conceit" and "complacency."
@@ -36,7 +36,7 @@ Rui: While I would not go so far as to reject that way of living, I can certainl
 Tsukushi: Conceit...
 Toko: Complacency...
 Rui: That is all I have to say. I have no more reason to stay here.
-(White cut)
+(White transition)
 (Background change)
 Mashiro: W-wait...!
 Rui: ... Let go of me, Kurata-san.
@@ -53,7 +53,7 @@ Toko: Forget it! And forget her! It's not like there'd even be a point in bringi
 Toko: And I don't wanna play with someone like that!
 Tsukushi: T-Toko-chan...
 Mashiro: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -91,11 +91,11 @@ Mashiro: ...
 Teacher: Kurata-san? Are you okay?
 Mashiro: I'm sorry... I can't read any more...
 Tsukushi: (Mashiro-chan...)
-(Black cut)
+(Black transition)
 Tsukushi: The results of the vote are: Ichijo-san, thirteen votes. Saionji-san, sixteen votes. Kurata-san, one vote.
 Tsukushi: So Saionji-san will be our representative. Do your best, Saionji-san.
 Mashiro: ...
 Mashiro: (The five of us won't ever see that sparkling world together again...)
 Mashiro: (The spark that I found is gone, and it'll never come back...)
-(Black cut)
+(Black transition)
 (Background change)

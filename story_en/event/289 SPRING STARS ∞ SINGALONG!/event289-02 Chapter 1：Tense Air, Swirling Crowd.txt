@@ -66,7 +66,7 @@ Anon: A team huddle, huh...
 Soyo: .........
 Tomoe: Don’t push yourself too hard. Just do things the way you always do, and you’ll be fine. You’ve got this!
 Taki: Yes, thank you!
-(Black cut)
+(Black transition)
 Anon: Sigh~, that really surprised me. I never thought Afterglow would actually come here~.
 Rana: Matcha is tasty.
 Tomori: Yeah... it’s really good...
@@ -94,5 +94,5 @@ Rana: Mm.
 Taki: Stop acting like you're the leader.
 Tomori: Deep breath in... and out...
 Tomori: Okay... let’s go...!
-(White cut)
+(White transition)
 (Background change)

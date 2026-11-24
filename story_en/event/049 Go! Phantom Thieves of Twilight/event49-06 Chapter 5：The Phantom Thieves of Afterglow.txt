@@ -15,7 +15,7 @@ Moca: What~? You were really into this when you were trying to pull one over on 
 Ran: I mean, I know that, but... I suddenly feel like I can think straight again.
 Moca: Being rational is actually the way to lose at something like this~. C'mon, change back into Scarlet of the Phantom Thieves~.
 Ran: ... I... guess so.
-(Black cut)
+(Black transition)
 Moca: I'm pretty sure we checked every nook and cranny, and still, nothing~. What a dilemma~.
 Ran: If only we had made a trail of bread while we were walking.
 Moca: Huh~? Poor buns~. How could you do that~?
@@ -33,7 +33,7 @@ Ran: You're doing a lot of talking. Sounds like our only choice is to barge righ
 Moca: Wow~, watch that fire burn~...
 Happy Phantom Thief (Kaoru): Fufu, such perseverance. Now, open that door, my little phantom thieves!
 Ran: ... Alright, let's do this!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsurumaki Residence - Kokoro's Room]

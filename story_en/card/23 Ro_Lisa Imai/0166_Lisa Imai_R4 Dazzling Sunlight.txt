@@ -14,7 +14,7 @@ Aya: You're probably right~. And to think it was so hot during the day!
 Lisa: It'd be a shame if we finished off a fun day by catching a cold, so why don't we head back to the beach hut? We can get some juice and chill out.
 Ako: Did I hear juice?! Sounds good! Let's go, Rin-rin!
 Himari: Ah, wait, Ako-chan! Let me take one more photo of us~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Beach Hut]
@@ -70,7 +70,7 @@ Himari: I wanna take a photo too~... Ah! Let's make it something memorable♪
 Lisa: Good idea~♪ Let me jump in next to you!
 Himari: Of course! We can have Ako-chan and the others sleeping in the background...
 Lisa: Himari, lean over this way a little more... Yeah, that's perfect♪ Okay, here we go...
-(White cut)
+(White transition)
 
 
 <Self-Satisfaction?>

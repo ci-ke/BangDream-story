@@ -16,7 +16,7 @@ Eve: Recently, I have been fortunate enough to receive so many letters that I ca
 Eve: However, I have been reading all of the emails that I have received! Everyone, as always, thank you so very much.
 Chisato: I was worried how things would turn out when the radio program first started, but I am so glad it happened...
 Eve: Now then, let us move to one of our favorite segments! "Pastel＊Palettes Heart, Soul, and Spirit! Bang!"
-(Black cut)
+(Black transition)
 (Background change)
 
 [Radio Booth]
@@ -27,7 +27,7 @@ Eve: I know how you feel, "Norigohan"-san. There are times when you worry about 
 Eve: However, I think that being too wary of attention and losing the opportunity for improvement is an awful waste.
 Eve: "Norigohan"-san, if you truly wish to do your best, you must not lie to your own heart.
 Eve: I shall give you new motivation so that you will be able to dispel your timidity! Prepare yourself~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [30 Minutes Later]

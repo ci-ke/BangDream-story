@@ -52,7 +52,7 @@ Yukina's Dad: It would appear you all had a terrible fright. Would you like to c
 Lisa: No, it wasn't just because of the power outage... But if it was just that, then I'm fine. Thank you so much.
 Yukina's Dad: I see. If you have any trouble, come over any time you like. That goes for you as well, Yukina.
 Yukina: I know. We're fine here, so go back home.
-(Black cut)
+(Black transition)
 Lisa: I can't believe I was that scared when the cause was a simple power outage~...
 Ako: But thank goodness it wasn't a ghost! And now we know that your room's air conditioner was the reason the circuit breaker tripped.
 Lisa: Hm... I was certain that I had turned it off though.
@@ -69,4 +69,4 @@ Lisa: Right~, ahaha... Sigh... Now that I have that peace of mind, I feel so tir
 Ako: Me too... Yawn~...
 Yukina: What a big yawn.
 Lisa: For now, let's go back to the living room and take a breather.
-(Black cut)
+(Black transition)

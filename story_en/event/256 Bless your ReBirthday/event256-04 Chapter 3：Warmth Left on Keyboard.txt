@@ -21,10 +21,8 @@ CHU² (Chiyu): Don’t keep bringing up the same thing. No matter what we say, i
 LAYER (Rei): I know that, but... CHU², are you really okay with this?
 CHU² (Chiyu): I... I...
 CHU² (Chiyu): I don’t know...
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 Reona: Wow...! This song is amazing, Chiyu! Even though I just looked at the score, my fingers are already moving so smoothly!
 Chiyu: Heh, of course! I composed this song tailored to your performance level!
 Reona: Wait, Chiyu, you made this song?! Not just the keyboard part, but all the other parts too?
@@ -35,19 +33,13 @@ Chiyu: W-Well, it’s nothing special! So, are you going to listen or not?
 Reona: I’ll listen!
 Chiyu: Hehe... then I’ll play it for you, Reona.
 Reona: Okay!
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 CHU² (Chiyu): (Back then, she looked so happy playing the keyboard... But now...)
-(White cut)
-
-(Memory cut-in)
-
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback in)
+(White transition)
+(Flashback out)
 CHU² (Chiyu): ...
 LAYER (Rei): Hey, don’t you think we should all talk this over a little more together?
 CHU² (Chiyu): I’ve told you, no matter what we say,  it’s PAREO’s decision to make, isn’t it?!
@@ -73,6 +65,6 @@ LAYER (Rei): What? Is there something else...?
 CHU² (Chiyu): LAYER... your hands are shaking.
 LAYER (Rei): This is... but, I’ll be fine. I can talk to her properly.
 CHU² (Chiyu): No, I’ll make the call. PAREO is someone I brought into the group. And besides...
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): I am the producer of RAISE A SUILEN... I am CHU²!

@@ -34,14 +34,14 @@ band8-025 第２５話: 燈の歌
 燈: （愛音ちゃん、よかった……）
 燈: （私もがんばる……）
 燈: （祥ちゃんがいる……）
-(White cut)
+(White transition)
 (Background change)
 燈: 『ボーカル必死すぎ』……
-(White cut)
+(White transition)
 (Background change)
 祥子: 今日は言うことがあって来ましたの
 祥子: ……CRYCHICを、やめさせていただきますわ
-(White cut)
+(White transition)
 (Background change)
 燈: （祥ちゃんに、私の歌、聞かせるの……？）
 そよ: （燈ちゃん……？）
@@ -58,13 +58,13 @@ band8-025 第２５話: 燈の歌
 祥子: …………
 燈: （どうしてだろう）
 燈: （どうしてなのかはわからないけど……）
-(White cut)
+(White transition)
 (Background change)
 燈: （祥ちゃんが『頑張れ』って言ってる気がする）
-(White cut)
+(White transition)
 (Background change)
 楽奈: おもしれー女
-(Black cut)
+(Black transition)
 燈: …………
 愛音: みんな、ありがとー！！
 楽奈: ふふん……
@@ -88,26 +88,26 @@ band8-025 第２５話: 燈の歌
 立希: （けど、ちょうどいい。 私も一曲で終わらせるには勿体ないと思ってた）
 そよ: （立希ちゃんまで……）
 そよ: （春日影はやめようって言ったのに……）
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 睦: CRYCHICじゃない『春日影』……
 祥子: …………
 そよ: （え……？ 祥ちゃん？　なんで……？）
 祥子: …………
 そよ: （祥ちゃん……）
-(White cut)
+(White transition)
 (Background change)
 
 [RiNG 舞台袖]
@@ -130,5 +130,5 @@ band8-025 第２５話: 燈の歌
 そよ: …………っ、ひどい……！
 愛音: あ……そよさん！
 燈: …………
-(Black cut)
+(Black transition)
 (Background change)

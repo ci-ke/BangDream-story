@@ -22,7 +22,7 @@ Live House Staff: You might want to watch the drummer for this band. She's a bac
 MASKING (Masuki): Huh~...
 Live House Staff: Her name's Maya Yamato-chan. Do you know her?
 MASKING (Masuki): Nope... Well, I'll give her a listen since I'm here.
-(Black cut)
+(Black transition)
 (Background change)
 MASKING (Masuki): ...
 MASKING (Masuki): Didn't know someone a year older than me could be this good.
@@ -31,7 +31,7 @@ MASKING (Masuki): (... Her skills are amazin' for sure.)
 MASKING (Masuki): (She really thrashes, and she listens to everyone around her. But...)
 MASKING (Masuki): (She's playin' kinda dull. It's like she's got no presence...)
 MASKING (Masuki): ... How borin'.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]
@@ -57,7 +57,7 @@ Eve: That is our Maya-san! You had already made a name for yourself at that time
 Maya: That's a bit over the top. I'm sure they're just comparing me to other high school students.
 MASKING (Masuki): Nah, your performance was to the point I could see why people were talkin' 'bout you.
 MASKING (Masuki): That's why after I saw your concert, I got to thinkin' 'bout this and that...
-(Black cut)
+(Black transition)
 (Background change)
 
 [2 Years Ago]

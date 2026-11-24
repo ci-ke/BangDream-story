@@ -20,7 +20,7 @@ Tae: Maybe CiRCLE... or Arisa’s family’s Basement?
 Tae: ...Ah! I think I know where. Let’s go, Mashiro.
 Mashiro: Eh!? A-Are we running again...!?
 Tae: Yup. If we’re talking about places around here full of instruments, it’s gotta be—
-(Black cut)
+(Black transition)
 (Background change)
 
 [Edogawa Music]
@@ -55,7 +55,7 @@ Mashiro: (If I told her the instruments were talking, she’d probably think I w
 (Background change)
 Tae: —Huh? Mashiro, what are you talking about? So you’re a weirdo, huh.
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 Mashiro: But...
 Mashiro: (But... if it’s Tae-san... maybe she’d believe me...)
@@ -85,5 +85,5 @@ Tae: It must be so fun.
 Mashiro: I don’t know if I’d call it fun exactly, but...
 Mashiro: Still, I think you’ll be able to hear them, Tae-san...! Because your performances are so amazing!
 Tae: Yes, thanks.
-(Black cut)
+(Black transition)
 (Background change)

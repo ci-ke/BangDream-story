@@ -54,18 +54,14 @@ Gacha phrase: 一緒に胸を張ろう。 過去の自分のために
 透子: だから、別にシロと比べて変わってないって 気にする必要はないと思うんだよね
 透子: ふーすけは、最初から輝いてるんだから
 つくし: 透子ちゃん……
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 透子: てかさ、ふーすけも少ないのは当然じゃね？
 透子: だって、ふーすけ、バンド始めてからそんな変わってないじゃん
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 つくし: 変わってないって、そういう意味だったんだ……
 つくし: ……もぉ～、それなら最初からそう言ってよ。 あの言葉、私すごく気にしてたんだから
 透子: あの言葉……？
@@ -87,10 +83,10 @@ Gacha phrase: 一緒に胸を張ろう。 過去の自分のために
 ましろ: それじゃあ、つくしちゃん かけ声お願い
 透子: 頼むぞ～、リーダー
 つくし: うん！　それじゃあ、みんな準備はいい？
-(White cut)
+(White transition)
 (Background change)
 つくし: ――かんぱ～い！
-(Black cut)
+(Black transition)
 (Background change)
 
 

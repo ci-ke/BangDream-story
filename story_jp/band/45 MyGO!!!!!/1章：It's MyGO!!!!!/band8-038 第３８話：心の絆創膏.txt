@@ -30,7 +30,7 @@ band8-038 第３８話: 心の絆創膏
 燈: …………
 愛音: ……そよりんたちとの集合時間まで、 まだ時間あるよね？
 燈: ……え？
-(Black cut)
+(Black transition)
 (Background change)
 
 [水族館 館内]
@@ -64,9 +64,9 @@ band8-038 第３８話: 心の絆創膏
 燈: ……え？
 ？？？: また会えたね
 燈: あ……あの時の……
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 愛音: ちょ、ちょっと待って！ もしかしてsumimiの初華――！？
 愛音: ……あ！　すみません！ 今、オフですよね？
@@ -89,5 +89,5 @@ band8-038 第３８話: 心の絆創膏
 愛音: ん？　でも初華ちゃん…… ともりんの名前は知ってたよね？
 燈: ……？ 言ってない、気がする
 愛音: え？　それじゃあ、なんで……？
-(Black cut)
+(Black transition)
 (Background change)

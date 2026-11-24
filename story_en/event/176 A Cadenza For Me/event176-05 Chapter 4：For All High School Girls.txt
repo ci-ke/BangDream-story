@@ -26,7 +26,7 @@ Toko: Oh, you didn't go "fufu!" like you normally do...
 Tsukushi: I-I don't always do that, you know!
 Toko: Huh. Really? That was totally a "fufu" moment though.
 Tsukushi: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -51,7 +51,7 @@ Toko: Really?! Fusuke... You've been so awesome these past few days...!
 Tsukushi: Fufu... So? When's the deadline for this schedule?
 Toko: Rui told me to show her tomorrow morning...
 Tsukushi: T-Tomorrow?! Okay, then let's get to work...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Hours Later]
@@ -86,5 +86,5 @@ Tsukushi: Really...? But Toko-chan, you got up at three in the morning to work o
 Toko: Don't sweat it! After all, this event'll be way more fun with what you wanna do in it, too!
 Toko: How many times have I said it? TOCO's an event for all high school girls, all over the world!
 Tsukushi: Yeah... Thanks!
-(Black cut)
+(Black transition)
 (Background change)

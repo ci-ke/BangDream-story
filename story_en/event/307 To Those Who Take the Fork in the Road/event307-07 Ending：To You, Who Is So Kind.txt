@@ -21,7 +21,7 @@ Anon: W-wait, Tomorin? You're gonna read it right here?
 Tomori: ..........
 Sakiko: "To Tomori-"
 Sakiko: "The other day, I dragged you into Ave Mujica's issues, and I'm truly sorry."
-(White cut)
+(White transition)
 (Background change)
 Uika: Taki-chan, this...
 Taki: Huh... What is it? Juice?
@@ -33,7 +33,7 @@ Uika: Huh?!
 Taki: ...What is that supposed to mean?
 Sakiko: "It was because I lacked resolve that I ended up dragging everyone around,"
 Sakiko: "I have been showing you nothing but the most pathetic side of me. I'm sorry for hurting you so much."
-(White cut)
+(White transition)
 (Background change)
 Rana: Yaaawn...
 Rana: Mm. Still asleep.
@@ -41,7 +41,7 @@ Rana: Heh heh.
 Rana: Show's soon.
 Sakiko: "There were even times when I threw words at you that I knew would hurt."
 Sakiko: "But Tomori, even so, you still gave me words, and you pulled me back up... Like when we first met."
-(White cut)
+(White transition)
 (Background change)
 Mutsumi: ..........
 Soyo: Are you planting something again?
@@ -50,7 +50,7 @@ Mutsumi: I have to grow something new.
 Soyo: ...I see.
 Sakiko: "Tomori, you said it in the lyrics to 'Haruhikage.' But to me, CRYCHIC was light, too."
 Sakiko: "Back then, you were the one who wished I wouldn't let go... and now, you don't let go of anyone's hand."
-(White cut)
+(White transition)
 (Background change)
 Sakiko: ..........
 Sakiko: Well, it's about time.
@@ -73,7 +73,7 @@ Anon: ...Tomorin.
 Tomori: Huh?
 Anon: I hope Tomorin's cheer reaches her.
 Tomori: ...Yeah.
-(White cut)
+(White transition)
 (Background change)
 
 [The Day of the Show]
@@ -107,7 +107,7 @@ Soyo: Huh?!
 Taki: Hey-
 Anon: Wait, wait!
 Rana: Go~
-(Black cut)
+(Black transition)
 (Background change)
 Tomori: ...
 Tomori: In the morning... the smell of sweet osmanthus.

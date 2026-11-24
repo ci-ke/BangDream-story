@@ -8,11 +8,11 @@ The four girls go on a search for the missing Kokoro. They're looking for clues 
 
 Kokoro: That lion dancer was so very weird but also super cute.
 Kokoro: Oh? There's another lion dancer over there! Lion dancer! Come! Let's play!
-(Black cut)
+(Black transition)
 Kokoro: Weird. Pretty sure this is where he went. Hey, Misaki! ... Misaki?
 Kokoro: ...!! Oh no! When did everyone disappear?!
 Kokoro: I have to hurry and find them! Hmmm, where would they go...?
-(Black cut)
+(Black transition)
 
 [Meanwhile...]
 
@@ -35,7 +35,7 @@ Lisa: In her effort to find us, she might go somewhere she thinks I would wanna 
 Misaki: Right.
 Hina: Hm~... Well, we don't have any other leads. Let's take a look then.
 Lisa: Yeah!
-(Black cut)
+(Black transition)
 
 [Dragon Dance Area]
 
@@ -56,7 +56,7 @@ Lisa: Uh, I did say I was interested, but... What...?!
 Misaki: Lisa-san. It's too late. Nothing you say will change a thing. Might as well give up.
 Hina: Yay! Let's go~♪
 Lisa: What~?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [After the Dragon Dance]

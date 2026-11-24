@@ -11,7 +11,7 @@ Skill name: Perfect Nutrition!
 Saya: So Tomoe's stuck in bed with a cold. Ako was in quite the hurry... I hope she doesn't fall on her way home.
 Saya: Even so, it's pretty rare to hear that, considering Tomoe's always so healthy... I wonder if she's okay. I have to bring her that food soo-
 Saya: Hm? Is that...
-(Black cut)
+(Black transition)
 Saya: Hey~, Tsugu, Hagumi~!
 Tsugumi: Ah, Saya-chan. Hey.
 Hagumi: Oh~, Saya! Whatcha up to? Shopping?
@@ -43,7 +43,7 @@ Saya: Let's see~. Considering the time it'll take to get everything together, I 
 Tsugumi: Mhm, I think so too!
 Hagumi: Me three!
 Saya: Okay~, then let's meet up in 30 minutes! And~... break!
-(Black cut)
+(Black transition)
 (Background change)
 
 [30 Minutes Later]

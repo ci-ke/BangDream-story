@@ -66,4 +66,4 @@ event279-07 エンディング: 『投稿完了しました』
 (Background change)
 : 
 (Background change)
-(White cut)
+(White transition)

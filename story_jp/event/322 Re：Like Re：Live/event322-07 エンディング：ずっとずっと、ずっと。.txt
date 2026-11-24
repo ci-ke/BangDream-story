@@ -15,7 +15,7 @@ event322-07 エンディング: ずっとずっと、ずっと。
 リサ: （やすり、どこだっけ…… あ、あった）
 リサ: ～～♪
 リサ: っと。 あこからだ
-(Black cut)
+(Black transition)
 (Background change)
 あこ: リサ姉？ 今、大丈夫？
 リサ: うん、大丈夫だよ。 どうしたの？
@@ -34,33 +34,27 @@ event322-07 エンディング: ずっとずっと、ずっと。
 あこ: うう、やっぱり落ち着かない～！ あこ、ちょっとドラム叩いてくる！
 あこ: リサ姉、話聞いてくれてありがと！
 リサ: ふふ、どういたしまして。 いってらっしゃーい
-(Black cut)
+(Black transition)
 (Background change)
 リサ: ふう……
 リサ: （あこ、だいぶ緊張してたな～。 ドラムを叩いて、落ち着けたらいいけど……）
 リサ: でも、大丈夫だよ。 だって……
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 友希那: Roseliaです、よろしくお願いします
 審査員: ――それでは、演奏を始めてください
 友希那: はい
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 リサ: だって、楽しかったもん
 リサ: さ、アタシも弾こうかな
 リサ: お待たせ
 リサ: うん、チューニング完璧。 じゃ、はじめよっか
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 リサ: も～～～！ ぜんぜんじょうずにひけないよ～～！！！
 ゆきな: ここ、ちいさいてだとむずかしいって いってたものね……
 ゆきな: でも、リサちゃんならできるよ……！
@@ -71,14 +65,12 @@ event322-07 エンディング: ずっとずっと、ずっと。
 ゆきな: うん、できてた！ リサちゃん、すごい！
 リサ: えへへ…… もういっかいやる！　ゆきなちゃん、うたってよ！
 ゆきな: うん！
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 リサ: （あの頃は、アタシの演奏で誰かが笑うこと―― 誰かと繋がれることが楽しいんだと思ってた）
 リサ: （でも、違うのかも。 アタシは、あの頃からずっと……）
-(White cut)
+(White transition)
 (Background change)
 　: じゃあ、ベースは好き？
 リサ: うん、ずっと、大好きだったよ

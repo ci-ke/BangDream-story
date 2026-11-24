@@ -35,7 +35,7 @@ Mashiro: There's also a lot of merchandise. T-shirts, towels, wristbands... Ah, 
 Toko: It's so gonna be a tough decision~! Well, why don't we just choose when we get there?
 Tsukushi: There's no telling what'll happen because it's going to be our first time. We should prepare as much as possible.
 Mashiro: Fufu... An outdoor music festival... I can't wait...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Girls Summer Festival - Venue]
@@ -66,7 +66,7 @@ Tsukushi: Ah, oops. Hmm~, I wonder how we should choose...
 Rui: We should start moving. If we remain here, we will get a tan.
 Toko: Whoa, we actually agree for once. Let's go, Shiro!
 Mashiro: What? W-wait, don't pull~.
-(Black cut)
+(Black transition)
 Tsukushi: Toko-chan~! Why did you have to keep dragging us around to all those places? We're going to be late for the first performance because of you!
 Toko: My bad! But we got our merch and some nice photos, so it's all good, right?
 Mashiro: Huff... huff... W-wait...! I can't run anymore...!
@@ -74,7 +74,7 @@ Nanami: Shiro-chan, you can do it~! We're almost at the main stage~.
 Mashiro: Hm? It's already started...?!
 Nanami: Look, Shiro-chan! You're not going to believe this~!
 Mashiro: ...!
-(White cut)
+(White transition)
 (Background change)
 
 
@@ -82,7 +82,7 @@ Mashiro: ...!
 
 (Character: Mashiro Kurata, Toko Kirigaya, Nanami Hiromachi, Tsukushi Futaba, Rui Yashio)
 
-(White cut)
+(White transition)
 (Background change)
 
 [Girls Summer Festival - Venue]
@@ -93,12 +93,12 @@ Tsukushi: This is so amazing! Everything from the music to the atmosphere is not
 Rui: ...
 Nanami: Even the people in the audience are singing along! I bet it must feel great to sing outside~!
 Mashiro: Ah...!
-(White cut)
+(White transition)
 (Background change)
 Mashiro: The wind...
 Mashiro: (It's just the sun, the music, and me...)
 Mashiro: (Droplets of sound are floating, dancing, and bursting everywhere...!)
-(White cut)
+(White transition)
 (Background change)
 Mashiro: ... Isn't this incredible, everyone? I had no idea band concerts could be like this...!
 Toko: Ahaha, what are you going on about, Shiro? Come on, let's go to the front and watch!
@@ -108,11 +108,11 @@ Tsukushi: You're not going, Mashiro-chan?
 Mashiro: Mm-hmm... I want to watch from here!
 Nanami, Toko & Tsukushi: ...
 Toko: Then let's all stay here and watch!
-(White cut)
+(White transition)
 (Background change)
 Mashiro: (The droplets of sound are being carried by the wind...!)
 Mashiro: (This music... This sunlight... I want to take it all in...!)
-(White cut)
+(White transition)
 (Background change)
 
 [Walking Home]
@@ -154,8 +154,8 @@ Tsukushi: You're right!
 Rui: Improbable as that is... you are all free to think what you will.
 Mashiro: (The lights from the fireflies look so happy. It's like they're tugging my hand and telling me to come with them.)
 Mashiro: (The view from that place... I want the five of us to see it together...!)
-(White cut)
+(White transition)
 (Background change)
 Mashiro: I'd like to sing...
 Mashiro: Daylight.
-(White cut)
+(White transition)

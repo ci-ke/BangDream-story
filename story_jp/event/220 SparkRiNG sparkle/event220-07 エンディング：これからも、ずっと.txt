@@ -23,18 +23,14 @@ event220-07 エンディング: これからも、ずっと
 有咲: あ、ああ……てかお前ら演奏！　最後の曲！
 香澄: あ、そっか！ それじゃ、聴いてください！
 有咲: ……
-(Black cut)
-
-(Memory cut-in)
-
+(Black transition)
+(Flashback in)
 有咲: これからも、ずっとずっと、ポピパはポピパです！
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 有咲: （今……ちゃんと言えたよな？　私……）
-(Black cut)
+(Black transition)
 (Background change)
 
 [ライブ終了後]
@@ -68,24 +64,20 @@ Poppin'Party: かんぱ～い！
 有咲: お、おい、香澄、あんまり走るとジュースこぼすぞ！
 有咲: ……聞いちゃいねーな、まったく……
 有咲: ……
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 有咲: これからも、ずっとずっと、ポピパはポピパです！
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 有咲: （……だよな、みんな……）
 有咲: （……うん、次も絶対に、いいライブができる。 私の思い過ごし、だよな……！）
 香澄: あはははっ！　おたえ、今のは絶対オッちゃんの声だよ！
 たえ: 違うよ、もう一回やるからよく聴いて
 香澄: ねえ有咲もちょっと聞いてよ、絶対にオッちゃんだから！
 有咲: ……ったく、しょうがねーなー、私にも聞かせてみろって～！
-(Black cut)
+(Black transition)
 (Background change)
 
 [帰り道]
@@ -102,5 +94,5 @@ Poppin'Party: かんぱ～い！
 たえ: 話？　なんですか？
 友希那: ……スタジオミュージシャンに、興味はない？
 たえ: え……？
-(Black cut)
+(Black transition)
 (Background change)

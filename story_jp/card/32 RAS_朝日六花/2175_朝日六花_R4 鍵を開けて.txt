@@ -37,7 +37,7 @@ Gacha phrase: あわわ、髪をぐしゃぐしゃに しないでください�
 パレオ・マスキング: はい！ おう！
 レイヤ (レイ): ……
 ロック (六花): レイヤさん……
-(Black cut)
+(Black transition)
 (Background change)
 
 [住宅地]
@@ -46,17 +46,13 @@ Gacha phrase: あわわ、髪をぐしゃぐしゃに しないでください�
 ロック (六花): ますきさん、今日の練習はすごく調子が良さそうでしたね
 マスキング (ますき): まあ、おかげでいろいろ吹っ切れたしな
 ロック (六花): （確かにますきさんはすっきりしたみたいだけど……)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 レイヤ (レイ): ……
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 ロック (六花): あの、余計なお世話かもしれませんけど…… レイヤさんと、ちゃんと話せましたか……？
 マスキング (ますき): ああ……ん～……
 マスキング (ますき): ちゃんと話せてはないな……

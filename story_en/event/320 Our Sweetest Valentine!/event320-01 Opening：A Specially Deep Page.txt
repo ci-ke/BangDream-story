@@ -18,7 +18,7 @@ Tsugumi: Huh? Us... freak out?
 Moca: Oookay, time to check out, time to check out~
 Tsugumi: Ah, she left...
 Tsugumi: What... was that about?
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day - Recess]
@@ -60,16 +60,12 @@ Moca: But if we go all out and have a blast on a special day like Valentine's, I
 Moca: It's our chance to carve out a super-duper special deep page we'll never forget~!
 Ran: No, seriously, what are you talking about?
 Tsugumi: Ah...!!
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Moca: ...Tsugu and the others'll be surprised too, huh~
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Tsugumi: (Could it be Moca-chan...)
 Tsugumi: (A surprise for Valentine's...?! )

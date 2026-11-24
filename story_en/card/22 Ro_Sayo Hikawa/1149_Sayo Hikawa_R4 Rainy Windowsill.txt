@@ -27,7 +27,7 @@ Hina: I know, but it's not the same as playing at a studio. Anyway, see you afte
 Sayo: Of course... Ah, I wonder if I should take an umbrella.
 Hina: Why? The weather's so nice.
 Sayo: Just in case, I will take a folding umbrella with me. Goodbye.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Class 3A]
@@ -85,7 +85,7 @@ Rinko: I... see. Please don't hesitate to ask me if you need help, though...
 Sayo: Fufu, thank you very much for the offer. You truly are Hanasakigawa's student council president...
 Rinko: I didn't offer as president... I offered as your friend...
 Sayo: Shirokane-san... Thank you.
-(Black cut)
+(Black transition)
 Sayo: Now I just need to approve this with this stamp and... Finally done...
 Rinko: Thank you for the work... How are you doing on time...?
 Sayo: I should be able to make it. If you will excuse me now.
@@ -108,7 +108,7 @@ Sayo: Ah...! Sh-Shirokane-san, I am sorry, we must go to CiRCLE or else we will 
 Hina: Bye, Rinko-chan~!
 Rinko: Okay... See you...
 Rinko: ... Sisters are so nice...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Hallway]

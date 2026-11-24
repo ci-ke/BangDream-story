@@ -26,10 +26,10 @@ event198-07 エンディング: ハロハピといっしょに！
 花音: いえーい！
 ミッシェル: …………はぁ。 まあ、みんな楽しそうだからいっか。いえーい
 こころ: さぁみんな、始めるわよ！
-(Black cut)
+(Black transition)
 (Background change)
 ？？？: ――弦巻……こころ……！
-(Black cut)
+(Black transition)
 (Background change)
 
 [花咲川女子学園 校門前]

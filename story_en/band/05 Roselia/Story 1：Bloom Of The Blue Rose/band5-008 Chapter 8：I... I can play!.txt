@@ -16,7 +16,7 @@ Staff: Of course, Yukina-chan. By the way, are you free this time next month? Yo
 Yukina: Not at the moment we don't, no...
 Live House Staff: Oh, right, of course. You're in a band now, aren't you? Perfect. A slot just opened up in an event next month, and I can't count on anyone else to fill it~...
 All: ...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Live House - Outside]
@@ -33,17 +33,13 @@ Sayo: But she's right. We are all here to achieve our own set of goals. Udagawa-
 Sayo: If you are not here for the music, if you are just here to become a "cool" musician like your sister, then I suggest you go and form a band with her instead.
 Ako: ...! B-but I wanna be in this band. I mean, my sister's a drummer too, so... that is why I wanted to be like her, playing the drums, but...
 Sayo: Like your sister...
-(Black cut)
-(CG insert: card_normal_87)
-
-(Memory cut-in)
-
+(Black transition)
+(Illustration: card_normal_87)
+(Flashback in)
 Sayo: You always want to do everything together.
 Hina: ...! Sis, I was just...
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 Sayo: Udagawa-san. ... I admit you do have great skill. But this obsession with being cool is just you copying others.
 Ako: ... Th-that's not true... I... I just...!
@@ -59,7 +55,7 @@ Yukina: ......
 Lisa: ... Yukina?
 Yukina: We should be discussing the keyboardist. We cannot be a part of this genre without one, but I cannot find one anywhere... and we already have a gig coming up.
 Lisa: Hmm... I guess all we can do for now is keep on searching, really...
-(Black cut)
+(Black transition)
 (Background change)
 
 [One Week Later]
@@ -73,7 +69,7 @@ Sayo: She's right. Better that we put on a great performance with the four of us
 Lisa: But that would mean we couldn't perform our music to its potential, at its absolute best...
 Lisa: ... Wait! I mean, I have a lot of friends... I could try just calling around, seeing if anyone knows someone who might fit...
 Ako: Okay! I'll do the same! I want us to reach our goals... and I want to find my own style of cool!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shirokane Residence - Rinko's Room]

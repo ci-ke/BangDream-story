@@ -15,16 +15,16 @@ Gacha phrase: あこ、やっぱり友希那さんに 傷ついてほしくな�
 巴: あこ、部屋に行くのか？ 夕飯は？
 あこ: お腹空いてないからいらない……
 巴: ……？
-(Black cut)
+(Black transition)
 
 [宇田川家 あこの部屋]
 
 あこ: はぁ……
-(White cut)
+(White transition)
 (Background change)
 紗夜: このあと湊さんがどんな決断をするのであれ、 その決断は湊さん自身が覚悟を持って決めたこと
 紗夜: その決断に同情や憐れみをかけるのは、 湊さんに対して失礼だわ
-(White cut)
+(White transition)
 (Background change)
 あこ: （あこ、あの時何も言えなかった。 言いたいことはあったはずなのに……）
 巴: おーい、あこ。 ちょっといいか？

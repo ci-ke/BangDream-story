@@ -39,7 +39,7 @@ Sayo: Okay, I will be there shortly.
 Sayo: (... Standing on the same stage as Hina in the world of professional musicians.)
 Sayo: (Perhaps that could happen in the future. I must ensure I can stand tall next to her when the moment comes...)
 Sayo: (Surely today's decision will lead to a bright future...)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]
@@ -56,15 +56,15 @@ Yukina: And it is also a place worth going to for you personally, is it not? You
 Lisa: Y-yeah. You're right...
 Yukina: Now, let's go home before it gets late.
 Lisa: ...
-(White cut)
-(CG insert: card_normal_1219)
+(White transition)
+(Illustration: card_normal_1219)
 Lisa: Um, Yukina...!
 Yukina: What?
 Lisa: You have a proper reason for signing to a major label too, right?
 Lisa: And that's why you're okay... with the condition they set, right?
 Yukina: ... Of course.
 Lisa: Right. Just thought I'd check...
-(Black cut)
+(Black transition)
 (Background change)
 Yukina: ...
-(Black cut)
+(Black transition)

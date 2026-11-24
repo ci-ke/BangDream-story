@@ -24,7 +24,7 @@ event219-07 エンディング: 物語は進む
 麻弥: あはは、ですね。 もちろん不安がないわけではありませんが、 不安も心配もちゃんと受け止めて、前に進んで行きましょう
 麻弥: 千聖さん、改めてよろしくお願いします
 千聖: ええ、こちらこそ
-(Black cut)
+(Black transition)
 (Background change)
 
 [数日後――]
@@ -43,7 +43,7 @@ event219-07 エンディング: 物語は進む
 千聖: ええ。残念だわ
 彩: えっ、なに？　なにが残念なの？
 千聖: いいえ、なんでも。 それじゃあ、せっかくだしみんなで合わせましょうか
-(Black cut)
+(Black transition)
 (Background change)
 麻弥: ――イヴさん、Bメロの入りまだ気持ち早いです。 千聖さんも早くなりがちなのでリズムキープをお願いします
 イヴ: わかりましたっ！
@@ -55,7 +55,7 @@ event219-07 エンディング: 物語は進む
 ナオ: 『アイドルの神話』ね…… そのためにまずはできることから、はじめようか
 ナオ: おはよーみんなー
 Pastel＊Palettes: おはようございますっ！　よろしくお願いします！！
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)

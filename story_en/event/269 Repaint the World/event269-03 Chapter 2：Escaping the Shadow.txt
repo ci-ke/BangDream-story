@@ -18,7 +18,7 @@ CHU² (Chiyu): What's!? Is that because of JRF...!?
 Staff: No, this is separate from JRF. Apparently a major agency is hosting a private live that day...
 CHU² (Chiyu): No way...!
 CHU² (Chiyu): ...Thank you for your time. I’ll look elsewhere for equipment. Goodbye.
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): This is absolutely ridiculous...! There’s only one person who would pull something this absurd...!
 Hayamiya: Hello, this is Hayamiya.
@@ -53,7 +53,7 @@ Hayamiya: Isn’t it true that with just a bit of pressure, you’re already scr
 CHU² (Chiyu): That’s not true...!
 Hayamiya: Surely someone as intelligent as you can see the benefits of joining a proper agency. I trust you’ll think it over carefully.
 CHU² (Chiyu): ...Tch, how dare you just end it like that...! Don't mess with me!
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Hours Later]
@@ -64,18 +64,14 @@ PAREO (Reona): CHU²-sama, how about this company for equipment rental?
 CHU² (Chiyu): I asked them before, they said they couldn’t deliver on time.
 PAREO (Reona): I see... Then I’ll try finding another.
 CHU² (Chiyu): Okay...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Hayamiya: Our agency is powerful, well-funded, and connected. We can’t be shaken easily. But you?
 Hayamiya: Isn’t it true that with just a bit of pressure, you’re already scrambling—left without support and completely at a loss?
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 CHU² (Chiyu): ......
 LOCK (Rokka): CHU²-san, you've been looking really serious for a while now...
 MASKING (Masuki): Well, of course she is. First we got kicked from JRF, and now we can’t even secure gear...

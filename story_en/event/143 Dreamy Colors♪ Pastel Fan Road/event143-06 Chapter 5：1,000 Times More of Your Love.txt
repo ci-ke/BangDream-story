@@ -20,7 +20,7 @@ Radio Staff: I think it would be good to try something new that we haven't done 
 Eve: Thank you so much! I want to make this show into one that the listeners will really enjoy!
 Radio Staff: Yes, as do I. Now, shall we start our meeting?
 Eve: Yes! Thank you!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -43,7 +43,7 @@ Maya: Hm~, I do understand how you feel, Eve-san...
 Maya: I've got it! Why don't you try and thank her in a different way?
 Maya: Eve-san, could you lend me your ear for a second? ... How about...? And then...
 Eve: ... What a wonderful idea! That is brilliant, Maya-san!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Nyubara Residence - PAREO's Room]
@@ -63,7 +63,7 @@ Eve: I do understand how you feel, though. How about taking a nap during your lu
 Eve: Listeners whose letters were read out on air will be sent a special All Day＊Bushido sticker!
 PAREO (Reona): I want a sticker~. I hope she reads my letter too.
 Eve: We have prepared many other new segments, so let's move onto the next one.
-(Black cut)
+(Black transition)
 Eve: It is almost time for us to say goodbye for this evening.
 PAREO (Reona): Huh, already?! That was too quick! Fufu, but I'm glad Eve-chan seems to be enjoying herself today!
 Eve: This last segment is called, "Eve Wakamiya's Daily Diligence." In this segment, I will discuss my recent practices and results.
@@ -78,22 +78,18 @@ Eve: I'd like to continue paving the way together with you all. Thank you all fo
 Eve: I have received "1,000 times more of your love!"
 PAREO (Reona): ...!
 Eve: Now, let's finish today's show with a song. This is "Pasupa Revolutions☆" by Pastel＊Palettes.
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 Reona: Ahh~, Pastel＊Palettes songs really are the best~. They give me energy. They give me hope...! How can they be this cute...?
 Reona: People give them trouble for lip-syncing, but they really are trying their best...
 Reona: I see... Pastel＊Palettes aren't just "cute." They're straightforward about what they like, and have the strength to move forward. That's why they shine so brightly...
 Reona: I want to be honest with what I like too... Just like Pastel＊Palettes...!
 Reona: ... Maybe I should try playing a Pastel＊Palettes song. I'll give  it a go...! I want to turn what I like into something material...!
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 PAREO (Reona): ...
-(White cut)
+(White transition)
 (Background change)
 PAREO (Reona): ... I love them so much... Thank you, Eve-chan.
-(Black cut)
+(Black transition)
 (Background change)

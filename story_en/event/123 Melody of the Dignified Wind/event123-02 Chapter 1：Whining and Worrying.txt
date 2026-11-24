@@ -18,7 +18,7 @@ Toko: Ah, sure! Here it is!
 Tae: Wow, this looks like a pretty cool song! The crowd's gonna love it if you can play the highlight.
 Sayo: But there are also many difficult phrases for someone who only recently started playing the guitar. Could you play it for us once from the top?
 Toko: Got it! Oh, there's this part where I look super awesome playing it, so be sure to pay attention, okay?
-(Black cut)
+(Black transition)
 Toko: ... There! What did you think? I think that's the best I've ever done before!
 Sayo: ... During the verse, you appeared to be waving your arm more than necessary. Could you explain why...?
 Toko: I'm not surprised you noticed, Sayo-san! That's my own personal super awesome guitar-playing move!
@@ -44,7 +44,7 @@ Toko: Jeez, that Rui. I guess she realizes how good I am even if she's always gi
 Sayo: ... If you are finished, I would like to resume practice.
 Toko: Ah, yeah! Of course!
 Sayo: For today, let's start by going through each measure in order until you can play them accurately.
-(Black cut)
+(Black transition)
 Sayo: Kirigaya-san, your fingering became sloppy again during the third measure.
 Sayo: Your tempo grew slower as the song went on. Try to make sure you will be in harmony with everyone when the vocalist begins singing.
 Tae: Hmmm...

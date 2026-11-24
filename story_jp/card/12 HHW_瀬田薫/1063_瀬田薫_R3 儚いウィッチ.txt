@@ -17,7 +17,7 @@ Skill name: 華やかに
 ひまり: あっ……い、いえ！ 朝から薫先輩に会えて、嬉しいな〜と思って！　あはは……！
 ひまり: そろそろみんな来る頃ですし、私教室に戻りますね！ それじゃあまた……！
 薫: フフ、朝から元気な子猫ちゃんだ
-(Black cut)
+(Black transition)
 (Background change)
 
 [昼休み]
@@ -42,7 +42,7 @@ Skill name: 華やかに
 ひまり: すみません、薫先輩！ 今日はこれで失礼しますっ！
 モカ: 待ってよ〜。 教えてあげたモカちゃんにお礼のパンは〜？
 薫: ふふ……本当に元気な子猫ちゃん達だ
-(Black cut)
+(Black transition)
 (Background change)
 
 [放課後]
@@ -60,7 +60,7 @@ Skill name: 華やかに
 りみ: い、いいんですか……！？
 薫: もちろんさ！
 りみ: そ、それじゃあ、あの……よろしくお願いします……！
-(Black cut)
+(Black transition)
 (Background change)
 
 [住宅地]

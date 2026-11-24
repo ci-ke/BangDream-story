@@ -31,16 +31,12 @@ event132-03 第２話: 新曲、大ピンチ！
 透子: ま、マジか～……
 ましろ: （……新曲はなし……）
 ましろ: （私が書けなかったせいだけど…… ホントに、それでいいのかな……？）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 ましろ: あ、あの……やっぱりもう少しだけ時間もらえないかな？ 最後まで挑戦させてほしいっていうか……
 七深: それって…… あと２日で新曲を書いてくるってこと？
 ましろ: できるかわからないけど…… でも、せっかくCiRCLEでライブするのに、 そんな簡単に諦めちゃっていいのかなって思って
@@ -67,5 +63,5 @@ event132-03 第２話: 新曲、大ピンチ！
 つくし・透子: りょーかーい！！
 七深: それじゃ、それでよろしく～。 しろちゃん、がんばろうね
 ましろ: う、うんっ
-(Black cut)
+(Black transition)
 (Background change)

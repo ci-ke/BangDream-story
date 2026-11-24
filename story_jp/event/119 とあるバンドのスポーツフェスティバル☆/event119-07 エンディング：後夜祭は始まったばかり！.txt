@@ -28,11 +28,11 @@ event119-07 エンディング: 後夜祭は始まったばかり！
 沙綾: ２！
 有咲: １！
 香澄: ０～！！
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 香澄: お……音が復活したぁ～～～っ！
 たえ: 見て見て！ 入場口の電気が点いてるよ！
@@ -43,7 +43,7 @@ event119-07 エンディング: 後夜祭は始まったばかり！
 香澄: ええ～、たまたまだよぉ～～
 有咲: たまたまっつーか、そういう薫さんの演出だろ。 ま、おかげでめちゃくちゃ盛り上がったけどな
 香澄: このままもっと盛り上がっちゃお～っ！ みんな～、ライブいっくよぉ～～～！
-(Black cut)
+(Black transition)
 (Background change)
 
 [後夜祭]
@@ -78,4 +78,4 @@ event119-07 エンディング: 後夜祭は始まったばかり！
 紗夜: 後夜祭のライブに参加するガールズバンドのみなさん、 ステージ裏に集合してください
 香澄: あ、時間だよ！ それじゃ、またみんなをライブで盛り上げちゃおー！
 ポピパ一同: おー！！！！！
-(White cut)
+(White transition)

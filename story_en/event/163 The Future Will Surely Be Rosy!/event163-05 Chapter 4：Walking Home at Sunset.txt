@@ -10,17 +10,13 @@ As Lisa walks home with Moca, she recalls their early days together.
 
 Lisa: Phew, I'm beat~. Work was busy today, too~.
 Lisa: ...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 CHU² (Chiyu): But think for a moment. Professional musicians play on stages filled with other artists who are just as good as her.
 CHU² (Chiyu): If you doubt yourself even for a second, they'll crush you... That's the world Roselia just stepped into.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Lisa: (I know that already... but I still can't stop thinking about what CHU² said.)
 Lisa: (The stage I'm about to step onto isn't a kind one.)
@@ -76,4 +72,4 @@ Lisa: What~? Now? We'll get home late if we do that. Wait, didn't you buy that c
 Moca: C'mon~. It'll be real quick~. I'm begging you~.
 Lisa: Oh~. Alright, then~.
 Moca: Ehehe. Thank you~.
-(Black cut)
+(Black transition)

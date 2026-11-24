@@ -13,12 +13,12 @@ Maya: (Ah, the library really is fun.)
 Maya: (I got so into it I grabbed way too many, though... I should probably skim them first and narrow it down...)
 Maya: (If I use that window seat, it should be open...)
 Maya: (...Oh.)
-(White cut)
+(White transition)
 (Background change)
 Kaoru: ............
 Maya: Kaoru-san...?
 Kaoru: Mm...?
-(White cut)
+(White transition)
 (Background change)
 Kaoru: Ah, isn't this Maya?! To run into you in a place like this... What fate...!
 Maya: It really is. If you don't mind, may I join you?
@@ -112,5 +112,5 @@ Kaoru: (Her acting is delicate and precise... like her own beauty.)
 Kaoru: (...What would she think if she saw me now? Would she say I've grown, even a little...? Or...)
 Kaoru: (Either way, I'm sure we'll meet again. As long as I keep walking the path of the stage, somewhere... I'm sure of it.)
 Kaoru: ...I can't wait to see you again onstage. ...Chisato.
-(Black cut)
+(Black transition)
 (Background change)

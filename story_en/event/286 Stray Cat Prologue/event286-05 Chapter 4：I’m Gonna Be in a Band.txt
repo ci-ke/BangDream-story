@@ -15,7 +15,7 @@ Band Member A: Whoa, owner.
 Owner: If you’ve got time to chit-chat, use it to focus on your set.
 Band Member B: Okay.
 Band Member A: ...Alright, let’s start. Here we go!
-(Black cut)
+(Black transition)
 (Background change)
 Band Member A: Everyone~! Thanks for coming out tonight!
 Band Member B: Let’s have a blast tonight~!
@@ -24,7 +24,7 @@ Rana: I want... to be in a band.
 Owner: ...!
 Rana: I’m gonna be in a band.
 Owner: ...Heh. I see.
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]

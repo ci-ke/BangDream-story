@@ -24,7 +24,7 @@ Hina: ... Is that a no? Are you busy?
 Sayo: No. I finished my student council work for the day, so I have time.
 Sayo: (It's just that I've been avoiding it. But I have to try and change a little bit at a time...)
 Hina: Yay! There are about five minutes until it starts! I'll go get some drinks for us!
-(Black cut)
+(Black transition)
 
 [Five Minutes Later]
 
@@ -43,7 +43,7 @@ Hina: Sis? Are you okay?
 Sayo: ...! Sorry, I just...
 Hina: I know. Thinking about something?
 Sayo: No, it's okay. I'm alright...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Sayo's Room]

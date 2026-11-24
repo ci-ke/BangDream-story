@@ -10,7 +10,7 @@ LOCK is confused and dispirited by RAS's sudden fight, when someone appears.
 
 CHU² (Chiyu): ...
 CHU² (Chiyu): ... Sigh...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]
@@ -38,7 +38,7 @@ Kasumi: We're always thinking about what we want to do with Poppin'Party. That's
 Kasumi: So even if we're in this dire straits thingy, it'd be fine!
 LOCK (Rokka): I see... You're right...
 LOCK (Rokka): I have to go! Thank you, Kasumi-senpai!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]
@@ -58,7 +58,7 @@ LOCK (Rokka): Then let's go! Right now!
 MASKING (Masuki): But...
 MASKING (Masuki): CHU² hasn't contacted me at all...
 LOCK (Rokka): It'll be fine!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Edogawa Music]
@@ -73,7 +73,7 @@ LAYER (Rei): A marker...
 Tae: Your light is your own, so... whatever path you choose will become your band's path as well.
 LAYER (Rei): My... Path...?
 Tae: Yeah! Good luck with your show today.
-(Black cut)
+(Black transition)
 (Background change)
 
 [dub - Offstage]

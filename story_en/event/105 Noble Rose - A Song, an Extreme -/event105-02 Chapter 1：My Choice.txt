@@ -16,7 +16,7 @@ Ran: Sorry, I'm going to head up to the roof before I go.
 Ran: Go ahead without me.
 Yukina: Is that... Mitake-san...? Perhaps I'll try speaking with her. Mitake-sa-...
 Yukina: Oh? Where is she going? That should lead to the roof...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Roof]
@@ -28,7 +28,7 @@ Yukina: I know that much. I called out to you many times, but you never noticed,
 Ran: You followed me, huh? Now that's scary. What do you want?
 Yukina: I'd like to talk to you... about the lyrics we sing.
 Ran: What about them...?
-(Black cut)
+(Black transition)
 Ran: Hmm... So it's for a song for the festival, huh?
 Yukina: If we're being honest, I'm worried about it.
 Yukina: I've come this far thinking that singing was all I had... That it was all I could do in order to reach my goals.
@@ -56,7 +56,7 @@ Ran: I'm not saying I'm expecting anything from you all, or that I'm looking for
 Yukina: Of course. That's what we've been working towards this whole time.
 Ran: I hope you can come up with some great lyrics.
 Yukina: Thank you.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Minato Residence - Yukina's Room]

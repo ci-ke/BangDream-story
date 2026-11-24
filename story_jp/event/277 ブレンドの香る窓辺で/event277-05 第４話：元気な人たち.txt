@@ -8,20 +8,16 @@ event277-05 第４話: 元気な人たち
 
 立希: ……結局、情けないところばかりだったな
 立希: （引き受けたからには、しっかり役に立ちたいけど……）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 RiNGの客C: もしかして、怒らせちゃったかな……？
 RiNGの客D: お仕事中だし、迷惑だったかもね……
-(White cut)
+(White transition)
 (Background change)
 立希: ……あー……その……
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 立希: はぁ……
 ？？？: あれ、立希ちゃん！
@@ -35,24 +31,20 @@ RiNGの客D: お仕事中だし、迷惑だったかもね……
 沙綾: だね。でも、お店が変わると勝手も違うから大変だよね。 何か困ってることがあったら、いつでも言って
 立希: ……ありがとうございます
 立希: ……元気な人たち
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 香澄: えーっと、次のライブは〜……
 沙綾: うちの紅茶、気に入っていただけたみたいで嬉しいです
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 立希: ……あんなふうにやれるのが、一番いいんだろうけど
 立希: （わかってる。私がただ、つまらない見栄を張ってるだけ）
 立希: （出来ない、苦手だって……たったそれだけが言えなくて）
 立希: （認めることが、嫌で……）
 立希: ほんっと、情けない
-(Black cut)
+(Black transition)
 (Background change)
 
 [週末]
@@ -68,5 +60,5 @@ RiNGの客D: お仕事中だし、迷惑だったかもね……
 つぐみ: 立希ちゃんに来てもらえて、本当に助かってるよ。 ……あ、お会計行ってくるね
 立希: …………
 立希: （少しは役に、立ててるのかな）
-(Black cut)
+(Black transition)
 (Background change)

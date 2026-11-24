@@ -39,7 +39,7 @@ Tsugumi: ... Huh? Is that... a camera?
 Marina: Huh? Didn't Kasumi-chan and the others tell you? I'm filming encouraging video messages for the people who want to start bands or music.
 Himari: Huh? A video?! Oh no, are my eyes red?! Do they look okay?
 Marina: Fufu, you look fine. Alright everyone, I'm turning on the camera!
-(Black cut)
+(Black transition)
 Marina: And, action!
 Tomoe: I'll go first! Um, this is for all the people out there thinking of starting a band or instrument!
 Tomoe: Use your music to strengthen your friendships. As long as you play music with people you can talk to with intensity, you'll do great!
@@ -53,4 +53,4 @@ Ran: I want your band experience to be as meaningful as ours. Good luck, and we'
 Moca: Oho~, she faced the camera head-on... Nice.
 Ran: ...
 Ran: Shut up, Moca.
-(Black cut)
+(Black transition)

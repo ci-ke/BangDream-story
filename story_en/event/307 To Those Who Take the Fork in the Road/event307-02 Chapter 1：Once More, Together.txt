@@ -19,7 +19,7 @@ Sakiko: I’ve only just arrived.
 Anon: Huh? You’re super late...
 Sakiko: Do you two have some time after school? There’s something I’d like to talk about.
 Tomori & Anon: ...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]
@@ -40,7 +40,7 @@ Sakiko: Of course, I won't cause trouble for MyGO!!!!! I know full well you can'
 Sakiko: I plan to talk with Taki and Soyo as well.
 Tomori: ..........
 Anon: ..........
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Astronomy Club]
@@ -64,7 +64,7 @@ Anon: Finally... Wait, what?!
 Anon: A-a DM from Uika~~~?!
 Anon: "Can we meet up, just the two of us?" Like...
 Anon: Huh? Huh?! Why?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hazawa Coffee]

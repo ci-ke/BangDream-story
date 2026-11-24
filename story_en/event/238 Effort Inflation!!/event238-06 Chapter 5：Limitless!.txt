@@ -40,7 +40,7 @@ Theater Club Member: Hazawa-san~!  Sorry, the painting is in our club room!
 Fine Arts Club Member: I'm so sorry, it's the fine arts club's fault!
 Theater Club Member: No, it's the theater club's fault!
 Tsugumi & LOCK: Wait, huh~?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]
@@ -55,19 +55,15 @@ Tsugumi: Yeah, it's not too sweet, so it tastes good! I could get addicted to th
 LOCK (Rokka): Anyway, I can't believe we found the painting through the theater club.
 Tsugumi: Me neither! It was supposed to be returned to the entrance after school, but right before they could, the fine arts club mistakenly took it away during lunch break...
 LOCK (Rokka): Who would've thought it was all because of the fluffy chestnut cream buns...?!
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Fine Arts Club Member: Shoot, I'm late! I'll definitely buy the fluffy chestnut cream buns today for sure~!
 Theater Club Member: Oh, I was just about to ask! The painting we'll use as stage equipment for the next play is ready, right? Can I take it out of the fine arts club room now?
 Fine Arts Club Member: Uhh, sure! Please, go ahead! It's at the most obvious place in the room! Wait for me, my fluffy chestnut cream buns~!
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Tsugumi: It was a little funny that they mixed up the entrance painting and the painting that'd be used for the theater club's play.
 LOCK (Rokka): If the fluffy chestnut cream buns weren't so hard to get, this tragedy wouldn't have happened~. We should solve this issue soon!
 Tsugumi: Yeah, let's figure out a way together!
@@ -99,5 +95,5 @@ Tsugumi: Ahaha, you're right! I'll have some too then... Gulp, gulp.
 Tsugumi: I'll be a student council president that everyone in Haneoka can call their number one ally! ... Thoughts?
 LOCK (Rokka): Ahaha, as expected of the president! What a fine milk mustache you have!
 Tsugumi & LOCK: Ahahaha!
-(White cut)
+(White transition)
 (Background change)

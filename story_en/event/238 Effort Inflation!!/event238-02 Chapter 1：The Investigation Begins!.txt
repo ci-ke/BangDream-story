@@ -32,7 +32,7 @@ Moca: Hm, a new finding that throws off our investigation... What a difficult ca
 LOCK (Rokka): Yes, thank you for your help! We'll question the students in those clubs right awa-
 LOCK (Rokka): Oh, the lunch break ended. After school, then! Let's ask them once classes are over!
 Tsugumi: Rokka-chan, we should continue tomorrow. Remember? We have...
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]
@@ -56,7 +56,7 @@ Arisa: But you take your work seriously, LOCK. You wrote the meeting notes so qu
 LOCK (Rokka): No, there are so many things I still can't do... I couldn't manage the lines during lunch break, and the missing entrance painting still needs investigating...
 Misaki: Hang on. What do you mean by investigate...?
 Tsugumi: Oh, that. It's one of the things we're handling for the suggestion box we discussed in today's meeting...
-(Black cut)
+(Black transition)
 Misaki: I see~. So you're looking for the painting.
 Rui: Wouldn't it be more efficient to wait until the teachers finish making the test papers instead of having the student council members search for it?
 Tsugumi: That's true, but if we think about the feelings of the student who sent in that submission, I'm sure they'd want to know why it was taken down as soon as possible.

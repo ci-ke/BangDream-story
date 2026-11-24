@@ -37,7 +37,7 @@ Yukina: Never mind. Now then, shall we get going? ... Marina-san, I believe you 
 Marina: Huh? Me?
 ???: Hey, Marina. Long time no see.
 Marina: ... Huh? Guys... What are you doing here?!
-(White cut)
+(White transition)
 (Background change)
 
 [CiRCLE Café]
@@ -64,4 +64,4 @@ Yukina: Alright, but I won't hold back. Understood?
 Kasumi, Rimi & Tsugumi: Yes!
 Yukina: I'll start with the guitar then. You were a little late at the beginning of the intro. If you don't fix that, the audience's emotions may...
 Maya: L-looks like this might take a while... Huhehe...
-(Black cut)
+(Black transition)

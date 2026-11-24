@@ -50,7 +50,7 @@ event223-07 エンディング: 月ノ森の精神を取り戻すため
 瑠唯: ……はい
 理事長: では、失礼します。今日の審査会で、 活動許可が下りた人たちへの連絡、よろしくお願いします
 瑠唯: …………
-(Black cut)
+(Black transition)
 (Background change)
 
 [月ノ森女子学園 校門前]
@@ -76,15 +76,15 @@ event223-07 エンディング: 月ノ森の精神を取り戻すため
 つくし: それじゃ、アトリエに行こう！
 七深・透子・ましろ: お～～～～！！！！
 瑠唯: ……
-(White cut)
+(White transition)
 (Background change)
 瑠唯: 月ノ森の精神とは、なんでしょうか？
 瑠唯: どうして、それを取り戻すために 校則の遵守が必要なのでしょうか？
 理事長: それは、校則をきちんと守れば、自然とわかることです
-(White cut)
+(White transition)
 (Background change)
 つくし: るいさん、どうしたの？　早く行こっ！
 瑠唯: ……そうね。行きましょう
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)

@@ -16,10 +16,9 @@ event345-05 第４話: 生徒一丸
 透子: よーし、あたしの分のチラシ配り終わった！ シロ、手伝おっか？
 ましろ: ありがとう、でも大丈夫。 私ももうすぐ終わるから……！
 七深: それにしても、とーこちゃんとつーちゃんが、 このアイディアの話をしたときはビックリしたよ～
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
+(Flashback in)
 
 [広町家 アトリエ]
 
@@ -36,10 +35,9 @@ event345-05 第４話: 生徒一丸
 つくし: あはは、透子ちゃんの影響を受けたのかも……
 つくし: ただ実際やるとなると、結構負担になっちゃうと思うけど……
 透子: そんなのなんとかなるって！ ミクロンミクロン！
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
+(Flashback out)
 
 [月ノ森女子学園 2-B教室]
 

@@ -42,7 +42,7 @@ event240-04 第３話: 歌ってみる？
 そよ: 何でそんなに張り切ってるのか知らないけど
 そよ: ちゃんとやれるんなら私たち、 迷子になんてなってないでしょ
 立希: …………うるさい
-(Black cut)
+(Black transition)
 (Background change)
 
 [電車]
@@ -80,5 +80,5 @@ event240-04 第３話: 歌ってみる？
 立希: 今、窓の外に……！
 立希: ごめん燈。私、次の駅で降りる
 立希: それで……もう一回、楽奈と話してみる
-(Black cut)
+(Black transition)
 (Background change)

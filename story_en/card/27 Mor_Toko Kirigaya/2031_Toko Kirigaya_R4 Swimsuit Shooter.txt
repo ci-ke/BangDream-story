@@ -12,7 +12,7 @@ Gacha phrase: Shiro, get ready--!
 Toko: Wow, the sunset's amazing! The views on Happy Happy Island are seriously perfect for pics!
 Toko: Hey Shiro, let's take a photo togeth... wait, where'd she go?
 Toko: Heeey, Shiro?
-(Black cut)
+(Black transition)
 Toko: Huh? Is that her crouching over there...? ...It is Shiro!
 Toko: Heeey! Shiro!
 Mashiro: Huh, Toko-chan...?
@@ -38,7 +38,7 @@ Toko: If even I think they’re pretty, the others are definitely gonna love the
 Mashiro: Yeah...! I want to give them something too.
 Toko: Then it’s settled! All right, let’s see who can find the coolest shell!
 Mashiro: Wait, we’re racing...? I-I better do my best...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [30 Minutes Later]
@@ -70,7 +70,7 @@ Toko: Yes, the main event of the vacation... is launching a huge firework!
 Toko: It’s about time, so let’s head back to Sayo-san and the others. Shiro, let’s run!
 Mashiro: Eh... huh? Wait, we’re launching fireworks? What does that mean...?
 Mashiro: W-wait, Toko-chan~...!
-(Black cut)
+(Black transition)
 (Background change)
 
 

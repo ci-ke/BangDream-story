@@ -57,18 +57,14 @@ Gacha phrase: …………あなたたちは 本当に物好きね
 瑠唯: ……仲間を
 マスキング (ますき): バンドと一緒だって
 マスキング (ますき): １人じゃ弾けないフレーズだって仲間と弾いてたら テンション上がって弾けるようになってることあるだろ？
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 七深: るいるい。 私、今度はるいるいの力になりたい
 七深: だから、手伝えることがあったら なんでも言ってほしい
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 瑠唯: ……そうですね。参考になりました
 マスキング (ますき): ああ、試してみろよ。絶対上手くいくから！
 瑠唯: 絶対かはわかりませんが、 元々仲間を頼るという選択肢は考えていました
@@ -90,7 +86,7 @@ Gacha phrase: …………あなたたちは 本当に物好きね
 マスキング (ますき): ……ははっ、一応は余計だって一応は
 瑠唯: それでは、失礼します。 風邪を引かないように気をつけてください
 マスキング (ますき): お前もな！ よくわからないけど、がんばれよ！
-(Black cut)
+(Black transition)
 (Background change)
 
 

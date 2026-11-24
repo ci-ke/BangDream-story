@@ -26,10 +26,8 @@ Misaki: Uhm... I have a feeling she meant something very different from what you
 Maya: Uhh... I'm not sure I follow. So, why was I invited here today?
 Misaki: Huh...? Wait, she hasn't told you anything?
 Maya: ... Hm? Well, you see, yesterday...
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 
 [Studio]
@@ -39,10 +37,8 @@ Maya: Hello, this is Maya speaking. Is everything okay?
 Hina: Hello? Hey~! Meet me at the bus stop in front of the station tomorrow morning at seven! And don't be late~!
 Maya: Wh-what?! Uhm...!
 Maya: ... She hung up.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 
 [Station Entrance]
@@ -55,7 +51,7 @@ Hina: Sounds good! Here we go~!
 Maya: H-huh? A bus? W-wait, wha-
 Misaki: Yamato-san, just forget it. Let's get on.
 Maya: ...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Inside the Bus]

@@ -21,7 +21,7 @@ Aya: Unlike Hina-chan or Chisato-chan, I’m not great at ad-libbing…
 Aya: Eve-chan always knows just the pose the photographer wants, and Maya-chan’s so good at performing…
 Aya: ...I can’t stay like this forever! I’ve gotta find something I can shine at too!
 Aya: Alright, first thing’s first… I’ve gotta come up with a new pose!
-(White cut)
+(White transition)
 (Background change)
 Aya: What kind should I do…? Hina-chan shot down my “Cuteness overload☆ Unicorn pose” idea...
 Aya: Maybe something like “Kyarurun~♪” or “Kyapirin♪” would be good after all...
@@ -30,7 +30,7 @@ Aya: Until I’ve got a solid pose, I’ll keep it a secret from everyone. They 
 Aya: Hmm… What kind of vibe would be good?
 Aya: …Like this! Maybe? Or maybe, “Eheh♪”...
 Aya: Let’s try adding a bit more movement… Whoa!?
-(White cut)
+(White transition)
 (Background change)
 Aya: Owww… Ugh...
 Hina: First~!!
@@ -57,7 +57,7 @@ Hina: Eh--?
 Aya: Sorry for making you all wait.
 Chisato: It’s fine. Alright, let’s start practice.
 Aya: Yeah!
-(Black cut)
+(Black transition)
 Aya: One, two, one, two… Spin around and…
 Maya & Eve: …Ah!!
 Aya: Eve-chan, Maya-chan! Are you two okay!?
@@ -147,5 +147,5 @@ Chisato: I agree. You don’t have to force it—what feels like you is what mat
 Aya: More like me, huh...
 Aya: Yeah. I guess “fluffy, pink!” really is the best for me!
 Aya: Alright! I feel refreshed now, so let’s get back to practice!!
-(Black cut)
+(Black transition)
 (Background change)

@@ -40,15 +40,15 @@ Tsukushi: What's up, you two?
 Toko: I was just talking with Nanami about where we should play next, and we found something really cool!
 Toko: C'mon, check it out! Here, look at my phone!
 Mashiro: Um... The Blue Sky Band Contest...?
-(White cut)
-(CG insert: card_normal_1313)
+(White transition)
+(Illustration: card_normal_1313)
 Nanami: It's a contest specifically for high school bands.
 Nanami: Everyone will perform on a grand stage outdoors under the brilliant blue sky...
 Nanami: Doesn't that sound great? It feels like something every high school band should experience at least once, right~?
 Mashiro: It does seem like a nice event. We've never played outside, either.
 Tsukushi: We fulfilled our goal of playing at CiRCLE, too. Aiming for a bigger stage next might not be a bad idea.
 Toko: Plus, it's a contest, so they're gonna be judging us. It's a perfect chance to show everyone what we're really made of.
-(White cut)
+(White transition)
 (Background change)
 Toko: Which is why I signed us all up! Since I know you're all in!
 Tsukushi & Mashiro: Already...?!
@@ -60,7 +60,7 @@ Toko: Aw, don't worry about her! She'll give us the okay for sure!
 Toko: She wrote us a song all on her own, after all! Rui... She may not look like it, but I've got a feeling she's warmin' up to us. Don't you think?
 Nanami: I guess, but~... we really should ask her~...
 Tsukushi: She said she has student council work today. Let's talk about it tomorrow during practice.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsukinomori Girls' Academy - Student Council Room]
@@ -79,21 +79,17 @@ Student Council President: Oh? You certainly seemed to be enjoying yourself work
 Rui: ...
 Student Council President: Well then, I'll excuse myself. Try not to stay too late, okay?
 Rui: ... Enjoying myself?
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Nanami: Fufu. Still, you wrote a new song for us all on your own, Rui-rui? Maybe you've gotten a little hyped up, too, eh?
 Tsukushi: Did you get inspired by our last concert or something?
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Rui: ...
-(Black cut)
+(Black transition)
 (Background change)
 Rui: (I joined Morfonica so that I could learn what might happen if I prioritized emotion over logic...)
 Rui: (Right now... Could I be...?)
-(Black cut)
+(Black transition)

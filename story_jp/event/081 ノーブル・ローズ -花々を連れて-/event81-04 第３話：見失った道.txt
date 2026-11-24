@@ -10,17 +10,13 @@ event81-04 第３話: 見失った道
 
 リサ: ……はあ
 リサ: （全然作詞が進まない。ていうか、何がダメなのかも わからないし……）
-(Black cut)
-
-(Memory cut-in)
-
+(Black transition)
+(Flashback in)
 (Background change)
  (友希那): その道を歩くあなたには、何が見えている？
  (友希那): この詞は歌えない。 少なくとも、私は歌えないわ
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 リサ: Roseliaと言えば、青い薔薇…… 不可能を可能にするって花言葉の薔薇が たくさん咲いているところ……
 リサ: 確かに、アタシ達がRoseliaの誇りを大切にしようって 決めた時から、きっと足元には青薔薇が咲いていたんだよね

@@ -20,7 +20,7 @@ Aya: Yeah...!
 Nao: Stay calm and it'll be fine. I think the nerves are proof of how hard you've worked, so just give it your all.
 Nao: Alright, it's almost our turn!
 All: Yes!
-(Black cut)
+(Black transition)
 (Background change)
 Aya: Hello, we are Pastel＊Palettes!
 Chisato: (This atmosphere is so different from our usual live shows... I wonder if Aya-chan is okay...)
@@ -35,7 +35,7 @@ Aya: Ah... um...!
 Aya: (It's okay, we practiced so much... If I can just start talking, I'll be fine...!)
 Fan: Aya-chan, do your best--!
 Aya: !!
-(White cut)
+(White transition)
 (Background change)
 Fan: Do your best--!! Aya-chan--!
 Fan: Pastel＊Palettes--!!
@@ -45,7 +45,7 @@ Fan: Aya-chan--!!
 Fan: Do your best--!!!
 Aya: Everyone...!
 Aya: Thank you!!
-(White cut)
+(White transition)
 (Background change)
 Chisato: Aya-chan!
 Aya: Yeah. Let's go, everyone! We are... Pastel＊Palettes!
@@ -58,7 +58,7 @@ Aya: (—I received everyone's feelings, for sure. Dreams aren’t one-way. Idol
 Aya: (So the view from the stage— the view from the audience—)
 Aya: (It’s so dazzling...!)
 Fan: Pastel＊Palettes--! I love you so much--!!
-(White cut)
+(White transition)
 (Background change)
 Nao: Wow... The atmosphere is completely changing... It was so much of an away game, but now the whole venue feels like it's dyed in Pastel＊Palettes' colors.
 Fan: Pastel＊Palettes--!
@@ -66,11 +66,11 @@ Nao: (Ah, how dazzling... When we sing and dance, the fans cheer us on, and we r
 Nao: (We all love receiving the fans' cheers so much... It makes us happy, it makes us feel blessed. We always got courage from those voices.)
 Nao: (But that's why, we went off course somewhere along the way. Wanting to make the fans happy, we got too focused on "for the fans.")
 Nao: (It's too late to realize it now, but... It's okay.)
-(White cut)
+(White transition)
 (Background change)
 Nao: (Hey, Miharu, Ayumi. I still love being an "idol.")
 Nao: (Thank you for reminding me of that, everyone.)
-(White cut)
+(White transition)
 (Background change)
 Nao: Hmm? A message on my phone?
 Nao: ...! Ayumi...
@@ -88,7 +88,7 @@ Miharu: “Nao, Ayumi, idols are really great.”
 Nao: ...!
 Nao: I see, Miharu’s watching too... She really was watching...!
 Nao: Idols... They really are the best!
-(White cut)
+(White transition)
 (Background change)
 MC: The judges' decisions and the public votes have been counted...!
 Aya: A-Already...!?
@@ -97,5 +97,5 @@ Chisato: It’s going to be fine...
 Aya: Yeah...!
 MC: It's finally time for the results. At the Tokyo Idol Summit, the group advancing to the finals is—
 Aya: ...!
-(White cut)
+(White transition)
 (Background change)

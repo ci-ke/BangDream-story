@@ -11,7 +11,7 @@ It's finally Christmas Eve. For the first time, the girls celebrate together, bu
 Tsugumi: Falala♪ Christmas is here~♪
 Himari: Hey, do you think Santa's really gonna come?
 Tomoe: Of course he is! We got our letters to him, didn't we?!
-(White cut)
+(White transition)
 (Background change)
 All: Waah~! Santa~!!
 Ran's Dad: Ran? And all your friends are here too! What happened? I thought you were playing at Tsugumi-chan's house today.
@@ -19,14 +19,14 @@ Ran: Ah! Father!  Uhm, uhm...
 Himari: We need to get our letters to Santa~! Waah~!
 Ran's Dad: Letters...? Ran, calm down and tell me what's going on.
 Ran: Uhm...
-(Black cut)
+(Black transition)
 Ran's Dad: I can't believe this! You should know how dangerous it is for children to go out by themselves!!
 Ran: I'm sorry...
 Tomoe: This was all my idea... Ran-chan didn't do anything wrong!
 Ran's Dad: I'm talking to all of you. When you want to go somewhere, you have to take an adult with you, no matter what. Understood?
 All: Yes, sir...
 Ran's Dad: ... Alright, then I'll take you to the post office. That way you can send your letters to Santa.
-(White cut)
+(White transition)
 (Background change)
 Himari: Your dad's so nice, Ran-chan!
 Moca: Just like Santa~.
@@ -59,7 +59,7 @@ Tomoe: Thanks! ... I'm sorry too.
 Himari: Did you two make up?
 Ran: Yeah...!
 Tsugumi: Okay, then let's eat!
-(Black cut)
+(Black transition)
 Tomoe: Here you go, Ran-chan.
 Ran: It's a Santa cookie! ... Are you sure?
 Tomoe: Yup! This is for the hat! It's all yours!

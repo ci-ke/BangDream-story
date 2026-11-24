@@ -19,7 +19,7 @@ Tomoe: Yeah, we practiced hard, so I'm starving!
 Himari: Oh, does that shop have an eat-in space?
 Ran: I'm not sure. But there was a park nearby.
 Himari: I see. Then let's eat there after we buy it!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]
@@ -73,7 +73,7 @@ Moca: Ooh~, so that's how it is~.
 Ran: Jeez, you're all so dramatic over one melon bun...
 Tsugumi: Fufufu.
 Himari: Alright, here I go? Rock, paper, scissors!
-(Black cut)
+(Black transition)
 (Background change)
 
 

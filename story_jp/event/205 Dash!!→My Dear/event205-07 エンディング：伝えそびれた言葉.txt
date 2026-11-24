@@ -16,13 +16,13 @@ event205-07 エンディング: 伝えそびれた言葉
 　　: 『仲直りできて良かったね』
 マスキング (ますき): あ～も～、うるせえなあ……
 マスキング (ますき): まあ、スタンプくらいは返しとくか。 仲直りのためにいろいろ言ってくれたし……
-(White cut)
+(White transition)
 (Background change)
 レイヤ (レイ): でもますき。仲直りする気になったら――
-(White cut)
+(White transition)
 (Background change)
 マスキング (ますき): ……あ
-(Black cut)
+(Black transition)
 (Background change)
 
 [港町]
@@ -53,5 +53,5 @@ event205-07 エンディング: 伝えそびれた言葉
 パレオ (令王那): そ、それだけを言いに、バイクで何時間もかけて 来たんですか……！？
 パレオ (令王那): も～、マッスーさん……！
 パレオ (令王那): ほんと、そういうところですからねっ！ ふふっ
-(White cut)
+(White transition)
 (Background change)

@@ -28,7 +28,7 @@ Tae: It's the season of snacks.
 Kasumi: Ah, hey, hey. How about we spread out our picnic blanket over there? Look, in the shade of those fall leaves!
 Saya: Ah, I see where you mean. It looks good. Shall we pick that spot, then?
 Saya: I'll spread out the blanket, so give me a hand, guys...
-(Black cut)
+(Black transition)
 Saya: Okay, I think we're done. Thanks, everyone. You can sit down now.
 Kasumi: Woohoo! I'll take a seat!
 Rimi: Me too...! It feels kind of strange to sit on the ground.
@@ -60,7 +60,7 @@ Saya: Yeah, that's our Rimi-rin alright. But that's how she ought to be.
 Kasumi: I wanna try it to~! I know, why don't we all eat while looking up at the fall leaves?
 Tae: Agreed. And while we're at it, let's toast once again!
 All: Cheers!
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -82,7 +82,7 @@ Kasumi: Wait, that sounds like so much fun! Let's go, let's go!
 Arisa: Right. After eating so much, a walk could help with digestion.
 Saya: Yeah, I agree.
 Tae: Okay, let's go then. It should be over that way...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Forest Park - Nature Garden]
@@ -107,7 +107,7 @@ Kasumi: Come on, come on! Look, if you guys aren't gonna go in, I'm going first~
 Arisa: Wh-what was that...?
 Kasumi: Ah, I heard something...!
 Rimi: Ahh!
-(White cut)
+(White transition)
 (Background change)
 Rimi: S-squirrels...?!
 Arisa: So this is a squirrel enclosure...?
@@ -117,7 +117,7 @@ Kasumi: Wow! They're so cute! And small! With fluffy tails!
 Tae: This one's cheeks are stuffed. I wonder if they're full of snacks.
 Rimi: Yes, they're so small and fluffy and cute...
 Rimi: Ehehe. Aren't you just the perfect color to go with the fall leaves.
-(White cut)
+(White transition)
 (Background change)
 Tae: Fufu, now that I think about it, you and the squirrels kinda look alike, Rimi.
 Rimi: What?! Y-you think so...? Did I stuff my cheeks that much?
@@ -127,7 +127,7 @@ Rimi: Hey, Mr. Squirrel. Do you think we look alike?
 Squirrel: Squeak.
 Kasumi: I bet that means "yes" in squirrel language!
 Rimi: Ehehe... Thank you, Mr. Squirrel.
-(White cut)
+(White transition)
 Kasumi: That was so much fun!
 Tae: Yeah. There weren't any rabbits, but there were lots of other cute critters.
 Saya: We've gone around the whole thing, so should we head out?
@@ -143,5 +143,5 @@ Saya: They don't need to know that. And besides, it might really have been a gif
 Arisa: Right.
 Rimi: Fufu. Thank you for the gift.
 Rimi: I hope to see you again, Mr. Squirrel.
-(Black cut)
+(Black transition)
 (Background change)

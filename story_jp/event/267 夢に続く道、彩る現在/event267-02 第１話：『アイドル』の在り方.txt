@@ -78,5 +78,5 @@ event267-02 第１話: 『アイドル』の在り方
 彩: ふふ……
 彩: …………
 千聖: ……さて、そろそろ帰りましょう。 明日も練習で早いもの
-(Black cut)
+(Black transition)
 (Background change)

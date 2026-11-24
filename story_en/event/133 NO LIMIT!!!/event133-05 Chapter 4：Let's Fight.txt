@@ -24,7 +24,7 @@ LAYER & Tae: Fufu.
 LAYER (Rei): See you later, Hana-chan. I'm glad I could see you today.
 Tae: Wait, you're already leaving?
 LAYER (Rei): Uh-huh, I got the boost I wanted. There's another matter that needs my attention.
-(Black cut)
+(Black transition)
 (Background change)
 
 [LAYER's Room]
@@ -41,7 +41,7 @@ LAYER (Rei): Yeah, I have something I want to tell her. And when I do, things mi
 PAREO: I understand. I will wake up CHU²-sama first thing in the morning.
 LAYER (Rei): Thanks, PAREO...
 PAREO: Think nothing of it. I am both CHU²-sama's keyboardist maid and a fellow member of RAS♪
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Living Room]

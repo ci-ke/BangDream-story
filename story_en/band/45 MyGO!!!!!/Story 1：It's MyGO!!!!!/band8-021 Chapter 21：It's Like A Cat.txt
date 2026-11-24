@@ -27,7 +27,7 @@ Anon: ? Did you say something?
 Soyo: No, nothing.
 Soyo: I just had some business nearby, so I thought I'd go to the studio with you two.
 Anon: You've been waiting for us! Then, let's go to practice together!
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG Studio]
@@ -46,7 +46,7 @@ Anon: What...?  I can't play that one yet...!
 Taki: Practice by yourself until you can play it.
 Anon: Aww~...
 Soyo: Since we're all here now, let's do it together!
-(Black cut)
+(Black transition)
 Rana: I'm satisfied.
 Taki: Hey, why are you cleaning up? We haven't finished practicing. We aren't even close to having a unified sound yet.
 Rana: You're right.
@@ -59,7 +59,7 @@ Taki: Anon, you're no good at all either! Practice twice as much as the others..
 Tomori: Rana-chan's gone home...
 Taki: Huh!?
 Soyo: She's really like a cat, isn't she~?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shina Residence - Taki's room]
@@ -68,12 +68,12 @@ Taki: Sigh... We couldn't practice well...
 Taki: That Stray Cat just comes and goes as she likes... At this rate, I can't even tell if she'll come to the live show.
 Taki: That amateur Anon can't cope with learning two versions of the song. Either we do it without the Stray Cat or...
 Taki: If we don't decide soon, we won't be able to make it to the live show.
-(White cut)
+(White transition)
 (Background change)
 Sakiko: I've fixed the sheet music for “Haruhikage” as you requested.
 Sakiko: If you have any other concerns, please let me know. This is my responsibility as the songwriter.
-(White cut)
+(White transition)
 (Background change)
 Taki: Why do I have to think of her now...?
-(Black cut)
+(Black transition)
 (Background change)

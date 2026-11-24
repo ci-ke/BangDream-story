@@ -46,25 +46,21 @@ LAYER (Rei): Sorry, I just... I don't get it right now...
 CHU² (Chiyu): Figured. What about practice? We can move the schedule around if you want.
 LAYER (Rei): No, I'll do it. I can switch gears, so I'll be fine.
 LAYER (Rei): I'm RAS's frontman.
-(Black cut)
+(Black transition)
 (Background change)
 LAYER (Rei): ...
 LAYER (Rei): ("The vocalist is a star"... That's been my guiding light for this band.)
 LAYER (Rei): (And I don't think it was wrong. Not at all.)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 LAYER (Rei): So, what should we do? We haven't decided the set list for the next show, so pick whatever you like-
 MASKING (Masuki): Not happening.
 LAYER (Rei): Huh...?!
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 LAYER (Rei): (So in Masuki's mind, it was already over back then...?)
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): (Hana-chan... Bands are hard...)

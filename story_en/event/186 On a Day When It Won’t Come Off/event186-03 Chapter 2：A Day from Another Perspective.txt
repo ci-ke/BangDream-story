@@ -18,7 +18,7 @@ Hagumi: Wow! You like beef croquettes? That's Mii-kun's favorite kind, too!
 Michelle (Misaki): Oh, really~...? I had no idea. What a coincidence~...
 Michelle (Misaki): (Shoot, I wasn't thinking there. I have to remember I'm Michelle right now...)
 Michelle (Misaki): (Well, as long as I act normal, there's no way these three should find out.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]
@@ -34,7 +34,7 @@ Michelle (Misaki): I-I'll save mine for later~. I'm not feeling that hungry~.
 Hagumi: Oh, okay~... But our croquettes are good even when they're cold, so don't worry!
 Michelle (Misaki): Noted. I'll make sure to dig in later~.
 Michelle (Misaki): (... Sorry, Hagumi. I actually am hungry, but there's just no way I can eat now.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE Café]
@@ -63,7 +63,7 @@ Kaoru: I see we have quite a naughty little kitten on our hands.
 Michelle (Misaki): That’s obviously an adult cat, no matter how you look at it~... Wait, there's no time for this. We have to get the talisman back!
 Kanon: Yeah! Kitty-cat~! Please give it back~!
 Kokoro: After it, everyone!
-(Black cut)
+(Black transition)
 (Background change)
 Kanon: Wait, kitty-cat~!
 Cat: Meow~.
@@ -75,7 +75,7 @@ Kanon: Are you worried about me? Thanks, but I'm alright.
 Cat: Meooow.
 Kanon: Ah.
 Hagumi: As soon as you said you were okay, it zipped off again...
-(Black cut)
+(Black transition)
 (Background change)
 Kaoru: Shakespeare once said thus... "If pushing does not work, then pull."
 Kaoru: Which is why I shall not chase... but flee.

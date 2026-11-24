@@ -36,7 +36,7 @@ Mashiro: Me...
 Nanami: Shiro-chan, you’re not gonna write?
 Mashiro: ...I’ll come back and write mine later.
 Mashiro: Before that... there’s someone I want to see.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Waiting Room]
@@ -66,18 +66,18 @@ Tae: Yeah. I feel like something just tightened in my core.
 Arisa: That’s what people usually call bracing yourself. Seriously...
 Kasumi: Alright, we’re off, Morfonica!
 Mashiro: Yes! Good luck on stage...!
-(Black cut)
+(Black transition)
 (Background change)
 Mashiro: Sigh...
 Tsukushi: Mashiro-chan, was that enough for you?
 Mashiro: Yeah, for now, that was more than enough...
-(White cut)
+(White transition)
 (Background change)
 Mashiro: That stage was sparkling when they were on it! It was like seeing a bright blue sky full of stars!
-(White cut)
+(White transition)
 (Background change)
 Mashiro: The sparkly sound they’re creating is blending with the audience’s cheers, making it shine even brighter...
-(White cut)
+(White transition)
 (Background change)
 Mashiro: (A star shining brightly in the distance...)
 Mashiro: (What is that star looking at as it shines...?)
@@ -104,5 +104,5 @@ Tsukushi: It’s time for Poppin'Party’s live, right? It’s starting soon, we
 Mashiro: Yeah!
 Mashiro: (I wonder what kind of scenery Poppin'Party will see today—and what kind they’ll show us...)
 Mashiro: (I'm looking forward to it...!)
-(White cut)
+(White transition)
 (Background change)

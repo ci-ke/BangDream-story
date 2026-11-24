@@ -17,9 +17,9 @@ event127-05 第４話: 浮かぶ情景
 友希那: ええ……さっきの新曲とはまるで違ったわ
 紗夜: はい。動画で感じた、熱のような感覚…… あれが確かに、演奏の中にありました
 友希那: （……それだけじゃない。 彼女の演奏を聴いているとき、浮かんできた景色があった）
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 友希那: （でも、どうして……？）
 レイヤ (レイ): ミラさん、そろそろ時間じゃないですか？
@@ -36,7 +36,7 @@ event127-05 第４話: 浮かぶ情景
 ミラ: ごめんね湊さん！　また今度！ なんならメールとかでも大丈夫だから！
 リサ: ……行っちゃった、ね
 友希那: ……ええ
-(Black cut)
+(Black transition)
 (Background change)
 
 [ファミレス]

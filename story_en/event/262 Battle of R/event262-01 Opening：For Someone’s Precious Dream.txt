@@ -20,7 +20,7 @@ Tomoe: Really? ...Ah, it's noodle flour. You're the one who catches the small st
 MASKING (Masuki): Haha, guess so.
 Booth Worker: Two ramen up! Time to serve!
 Tomoe & MASKING: Yes!
-(Black cut)
+(Black transition)
 Tomoe: Phew... Today was also packed with customers.
 MASKING (Masuki): Yeah. That’s the boss’s ramen for ya!
 Booth Worker: Thanks to you two, things went smoothly today too. By the way, are you free on this day?
@@ -39,7 +39,7 @@ Booth Worker: I figured you two would say that.
 Booth Worker: Alright, in that case, maybe I should go all in and whip up a brand-new ramen recipe.
 MASKING (Masuki): A new one from the boss!? Now I’m really looking forward to it!
 Tomoe: Yeah, me too!
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -49,7 +49,7 @@ Tomoe: Oh, a call. From Masuki...?
 Tomoe: Masuki? What’s up?
 MASKING (Masuki): Tomoe! Come to Galaxy Ramen right after school!
 Tomoe: Huh...?
-(Black cut)
+(Black transition)
 (Background change)
 Tomoe: Excuse me! Boss, is it true what Masuki said!?
 Tomoe: That you hurt your back...

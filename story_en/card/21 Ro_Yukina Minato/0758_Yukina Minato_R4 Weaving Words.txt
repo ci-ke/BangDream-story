@@ -20,14 +20,14 @@ Kokoro: In that case, we should add some cheering parts to it!
 Kasumi: I agree with Kokoron! That'll make it even more exciting~!
 Yukina: Let's note these opinions and see if we can improve things. Not now, though... I believe we should stop here for today. Consider it homework for next time.
 Yukina: Moreover... it is about time that we finalize the lyrics. Let's keep all of this in mind for our next session.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Minato Residence - Yukina's Room]
 
 Yukina: Okay... Now for the lyrics...
 Yukina: ... Hmmm.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Recess]
@@ -43,7 +43,7 @@ Lisa: What, are you having trouble?
 Yukina: ... No, I'm fine.
 Lisa: Well, you don't look fine. Come on, we can chat about it over lunch!
 Yukina: Very well...
-(Black cut)
+(Black transition)
 Lisa: So, how are the lyrics coming along?
 Yukina: Not particularly well, to be honest. However, it is my problem to deal with. I will manage.
 Lisa: Don't be like that~. Say, let me have a look!
@@ -108,7 +108,7 @@ Yukina: Thank you... everyone.
 Lisa: Alright~! With that out of the way, let's get this place pumpin'~☆ Raise your glasses~!
 Lisa: Cheers~☆
 Yukina, Sayo, Ako & Rinko: Cheers!
-(Black cut)
+(Black transition)
 Lisa: Yay♪ Thanks for listening~! Lisa Imai, over and out~.
 Ako: Phew~♪ Lisa-nee, you're such a good singer! Hey, Rin-rin. Want to try singing together~?
 Rinko: Ah... No, thanks... I'm...

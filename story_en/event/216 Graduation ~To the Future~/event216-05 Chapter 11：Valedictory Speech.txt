@@ -10,7 +10,7 @@ Arisa: Lastly, dear seniors, we wish for your continued success from the bottom 
 Arisa: Student representative, Arisa Ichigaya.
 Kasumi: ... Sniff, Arisa~, that was amazing~. Like, really amazing~!
 Misaki: Toyama-san, quiet.
-(Black cut)
+(Black transition)
 (Background change)
 Arisa: Ahem... The valedictory speech will now begin. Valedictorian, Rinko Shirokane.
 Tsugumi: Hina Hikawa.
@@ -19,16 +19,16 @@ Rinko: As the surface of the Hanasakigawa River sparkles with the spring sunligh
 Hina: Today, on this auspicious day, we graduate.
 Rinko: Honored principal... teachers... guests... and parents and guardians...
 Hina: We offer our sincerest thanks for holding this ceremony today for us.
-(Black cut)
+(Black transition)
 (Background change)
 Rinko: Three years ago in spring, I walked through the gates of Hanasakigawa Girls' Academy timid, shy... and completely bereft of confidence... in myself...
 Rinko: Wanting to change... I took many "small steps forward..." over the course of these three years... The challenges I took on were truly innumerable.
-(White cut)
+(White transition)
 (Background change)
 Rinko: I sat in on the meetings... of the Tea Ceremony Club and Archery Club... I entered a piano competition... that I had given up on before... I went to the beach with friends...
 Rinko: Each challenge... took courage... and each challenge... would have been impossible to complete... had I been alone...
 Rinko: Whenever I was lost, struggling... or stuck... Whenever I was having fun... or feeling joy... my friends... and fellow students were always with me.
-(White cut)
+(White transition)
 (Background change)
 Rinko: That is why... I was able to keep walking... to where I am now. I would like to offer... my sincere gratitude... to everyone who supported me... Thank you very much.
 Rinko: I have made it... to today, graduation day... and I am proud of myself... for that...
@@ -40,7 +40,7 @@ Rinko: ...
 Rinko: To everything I encountered at this school... Gratitude so great that words escape me... The countless memories...
 Rinko: Please allow me to dedicate this piece... as an expression of my thanks...
 Rinko: "L'Adieu"... by Chopin...
-(White cut)
+(White transition)
 (Background change)
 Hina: What comes to mind is the entrance ceremony that spring... Actually, forget it~.
 Tsugumi: (Huh...?! Hina-senpai closed her speech booklet...?!)
@@ -64,13 +64,13 @@ Maya: Hina-san...
 Hina: If I can cry like this, I... I guess I love Haneoka a whole lot more than I thought.
 Hina: I'm glad I figured it out now though. 'Cause I can put it into words and tell you all.
 Hina: I love you guys. Thanks so, so much for everything! It's frustrating that I can't find a way to get this whole feeling across, but I really do love you guys!
-(White cut)
+(White transition)
 (Background change)
 Hina: Whether it's about today, the entrance ceremony, the culture festival, the cafeteria menu, the well out back with the ghost, or anything else... I'll never forget!
 Hina: To tell the truth...! It hasn't just been good stuff these last three years, hasn't it?
 Hina: There were lots of things I didn't enjoy, things that didn't go well, and times when I was uncool.
 Hina: I've even hurt others by forcing my feelings on them. Sometimes, it even felt like we'd end up drifting apart!
-(White cut)
+(White transition)
 (Background change)
 Hina: But they're all part of my precious memories. I won't forget or leave any of them behind. I'm taking them all with me to the future.
 Hina: To all my graduating classmates, my underclassmen, teachers, and everyone who supported me... Thanks so much for becoming a part of my life. It's been a blast!
@@ -80,8 +80,8 @@ Hina: Even if we're no longer together, no matter how far apart we are, it'll be
 Hina: Toward tomorrow, and toward our dreams...! Let's all take a brand new boppin' step forward♪
 Hina: That's it for the valedictory speech. Thanks!
 Hina: ... Bye, guys!
-(White cut)
+(White transition)
 (Background change)
 Hina: Valedictorian, Hina Hikawa.
 Rinko: Rinko Shirokane.
-(White cut)
+(White transition)

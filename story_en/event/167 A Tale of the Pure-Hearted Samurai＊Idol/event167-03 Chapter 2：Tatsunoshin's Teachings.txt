@@ -12,7 +12,7 @@ Eve: Um, Aya-san. Would you like to go to the knick-knack shop after school toda
 Aya: Ah, sorry, Eve-chan...! I've got plans I really can't skip out on today, so I can't go with you.
 Eve: I see... Well then, let us go some other time!
 Aya: Sure. Thanks for inviting me!
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -21,7 +21,7 @@ Eve: Aya-san, I will be going to see a movie tomorrow. Would you like to join me
 Eve: It is about a righteous ninja corps that continually punishes an evil ninja corps! I am sure that you will like it as well!
 Aya: That sounds kind of interesting, but it's tomorrow, huh~...? I actually have something I need to take care of again tomorrow... Let's go some other day!
 Eve: O-okay, I understand.
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -80,5 +80,5 @@ Eve: Since it has come to this, we have no choice but to discover the truth.
 Chisato: We...? Um, it feels as though I am included in your headcount for some reason...
 Eve: If we follow Aya-san, I am sure we will be able to figure things out! Let's go, Chisato-san!
 Chisato: E-Eve-chan?! Wait a second!
-(Black cut)
+(Black transition)
 (Background change)

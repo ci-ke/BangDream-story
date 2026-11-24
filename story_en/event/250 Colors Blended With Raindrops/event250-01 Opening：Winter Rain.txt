@@ -10,10 +10,9 @@ Anon: Mmm, the live show just now was a lot of fun! We saw something great~.
 Tomori: Yeah...!
 Anon: I especially liked the second band. We have to thank Ririko-san for giving us the tickets.
 Taki: But when she stopped me on my way home from practice, I thought something was wrong.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
+(Flashback in)
 
 [A Few Hours Ago]
 
@@ -23,11 +22,9 @@ Ririko: I got tickets to a live show from a live house I'm in contact with, but 
 Ririko: How about you go with your friends, Taki-chan? I'll talk to the people at the live house.
 Taki: That's fine. When is this live show?
 Ririko: Actually... It's today~.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Soyo: I never expected we'd be going to a live show out of the blue.
 Anon: Well, it was good that all five of us were free.
 Anon: And the live house was nice and clean. There are so many stylish places around here after all.
@@ -51,7 +48,7 @@ Anon: Let us take shelter from the rain for a while! It would be a disaster if o
 Soyo: ... It's okay if you want to take shelter from the rain in the lobby. But not at my home.
 Anon: Eh--, you mean only in the lobby? Not at Soyorin's house?
 Soyo: Only in the lobby. Come on, let's go, your instruments are going to get wet.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Apartment - Lobby]
@@ -82,5 +79,5 @@ Tomori: ... Sniff... Well... I'll be okay.
 Soyo: ... Fine. I'll have you leave as soon as the rain stops.
 Anon: That's right, that's exactly the way it should be! Soyorin, I knew you'd get it~
 Soyo: I have a bad feeling about this.
-(Black cut)
+(Black transition)
 (Background change)

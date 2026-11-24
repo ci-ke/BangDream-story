@@ -23,7 +23,7 @@ MASKING (Masuki): Well, the soup sets the foundation of the flavor.
 MASKING (Masuki): We could kaeshi with the shop’s usual tare and try something different with the dashi?
 Tomoe: Dashi, huh… That’d be pork bones, beef bones... Oh! I know! Let’s go check out that place!
 MASKING (Masuki): That place...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown - Kitazawa Meats]
@@ -34,10 +34,10 @@ MASKING (Masuki): Nah. Not today. We’re looking for something else.
 Tomoe: Hey, Hagumi. Do you have any pork bones or beef bones?
 Hagumi: Bones? What do you two need bones for?
 Tomoe: Actually, at Galaxy Ramen...
-(Black cut)
+(Black transition)
 (Background change)
 Tomoe: ...so yeah, that’s what happened.
-(Black cut)
+(Black transition)
 (Background change)
 Tomoe: We’re the ones making the new ramen now.
 Hagumi: Whoa, really? That’s so cool!
@@ -56,7 +56,7 @@ Tomoe: Oh, Arisa. Out shopping?
 Arisa: Yeah, we decided to have some of Kitazawa’s croquettes for dinner, so I came to pick some up.
 Hagumi: Welcome! The croquettes are freshly fried!
 Arisa: Thanks. So, what are you three up to?
-(Black cut)
+(Black transition)
 Arisa: A ramen festival, huh…
 Arisa: Well, in that case, we’ll all come to check it out on the day. Good luck, you three. Anyway, about those croquettes...
 Hagumi: Hey, Aa-chan, want to help out with me too?
@@ -69,7 +69,7 @@ Arisa: You’re giving me too much credit. I don’t think there’s anything I 
 MASKING (Masuki): Yeah, we shouldn’t force her. I’m sure the boss wouldn’t want that either.
 MASKING (Masuki): I want to fulfill her longtime dream in the way she’d truly hope for.
 Arisa: Ugh... now you’re making it hard to say no... Well, if it’s okay even if I’m not that helpful...
-(Black cut)
+(Black transition)
 (Background change)
 ???: Meow.
 Arisa: Huh?

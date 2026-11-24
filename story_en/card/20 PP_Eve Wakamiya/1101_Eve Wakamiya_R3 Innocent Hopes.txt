@@ -17,7 +17,7 @@ Chisato: Which reminds me. Eve-chan, is there any corner you're particularly loo
 Eve: Yes! I am part of the flower arrangement club at school, so as a fellow flower arranger, that is the corner I cannot miss!
 Eve: So I would like to start from there! Please stop by and take a look if you can, everyone!
 Chisato: I'm also looking forward to seeing what they've got in store for us. Well then, shall we get going?
-(Black cut)
+(Black transition)
 Chisato: This is the corner that Eve-chan recommended we visit, right? Could I ask you to do the introductions, Eve-chan?
 Eve: Yes! Leave it to me!
 Eve: This is a corner showcasing flower arranging and kimonos run by fellow high schoolers Ran Mitake and Toko Kirigaya!
@@ -34,7 +34,7 @@ Eve: Yes!
 Eve: You see, this corner's kimono expert Kirigaya-san is providing us all with very entertaining commentary, too!
 Chisato: It's a feast for the ears as well as the eyes. Shall we take a closer look?
 Eve: I am so excited to hear what they have to say...!
-(Black cut)
+(Black transition)
 Toko: Hey, did you all notice? The flowers that she's using are all totally big shots!
 Toko: This one's a marguerite daisy, that one's an anemone, and that one's... What was it again?
 Ran: How many times have I told you? It's a cyclamen.
@@ -63,7 +63,7 @@ Eve: How embarrassing.
 Eve: But this really is a very wonderful corner. I hope that everyone can come see it.
 Chisato: And that isn't all that we've got in store for you. We'll be right back after this commercial break.
 Eve: Please look forward to what we will show you after the commercial!
-(Black cut)
+(Black transition)
 (Background change)
 
 

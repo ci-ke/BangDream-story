@@ -72,16 +72,12 @@ Skill name: バッドばつ丸とともに！
 あこ: でも、ばつ丸がいてくれたおかげで落ち着けたんだ。 ありがとう、ばつ丸！
 ばつ丸: オレ様の夢は社長になることだからな！ 困ってるやつの１人や２人、助けられるに決まってるだろ！
 あこ: やっぱりカッコいいなぁ、ばつ丸。 本当に、おねーちゃんみたい
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
-(White cut)
+(Flashback in)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 あこ: ……あの時は、ばつ丸のことよく知らなかったんだ。 だから、外見だけ見て似てるって言ってた
 あこ: でも、こうしてばつ丸に会って、 いろんなところを知って……
 あこ: ばつ丸は見た目だけじゃなくて、 中身もおねーちゃんみたいに超カッコいいってわかったよ！
@@ -90,5 +86,5 @@ Skill name: バッドばつ丸とともに！
 ばつ丸: じゃ、そのカッコいいアネキも本当にカッコいいのか、 オレ様に見せてもらおうか
 ばつ丸: よーし、あこの家までダッシュだー！
 あこ: あっ！ 待ってよばつ丸～！
-(Black cut)
+(Black transition)
 (Background change)

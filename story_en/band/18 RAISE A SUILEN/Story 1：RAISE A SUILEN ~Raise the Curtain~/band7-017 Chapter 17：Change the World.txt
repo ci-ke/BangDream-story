@@ -9,15 +9,15 @@ The show ends with a member still missing. PAREO reads through posts online...
 ???: ... "I was sad to see PAREO-chan missing, but the show was so much fun~."
 ???: ...
 ???: Good... Even without PAREO... They still performed...
-(Black cut)
+(Black transition)
 (Background change)
 ??? (Reona): Then PAREO is...
-(White cut)
+(White transition)
 Homeroom Teacher: That makes Reona Nyubara our new class president. How very reassuring. I look forward to the coming year.
 Reona: I-I will do my best...
 Classmate: That's our Nyubara-san! You've been class president since elementary school. You really are the perfect student...!
 Reona: ...
-(Black cut)
+(Black transition)
 (Background change)
 Reona: Sigh...
 Reona: (Perfect, huh...?)
@@ -27,7 +27,7 @@ Reona: Ah, right. I should check the video I uploaded of me playing music...
 Reona: Let's see... "Luminous Once More" has... eight views...
 Reona: ... Hm? ... I got a new message. Who's "CHIYU"?
 Reona: What does it say...? "Unstoppable!" ...?
-(Black cut)
+(Black transition)
 (Background change)
 CHIYU (Chiyu): Stop!
 Reona: ...?!
@@ -36,7 +36,7 @@ CHIYU (Chiyu): However... This time, I want you to stop holding back.
 Reona: H-holding back? That wasn't my intention at all...
 CHIYU (Chiyu): I don't need some picture-perfect student. Aren't you sick of being one?
 Reona: ...?!
-(Black cut)
+(Black transition)
 Reona: Wow~! Look at all these cute clothes! Why are there so many? Are these all yours, Chiyu?
 CHIYU (Chiyu): Certainly not. Mom called a sales person from the department store. Also, from now on, you can call me CHU².
 Reona: CHU²?
@@ -48,7 +48,7 @@ CHU² (Chiyu): I hate it when people talk like that.
 Reona: ...! I-I'm sorry...
 CHU² (Chiyu): So what do you really want to do?
 Reona: Well...
-(Black cut)
+(Black transition)
 CHU² (Chiyu): See? You're adorable.
 Reona: R-really?
 CHU² (Chiyu): Your new name will be PAREO.

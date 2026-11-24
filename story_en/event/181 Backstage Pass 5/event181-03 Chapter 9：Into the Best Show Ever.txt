@@ -20,7 +20,7 @@ Marina: Fufu, that sounds just like you. You're always trying to perfect your so
 CHU² (Chiyu): Of course. Who do you think I am? If I'm going to be involved, I intend to make this the best song ever.
 CHU² (Chiyu): Alright! Tsukushi! You're done reviewing, right? We're going again.
 Tsukushi: Okay! Ready!
-(Black cut)
+(Black transition)
 CHU² (Chiyu): Stop!
 Tsukushi: ... ! S-sorry! Please, let me give it one more try!
 Tsukushi: U-um... T-ten minutes... No, five minutes is all I need! If you give me five minutes, I'll definitely have this down!
@@ -31,7 +31,7 @@ Rui: Futaba-san...
 CHU² (Chiyu): Rui, you're next. Let's see what you're really made of.
 Rui: So, all I am required to do is play this?
 Rui: Very well, then.
-(Black cut)
+(Black transition)
 Rui: ... Was that satisfactory?
 CHU² (Chiyu): I have... no complaints. That was perfect...
 Rui: I see. Please use the extra time for Futaba-san then.
@@ -47,7 +47,7 @@ Rui: I find this song to be quite well-written.
 CHU² (Chiyu): ... ! Of course it is! Ts-Tsukushi! What's taking you so long?!
 Marina: Fufu. You've got this, Tsukushi-chan!
 Tsukushi: Thank you!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Event Area - Outdoor Stage]
@@ -73,5 +73,5 @@ Misaki: Haha... Well, figures. I mean, we are Hello, Happy World! ... And today 
 Misaki: ... Alright. I guess I can give it a shot! I'm gonna go change, Kanon-san... Could you hold the fort while I'm gone?
 Kanon: Yup. Leave it to me!
 Marina: Fufufu. Thanks, everyone. Really...
-(Black cut)
+(Black transition)
 (Background change)

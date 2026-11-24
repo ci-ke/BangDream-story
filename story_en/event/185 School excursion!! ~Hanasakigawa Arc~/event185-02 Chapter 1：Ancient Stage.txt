@@ -33,7 +33,7 @@ Passerby: Excuse me, would you like me to take a photo for you?
 Kanon: Huh...? Is that alright?!
 Aya: Thank you so much! Here's my phone... All you need to do is push this button!
 Aya: Everyone, gather together! Here we go~! Now, pose!
-(White cut)
+(White transition)
 Chisato: What a nice person. They took so many photos for us...
 Rinko: Yes... and the pictures turned out beauti- Ah!
 Rinko: Uhm... There's... someone else... in this photo... posing behind Maruyama-san...
@@ -42,7 +42,7 @@ Chisato: I think this is called photobombing. I heard this happens quite often o
 Aya: Really?! Wow~... Now, it really feels like we're on vacation!
 Kanon: Fufu. It'll be fun to see what happens wherever we go next.
 Aya: Yeah! With that in mind, let's go!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Temple]
@@ -71,5 +71,5 @@ Aya: Ehehe. Right, right? With that said~... Everyone, it's time to take a photo
 Aya: Obviously, we need to pose like this! And the people on this side should go like this!
 Rinko: U-us... too...?
 Kanon: Ahaha. Oh, Aya-chan.
-(Black cut)
+(Black transition)
 (Background change)

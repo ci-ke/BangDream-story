@@ -14,7 +14,7 @@ Gacha phrase: この想いがきっと、『高み』への 道となってく�
 ？？？: だから何回も言っただろ〜！
 ？？？: うう〜っ……反省してます許して〜！
 友希那: この声は……
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE カフェテリア]

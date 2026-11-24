@@ -30,7 +30,7 @@ Gacha phrase: （さあ、見せつけてやる！）
 あこ: ちゃんと決まったら話すから楽しみにしてて！
 巴: なんだよ、変なあこ。 ほら、いいから早く食べちゃいな
 あこ: はーい！　いっただきまーす！
-(Black cut)
+(Black transition)
 (Background change)
 
 [昼休み]
@@ -115,7 +115,7 @@ Gacha phrase: （さあ、見せつけてやる！）
 あこ: やりたいやりたい！　 あこね、この前こっそり特訓してちょーパワーアップしたんだ〜！ だから、おねーちゃんには負けないからね〜？
 巴: お、言うな〜あこ。 アタシだって絶対負けないからな〜！
 巴: それじゃあ、いくぞ？　 ゲームスタート！
-(Black cut)
+(Black transition)
 (Background change)
 
 [本番当日]
@@ -132,10 +132,10 @@ Gacha phrase: （さあ、見せつけてやる！）
 ひまり: ふふっ、さすがうちのドラマーだね！
 モカ: モカちゃんも、気合い入りまくり〜
 蘭: オッケー。それじゃ行こうか
-(Black cut)
+(Black transition)
 (Background change)
 あこ: あ、出てきたっ！　 おねーちゃーん！！　Afterglow〜〜！！！
 蘭: Afterglowです――あたしたちから、目を逸らさないで
 巴: （さあ、見せつけてやる！）
-(White cut)
+(White transition)
 (Background change)

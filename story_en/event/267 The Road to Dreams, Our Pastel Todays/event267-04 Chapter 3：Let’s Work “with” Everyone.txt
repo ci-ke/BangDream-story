@@ -12,7 +12,7 @@ Hina: Yeah... I ended up staying up late last night.
 Maya: I get it. Even after I got into bed, I kept thinking about everything we talked about at the café.
 Eve: Yeah... It feels like I’m walking through a maze with no exit, all by myself.
 Maya: Just like Aya-san said in her message, I hope we can find something in the words from our fans.
-(Black cut)
+(Black transition)
 (Background change)
 Aya: Ah! Everyone’s already here, Chisato-chan.
 Maya: Good morning, Aya-san, Chisato-san.
@@ -74,7 +74,7 @@ Chisato: That’s such a perfect way to put it—for all of us.
 Eve: A “with” kind of bond with our fans... It really is beautiful!
 Aya: Alright... Let’s give it our all next time too. Together with our fans!
 All: Yeah!
-(Black cut)
+(Black transition)
 (Background change)
 
 [After Practice]
@@ -82,17 +82,13 @@ All: Yeah!
 Aya: It's gotten super late...! But I really feel like we had a great practice today.
 Aya: Words from our fans really are something special...!
 Aya: (I wonder how my words... how my cheers sounded to Ayumi-san and the others...)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Ayumi: But as of today, Marmalade is over. You're the one who is going to continue being an idol, so I want you to become a greater idol than I was.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Aya: ...‘Become a greater idol than I was,’ huh.
 Aya: (What was Ayumi-san feeling when she told me that...?)
 Aya: (The farewell concert where Marmalade and their fans quietly drifted apart... I’m sure she was carrying so many thoughts when she met me that day.)
@@ -101,5 +97,5 @@ Aya: Because I never get discouraged, and I never give up... And I always smile.
 Aya: ...Alright.
 Aya: (Ayumi-san, I’ll become an idol who can walk hand in hand with the fans. So that I can keep looking ahead with them, far into the future...)
 Aya: Time for the TIS Group A finals. Let’s go~!!
-(Black cut)
+(Black transition)
 (Background change)

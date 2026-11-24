@@ -36,7 +36,7 @@ Afterglowのメンバーに、本音を告げた巴。 だが、他に伝える�
 ひまり: 巴、まだ終わってないよ！
 巴: え……？
 ひまり: 今の、あこちゃんに伝えなくっちゃ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [宇田川家 巴の部屋]
@@ -48,7 +48,7 @@ Afterglowのメンバーに、本音を告げた巴。 だが、他に伝える�
 巴: はあ……
 巴: 今日はあこ、Roseliaの練習って言ってたな。 明日……ちゃんと謝ろう。それから、全部話して……
 巴: カンペでも作っとこうかな
-(Black cut)
+(Black transition)
 (Background change)
 
 [帰り道]

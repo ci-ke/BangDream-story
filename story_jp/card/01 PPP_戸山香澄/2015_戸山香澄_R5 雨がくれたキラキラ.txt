@@ -14,7 +14,7 @@ Gacha phrase: 見て見て！　この折り畳み傘、 新しく買ったん�
 有咲: うわぁっ！？
 (Background change)
 香澄: えへへ～、おはよう有咲っ！
-(White cut)
+(White transition)
 
 [市ヶ谷家 有咲の部屋]
 
@@ -28,7 +28,7 @@ Gacha phrase: 見て見て！　この折り畳み傘、 新しく買ったん�
 香澄: だ、だって～ 有咲のおばあちゃん、卵焼きごちそうさまでした！
 香澄: それじゃ行こっか！ 学校へしゅっぱーつ！
 有咲: はいはい。 香澄はほんと毎日テンション高いよな……
-(Black cut)
+(Black transition)
 (Background change)
 
 [川沿いの道]
@@ -66,7 +66,7 @@ Gacha phrase: 見て見て！　この折り畳み傘、 新しく買ったん�
 有咲: 時間！　このままじゃ遅刻するぞ！
 香澄: わっ、ほんとだ！？　有咲、急ごっ！
 有咲: うわっ！？　ちょっと、手引っ張るな～～！
-(White cut)
+(White transition)
 (Background change)
 
 
@@ -111,7 +111,7 @@ Gacha phrase: 見て見て！　この折り畳み傘、 新しく買ったん�
 有咲: 待て待て！　次、移動授業だから、そんな時間ないぞ！
 香澄: そうだっけ！？ それじゃあ、放課後になったら絶対ぜーったい聞く！
 沙綾: ふふっ。放課後まで降ってるといいね、香澄
-(Black cut)
+(Black transition)
 (Background change)
 
 [放課後]
@@ -145,8 +145,8 @@ Gacha phrase: 見て見て！　この折り畳み傘、 新しく買ったん�
 たえ: 雨上がりの匂いもいい感じ
 りみ: 雨が上がった後って、いろいろなキラキラがあるんだね
 香澄: うんっ！
-(White cut)
+(White transition)
 (Background change)
 香澄: 明日はどんな天気になるか、楽しみだね！
-(White cut)
+(White transition)
 (Background change)

@@ -17,7 +17,7 @@ event270-05 第４話: 伝えたい気持ち
 沙綾: ふふ……あ、そういえばAfterglowとRoselia、 もうすぐ出番だよね？
 りみ: さっき蘭ちゃんから連絡来てたよ。 もう控室にいるって
 香澄: よーし、それじゃあ挨拶しに行こう！
-(Black cut)
+(Black transition)
 (Background change)
 
 [フラワーブルームロックフェス 控室]
@@ -47,19 +47,15 @@ event270-05 第４話: 伝えたい気持ち
 友希那: ええ、一緒に行動していると、 何か新しいことが始まる予感がする、というのかしら。 そのことを想像すると、心が動かされるような……
 友希那: ……そうね。戸山さんの言葉で言えば、 キラキラドキドキする、というのかしら
 香澄: ……！
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 ロック (六花): 自分の中にあるやりたいこととか、ワクワクする気持ちが 胸の中から飛び出してくるような……
 ロック (六花): そういう何かが始まりそうな感じがします！
-(White cut)
+(White transition)
 ましろ: だから今日このフェスが、 誰かの新しい世界への一歩になるような…… そんな気がしてるんです
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 香澄: ……あ、あのっ！
 蘭・友希那: ？
@@ -68,7 +64,7 @@ event270-05 第４話: 伝えたい気持ち
 蘭・友希那: ……ふふっ
 蘭: 当然。このフェスに呼んでくれたお礼は、 きっちりステージで返すよ
 友希那: ええ、期待していてちょうだい
-(Black cut)
+(Black transition)
 (Background change)
 
 [フラワーブルームロックフェス 会場]

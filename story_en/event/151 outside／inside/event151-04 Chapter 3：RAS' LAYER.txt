@@ -17,7 +17,7 @@ MASKING (Masuki): ... But whatever. I was feelin' the urge to thrash them drums 
 LAYER (Rei): What?! No, it's alright. I'd feel kind of bad having you do that.
 MASKING (Masuki): It's fine. I'm just lookin' for an excuse to go for a ride.
 LAYER (Rei): ... Fufu, okay. Thanks.
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -32,7 +32,7 @@ MASKING (Masuki): Well, she is our front man, after all.
 LAYER (Rei): Come on, you're embarrassing me.
 Staff: Haha. I look forward to seeing what RAS will accomplish. Anyhow, that should be enough for today. We don't have much time until the concert, but I hope we can make the most of it.
 LAYER (Rei): Yes, I'll do my best!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -51,7 +51,7 @@ LAYER (Rei): Okay, let's go together then. I'm guessing we'll be using the bike?
 MASKING (Masuki): Yeah. It's at the usual spot.
 LAYER (Rei): Alright.
 MASKING (Masuki): ... What's goin' on with this RAS' LAYER stuff, Rei...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Studio]

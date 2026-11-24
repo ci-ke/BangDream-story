@@ -21,7 +21,7 @@ Chisato: Unfortunately, I do have another job after this.
 Photo Crew Member: Could you stay for just a little while? We'd all love to talk with you more...
 Chisato: I appreciate the offer, but... I'm very sorry. I have prior arrangements. You'll have to excuse me.
 Chisato: I would love to participate next time though, so by all means, please ask. Now then, I'll be on my way.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hazawa Coffee]
@@ -40,7 +40,7 @@ Chisato: (This may be my last job for the day, but that doesn't mean I can relax
 Chisato: ... Phew. Still...
 Kanon: Chisato-chan? Are you tired from rushing over here...?
 Chisato: No, I'm fine. Let's get started.
-(Black cut)
+(Black transition)
 
 [Thirty Minutes Later]
 

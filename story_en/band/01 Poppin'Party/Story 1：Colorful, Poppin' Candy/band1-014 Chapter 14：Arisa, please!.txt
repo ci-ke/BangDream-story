@@ -59,7 +59,7 @@ Saya: ... I think we can get our hopes up a little. Fufu.
 Tae: Arisa's too kind.
 Kasumi: She is! She really is!
 Arisa: Enough with all that! Flattery will get you nowhere!
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -67,22 +67,22 @@ Arisa: Enough with all that! Flattery will get you nowhere!
 Saya: Arisa didn't come to school again today.
 Kasumi: I wonder what her grandma said about the retreat... Oh, I just got a message from her! "Come to Hazawa Coffee. Bring the others."
 Rimi: I wonder what it could be...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hazawa Coffee]
 
 Arisa: There you are.
 Kasumi: Arisa! How did it go...?
-(White cut)
-(CG insert: card_normal_19)
+(White transition)
+(Illustration: card_normal_19)
 Arisa: Here.
 Kasumi: ... Wah! What is it? A key?
 Arisa: This weekend. Saturday and Sunday.
 Kasumi: Huh...?
 Arisa: You're the one in charge, so you take the key. Don't come crying to me if something happens.
 Kasumi: ...!
-(White cut)
+(White transition)
 (Background change)
 Rimi: Does that mean...?
 Arisa: ... Just make sure you don't disturb the neighbors.

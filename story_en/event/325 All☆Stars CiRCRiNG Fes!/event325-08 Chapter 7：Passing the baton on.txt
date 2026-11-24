@@ -19,7 +19,7 @@ LAYER (Rei): Thank you. Do your best out there too, LOCK.
 LOCK (Rokka): I will! Here I go!
 Yukina: All right, let's go.
 Tomoe, LOCK, Rimi & Michelle: Yes!
-(Black cut)
+(Black transition)
 (Background change)
 Yukina: Hello. I'm Yukina Minato.
 Yukina: Today, I'm not here as Roselia, but as the vocalist of a shuffle band.
@@ -41,7 +41,7 @@ MASKING (Masuki): Their sound is seriously powerful too. I can feel it buzzing t
 Maya: Their performance is so captivating too... I can't help but get drawn in!
 Ako: Yeah, yeah! Everyone looks so awesome!
 Ako: And Yukina-san... looks like she's having so much fun!
-(Black cut)
+(Black transition)
 (Background change)
 Rimi: Whew, I was so nervous~. I'm glad we made it through okay...
 LOCK (Rokka): I got a little too fired up halfway through... but it was super fun!
@@ -63,5 +63,5 @@ Taki: Toyama-senpai, you're on.
 Kasumi: Oh, right! Well then, I hope you enjoy our performance too!
 Yukina: Yes, I'm looking forward to it. ...Have a good show.
 Kasumi: We will!
-(Black cut)
+(Black transition)
 (Background change)

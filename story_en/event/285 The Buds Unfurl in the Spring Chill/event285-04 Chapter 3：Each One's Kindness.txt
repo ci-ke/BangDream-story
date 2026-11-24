@@ -33,7 +33,7 @@ Tomoe: Yeah, you’re right!
 Tomoe: Next time I see Tsugu, I’ll talk with her again. Maybe it’ll help her feel a bit better.
 Himari: Moca, if Ran seems down again, can you talk with her too?
 Moca: You got it~.
-(Black cut)
+(Black transition)
 (Background change)
 Moca: ...The sun’s setting early today~.
 Moca: ......
@@ -63,18 +63,14 @@ Ran: (About the exam... and Tsugumi too.)
 Ran: ...Alright. Time to get ready.
 Ran: (Come to think of it... What was the flower meaning behind ranunculus again?)
 Ran: (I never used to care about flower meanings, but after talking with Tsugumi, I started looking them up too...)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Tsugumi: According to the language of flowers, they represent earnestness and overcoming difficulties, right?
 Tsugumi: It made me wonder if your flower choice had anything to do with your resolve when it comes to flower arranging.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Ran: (Reading up on flower meanings, trying out arrangements... Tsugumi’s always tried to reach me through flowers.)
 Ran: (She’s always filled in the gaps where my words fell short.)
 Ran: (Then what about me...? Have I ever done anything to reach out to Tsugumi?)

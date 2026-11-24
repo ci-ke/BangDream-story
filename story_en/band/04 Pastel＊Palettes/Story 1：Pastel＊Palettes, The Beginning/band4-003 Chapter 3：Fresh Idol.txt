@@ -32,7 +32,7 @@ Maya: ... Honestly, I really don't think I can cut it as an idol. I'm really not
 Maya: I'd love to be the Pastel＊Palettes drummer.
 Eve: Maya-san...! Thank you so much!
 Chisato: Thank you, thank you! Really, really... thank you!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency - Meeting Room]
@@ -47,7 +47,7 @@ Maya: Oh, yeah! Erm, I'm Maya Yamato. You can rearrange the letters in my name a
 Eve: I'm so glad you decided to join us, Maya-san!
 Maya: Huhehe...
 Chisato: We're all here today to try on our new outfits. Since you'll be wearing one too now, Maya-chan, will you come and join us?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency - Rehearsal Studio]
@@ -58,7 +58,7 @@ Eve: They're all so wonderful and sparkly!
 Chisato: Will you be able to have Maya-san's outfit made in time?
 Staff: If we start on it right away, we should have it ready, yes. If you could come this way for fitting please, Maya-san. The rest of you, try them on!
 All: Okay!
-(Black cut)
+(Black transition)
 
 [One Hour Later]
 

@@ -13,7 +13,7 @@ Tae: You don't seem very happy. Not only did you learn your chords, but you also
 Kasumi: Well, Arisa was acting weird...
 Tae: You mean this afternoon?
 Kasumi: Yeah... Sorry, O-Tae! I'll be back...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ichigaya Residence]
@@ -31,7 +31,7 @@ Arisa: ...
 Arisa: ... I'll forgive you this time. If you do it again, though, I won't be s-
 Kasumi: Arisa~!!
 Arisa: Gahhh!! No one said you could come in!!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ichigaya Residence - Basement]
@@ -62,7 +62,7 @@ Kasumi: Really?! Ehehe, I'm so hungry~!
 Tae: Yep, and it looked delicious. C'mon. Arisa, Rimi, hurry.
 Rimi: U-uhhh...
 Arisa: Who said you could give orders in my house~?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]

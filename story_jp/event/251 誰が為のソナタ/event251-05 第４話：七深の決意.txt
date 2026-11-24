@@ -28,18 +28,14 @@ event251-05 第４話: 七深の決意
 瑠唯: 考えなければいけないことがあるから先に帰るわ
 瑠唯: 私は最後まで私のできることをする
 七深: （あ――）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 瑠唯: ……今、あなたにできることはないわ
 瑠唯: 私は私のできることをやる。 だから――
 瑠唯: 広町さんは広町さんのできることをしてちょうだい
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 瑠唯: それじゃあ、失礼するわ
 透子: 何、あいつ…… マジ意味わかんないんだけど
@@ -51,7 +47,7 @@ event251-05 第４話: 七深の決意
 七深: みんな、ちょっと聞いてくれる？
 ましろ: ななみちゃん……？
 七深: あのね、るいるいはずっと――
-(Black cut)
+(Black transition)
 (Background change)
 ましろ: ……私たち生徒を守るために、生徒会長に……？
 透子: はぁ？　そんなわけ……
@@ -68,19 +64,15 @@ event251-05 第４話: 七深の決意
 ましろ: 去年みんなでチョコ作りしたでしょ？ そこで前の理事長先生の話をしたの覚えてる？
 七深: ええと……私たちの自主性を大事にしてくれるって みんなで褒めてたときだっけ
 ましろ: そう。あのとき、るいさん――
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 透子: へえ、マジいい理事長じゃん！　神って感じ！
 七深: うんうん。ホントすごくいい理事長さんだよね
 瑠唯: …………
 ましろ: ……？
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 ましろ: すごく複雑そうな顔してた。きっと、あのときには 理事長先生が変わることを知ってて
 ましろ: どうしたら学校を守れるんだろうって、 考えてたんじゃないかな
@@ -92,7 +84,7 @@ event251-05 第４話: 七深の決意
 透子: …………
 透子: ……ルイに聞いてくる。 ホントかどうか本人に聞いたほうが早いし
 つくし: あっ、透子ちゃん！　待って……！
-(Black cut)
+(Black transition)
 透子: ルイ～～～～～～！！
 瑠唯: ？　桐ヶ谷さん……？
 透子: お前、理事長を止めるために 生徒会長になったってホント？
@@ -103,8 +95,8 @@ event251-05 第４話: 七深の決意
 瑠唯: でも、月ノ森という学校を変えられたくなかった。 あのときはそう思ったのよ
 透子: だから、なんでだって！？
 瑠唯: それは、きっと――
-(White cut)
+(White transition)
 (Background change)
 瑠唯: あなたたちの影響かしら
-(Black cut)
+(Black transition)
 (Background change)

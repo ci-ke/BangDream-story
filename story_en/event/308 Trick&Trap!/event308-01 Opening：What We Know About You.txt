@@ -42,7 +42,7 @@ LAYER (Rei): Yeah, it really fires you up.
 CHU² (Chiyu): Lately, RAS has been getting attention over the mess with President Hayamiya and those guerrilla shows...
 CHU² (Chiyu): But at the next festival, we'll blow that label away! We'll show them what RAS can do. Got it?!
 All: Yes! Yeah! Mm-hmm!
-(Black cut)
+(Black transition)
 (Background change)
 
 [After Practice]
@@ -74,13 +74,9 @@ CHU² (Chiyu): ...Fine. I'll go say hello.
 CHU²'s Mother: Thank goodness~! All right, I'm counting on you. I already arranged it so your bandmates can come, too. Have fun on the Halloween cruise!
 CHU² (Chiyu): Have fun...? I said I'm just going to say hello- H-hey, Mom?!
 CHU² (Chiyu): She hung up... A Halloween cruise with all of RAS...?!
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 PAREO (Reona): No waaaay~~! Let's have a Halloween party~!
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 CHU² (Chiyu): Ugh, seriously... What are the odds?!

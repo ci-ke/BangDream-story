@@ -18,7 +18,7 @@ Arisa: Hey, O-Tae~. Time to head out for work~.
 Tae: Coming!
 Rimi: O-Tae-chan, Arisa-chan, good luck with your shift.
 Arisa & Tae: Thank you! Thanks!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Music Store]
@@ -30,7 +30,7 @@ Arisa: (Okay, I’m doing better than on the first day—talking more, moving mo
 Tae: Would you like to give it a try?
 Customer A: Really? Yes, please!
 Tae: I'll get it ready, so just a moment.
-(Black cut)
+(Black transition)
 Tae: If that’s the case, I recommend these strings. They produce a stronger sound than what you're currently using.
 Customer B: Thanks~ Your advice was super helpful.
 Arisa: ......

@@ -36,7 +36,7 @@ LOCK (Rokka): I-I'm happy, but...! I wanted to get the case so that we can have 
 Mashiro: O-oh, really? ... I-I see...
 LOCK (Rokka): So I'm trying again! I'm not givin' up until I get that case!
 Nanami: Someone's fired up~. You can do it~♪ I'm cheering for you~!
-(Black cut)
+(Black transition)
 
 [Event Area - Stalls]
 
@@ -70,5 +70,5 @@ Eve: Me too. After all, I get to play keyboard on stage with you, PAREO-san.
 PAREO (Reona): E-Eve-chan...
 Eve: Let us do our best at the concert today, PAREO-san!
 PAREO (Reona): Of course! I will give it my all!
-(Black cut)
+(Black transition)
 (Background change)

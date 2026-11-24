@@ -16,7 +16,7 @@ Lisa: You're on a roll, huh… Ah.
 Moca: What's wrong~?
 Lisa: Look, the shrine over there.  It looks like they're still serving amazake, so why don't we stop by for a bit? I'm getting cold from all the walking.
 Moca: Absolutely~ Let's go, let's go~
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shrine]
@@ -55,5 +55,5 @@ Moca: …Ah, Lisa-san~
 Lisa: Yes?
 Moca: Once again, happy new year to you. Please take good care of me this year as well.
 Lisa: …Fufu, likewise, likewise!
-(White cut)
+(White transition)
 (Background change)

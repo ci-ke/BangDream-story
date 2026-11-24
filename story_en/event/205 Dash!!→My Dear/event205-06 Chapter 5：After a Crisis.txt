@@ -41,8 +41,8 @@ MASKING (Masuki): "The bag was too heavy for them to carry, but the big dog lift
 PAREO (Reona): I have only drawn up to that point, but after that, the story will have a happy ending where they all have a nut and berry cake in their new home... At least, that is my plan.
 MASKING (Masuki): Y'know, this is...
 PAREO (Reona): Y-yes?
-(White cut)
-(CG insert: card_normal_1645)
+(White transition)
+(Illustration: card_normal_1645)
 MASKING (Masuki): Pretty cute.
 PAREO (Reona): ...! Thank you!
 MASKING (Masuki): This dog is actually a nice guy.
@@ -52,7 +52,7 @@ PAREO (Reona): Is that so? Fufu.
 MASKING (Masuki): This picture book is kinda nice, though. Readin' it gives me this... light feelin' in my chest.
 PAREO (Reona): The thing is, I have so much fun drawing these little ones that I lose track of time in class.
 MASKING (Masuki): I bet that picture book means the same to you as this means to me.
-(White cut)
+(White transition)
 (Background change)
 PAREO (Reona): Is that... your student handbook?
 MASKING (Masuki): Yeah. I keep a photo in it... See?
@@ -71,7 +71,7 @@ PAREO (Reona): This photo is important enough that you placed it in your student
 MASKING (Masuki): Meh, it's no big deal. You can't tell unless you're really lookin' at it.
 PAREO (Reona): Ohh, you really are so haphazard... That is exactly what I have been telling you about.
 MASKING & PAREO: Ahaha!  Fufufu.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Concert Hall - Outside]

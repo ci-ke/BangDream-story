@@ -26,7 +26,7 @@ event297-08 第７話: 人間になりたい
 立希: ……愛音に聞いた
 そよ: ……そ
 使用人: あの、よろしければ中でお待ちになりませんか？
-(Black cut)
+(Black transition)
 (Background change)
 そよ: ……２人って、会うのはあの時以来？
 立希・祥子: …………
@@ -42,7 +42,7 @@ event297-08 第７話: 人間になりたい
 祥子: え……
 立希: 睦が、どう思ってるかはわからないけど。 バンド、楽しくなかったみたいだから
 祥子: ……いいえ。睦は、己の失言をずっと責めていました
-(Black cut)
+(Black transition)
 (Background change)
 モーティス: …………
 そよ: じゃあ、何であんなこと
@@ -50,12 +50,12 @@ event297-08 第７話: 人間になりたい
 そよ: ……うそ
 祥子: 睦は、CRYCHICを大切に思っていました
 モーティス: ……っ
-(Black cut)
+(Black transition)
 (Background change)
 そよ・立希・祥子: ……！
 そよ: モーティスちゃん……！
 モーティス: ……睦ちゃんに会わせてあげる
-(Black cut)
+(Black transition)
 (Background change)
 
 [若葉家 睦の部屋]
@@ -79,7 +79,7 @@ event297-08 第７話: 人間になりたい
 愛音: ライブちゃんとやるんじゃなかったの〜！？
 立希・そよ: …………
 祥子・睦: ……？
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG スタジオ]

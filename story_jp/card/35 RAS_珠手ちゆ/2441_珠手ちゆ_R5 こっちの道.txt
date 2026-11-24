@@ -10,7 +10,7 @@ Gacha phrase: 今、ワタシはRASの音が 聴きたいんだから
 チュチュの母親: 素敵な演奏だったわ、ちゆ。 とっても上手だったわよ
 ちゆ: ……Mom……
 ちゆ: どうして、ワタシは思った通りの音が出せないの……？
-(White cut)
+(White transition)
 (Background change)
 
 [チュチュのマンション リビング]
@@ -61,17 +61,17 @@ Gacha phrase: 今、ワタシはRASの音が 聴きたいんだから
 チュチュ (ちゆ): アナタがスタジオにこもっている間に、 ワタシもアナタたちの想像を超えてやるから
 パレオ (令王那): かしこまりました！ それではパレオ、いってきますっ
 チュチュ (ちゆ): ……さてと
-(Black cut)
+(Black transition)
 (Background change)
 ちゆ: Mom…… どうして、ワタシは思った通りの音が出せないの……？
 チュチュの母親: ちゆはよくがんばっているわよ
 ちゆ: （……そうじゃないの、Mom……）
 ちゆ: （ワタシ、そんな言葉がほしいわけじゃ……）
-(Black cut)
+(Black transition)
 (Background change)
 チュチュ (ちゆ): （……大丈夫。 このメンバーなら絶対に）
 チュチュ (ちゆ): 世界を変えてやるわ。 ワタシたちの音楽で――！
-(White cut)
+(White transition)
 (Background change)
 
 

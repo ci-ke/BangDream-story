@@ -18,7 +18,7 @@ Marina: Here's the shift schedule! Could you write your name for the times you w
 Marina: Thanks! With you coming in this often, things will be so much more manageable!
 Marina: Oh, right. I'm planning to put this on display in the reception area, so I put it in a photo frame.
 Marina: Yeah! It's the photo from the CiRCLE THANKS PARTY! Fufu, it's one of the ones you took. Brings back memories, doesn't it~?
-(White cut)
+(White transition)
 (Background change): Still
 Marina: With Kasumi-chan playing a major role, Poppin'Party was able to use their characteristic cheerfulness to lead everyone at events and such~.
 Marina: The Rocking Star Festival concert they streamed live was a huge success, and I bet they'll keep spreading their sparkling, heart-pounding feelings to even more people!
@@ -40,7 +40,7 @@ Marina: Mashiro-chan, in particular, seems to be a lot more confident on stage t
 (Background change): Still
 Marina: With their intense music as their weapon, RAISE A SUILEN has continued to deliver their music to the world!
 Marina: When it comes to creating music, speaking their mind has led to conflict at times, but... their bond seems to have grown and helped refine their sound further.
-(White cut)
+(White transition)
 (Background change)
 Marina: ... Oops! Got a bit too excited. Sorry for making you listen to all that!
 Kasumi: Marina-san~, {{userName}}-san~! Hi~!

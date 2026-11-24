@@ -59,7 +59,7 @@ Gacha phrase: 大丈夫、 きっと上手くいくよ
 千聖: えっ？
 花音: 私たちの家に、なっていくんだよ
 千聖: ふふ……そうだったわね。 今からとても楽しみだわ
-(White cut)
+(White transition)
 (Background change)
 
 

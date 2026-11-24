@@ -21,7 +21,7 @@ Demon Princess Ako (Ako): Ehehe. Actually, I've been looking forward to this eve
 RinRin (Rinko): I'm happy I can clear it with you too, Ako-chan. （*´▽`*)
 Demon Princess Ako (Ako): Well then, let's depart for the event site!
 RinRin (Rinko): Yeah. (´∀`∩
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yorbei Mines]
@@ -43,7 +43,7 @@ RinRin (Rinko): Phew. ε-(;ーωーA I'm glad the enemy was weak... Shall we kee
 Demon Princess Ako (Ako): Yeah! Let's keep going~!
 RinRin (Rinko): Fufu. Ako-chan, you seem like you're having fun. (*´ω｀*)
 RinRin (Rinko): Ah, wait! I'm pretty sure past the next corner, there's another trap with a sudden loud sound. ヾ(。>д<)シ
-(Black cut)
+(Black transition)
 Demon Princess Ako (Ako): We should almost be at the halfway point of the dungeon. Thanks to you, we've been doing well!
 Demon Princess Ako (Ako): You really know a lot about the route. Did you look it up on a walkthrough site?
 RinRin (Rinko): Yes. It'd be a problem if I got scared and couldn't go further, so yesterday I actually did a lot of research. (*ﾉωﾉ)
@@ -69,7 +69,7 @@ Demon Princess Ako (Ako): Rin-rin... Do you wanna give up?
 RinRin (Rinko): No, I don't! But... (TдT; ) Can I follow behind you...?
 Demon Princess Ako (Ako): Of course! No matter what happens, the sacred but abyssal fallen angel, Princess Ako, will protect you!
 RinRin (Rinko): Ngh... Thank you~, Ako-chan... (TдT; )
-(Black cut)
+(Black transition)
 
 
 <I'm Not Scared>

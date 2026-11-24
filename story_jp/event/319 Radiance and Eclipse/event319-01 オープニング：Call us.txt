@@ -27,7 +27,7 @@ event319-01 オープニング: Call us
 マスキング (ますき): なんか燃えてきたな。 さっさと練習しようぜ！
 レイヤ (レイ): うん。やれることは全部やって、オープニングアクト、 絶対成功させよう！
 一同: おう！ はいっ ええ
-(Black cut)
+(Black transition)
 (Background change)
 
 [数時間後]
@@ -40,17 +40,13 @@ event319-01 オープニング: Call us
 レイヤ (レイ): ありがと。また次の練習で
 マスキング (ますき): ああ、またな
 レイヤ (レイ): …………
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 マスキング (ますき): 何度も言うけど、別にお前に話したって――
 レイヤ (レイ): だから心配してるんだってば！！
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 レイヤ (レイ): （ますきはあれから、本当に何も話してくれてない）
 レイヤ (レイ): （別にそれでもいいって思ってた。 でも、あの時のことを思い出すと、やっぱりもやもやする）

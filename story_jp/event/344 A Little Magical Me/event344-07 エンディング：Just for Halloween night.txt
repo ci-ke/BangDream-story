@@ -12,7 +12,7 @@ event344-07 エンディング: Just for Halloween night
 花音: 私も行きたいな。 ……行こう？　千聖ちゃん
 はぐみ: 行こう行こう、ちさちゃん先輩！
 千聖: え、ちょっと、引っ張らないで……！
-(Black cut)
+(Black transition)
 (Background change)
 はぐみ: わー、すごい！ 商店街、仮装の人でいっぱいだ～！
 千聖: 本当ね。 お店の人もお客さんも、いろんな仮装をしてるわ
@@ -52,5 +52,5 @@ event344-07 エンディング: Just for Halloween night
 つぐみ: そうですね、せっかくのハロウィンですし！
 はぐみ: 早く早く、ちさちゃん先輩！ あっちのお店でも配ってるよ！
 千聖: もう……ふふっ、わかったわ。 はぐみちゃん、離さないでね！
-(White cut)
+(White transition)
 (Background change)

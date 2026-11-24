@@ -21,7 +21,7 @@ Ran: Huh? Why?
 Lisa: Because this place is filled with good memories. I wanna be a high school student up until the very last second.
 Lisa: Yikes, the first bell rang. I guess we better get moving.
 Ran: (... Right. It's already that time of the year. In spring, the third-year students will graduate.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Recess]
@@ -50,10 +50,10 @@ Tomoe: It's a write-up about their nationwide tour. This article has a bunch of 
 Himari: This picture of Lisa-senpai's side profile during a show is sooo cool~! They really do look like a professional band when you see them like this.
 Moca: Golly, they're already worlds away from us~.
 Ran: (Worlds away...)
-(White cut)
+(White transition)
 (Background change)
 Yukina: Let's do it then. A joint concert. Whenever you want... I insist.
-(White cut)
+(White transition)
 (Background change)
 Ran: (That day, we made a promise to each other... but I wonder when we'll make good on it.)
 Ran: (Roselia will keep moving forward as professional musicians, and Minato-san will graduate in spring... When that happens...)
@@ -62,14 +62,14 @@ Ran: Ah, sorry. What is it?
 Himari: We were talking about how we have to bring just as much energy to our GBT show as Roselia is to their tour!
 Ran: ... No doubt. Let's do the same as always and play the best show ever.
 Ran: (... It's no use thinking about it. I just have to trust "that day" will come. Until then, Afterglow will walk its own path.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]
 
 Ran: (... Ugh, it looks like it's going to snow... I better leave now...)
 Ran: (Hrm...? Someone's singing...? Maybe it's...)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Music Room]
@@ -86,10 +86,10 @@ Yukina: ... This is a little strange. I mean, for the both of us to be here, tha
 Ran: Well, yeah. But I think we've casually talked in other places too.
 Yukina: I suppose so... But for me, the roof is where I have memories of us.
 Ran: ... Memories of us...?
-(White cut)
+(White transition)
 (Background change)
 Yukina: Let's do it, then. A joint concert. Whenever you want... I insist.
-(White cut)
+(White transition)
 (Background change)
 Ran: Minato-san...
 Ran: I want to do a show together...! And not "whenever"... Now!

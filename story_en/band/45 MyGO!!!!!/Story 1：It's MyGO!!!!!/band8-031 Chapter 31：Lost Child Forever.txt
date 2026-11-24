@@ -7,7 +7,7 @@ She was ruined. She failed to become a human again ..... In the midst of her dis
 Tomori: It's ruined again. All of it.
 Tomori: I don't want to be sad. I don't want to be hurt.
 Tomori: I shouldn't have done it in the first place. Not a single thing.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Acdemy Class 1-A]
@@ -18,14 +18,14 @@ Anon: Good morning, Mai-chan!
 Tomori: Uhm... Anon-chan...
 Anon: ... Ah, Kanako-chan, Eri-chan, good morning.
 Tomori: ...
-(Black cut)
+(Black transition)
 (Background change)
 Tomori: It's there, but I can't touch it anymore. I can see it, but it's gone.
 Tomori: Everything is gone. Everything, everything.
 Tomori: Because I didn't say anything.  Once again... I couldn't become human.
 Tomori: What should I do...?
 ???: ---- Watch out!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Grand Staircase]
@@ -54,17 +54,17 @@ Tomori: ...
 ???: Sounds like a song.
 Tomori: What... ?
 ???: Songs can reach out to others, don't they? When you don't know how to say it, they get your feelings across better than words.
-(White cut)
+(White transition)
 (Background change)
 Tomori: (I can't speak...  I can't sing well...)
 Tomori: (I knew I was...)
 Tomori: (... Saki-chan?)
-(White cut)
+(White transition)
 (Background change)
 Tomori: (Did Saki-chan get my feelings that time...?)
 ???: Well then, I'm going to go now. I hope you get your feelings across.
 Tomori: A song...
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG Entrance]
@@ -74,5 +74,5 @@ Tomori: I really want to do a live show no matter what...
 Ririko: Haha, sure, but that's pretty sudden~!
 Ririko: Hmm~ There's a slot at the beginning of this other live performance. It’s a bit short, but is that okay?
 Tomori: ... Thank you.
-(Black cut)
+(Black transition)
 (Background change)

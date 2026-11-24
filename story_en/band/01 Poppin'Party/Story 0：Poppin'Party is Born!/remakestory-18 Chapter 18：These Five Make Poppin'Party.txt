@@ -11,7 +11,7 @@ Saya's Mom: That's why I told you, it's just my anemia. You worry too much, Saya
 Saya: But still...
 Saya's Mom: What about the culture festival? Didn't Kasumi-chan try to call you?
 Saya: Ah, yeah. Looks like I have a voicemail. Sorry... Could you look after Jun and Sana for a moment?
-(Black cut)
+(Black transition)
 Voicemail: You have two new messages.
 Kasumi: "Saya? Oh, it's me. Kasumi."
 Kasumi: "How's your mom doing? Sanan's not crying, is she? And is Jun-jun doing okay? What about you? Are you doing alright?"
@@ -45,7 +45,7 @@ Saya: Mom... Jun... Sana...
 Saya's Mom: You don't have to stop yourself from doing what you like to do. I'll be fine. Just go. Don't worry about me.
 Saya: I really do know how to make a mess of things, don't I...?
 Saya: ... Mom, Jun, Sana. Thank you. I'll be back...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Hallway]
@@ -67,7 +67,7 @@ Satomi: Uhm, here. Use my drumsticks...
 Saya: Ah, uhhh...
 Natsuki: This is CHiSPA's new member, Sato-chan! She's pretty shy, but she's super-flashy on the drums!
 Saya: I see... Thanks for letting me borrow them!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Festival Show]
@@ -77,7 +77,7 @@ Kasumi: And we made it together... One of us may not be here right now, but we m
 Kasumi: And it may not be today... but I believe the day when we can will come.
 Arisa, Rimi & Tae: ...
 Kasumi: I'll put that feeling into my singing. Here we go...
-(White cut)
+(White transition)
 Saya: Guys...!
 Kasumi, Tae & Rimi: Saya~! Saya! Saya-chan!
 Kasumi: Ehehe, we were waiting for you!
@@ -92,7 +92,7 @@ Rimi: (It feels like the drum is supporting us and holding us up...)
 Arisa: (Man, she's actually pulling it off... Alright, now I have to focus on my own part!)
 Kasumi: (This is great...! It's so much fun, isn't it, Saya?!)
 Saya: (It sure it, Kasumi! It looks like I really do like being part of a band...!)
-(White cut)
+(White transition)
 Kasumi: ...!
 Arisa: Hello? Shouldn't you be introducing us now?
 Kasumi: Ah, that's right. Ehehe...
@@ -105,4 +105,4 @@ Saya: ...
 Kasumi: I'm Kasumi Toyama, and I play this guitar, Random Star!
 Kasumi: Together, the five of us make...!
 Poppin'Party: Poppin'Party!
-(White cut)
+(White transition)

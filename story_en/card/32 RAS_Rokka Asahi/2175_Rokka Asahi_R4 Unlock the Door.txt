@@ -37,7 +37,7 @@ CHU² (Chiyu): Now then, let’s begin. To the studio.
 PAREO & MASKING: Yes! Yeah!
 LAYER (Rei): ...
 LOCK (Rokka): LAYER-san...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -46,17 +46,13 @@ MASKING (Masuki): Ah, that was a good sweat. I’ve been all pent up lately!
 LOCK (Rokka): Masuki-san, you seemed to be in great form during practice today.
 MASKING (Masuki): Well, thanks to you, I was able to clear my head.
 LOCK (Rokka): (She definitely looks refreshed now... but still...)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 LAYER (Rei): ...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 LOCK (Rokka): Um, this might be a bit nosy, but... were you able to talk things through with LAYER-san?
 MASKING (Masuki): Yeah... well~...
 MASKING (Masuki): We didn’t really talk it out properly...

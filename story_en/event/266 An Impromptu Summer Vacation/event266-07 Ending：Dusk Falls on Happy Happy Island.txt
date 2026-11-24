@@ -16,7 +16,7 @@ Moca: Ooh, nice idea, Toko-chan. Fireworks on the beach really take me back~.
 Sayo: You're right. Does that mean you’ve brought fireworks with you?
 Mashiro: But I don't think there's any around here...
 Toko: What? I already took care of that! Look, everyone, over there!
-(Black cut)
+(Black transition)
 (Background change)
 Mashiro: Wow...!
 Sayo: So you meant those kind of fireworks... launch fireworks.
@@ -48,7 +48,7 @@ Toko: Shiro, show them the power of Morfonica’s vocalist! Not that I’m gonna
 Sayo: Honestly... When did this become a competition?
 Kokoro: Here we go! Ready, and...!
 All: Taaamaaaayaaaa!!
-(Black cut)
+(Black transition)
 Sayo: ...What a truly beautiful sight...
 Moca: Oh~, So this is where you were, Sayo-san.
 Sayo: Aoba-san. Yes, I just came to get a drink.
@@ -77,4 +77,4 @@ Toko: You two~! Next up is the grand finale starmine!
 Sayo: Kirigaya-san... Okay, we’re coming!
 Moca: Let’s go then~.
 Sayo: Yes, it’s our vacation, after all. Let’s enjoy it all the way to the end.
-(White cut)
+(White transition)

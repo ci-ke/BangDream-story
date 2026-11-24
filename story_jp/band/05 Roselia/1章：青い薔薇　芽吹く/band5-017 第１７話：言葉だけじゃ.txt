@@ -14,7 +14,7 @@ band5-017 第１７話: 言葉だけじゃ
 リサ: あ～ははは……そっかぁ。 アタシ……らしくないか～……
 クラスメイト１: そーだよ。リサはおしゃれなんだし！ ねっ。バンドがないならネイルいこーよ？ ネイルしててもベースって弾けんでしょ？
 リサ: え……
-(Black cut)
+(Black transition)
 (Background change)
 
 [カフェテリア]
@@ -43,20 +43,16 @@ band5-017 第１７話: 言葉だけじゃ
 燐子: だから……わたしたちでも、 できることを……一緒に……考えてほしい……
 あこ: ……うん。……うん！　りんりん！ わかった！　あこもがんばるよ！！ うーん……なんだろうな……何がいいんだろう……
 燐子: ……うん……そうだね……
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 燐子のチャット: 『言葉だけじゃ、伝わらないのかもしれないね』
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 燐子: たとえば……
 あこ: たとえば……！ ……音で、伝える……！　とか！
-(Black cut)
+(Black transition)
 (Background change)
 紗夜: ……っ
 紗夜: （ダメ……こんなレベルじゃ…… 弾いても、弾いても苦しい…… でも、私にはこれしかない……！）
@@ -75,14 +71,14 @@ band5-017 第１７話: 言葉だけじゃ
 紗夜: ？ ……宇田川さんから動画メール……？ ——！！
 紗夜: （練習中…… ……私……いつからこんな風に、 笑って……）
 紗夜: Roseliaがなくなったら…… 私は……
-(Black cut)
+(Black transition)
 (Background change)
 クラスメイト１: リサー？　なにぼーっとして。 ネ・イ・ル！　いこーよ！
 リサ: アタシは……
 リサ: ？　あこから動画？ …………！
 クラスメイト２: リサーーー？
 リサ: ……ごめん。 やっぱりアタシ、ネイルは出来ないや～ こんなでもさ、バンドに真剣なんだ♪
-(Black cut)
+(Black transition)
 (Background change)
 
 [湊家 友希那の部屋]

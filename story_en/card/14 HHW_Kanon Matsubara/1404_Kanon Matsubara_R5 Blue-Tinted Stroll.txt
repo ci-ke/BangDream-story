@@ -31,7 +31,7 @@ Kanon: Um, how could you tell...?
 Chisato: Because it's written all over your face.
 Kanon: O-oh... How embarrassing...
 Kanon: Well... do you maybe think we can for a bit...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Riverside]
@@ -45,11 +45,11 @@ Kanon: ... Ah, look. Over there. A food stall.
 Chisato: Oh... That's quite a crowd they have.
 Kanon: I wonder what they're selling... Ah, it says hot chocolate! Let's go!
 Chisato: What? Um, Kanon?
-(Black cut)
+(Black transition)
 Kanon: Here's yours.
 Chisato: Wh-why... thank you.
 Kanon: Ah, that bench is free. Let's drink over there.
-(White cut)
+(White transition)
 (Background change)
 Kanon: ... Wow. It still looks so amazing even when you're sitting.
 Chisato: ... It is quite beautiful.
@@ -58,7 +58,7 @@ Kanon: Such a nice, sweet smell... Ahh!
 Chisato: And that's why you're supposed to drink slowly...
 Kanon: Ehehe... Blow... Blow...
 Kanon: ...
-(White cut)
+(White transition)
 (Background change)
 Chisato: ... Aren't you going to drink?
 Kanon: Ah, sorry... I was just thinking about how it really does look like clouds.

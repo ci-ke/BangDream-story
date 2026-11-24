@@ -50,5 +50,5 @@ main073 第２２話: CiRCLING
 香澄: あ、その前にまりなさん！！ {{userName}}さん！！
 香澄: これからも私たちガールズバンドパーティを――
 Poppin'Party: よろしくお願いします！！！！！
-(Black cut)
+(Black transition)
 (Background change)

@@ -37,7 +37,7 @@ Saya: You're pretty quick to call someone your friend.
 Kasumi: What?! Was I moving too fast?!
 Saya: Ahaha, not at all. It's nice to meet you, Toyama-san.
 Kasumi: You can call me Kasumi!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Class 1A]
@@ -57,7 +57,7 @@ Rimi: ...
 Classmate: What do you mean by the 'beating of the stars'?
 Kasumi: Uhh, well the stars were sparkly~, and-
 Classmate: Fufu, cute. You're funny, Toyama-san.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Hallway]
@@ -70,7 +70,7 @@ Saya: Besides, this high school is like a different world to you. It's not a bad
 Kasumi: You think?! Okay, so will you come with me to check out clubs tomorrow?
 Saya: Oh, sorry. I can't do clubs... I have to help out at home after school.
 Kasumi: Oh, I see...
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -93,7 +93,7 @@ Kasumi: Yes, I am!
 Asuka: Sigh... I'm going to bed.
 Kasumi: Okay! Good night, Aa-chan!
 Kasumi: I hope I'll be able to find that sparkling, heart-pounding thing...
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]

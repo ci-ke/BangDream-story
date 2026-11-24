@@ -7,10 +7,10 @@ RASのワンマンライブに招待された六花。 チュチュがMCで語�
 [旭湯]
 
 六花: はぁ～……
-(White cut)
+(White transition)
 (Background change)
 香澄: ロックもポピパに入って一緒に武道館行こう！
-(White cut)
+(White transition)
 (Background change)
 六花: （ポピパさん優しいな……大好きだ……）
 六花: （けど私は、いつになったらバンド組めるんかな……？）
@@ -26,7 +26,7 @@ RASのワンマンライブに招待された六花。 チュチュがMCで語�
 パレオ (令王那): あなたを、新しいステージにお連れします。 Poppin'Partyもいらっしゃいますので！ お待ちしてます♪
 パレオ (令王那): それでは失礼します
 六花: 招待状って…… RASさんの、ワンマンライブ？？
-(Black cut)
+(Black transition)
 (Background change)
 
 [dub ロビー]
@@ -45,7 +45,7 @@ RASのワンマンライブに招待された六花。 チュチュがMCで語�
 六花: 人ごみで溺れていたところを、たえ先輩に 助けていただきました。ホントは来るの迷ったんですけど、 せっかく招待していただいたので……
 香澄・有咲: ロックも？
 友希那: あの子…… 何を考えているのかしら……
-(Black cut)
+(Black transition)
 (Background change)
 
 [dub ステージ]
@@ -59,8 +59,8 @@ RASのワンマンライブに招待された六花。 チュチュがMCで語�
 六花: ますきさんは、Galaxyのオーナーの娘さんです。 幼稚園の頃から、私立の白雪学園という学校に 通ってるそうです
 有咲: え！？　白雪！？ 白雪って言ったら、めちゃめちゃお嬢様学校だぞ！？
 香澄: あ、見て、ステージ！ チュチュちゃん出てきた。 マイクでなんか言うみたい……っ！
-(White cut)
-(CG insert: card_normal_967)
+(White transition)
+(Illustration: card_normal_967)
 チュチュ: Hello everyone！ アンコールの前に、Sweetなお知らせよ！
 チュチュ: ワタシのバンド、RAISE A SUILENは 『BanG Dream!　ガールズバンドチャレンジ』に 出場します！
 チュチュ: 重要なのはここから。 そのガールズバンドチャレンジで Roseliaと――

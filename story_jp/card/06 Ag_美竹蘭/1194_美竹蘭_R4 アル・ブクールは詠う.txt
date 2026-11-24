@@ -9,12 +9,12 @@ Gacha phrase: 願いが、叶うなら……
 
 [羽丘女子学園 2-A教室]
 
-(White cut)
+(White transition)
 (Background change)
 蘭: （……夕焼け、まぶしいな……）
 蘭: ………………
 蘭: （何か思い出しそうな気がするけど……なんだろう……？）
-(White cut)
+(White transition)
 (Background change)
 ひまり: でね、きっと意味があるって思うの！ ね、蘭もそう思うでしょ？
 蘭: ごめん……なんの話？
@@ -34,16 +34,12 @@ Gacha phrase: 願いが、叶うなら……
 巴: へえ、そんなサイトがあるんだな。 どれどれ、夢に出て来たものの例…… ……おいおい、なんでもアリだな……
 モカ: まあ、なんでもアリなのが夢だからね～
 蘭: （夢の、意味か……）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 つぐみ: じゃあひまりちゃん。 例えば、空を飛ぶ夢ってどんな意味があるの？
 ひまり: えーっと、ちょっと待ってね……
 ひまり: 空を飛ぶと言っても、 色々なシチュエーションで意味も変わるみたい
@@ -84,7 +80,7 @@ Gacha phrase: 願いが、叶うなら……
 巴: ほほう……これは、 もっと蘭から色々聞きださないとな～
 モカ: 蘭ちゃん先生に特別インタビュー～！　 夕焼けに対して今のお気持ちを～
 蘭: だから、あんまり覚えてないんだってば
-(Black cut)
+(Black transition)
 
 
 <叶えてきた夢の話>

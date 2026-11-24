@@ -23,7 +23,7 @@ LAYER (Rei): Oh, a call from Masuki.
 LOCK (Rokka): Let’s pick up quickly! She’s probably worried about PAREO too.
 LAYER (Rei): Yeah, you’re right.
 LAYER (Rei): Hello? Masuki? ...Oh, you’re already that close to getting back. Yeah, PAREO’s fine. Uh-huh, uh-huh...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Port Town]
@@ -40,13 +40,13 @@ CHU² (Chiyu): They probably see us as kids and are just postponing their decisi
 PAREO (Reona): My parents said the deadline is college entrance exams... By then, I’ll have to fully convey how I feel.
 CHU² (Chiyu): These three years of high school won’t be spent aimlessly, huh?
 PAREO (Reona): Right... But as long as I have everyone in RAS and CHU²-sama, I’ll be fine!
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): Hey, what’s with this hand?
 PAREO (Reona): Just doing it for a bit is fine, isn't it? PAREO feels like holding hands right now♪
 CHU² (Chiyu): Haah... Sometimes, you’re really childish, you know.
 PAREO (Reona): That’s fine, because I am a child♪
-(Black cut)
+(Black transition)
 (Background change)
 PAREO (Reona): Look, CHU²-sama. The stars look so beautiful tonight.
 CHU² (Chiyu): They really do... I wonder what that bright, shining star is called.
@@ -55,7 +55,7 @@ CHU² (Chiyu): No need. I can check on the way home.
 PAREO (Reona): Oh no, this is where PAREO steps in to thoroughly research it and send you a message! I can’t let my Master go to the trouble— it’d be a disgrace to my title as Keyboard Maid!
 CHU² (Chiyu): Are you serious right now?
 PAREO & CHU²: Hehe... Hahaha!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hayami Productions Office]
@@ -65,4 +65,4 @@ Hayamiya: By the way, about that other matter we’ve discussed before...
 JRF Staff: Oh, you mean the RAISE A SUILEN issue. It’s being discussed with the higher-ups, but since it’s a strong request from Hayami-san, there’s a very high chance it’ll go through.
 Hayamiya: I see... Hehe. I’m counting on you to make it happen.
 Hayamiya: I can’t wait for Japan Rock Fest.
-(Black cut)
+(Black transition)

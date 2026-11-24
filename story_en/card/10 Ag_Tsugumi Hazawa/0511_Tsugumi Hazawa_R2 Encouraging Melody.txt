@@ -17,7 +17,7 @@ Eve: I overslept today, so I didn't get a chance to eat breakfast.
 Tsugumi: What?! Y-you can't do that! That's the most important meal of the day!
 Tsugumi: Ah, I've got an idea. Eve-chan, wait here.
 Eve: ...? Okay.
-(Black cut)
+(Black transition)
 Tsugumi: Sorry that took so long!
 Eve: A sandwich and coffee... They smell so good. Did you make this for me?
 Tsugumi: Yup. It's our break time anyway, so I thought we could eat together!
@@ -50,7 +50,7 @@ Marina: Uh-oh. Is everything alright, Tsugumi-chan? It's not like you to sigh li
 Tsugumi: Ah, Marina-san and {{userName}}-san... Good afternoon.
 Marina: Hello. Did something happen? You seem really tired.
 Tsugumi: I guess you could say that... You see...
-(Black cut)
+(Black transition)
 Marina: A new band?! That does sound rough~.
 Tsugumi: We're only doing it for a little while.
 Tsugumi: All the members have a part-time job, so we thought it'd be nice to make a song to support part-timers like us... It was really fun!

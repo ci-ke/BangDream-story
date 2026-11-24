@@ -27,7 +27,7 @@ Café customer B: I see. With it this packed, I get not wanting to smile. Or may
 Taki: ...!
 Taki: ...Thank you...
 Tsugumi: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall - Back Alley]
@@ -70,5 +70,5 @@ Taki: Thank you...?
 Taki: But, I mean... that doesn’t really have to do with customer service...
 Taki: (Still... I wonder why...)
 Taki: (When she said that... it didn’t feel bad at all.)
-(Black cut)
+(Black transition)
 (Background change)

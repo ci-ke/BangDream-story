@@ -7,7 +7,7 @@ Pastel＊Palettes is informed by the agency of their next big challenge.
 ???: This is unbelievable...! Being an idol really is incredible...!
 ???: ... Hey, let's become legends!
 ???: That's how amazing we should become as idols. I know we can do it. We just have to try! Let's keep our shining dream alive forever...
-(White cut)
+(White transition)
 (Background change)
 
 [Talent Agency]
@@ -72,5 +72,5 @@ Chisato: Yes, they were... It seems as if everything is happening at once.
 Maya: But I'm happy because I feel like we have some major help on our side! Nao-san's a former idol, so she can teach us a lot about performing and staging.
 Chisato: ... I agree. I'm sure she can provide us with the kind of real-life experience that the staff can't...
 Maya: (...? Chisato-san...?)
-(Black cut)
+(Black transition)
 (Background change)

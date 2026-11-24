@@ -33,7 +33,7 @@ Customer: I've been an Afterglow fan ever since I saw you play at Girl Jam! I ca
 Ran: Oh, I see... Thanks.
 Customer: Your concert that day really was incredible! Please keep doing your best! I'll always be rooting for you!
 Ran: Hope you enjoy today's show then. We'll make it the best one yet.
-(Black cut)
+(Black transition)
 Marina: Alright, next is...
 LAYER (Rei): Ah, Marina-san.
 MASKING (Masuki): Hello.
@@ -56,5 +56,5 @@ LAYER (Rei): I know what you mean.
 Marina: I see... But I think RAS is totally a part of CiRCLE now, you know?
 LAYER (Rei): Of course! I think so, too. It's an incredible live house.
 MASKING (Masuki): Hehe, and we're gonna bring our A-game for today's thirty-five-person concert, so you have a lot to look forward to!
-(Black cut)
+(Black transition)
 (Background change)

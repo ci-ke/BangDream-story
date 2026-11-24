@@ -10,7 +10,7 @@ Skill name: So~ So~ Good!
 
 Lisa: (I feel lucky getting out of school early today~♪ I didn't get jumped by the teachers either! They usually go after me when I wear jewelry~.)
 Lisa: (I still have some time until band practice, but I think I might go to the studio early and do some work on my own. I couldn't make it last time, after all.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio - Front Counter]
@@ -21,7 +21,7 @@ Lisa: Hey, Ako. What are you doing here? We aren't meeting up for another hour.
 Ako: There was this one bit I just couldn't play properly, so I was gonna practice it on my own!
 Lisa: Ohh~, I guess we were thinking the same thing then. Wanna practice together?
 Ako: Yeah!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]

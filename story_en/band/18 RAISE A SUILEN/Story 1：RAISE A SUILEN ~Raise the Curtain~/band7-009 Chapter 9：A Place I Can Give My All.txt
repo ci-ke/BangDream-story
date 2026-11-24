@@ -23,7 +23,7 @@ CHU² (Chiyu): ...
 PAREO (Reona): Our goal is to capture the hearts of the audience with this music video and get them to come to our shows!
 CHU² (Chiyu): I'll decide whether you remain a temporary member based on what happens here today. Alright, now get in the booth.
 LOCK (Rokka): Yes...!
-(Black cut)
+(Black transition)
 CHU² (Chiyu): No! Stop. Do it again.
 LOCK (Rokka): ...?!
 LOCK (Rokka): (If I want to become a true member of the band, I need to do my best here...)
@@ -32,7 +32,7 @@ LOCK (Rokka): (Wh-what am I doing wrong...? I should be playing the same way as 
 CHU² (Chiyu): Rokka Asahi, do you think this is a solo performance?
 LOCK (Rokka): Huh...?
 CHU² (Chiyu): At this rate, you'll remain a temporary member. We're done for today.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Galaxy Ramen]
@@ -44,14 +44,14 @@ MASKING (Masuki): I get carried away and start havin' fun when I'm drummin' too.
 MASKING (Masuki): I mean, I never had a place I could really let loose before I joined RAS.
 LOCK (Rokka): Masuki-san...
 MASKING (Masuki): Even when I did join a band, I could never see eye-to-eye with the other members, so I'd end up leavin' before long. That's when CHU² scouted me.
-(White cut)
+(White transition)
 (Background change)
 CHU² (Chiyu): My name is CHU², and I'm a producer. You've shown some real talent on the drums, so I came here to recruit you.
 MASKING (Masuki): Huh? Sorry, kid, I don't have time to play with you.
 CHU² (Chiyu): They call you the Mad Dog, right? I know all about it.
 MASKING (Masuki): ... What?
 CHU² (Chiyu): I'll show you that I've got what it takes to tame you... I'll give you a place where you can really run wild... Mad Dog.
-(White cut)
+(White transition)
 (Background change)
 MASKING (Masuki): At first I thought she was just a weird brat, but her passion for music is the real deal.
 LOCK (Rokka): I'm the same way... I always played alone... But that performance...
@@ -63,7 +63,7 @@ MASKING (Masuki): Just show us what you got!
 LOCK (Rokka): Yes, I will! Ah, but first I need to finish this ramen!
 MASKING (Masuki): Come on, no need to rush. You should enjoy your food.
 LOCK (Rokka): I'm sorry...! I always eat ramen really slowly...
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Studio]

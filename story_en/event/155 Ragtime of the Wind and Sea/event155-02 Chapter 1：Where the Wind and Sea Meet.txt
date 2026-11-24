@@ -6,7 +6,7 @@ The group arrives at the rural town in the photo book. As they search for clues 
 
 [Coastal Town]
 
-(White cut)
+(White transition)
 (Background change)
 Kokoro: Mmm~! The air here is super fresh!
 Moca: Wow, the sky is so blue~. I'm glad the weather's nice today~.
@@ -32,7 +32,7 @@ Sayo: I'm looking for a place for my archery club to have a training camp. This 
 Rimi: Oh. I was really surprised when I saw you here~...
 Sayo: Why have you all come here...?
 Moca: Well, you see~...
-(Black cut)
+(Black transition)
 Sayo: I see. So you came looking for the sunflower field from that photo book...
 Moca: Mhm~.
 Sayo: But don't you think coming this far out without knowing exactly where to go was a bit careless...?

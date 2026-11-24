@@ -17,7 +17,7 @@ Aya: Ah, but I also recommend this concert as well! The set list is just so good
 Aya: Wh-what do we do?! Which one do you want to watch?!
 Maya: Why pick just one? Let's watch them all!
 Aya: Can we?! In that case, let's start with the debut concert!
-(Black cut)
+(Black transition)
 Maya: Oh~... They've had fairly elaborate set lists and staging ever since their debut concert.
 Aya: It was amazing when they appeared riding that gondola, huh? And they were so close to the audience!
 Maya: Their outfits are lovely too. The sequins almost seem like a starry sky...
@@ -27,7 +27,7 @@ Maya: Marmalade's debut song! Now I'm getting hyped up!
 Aya: Maya-chan... I have light sticks!
 Maya: I will borrow one!
 Aya: Ah~! Ayumi-san is so wonderful~!
-(Black cut)
+(Black transition)
 Maya: W-we both got fairly excited, didn't we...?
 Aya: I screamed before I even realized what happened!
 Maya: Ah... The concert is almost at its end.
@@ -53,10 +53,10 @@ Aya: Yeah, I'm glad to have you with me!
 Maya: ... Ah, Marmalade's concert just ended.
 Aya: For the end of the concert... there's only one thing to do, right?
 Maya: Right! Let's go! One, two, three...!
-(Black cut)
+(Black transition)
 (Background change)
 Maya & Aya: Encore! Encore! Encore!
-(Black cut)
+(Black transition)
 (Background change)
 
 

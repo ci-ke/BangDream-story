@@ -9,7 +9,7 @@ Anon was concerned about Tomori's listlessness. What feelings did Tomori have as
 Anon: (Tomori-chan's been looking gloomy since this morning...)
 Anon: (The band's issues must be weighing down on her...)
 Anon: (I think I'll go check on her.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy Astronomy Club Room]
@@ -26,7 +26,7 @@ Anon: (Is this the notebook from when Tomori-chan was in the band?)
 Anon: (These lyrics are from “Haruhikage” that Soyo-san showed me the other day...)
 Anon: Tomori-chan... If you have something on your mind, you should say it out loud.
 Tomori: I...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - School Gate]
@@ -51,5 +51,5 @@ Soyo: ...
 Soyo: ...? Anon-chan...?
 Soyo: Where are you now, Soyo-san? Can you come to RiNG?” ...
 Soyo: ...
-(Black cut)
+(Black transition)
 (Background change)

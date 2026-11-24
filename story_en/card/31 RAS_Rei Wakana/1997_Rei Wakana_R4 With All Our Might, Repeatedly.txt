@@ -13,7 +13,7 @@ LAYER (Rei): So, what should we order?
 LOCK (Rokka): Hmm... I'm not that hungry, so I'll just have a caramel latte.
 Mashiro: I'll have the same as LOCK-chan...
 LAYER (Rei): As for me... I think I'll go with coffee. Excuse me, may I place my order?
-(Black cut)
+(Black transition)
 LAYER (Rei): Mashiro-chan, is Morfonica taking a break from practice today?
 Mashiro: Yes. How about RAS?
 LAYER (Rei): Yeah. That’s why I was out with LOCK today.

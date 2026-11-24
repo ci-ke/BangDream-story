@@ -27,7 +27,7 @@ PAREO (Reona): Yeah... You're right.
 MASKING (Masuki): Man, I'm fired up. Let's get to practice already!
 LAYER (Rei): Yeah. Let's do everything we can and make sure the opening act is a total success!
 All: Yeah! Right! Yes.
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Hours Later]
@@ -40,17 +40,13 @@ MASKING (Masuki): Gotcha... Good luck.
 LAYER (Rei): Thanks. See you at the next practice.
 MASKING (Masuki): Yeah, see ya.
 LAYER (Rei): ..........
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 MASKING (Masuki): I've said it a bunch of times, but even if I told you-
 LAYER (Rei): That's why I'm worried!!
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 LAYER (Rei): (Masuki hasn't told me anything since then.)
 LAYER (Rei): (I thought I was fine with that. But when I remember what happened back then, it still leaves me feeling unsettled.)

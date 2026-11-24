@@ -25,7 +25,7 @@ Chisato: ...
 Maya: U-umm~... Why don't we take a little break? There's a kiosk over there. I'm going to get something to drink.
 Hina: Let's all go! Aya-chan~? You done playing with the alpaca~?
 Aya: Hey~, wait. D-don't leave me~.
-(Black cut)
+(Black transition)
 Hina: So~, what should we see next? There are no koalas here, are there?
 Nao: Nope~. But if you like marsupials, there are kangaroos in the Australia Area around from the kiosk. There are emus, and there should be shoebills too.
 Eve: You know this place very well.
@@ -62,5 +62,5 @@ Nao: H-hey~?! Now it's like I really did make you cry~!
 Chisato: Fufu, but you did.
 Nao: Not cool, Shirasagi~! Don't just laugh, help me~! I'm begging you, Maruyama, stop crying~!
 Chisato: (Nao-san has her quirks... but maybe she's not a bad person.)
-(Black cut)
+(Black transition)
 (Background change)

@@ -16,7 +16,7 @@ Yukina: (If I put my feelings first here, what will become of Roselia?)
 Yukina: (I'm sure everyone else will agree with me without saying a word. Even Harumi-san will do everything in her power to change the person in charge.)
 Yukina: (But even if everyone else in Roselia and people at the agency would forgive me, could I forgive myself for that decision?)
 Yukina: (Then, the answer I should give is--.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Agency]
@@ -37,11 +37,11 @@ Lisa: Yukina, are you sure you want to...?
 Yukina: Yes.
 Harumi: I understand…Then I will inform him about it.
 Ako: ..., um, wait,...!
-(White cut)
+(White transition)
 (Background change)
 Sayo: ... What do you think we should do then?
 Sayo: We don't want to work with a new person in charge. But we want to receive support from the label as before. Is that what you are going to say?
-(White cut)
+(White transition)
 (Background change)
 Ako: ...!
 Rinko: Ako-chan...?
@@ -52,7 +52,7 @@ Ako: (But is this really the path that Roselia should choose? ...)
 Sayo: …
 Harumi: You will be interviewed by a magazine individually after this, so please take good care of it.
 Harumi: As soon as you are done, please let me confirm your schedule. We need it to set up for the dinner…
-(Black cut)
+(Black transition)
 (Background change)
 Sayo: Minato-san, the interviews are over for all of us, so let's go over to Harumi-san--.
 Yukina: …
@@ -60,5 +60,5 @@ Sayo: ... Minato-san. Harumi-san is calling for us.
 Yukina: ... Oh, we've already finished. I'll be right there.
 Sayo: (That expression on Minato-san's face... It definitely didn't show that she had made up her mind...)
 Sayo: I wonder if ... this was really the right thing to do.
-(Black cut)
+(Black transition)
 (Background change)

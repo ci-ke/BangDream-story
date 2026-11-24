@@ -67,7 +67,7 @@ Skill name: 折り返し地点に到着！
 まりな: キミも疲れたよね？　CIRCLEに戻ったら、 お茶でも飲んで休憩しよっか。さ、もうひとがんばりだよ
 ？？？: ぴょ～ん、ぴょぴょん、ぴょぴょ～～ん！
 まりな: あれ？　今の声って……
-(Black cut)
+(Black transition)
 (Background change)
 
 [河原]

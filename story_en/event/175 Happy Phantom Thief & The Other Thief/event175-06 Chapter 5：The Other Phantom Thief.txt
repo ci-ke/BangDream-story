@@ -49,7 +49,7 @@ Kaoru: ...
 Misaki: Come on, Kaoru-san. The job's not over yet, right?
 Kaoru: ... That, it is not. There are still those who desire the Happy Phantom Thief's presence.
 Kaoru: Therefore, I...
-(Black cut)
+(Black transition)
 (Background change)
 Hagumi: Hmm~, no sign of the Happy Thief... I wonder if she already got away...
 Misaki: Sigh, finally found you guys. Almost lost all of you because you've been running all over the place.
@@ -64,7 +64,7 @@ Kokoro: Fufu, what makes you think you're getting away? Once we have you, we win
 Happy Phantom Thief (Kaoru): ... There is no need to fret, Kokoro. This is but a passing farewell.
 Happy Phantom Thief (Kaoru): As long as you have need of me, I shall appear before you once again.
 Happy Phantom Thief (Kaoru): ... Until that day comes, I bid you farewell.
-(White cut)
+(White transition)
 Kokoro, Hagumi & Kanon: ...!
 Kanon: She vanished...
 Kaoru: A pity she has managed to escape our grasp.

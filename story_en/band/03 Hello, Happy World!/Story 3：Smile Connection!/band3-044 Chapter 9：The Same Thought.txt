@@ -49,7 +49,7 @@ Hagumi: It might be selfish of us, but I can't just send her off with a smile!
 Misaki: ... Yes, you're right. I can't accept this either.
 Misaki: Let's go and find Kokoro. It's about time she went along with our selfish plans for once.
 Hagumi: Mii-kun...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Happinelle Castle - Guest Quarters]
@@ -70,8 +70,8 @@ Kanon: M-maybe, but... I don't think staying here would be the right decision.
 Kanon: Kokoro-chan is a very straightforward person. She would go anywhere in the world just to make someone smile...
 Kanon: But I don't think she should have to give up something of her own in order to do that.
 Kanon: Our day-to-day lives may seem ordinary to us, but I'm sure that they are actually quite precious, and we should not let go of them so easily.
-(White cut)
-(CG insert: card_normal_1117)
+(White transition)
+(Illustration: card_normal_1117)
 Kaoru: ... Intriguing. The most important things are those one takes for granted... I agree with this sentiment.
 Kaoru: Therefore, this time, I'm afraid I cannot support Kokoro's wishes. Kokoro must be with us, and we must be with Kokoro... It is written in the stars!
 Kaoru: After all, these ordinary days that Kokoro is trying to let go of are irreplaceable to us.
@@ -80,7 +80,7 @@ Kaoru: Fufu, you said before that you have not changed, but I believe you are mi
 Kaoru: I do not think the you from when we first met would have been able to put your emotions into words so eloquently.
 Kanon: Y-you think so...? I'm glad I'm making some progress then, even if it's only a little...
 Kaoru: You are indeed. And you will continue to do so alongside all of Hello, Happy World!
-(White cut)
+(White transition)
 (Background change)
 Kanon: Yeah...! Yeah, I will...!
 Misaki: Kanon-san, Kaoru-san, can I talk to you both for a second...?

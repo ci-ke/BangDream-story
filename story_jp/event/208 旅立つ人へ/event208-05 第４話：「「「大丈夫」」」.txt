@@ -21,16 +21,12 @@ event208-05 第４話: 「「「大丈夫」」」
 美咲 (ミッシェル): （いやいや、あたし今、何考えた！？ あたしがライブに出るなんて……）
 美咲 (ミッシェル): そんなの、わがまますぎるよね。 今までミッシェルが頑張ってきたのに、今になって急に……
 美咲 (ミッシェル): でも……
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 ニコリーナ: ……言っても、いいんじゃないでしょうか？
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 美咲 (ミッシェル): ……ねえ、ミッシェル。 １つだけ、わがまま言ってもいい？
 美咲 (ミッシェル): あたしも…… みんなと一緒に、一回だけでいいからステージに立ちたい
@@ -46,18 +42,14 @@ event208-05 第４話: 「「「大丈夫」」」
 美咲 (ミッシェル): はい。 ミッシェルの手が背中に乗ってるだけなんで……
 美咲 (ミッシェル): （なんか、ミッシェルが背中を押してくれてるみたい……）
 美咲 (ミッシェル): （背中を……）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 ニコリーナ: ……美咲さん
 美咲 (ミッシェル): はい？
 ニコリーナ: 大丈夫、きっと上手くいきますよ
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 美咲 (ミッシェル): あの時、みたいに……
 美咲 (ミッシェル): ………………

@@ -69,7 +69,7 @@ Moca: Now that the case is closed, I, the great detective, will handle the taste
 Himari: Ahh! But that's my cake!
 Tsugumi: Fufu, don't worry. There's still a lot more. I'll bring you some!
 Moca: Mmm~♪ Oh yeah, nothing beats something sweet after using your noggin~.
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -112,5 +112,5 @@ Marina: Well, I think you and the others wanting to do something for a friend th
 Moca: Think so~? Thank you very much~.
 Marina: ... Anyway, there's a photo contest, huh? It might be fun to have one of those at CiRCLE too!
 Moca: Oh, nice idea~. We had a blast at our school one, so please give it a try~.
-(Black cut)
+(Black transition)
 (Background change)

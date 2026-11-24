@@ -54,7 +54,7 @@ LAYER (Rei): Yeah, please. Masuki, can you get the yakisoba noodles?
 MASKING (Masuki): Got it, I’m on it.
 LAYER (Rei): Alright, let’s go pick out the meat. PAREO, is the cart getting too heavy?
 PAREO (Reona): Not at all. Leave it to me♪
-(Black cut)
+(Black transition)
 LAYER (Rei): Hmm~... I wonder how much meat everyone’ll eat.
 PAREO (Reona): If there’s leftovers, we can use them for lunch tomorrow. How about this value pack?
 LAYER (Rei): Good idea. Let’s grab that one.

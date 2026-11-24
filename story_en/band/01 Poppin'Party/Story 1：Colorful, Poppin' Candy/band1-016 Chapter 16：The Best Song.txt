@@ -26,8 +26,8 @@ Kasumi: Can we please, though... have just a little pillow fight?
 Arisa: Go to bed.
 Kasumi: I will! But I mean, this is kind of a slumber party, right? We can't just go straight to bed like this, can we~?
 Rimi: She does have a point...
-(White cut)
-(CG insert: card_normal_15)
+(White transition)
+(Illustration: card_normal_15)
 Arisa: I don't see where pillow fighting comes into this. You're not an actual child, are you?
 Tae: Hya!
 Arisa: Ow. ... You're gonna regret that!
@@ -37,12 +37,12 @@ Saya: Wah! Hey, come on, why me~?
 Kasumi: Join in, Saya! Come on~!
 Saya: ... Okay, but just a little. Catch, Rimi-rin!
 Rimi: Huh? M-me~?!
-(Black cut)
+(Black transition)
 Kasumi: Whew... Now that was fun.
 Arisa: Ahh... phew... Look at the time... Have you finally had enough now? I'm turning out the lights.
 Saya: Go ahead~.
 Kasumi: ......
-(White cut)
+(White transition)
 (Background change)
 Kasumi: ... Anyone else just get wide awake as soon as it goes dark?
 Arisa: No. Sleep.
@@ -62,7 +62,7 @@ Kasumi: No, it's not that. I'm excited. I'm excited to hear what we've created. 
 Tae: Me too. With the five of us working hard, it's sure to be great. I bet they all feel the same, too.
 Kasumi: Yeah... Yeah, you're right. Okay! Back to it tomorrow!
 Tae: Tomorrow. Good night...
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]

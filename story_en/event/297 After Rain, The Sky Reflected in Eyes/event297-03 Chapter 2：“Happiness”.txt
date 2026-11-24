@@ -11,7 +11,7 @@ Clumsy words she still wants to send. Tomori keeps writing sticky notes to Sakik
 Classmate A: Mutsumi-chan hasn’t come today either...
 Classmate B: She’s been absent ever since Ave Mujica broke up...
 Soyo: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Front Gate]
@@ -23,27 +23,22 @@ Tomori: A rich girl...
 Anon: You don’t know the Togawa Group? It’s a huge company...
 Anon: Look, they even have commercials! To-ga-wa, Group♪
 Tomori: ...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Takamatsu Residence - Tomori's Room]
 
 Tomori: ...
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Sakiko: I wish you happiness.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Tomori: ...Saki-chan’s... happiness...
-(White cut)
-
-(Memory cut-in)
+(White transition)
+(Flashback in)
 
 [Third year of middle school]
 
@@ -52,12 +47,10 @@ Sakiko: Every day is so fun, and I'm always excited for practice...
 Sakiko: Being able to do CRYCHIC with the five of us is truly happy...
 Tomori: ...
 Sakiko: I feel like I might burst out yelling, telling people to listen to our song.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 Tomori: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -69,7 +62,7 @@ Anon: Good morning~. You’re posting again?
 Tomori: ...Yeah.
  (Tomori): “Are you happy, Saki-chan?”
 Tomori: ...I wonder if it’ll reach her.
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]
@@ -94,7 +87,7 @@ Tomori: ...!
 Anon: Over there? ...Ah, Sakiko-chan...!
 Anon: Leave it to me! I was the anchor in my class all three years of middle school!
 Anon: Sakiko-chan, wait a second!
-(Black cut)
+(Black transition)
 Sakiko: ...
 Anon: Sir! I’m her friend! I’m getting in too!
 Sakiko: ...!
@@ -103,7 +96,7 @@ Tomori: Hah... hah...!
 Tomori: Sa...ki-chan...!
 Sakiko: ...
 Anon: Please go ahead!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Togawa Residence - Billiards Room]
@@ -111,14 +104,10 @@ Anon: Please go ahead!
 Sakiko: ...
 Anon: Whoa... she’s basically royalty...!
 Tomori: Ah... the piano...!
-(White cut)
-
-(Memory cut-in)
-
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback in)
+(White transition)
+(Flashback out)
 Tomori: ...
 Tomori: ...Saki-chan, let’s do a band again.
 Sakiko: ...!
@@ -131,5 +120,5 @@ Sakiko: Do you mean to suggest that doing a band will make me happy? If so, you�
 Tomori: Ah...
 Sakiko: This conversation is over. ...Please leave.
 Tomori: ...
-(Black cut)
+(Black transition)
 (Background change)

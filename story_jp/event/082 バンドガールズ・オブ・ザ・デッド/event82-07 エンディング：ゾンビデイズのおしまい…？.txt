@@ -7,11 +7,11 @@ event82-07 エンディング: ゾンビデイズのおしまい…？
 [ショッピングモール 雑貨店]
 
 りみ: 彩先輩……ごめんなさいっ！
-(White cut)
+(White transition)
 (Background change)
 彩・千聖: ドッキリ大成功〜！
 りみ・美咲: …………へ？
-(Black cut)
+(Black transition)
 (Background change)
 
 [ショッピングモール]
@@ -47,7 +47,7 @@ event82-07 エンディング: ゾンビデイズのおしまい…？
 香澄: りみり〜ん…… うん！　無事でよかったよぉ〜！！　ぎゅー！
 美咲 (ミッシェル): はは……ホント、ドッキリでなにより。 それじゃ、そろそろ帰ろっか……って、あれ。こころは？
 香澄: えっと、それがね……
-(Black cut)
+(Black transition)
 (Background change)
 
 [駅前]
@@ -65,4 +65,4 @@ event82-07 エンディング: ゾンビデイズのおしまい…？
 香澄: ひっ……！
 こころ: ……GAAAAAAA！
 りみ・美咲・香澄: わぁ〜〜〜〜〜っ！
-(Black cut)
+(Black transition)

@@ -12,7 +12,7 @@ Nanami: Hmm, the stream is running fine, right...?
 Nanami: Wait... is RAS’s livestream still up for you?
 Lisa: Huh...? N-No way! The screen's black and there's no sound!
 Lisa: This is bad...! We have to tell CHU² right away!
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): (Hah... hah... Something’s not right. The turnout is way lower than expected...!)
 Lisa: CHU²!
@@ -23,17 +23,13 @@ Lisa: Where’s the crew handling the stream!?
 CHU² (Chiyu): In the booth near the crowd...!
 CHU² (Chiyu): No... Hayamiya!!
 MASKING (Masuki): President Hayamiya’s behind this!? I thought she wanted to recruit RAS! Why go so far to shut us down!?
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Hayamiya: I knew from the start how invested you were in RAS, so I thought I might as well bring the whole band into the agency...
 Hayamiya: Since that no longer seems possible, I’ve decided to take a different approach.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 CHU² (Chiyu): That woman...!
 Lisa: Can we try finding another streaming provider?
@@ -57,7 +53,7 @@ Toko: Whoa... that’s actually kinda awesome!
 LAYER (Rei): You’ve got a plan, huh, CHU²?
 CHU² (Chiyu): Yup. Toko, everyone else... I need your help!
 Toko, Lisa & Nanami: ?
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): Hey, listen up!
 CHU² (Chiyu): Sorry to keep you waiting. Now let’s crank the hype even higher!
@@ -75,41 +71,41 @@ Lisa: Whoa, their energy’s still insane...! That’s what makes RAS so strong~
 Nanami: I’m uploading the clip from the opening—that should be enough to show how amazing it is~.
 Tae: Yes. Even just a bit is enough to get the message across.
 Toko: Me too! “#RAS” “#SportsPark”... Let’s send it around the world!
-(Black cut)
+(Black transition)
 (Background change)
 Himari: Huh, Toko-chan's posting again... Whoa, this video...!
 Ran: Huh? ...It’s RAS. I tried checking the stream earlier, but it was down...
 Tsugumi: Is this their live right now? The energy’s incredible...!
 Himari: So cool~... I’m sharing Toko-chan’s post too!
-(Black cut)
+(Black transition)
 (Background change)
 Maya: This is RAS’s live video...! I’m so glad the show’s still going.
 Maya: Watching KING’s performance from the crowd... it’s breathtaking...!
-(Black cut)
+(Black transition)
 (Background change)
 Yukina: ! This video...
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: Wow, that’s amazing!
-(Black cut)
+(Black transition)
 (Background change)
 Saya: Kasumi, break’s over... hey, Kasumi?
 Kasumi: Whoa... this is incredible! Saya, RAS is so cool right now!
 Saya: Whoa, it’s spreading like wildfire! I gotta watch too.
 Kasumi: Sigh~... Watching RAS play with the lights from all the penlights... my heart’s pounding...! The band and the crowd are totally going wild—it looks like so much fun!
 Kasumi: Let’s spread this heat to everyone!
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): Hah... hah... We're not stopping yet!
 LAYER (Rei): Yeah!
 Audience Member: Woooooo...!!
-(White cut)
+(White transition)
 (Background change)
 CHU² (Chiyu): (More and more people are showing up...! The videos are spreading—our live is reaching them!)
 CHU² (Chiyu): (But this isn’t enough. We’re gonna steal the entire JRF crowd with this show!)
 CHU² (Chiyu): (Let every single one of them go home saying, “I’m glad I saw RAS instead of JRF”!)
 CHU² (Chiyu): (Our music is going to possess the world... We’re going to change Japan’s music fans—no, we’re going to change the world!!)
-(White cut)
+(White transition)
 (Background change)
 LOCK (Rokka): (This is... this is so fun! This live is the strongest... the best ever!)
 LOCK (Rokka): (RAS is the only place I belong...! I will not let go of everyone’s hands—no matter what!)
@@ -124,5 +120,5 @@ Hayamiya: ......
 Tae: Amazing...
 Tae: “LAYER”... she’s shining so brightly right now—
 LAYER: ————♪
-(White cut)
+(White transition)
 (Background change)

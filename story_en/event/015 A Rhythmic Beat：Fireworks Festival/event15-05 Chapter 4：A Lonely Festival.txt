@@ -24,7 +24,7 @@ Arisa: (All that aside... This place really is quiet...)
 Arisa: Nothing but the sound of fireworks...
 Arisa: I come here every single year, but... this year feels a lot quieter than usual...
 Arisa: Sigh... I wonder what everyone else is up to...
-(Black cut)
+(Black transition)
 (Background change)
 Saya: Huff... Huff... This hill... is a killer... O-Tae, are we at the shrine yet...?
 Tae: We've made it to the top of the hill, so it won't be long now. Look, you can see the gate. We'll be there soon.
@@ -37,7 +37,7 @@ Saya: Hmm~, if not here, there where could she be...?
 Tae: Hm? Looks like the fireworks display has started.
 Tae: Ah...
 Saya: O-Tae? Wh-where are you going?
-(Black cut)
+(Black transition)
 (Background change)
 Tae: Saya, look over there. The fireworks... they're amazing.
 Saya: Oh, wow! So pretty...

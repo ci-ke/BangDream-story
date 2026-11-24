@@ -15,7 +15,7 @@ Rimi: Ehehe... I'm sorry.
 Marina: Are you okay, Rimi-chan? Rehearsals all went smoothly, so I think it's about time we opened the doors. Is everyone ready?
 Kasumi: Yes ma'am!
 Marina: Okay, then let's do it! You're all set to go, right? Could you get the doors for me?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]
@@ -29,7 +29,7 @@ Sayo: ... Hina, settle down. There's still 30 minutes until the first band. You 
 Hina: Fine~.
 Ran: ... It's so noisy in here. Moca, let's go get some fresh air.
 Moca: Okay~. Let's eat some buns and chill out~.
-(Black cut)
+(Black transition)
 
 [30 Minutes Later]
 
@@ -37,13 +37,13 @@ Marina: It's almost time, everyone! The first band up is Afterglow. Good luck!
 Himari: We've got this! Let's go do it, everyone!!
 Tomoe: Yeah. Let's go turn up the heat out there!
 Tsugumi: Yeah!
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 Marina: That was amazing! Every single band was really cool out there~... I felt just as excited as the people in the audience.
 Marina: Ah, I think everyone's just about finished cleaning up. Could you ask everyone to come here?
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Lobby]
@@ -56,7 +56,7 @@ Lisa: Ooh, nice idea! That sounds fun♪ ... Okay, Yukina, Sayo. No saying "we c
 Sayo: ... Fine.
 Marina: Okay, does everyone have a glass~? Without further ado.. Here's to everyone's first successful show...
 All: Cheers!
-(Black cut)
+(Black transition)
 Kasumi: The shows today were so amazing, huh?! It made my heart pound!!
 Arisa: Everything makes your heart pound.
 Aya: It made my heart pound too! Like... in a different way to being nervous. Something from today made me feel like we'll be able to do even better shows in the future.

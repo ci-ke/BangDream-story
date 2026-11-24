@@ -4,7 +4,7 @@ Ran prepares for her upcoming flower arrangement exam. Tsugumi, watching her, be
 
 (Character: Ran Mitake, Moca Aoba, Himari Uehara, Tomoe Udagawa, Tsugumi Hazawa)
 
-(Black cut)
+(Black transition)
 (Background change)
 Tsugumi's Mother: —Hey, Tsugumi. What kind of flowers should we put at the counter next?
 Tsugumi: Oh, those ones wilted already? They lasted a pretty long time.
@@ -15,7 +15,7 @@ Tsugumi's Mother: When you said you were going to Inoshima for fun, I didn’t t
 Tsugumi: T-That was because Ran found it, and I thought it had such a cute shape...!
 Tsugumi's Mother: Fufu, I get it, I get it. Anyway, think about what flowers we should get next, okay?
 Tsugumi: Okay...! I’m off!
-(Black cut)
+(Black transition)
 (Background change)
 Himari: Sigh~, I’m starving...! I wanna eat lunch already...
 Tomoe: Me too... I just know my stomach’s gonna growl in the next class.
@@ -55,7 +55,7 @@ Himari: Thanks, Moca, Tomoe~! Okay, grab your textbooks, let’s go!
 Moca: Ugh~, being the loser sucks~.
 Tsugumi: Ah, no running in the hallways, okay~?
 Ran: Fufu. Let’s take our time heading over.
-(Black cut)
+(Black transition)
 (Background change)
 Tsugumi: —Looks like the student council work is finally calming down for now.
 Ran: I see. You were super busy the other day—glad you’ll get some rest.
@@ -82,5 +82,5 @@ Moca: Thanks to Hii-chan, I was forced into some brutal manual labor... Sob~...
 Ran: Ack, don’t lean on me.
 Himari: I’m really sorry~! But I seriously appreciated the help~.
 Tsugumi: ......
-(Black cut)
+(Black transition)
 (Background change)

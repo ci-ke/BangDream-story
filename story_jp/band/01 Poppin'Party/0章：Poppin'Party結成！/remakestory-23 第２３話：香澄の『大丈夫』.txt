@@ -29,7 +29,7 @@ remakestory-23 第２３話: 香澄の『大丈夫』
 沙綾: 香澄は声戻るまでやめときな
 有咲: しばらく練習禁止！
 香澄: う、うん……
-(Black cut)
+(Black transition)
 (Background change)
 
 [放課後]
@@ -64,7 +64,7 @@ remakestory-23 第２３話: 香澄の『大丈夫』
 たえ: 香澄もいないとポピパにならないし
 有咲: じゃあ、香澄の話はこのくらいにして練習に戻るぞ
 沙綾: だね。香澄が戻った時、驚くぐらい練習がんばろ
-(Black cut)
+(Black transition)
 (Background change)
 
 [その夜]

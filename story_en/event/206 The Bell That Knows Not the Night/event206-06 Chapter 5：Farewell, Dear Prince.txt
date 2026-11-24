@@ -5,7 +5,7 @@ The curtains rise on Kaoru Seta's final high school performance.
 (Character: Rimi Ushigome, Himari Uehara, Kaoru Seta, Chisato Shirasagi, Maya Yamato)
 
 Prince: "Nothing I have ever done has given me contentment... Such emptiness, such loneliness...!"
-(White cut)
+(White transition)
 (Background change)
 Prince (Kaoru): "Once I meet the one, will this void in my heart be filled...? Or am I but a fool to think that the heart can be filled by another...?"
 Prince (Kaoru): "Will no one ever understand me...? Be that as it may, I..."
@@ -28,11 +28,11 @@ Cinderella: "I am sorry... I, too, wish I could remain..."
 Cinderella: "Yet that simply cannot be. I shall disappear into the darkness and live out the rest of my life, drawing comfort from my memory of this day."
 Prince (Kaoru): "Wait... Are you truly okay with this?"
 Chisato: ...!
-(White cut)
+(White transition)
 (Background change)
 Kaoru: ... B-but...
 Kaoru: Are you really okay with this...?!
-(White cut)
+(White transition)
 (Background change)
 Chisato: (... Oh.)
 Chisato: (So this is where you've been...)
@@ -41,7 +41,7 @@ Chisato: (With that one line, you conveyed how kind and ever so slightly timid t
 Chisato: (And possessing that same kindness is what allowed you to say what you did... both just now and all those years ago.)
 Chisato: (There hasn't been a single day up to now that has been a waste.)
 Chisato: (Then that means I...)
-(White cut)
+(White transition)
 (Background change)
 Himari: Kaoru-senpai~! That was so, so amazing~!
 Rimi: I almost couldn't see what was happening at the end because of the tears...! But I was determined to see your final moment on stage...!
@@ -65,9 +65,9 @@ Maya: Oh?
 Theater Student A: ... Huh?! Where did Kaoru-senpai go?
 Theater Student B: Strange. She was here just moments ago...
 Chisato: ... There you go again, Kaoru. Causing everyone trouble until the very end.
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 Kaoru: ...
 ??? (Chisato): ... Found you.
@@ -79,4 +79,4 @@ Kaoru: ... I don't quite feel like exiting the stage just yet.
 Chisato: ...
 Kaoru: Would you care to join me?
 Chisato: ... I believe I will make myself comfortable at your side then.
-(White cut)
+(White transition)

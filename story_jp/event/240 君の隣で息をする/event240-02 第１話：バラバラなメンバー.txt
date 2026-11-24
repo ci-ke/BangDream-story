@@ -37,7 +37,7 @@ event240-02 第１話: バラバラなメンバー
 立希: 練習後に抹茶パフェ……これでどう
 楽奈: ん。行く
 立希: ……はぁ。マジで次はないから
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG スタジオ]
@@ -74,5 +74,5 @@ event240-02 第１話: バラバラなメンバー
 立希: いいから。ギターの準備
 愛音: はーい
 そよ: …………
-(Black cut)
+(Black transition)
 (Background change)

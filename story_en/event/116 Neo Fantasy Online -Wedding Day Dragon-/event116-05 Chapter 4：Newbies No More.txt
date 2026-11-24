@@ -32,7 +32,7 @@ Yukina: I don't follow. Are you saying I should use it?
 Demon Princess Ako (Ako): Aaah~! No! Don't you dare!
 Sayo: Minato-san! Please take your hand off the mouse! You might accidentally hit the use button!
 Yukina: F-fine. There is no need to actively stop me.
-(Black cut)
+(Black transition)
 
 [1 Hour Later]
 
@@ -47,7 +47,7 @@ Ako: Leave the rest to us! Those thieves will drop like flies!
 Sayo: Let's head out, then. I have finished preparing as well.
 Lisa: I knew I could count on you guys~! Roselia is all about teamwork! Hahahaha!
 Lisa: Alright, let the Tiara of Blessing Retrieval Mission begin~☆
-(Black cut)
+(Black transition)
 (Background change)
 
 [Deep within Yorbei Mines]
@@ -67,4 +67,4 @@ Lisa: I see~. So that's why you waited until all of the enemies were confused.
 Demon Princess Ako (Ako): The meter above Rin-rin's head shows the chanting time! Look, right there! You'll see once it hits zero!
 RinRin (Rinko): Chanting complete...
 RinRin (Rinko): Storm Blizzard!
-(White cut)
+(White transition)

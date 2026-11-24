@@ -40,7 +40,7 @@ Saya: Alright, thanks, Tsugu. I'll have a talk with my dad tonight.
 Tsugumi: Okay. You'll need some cake to work yourself up to it then.
 Tsugumi: Would you like me to bring you another one? There's one that I'm currently working on that I could use some feedback on...
 Saya: Ah, it's alright! Thanks though. I'm getting the feeling that I can do this, fufufu.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Night]
@@ -61,4 +61,4 @@ Saya: ... So... what do you think...?
 Saya's Dad: ... Well.
 Saya's Dad: I have no intention of letting you take over the bakery.
 Saya: ... What?
-(Black cut)
+(Black transition)

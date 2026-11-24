@@ -31,7 +31,7 @@ Kanon: M-Misaki-chan... Did... you not ask how long her program lasts...?
 Kaoru: Ahh, I will take all of your thoughts and carry them close to my heart as I travel across the sea into the distant beyond...!
 Misaki: ...
 Misaki: ... You should've told me that sooner~...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Airport]
@@ -54,4 +54,4 @@ Kanon: Misaki-chan...
 Kokoro: ... Of course it will!
 Kokoro: Hello, Happy World! is us! And we'll always, always...
 Kokoro: Alllways be together!
-(White cut)
+(White transition)

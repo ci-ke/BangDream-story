@@ -8,7 +8,7 @@ Ran: Whoa, we're really flying...
 Tomoe: Ran, be careful not to fall.
 Ran: I know. You too, Tomoe.
 Tomoe: Haha, way ahead of you. Hey, feast your eyes on that, Ran.
-(Black cut)
+(Black transition)
 (Background change)
 Ran: Amazing...
 Tomoe: You said it. It's a totally different view from the veranda.
@@ -17,7 +17,7 @@ Ran: Still...
 Tomoe: Hm?
 Ran: I prefer the sunset.
 Tomoe: I see...
-(White cut)
+(White transition)
 (Background change)
 Ran: Huh...?
 Tomoe: We're in a dream, remember?
@@ -54,7 +54,7 @@ Tomoe: Well, let's hurry back to reality then. Where we belong.
 Ran: Wait, how? Are we gonna jump?
 Tomoe: Yep, you know what they say? Carpe diem! Come on, Ran.
 Ran: That's just like you, Tomoe...
-(White cut)
+(White transition)
 (Background change)
 Tomoe: Man, we're so high up. There's no way I could do this in real life.
 Ran: I know it's just a dream, but my head is spinning...
@@ -65,4 +65,4 @@ Ran: ...
 Tomoe: Ready?
 Ran: Yeah.
 Tomoe & Ran: Go.
-(White cut)
+(White transition)

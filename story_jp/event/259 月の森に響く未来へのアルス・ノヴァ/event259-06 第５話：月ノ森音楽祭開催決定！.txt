@@ -22,14 +22,14 @@ event259-06 第５話: 月ノ森音楽祭開催決定！
 透子: そしたら、月ノ森音楽祭のことでめっちゃ盛り上がってさ、 ある約束をしたんだよね～
 つくし・ましろ: ある約束？
 透子: ふっふっふっ、聞いて驚け～
-(Black cut)
+(Black transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 瑠唯: ――それでは、今年度の月ノ森音楽祭を開催します
-(Black cut)
+(Black transition)
 (Background change)
 
 [月ノ森音楽祭 控室]
@@ -51,7 +51,7 @@ event259-06 第５話: 月ノ森音楽祭開催決定！
 月ノ森生: Morfonicaのみなさん、移動をお願いします
 瑠唯: 行きましょう
 ましろ: うん……！
-(Black cut)
+(Black transition)
 (Background change)
 ましろ: ごきげんよう、Morfonicaです。 聴いてください――『Daylight -デイライト- 』
 理事長: （すごい熱気ね。 これが、今の生徒たちの月ノ森音楽祭……）
@@ -81,5 +81,5 @@ event259-06 第５話: 月ノ森音楽祭開催決定！
 ましろ: （そっか。この星は、みんなの道を照らす輝き。 今、私――青空の輝きの中にいるんだね）
 ましろ: （温かくて、優しい感触が、また私の背中を押してくれる。 この青空から続いている光の道へと導いてくれる……）
 ましろ: （この道の先には、何があるんだろう…… もっと歩きたい。モニカのみんなと一緒に……どこまでも）
-(White cut)
+(White transition)
 (Background change)

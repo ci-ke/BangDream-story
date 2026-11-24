@@ -31,7 +31,7 @@ Kokoro: You don't have to do so much thinking, Kanon! Just choose the way you wa
 Kaoru: Heed the words of Kokoro. If you listen to your heart, all shall go well.
 Kanon: O-okay. Then I think we should go right...
 Kokoro: That makes three votes for that way! Let's get a move on!
-(Black cut)
+(Black transition)
 
 [A Few Minutes Later]
 
@@ -40,7 +40,7 @@ Kaoru: It seems our intuition was correct. We can finally move closer to our goa
 Kanon: Huh...? Pretty sure I just felt wind blowing...
 Hagumi: Yeah! It's coming in from somewhere in front of us!
 Kokoro: Maybe it leads outside. Let's go take a look!
-(Black cut)
+(Black transition)
 
 [Pirate Cave? - Secret Beach]
 

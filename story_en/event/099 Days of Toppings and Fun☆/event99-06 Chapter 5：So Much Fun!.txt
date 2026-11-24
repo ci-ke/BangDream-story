@@ -21,7 +21,7 @@ Ran: Wait, is this a competition now?
 Eve: It does sound exciting, no matter how we handle it!
 Hagumi: Works for me~!
 Tae: Alright, let the hunt begin. Let's go this way next.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Back Alley]
@@ -50,7 +50,7 @@ Hagumi: Whoa, awesome~! I'm going to hop in too~!
 Tae: So will I!
 Himari: Nice job earning your first point, Ran~. I'm not surprised you would find something so interesting! Way to go~.
 Ran: Knock it off, you're embarrassing me.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]

@@ -23,7 +23,7 @@ Tomori: ...
 Anon: ...Ah—speaking of which, where’s Soyorin?
 Taki: She’s not here yet. No messages either.
 Tomori: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Wakaba Residence - Mutsumi's Room]
@@ -41,7 +41,7 @@ Soyo: ...Mutsumi-chan...?
 ???: ...
 Soyo: Yee...!
 ???: Soyo-chan, wake Mutsumi-chan up...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]

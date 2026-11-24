@@ -17,7 +17,7 @@ Tsugumi: Thank you, Himari-chan, for all the coordination.
 Himari: No, that's my role as the leader!
 Ran: ... Then, let's get practicing.
 Himari: Yeah! Let's give it our all for tomorrow!
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Hours Later]
@@ -29,7 +29,7 @@ Ran: ...
 Himari: ... So, let's do the last run-through rehearsal!
 Ran: Okay. Tomoe, count us down.
 Tomoe: Oh, yeah... Well, let's go--.
-(Black cut)
+(Black transition)
 (Background change)
 Tsugumi: ... Was this the last one?...
 Ran: That's right.
@@ -38,12 +38,12 @@ Moca: Tomo-chin?
 Tomoe: Sorry, I just made a little mistake.  I'd feel bad for that to be our last go. Why don't we go through it one more time? Please!
 Ran: ... Okay.
 Himari: I think we've still got some time! Alright, let's do it again.
-(Black cut)
+(Black transition)
 (Background change)
 Himari: Sorry! I made a mistake this time~!
 Himari: I guess I got a little nervous. I'll be careful not to make a mistake next time.
 Tsugumi: ...
-(Black cut)
+(Black transition)
 (Background change)
 Ran: ... Himari, again?
 Himari: Eh, ehehe~... sorry!
@@ -53,7 +53,7 @@ Himari: ...Yeah. Right, let's get it on the next try.
 Tsugumi: (I think I kind of understand what Himari-chan is thinking right now...)
 Tomoe: Okay, I'm starting the countdown.
 Tsugumi: (You don't want this time to end, do you...?)
-(Black cut)
+(Black transition)
 (Background change)
 Ran: I wonder if we made it through...
 Tsugumi: (We've repeated "one more time" many times since then... It seems like all of our faces are getting gloomier and gloomier.)
@@ -92,5 +92,5 @@ Moca: (But I wonder why... There was a view that mysteriously came to my mind...
 Moca: (The day we decided on the name of the band. The sunset we all saw from the rooftop. The sky on that day when the sunset became special. That sky has been burning in our heart for a long time.)
 Moca: (...The heat in our heart will surely never cool down.)
 Moca: (I don't know why, but it felt that way)
-(White cut)
+(White transition)
 (Background change)

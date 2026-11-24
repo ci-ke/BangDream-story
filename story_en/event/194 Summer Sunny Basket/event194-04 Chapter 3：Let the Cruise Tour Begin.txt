@@ -21,7 +21,7 @@ Mashiro: Tsukushi-chan?
 Tsukushi: Umm... uh, I was actually thinking I'd like to try swimming with Nanami-chan and Toko-chan...
 Tsukushi: I can't swim like them, but I could just float with my swim ring... Mashiro-chan, will you come with me?
 Mashiro: Yeah, of course. Let's go. The two of them should be waiting for us.
-(Black cut)
+(Black transition)
 Mashiro: Um, where are Nanami-chan and Toko-chan...?
 Nanami: Shiro-chan, Tsu-chan, over here, over here~.
 Mashiro: Ah, there they are. Let's go, Tsukushi-chan.
@@ -62,7 +62,7 @@ Toko: Nah, it'd be fun! Oh man! That's so wild, it's got my blood pumping~!
 Nanami: Ah, it looks like the next person is diving-
 Nanami & Mashiro & Toko & Tsukushi: Rui-rui?!  Rui-san?!  Rui?!
 Rui: ...
-(White cut)
+(White transition)
 Nanami & Mashiro & Toko & Tsukushi: ...
 Rui: ... Phew.
 Tsukushi & Mashiro: Th-that was so cool~!

@@ -15,7 +15,7 @@ Michelle (Misaki): Oh. Sorry I didn't tell you, but I can actually get out anyti
 Kanon: Wait, then why...? ... Never mind, I understand.
 Kanon: Alright, I guess this is goodbye then. See you, Michelle.
 Michelle (Misaki): Yeah. See you.
-(Black cut)
+(Black transition)
 (Background change)
 Michelle (Misaki): Phew~, I'm seriously beat...
 Michelle (Misaki): (Even though today was a pretty typical day overall, being in Michelle sure changed things quite a bit.)
@@ -24,14 +24,14 @@ Michelle (Misaki): Huh?
 Michelle (Misaki): K-Kokoro-chan? What's up? Wait, what's with the outfit...?
 Kokoro: I remembered there was a place I wanted to take you to! So I came running after you. Come on, let's go!
 Michelle (Misaki): What? Now? Seriously~...?!
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: We're here! It's our school, Hanasakigawa Girls' Academy!
 Michelle (Misaki): The place you wanted to show me is... your school?
 Kokoro: Yeah! You don't know what we do here every day, right?
 Kokoro: So I thought I could show you around! Now let's hurry up and go inside!
 Michelle (Misaki): (Go inside? Am I even going to be allowed inside like this...?)
-(Black cut)
+(Black transition)
 (Background change)
 Michelle (Misaki): ... I'm inside.
 Michelle (Misaki): (The suits must have gotten permission for me, I bet... Thanks as always.)
@@ -46,7 +46,7 @@ Michelle (Misaki): (Good, looks like I played that off pretty well. I can't beli
 Michelle (Misaki): (There's also the fact I'm in Michelle right now, I suppose.)
 Kokoro: What's wrong, Michelle?
 Michelle (Misaki): Oh, it's nothing. Coming, Kokoro-chan~!
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: This is the courtyard! We like to eat lunch here when the weather's nice.
 Michelle (Misaki): Oh, really~?
@@ -68,7 +68,7 @@ Michelle (Misaki): ... I see.
 Kokoro: That includes you as well, of course! So let's make lots more memories together!
 Michelle (Misaki): Yeah, sure. I'd like that too.
 Kokoro: Oh, I know! There's one more place I want to show you!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Class 1C]

@@ -20,7 +20,7 @@ Ako: Hey, you're right! Yay~! There's only one last step, one last step♪
 Sayo: It is still too early to celebrate, Ako. I'm sure the challenges will only get harder from here.
 Lisa: You're right!  Still, we'll never know what's waiting for us until we get there, so let's head towards the mansion!
 Ako: Yeah~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Mansion]
@@ -36,7 +36,7 @@ Sayo: This is just a guess, but... We have to fulfill their requests in order fo
 Lisa: Oh... Hmm~, sorry. I can't really wrap my head around this. Do you get it, Yukina?
 Yukina: Why would I know?
 Maid 2: Please allow us to be your guides. We will start with the kitchen.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Mansion - Kitchen]
@@ -49,7 +49,7 @@ Sayo: Imai-san, this isn't the time to be arguing over the rules. All we can do 
 Ako: Plus, we've got our resident master chef Lisa-nee here! We'll be fine!
 Lisa: Ugh~, that pressure's not helping... But I guess Sayo's right. There's no point complaining about the rules.
 Lisa: Okay! Here I go!
-(Black cut)
+(Black transition)
 Ako: I knew Lisa-nee was amazing! She's gotten all eight questions right! Just a couple more! You can do it!
 Lisa: Hmm, now that we're at the ninth question, it's gotten pretty tough... But... Okay! I think it's B! ... And if I'm wrong, my bad!
 Rinko: Imai-san... You'll be fine... Believe in yourself...
@@ -87,4 +87,4 @@ Sayo: We will get our hands on that exclusive equipment...
 Yukina: I like that smile...
 Rinko: So you do want it... I knew it...
 Sayo: Just you wait, exclusive equipment... The correct answer to this question... is... this!!
-(White cut)
+(White transition)

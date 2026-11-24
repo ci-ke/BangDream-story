@@ -7,7 +7,7 @@ The girls manage to take to the stage, but their troubles continue.
 Kanon: Once upon a time, long, long ago...
 Kanon: The residents of the fairy tale world were faced with a problem.
 Kanon: This is a story of song and dance as performed by those residents.
-(Black cut)
+(Black transition)
 (Background change)
 Kaoru: ... Ah, what is there to be done? To think there'd come a day when we would face such a predicament.
 Kokoro: Oh my. You seem sad, Pied Piper of Hamelin. What are you worried about?
@@ -21,7 +21,7 @@ Kokoro: What are you thinking, Gretel?
 Hagumi: Hansel told me there's this fun thing called a musical in the human world!
 Hagumi: If we all learn how to put on a musical, I'm sure it'll be like a fun picture book that children will wanna read!
 Kokoro & Michelle & Kaoru & Kanon: A musical...?
-(Black cut)
+(Black transition)
 
 [Festival Of Lights - Backstage]
 

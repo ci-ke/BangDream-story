@@ -13,7 +13,7 @@ Anon: Wallet, check... Outfit, check...
 Anon: All ready! Just you wait, new spring cosmetics~!
 Anon: (As the costume lead, I’ve gotta keep up with this stuff too.)
 Anon: (And maybe, just maybe...)
-(White cut)
+(White transition)
 (Background change)
 Audience Member A: Hey, hey, look... over there...!
 Audience Member B: You’re right, it’s... from MyGO!!!!! What should we do, should we go talk to her?
@@ -23,11 +23,11 @@ Scout: Excuse me... you there. May I have your name? Your fashion sense—there�
 Anon: I’m Anon... Anon Chihaya. I play guitar and... I also do a bit of costume design.
 Scout: Wonderful! You must join our agency at once!
 Anon: What~? That’d really put me on the spot~...
-(White cut)
+(White transition)
 (Background change)
 Anon: (...Or maybe something like that could happen!)
 Anon: Alright then, I’m off~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping District]
@@ -44,7 +44,7 @@ Nyamu: (Well, I mean, it’s the path I chose for myself, but still~...)
 Nyamu: .........
 Nyamu: (Right.)
 Nyamu: (I’m gonna shop ‘til I drop. Just like Umiko.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Department Store Basement]
@@ -92,7 +92,7 @@ Anon: I see~. Thanks for the advice.
 Anon: Oh, just one last thing—can I take a picture with you?
 Nyamu: (Well... I guess that’s fine.)
 Nyamu: Sure~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG - Stage]
@@ -113,7 +113,7 @@ Anon: (It’s easy to get distracted by things that shine...)
 Anon: (But I’ve already decided—I’m doing this band thing.)
 Tomori: —“Hekitenbansou”
 Anon: I’ve gotta give it my all—
-(Black cut)
+(Black transition)
 (Background change)
 
 [Onstage]
@@ -127,7 +127,7 @@ Amoris: (...So now I’m the one being challenged, huh?)
 Amoris: (An infuriating role. An infuriating script.)
 Amoris: (But... fine by me.)
 Nyamu: I’ve gotta give it my all—
-(White cut)
+(White transition)
 (Background change)
 Anon & Nyamu: I can’t move forward. I can’t survive.
-(White cut)
+(White transition)

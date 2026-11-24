@@ -53,7 +53,7 @@ Nanami: Ooh, way to raise the bar.
 Toko: I know you've got this! That's a 200% guarantee!
 Nanami: ... Yeah. Thanks, Toko-chan.
 Nanami: The best flyer in the universe... Look forward to it.
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -95,5 +95,5 @@ Marina: I see. But now that you mention it, I can totally see Toko-chan being go
 Nanami: She's sometimes misunderstood because she comes off way too blunt, but I like that part of her a lot.
 Nanami: ... Ah, {{userName}}-san. Thank you for getting the rest of the flyers.
 Nanami: Alright, I hope you'll let us leave some again when we do something in the future~. Thank you in advance~.
-(Black cut)
+(Black transition)
 (Background change)

@@ -38,7 +38,7 @@ Eve: Yes! As is Chisato-san!
 Aya: Alright, we're heading out, guys!
 Chisato: We will see you all later.
 Maya & Eve & Hina: See you soon!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Riverside]
@@ -73,4 +73,4 @@ Aya: Yay!
 Chisato: After we properly greet our new coworkers, of course. There is no sense in indulging ourselves if we can't do our jobs correctly, right?
 Aya: Right! Let's give it our all, Chisato-chan! I hope you'll continue to be there for me!
 Chisato: And I hope for the same. I'm in your hands, Aya-chan♪
-(Black cut)
+(Black transition)

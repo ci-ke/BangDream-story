@@ -17,7 +17,7 @@ Marina: Plus... I looked into them here, and apparently one of their members goe
 Kasumi: I know her! The keyboardist, Eve-chan, she's in our class! Fufufu~, I think this is gonna be another easy one!
 Kasumi: Let's get out and get scouting~!
 Arisa: H-hold on...! I never said I was going too...! ... Ugh!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency]
@@ -40,7 +40,7 @@ Aya: I do. Aya Maruyama, sophomore! Same goes for Chisato-chan, too.
 Arisa: I did hear a rumor she went to Hanasakigawa... I didn't know it was actually true, though.
 Aya: So, what brings you here today?
 Arisa: Umm... {{userName}}-san, over to you!
-(Black cut)
+(Black transition)
 Eve: Wow...! This event sounds like a lot of fun!! I really want to take part!
 Kasumi: Ah, really?! Thank you!
 Arisa: Okay, it's decided! {{userName}}-san will handle all the details. We'll just get going, then...
@@ -63,7 +63,7 @@ Arisa: I guess that means I'm staying too, then... Sigh...
 Chisato: I would love for them to watch, but... don't you think it's a little too risky allowing outsiders to see our performance before the show?
 Hina: Nah, it'll be fine~. Don't be such a stickler!
 Aya: Just make sure that you keep everything you see here a secret, okay? Come on, I'll take you to the studio!
-(Black cut)
+(Black transition)
 (Background change)
 Arisa: I didn't know what to expect from an "idol band," but you guys really do play your own instruments, huh.
 Kasumi: They're like a band, but with all the cuteness and sparkle of an idol group!

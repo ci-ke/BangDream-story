@@ -16,7 +16,7 @@ event99-05 第４話: みんなでお散歩！
 たえ: ここを右に曲がって真っ直ぐ行けば、駅前に出るよ
 ひまり: へぇ～、そうなんだ
 たえ: それじゃあ、行ってみようか
-(Black cut)
+(Black transition)
 (Background change)
 
 [駅前]
@@ -39,7 +39,7 @@ event99-05 第４話: みんなでお散歩！
 はぐみ: はいはーい！　はぐみも行きたーい！
 イヴ: タエさん、私も一緒にいいですか？
 たえ: それじゃ、みんなで行こっか
-(Black cut)
+(Black transition)
 (Background change)
 
 [河原]

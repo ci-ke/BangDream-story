@@ -21,7 +21,7 @@ Kokoro: We should play with our own!
 Kanon: Huh...?!
 Kokoro: That store is selling them! I'll buy some for us!
 Hagumi: Wait, Kokoron! I'm going with you~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Fireworks Festival Event Location - Riverside]
@@ -44,7 +44,7 @@ Kokoro: Alright, you two. Come this way. Your conversation has given me an idea.
 Kanon: Where? By the river? Why...?
 Kokoro: Telling you would ruin the surprise!
 Kanon & Misaki: ...?
-(Black cut)
+(Black transition)
 Kanon: Um, is this... the right spot...? Ah...
 Kanon: Both the sky and handheld fireworks are reflecting on the water's surface...
 Kokoro: I got the idea from what Misaki said earlier.
@@ -63,7 +63,7 @@ Kokoro: Don't worry, Hagumi. Misaki is not one to break a promise. Now we just h
 Kanon: We'll listen to it whenever you're ready.
 Kaoru: I await your haiku with bated breath.
 Misaki: Alright, but... try not to get your hopes up...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]
@@ -73,4 +73,4 @@ Misaki: Phew. Man, I'm beat.
 Misaki: ... Whether big or small, fireworks are fireworks. Viewing them together makes for a more beautiful display. Hm...
 Misaki: "On riverside winds... Five flashes closely nestled... Kindred fireworks..."
 Misaki: Yep. My magnum opus. Just kidding... Hahaha.
-(Black cut)
+(Black transition)

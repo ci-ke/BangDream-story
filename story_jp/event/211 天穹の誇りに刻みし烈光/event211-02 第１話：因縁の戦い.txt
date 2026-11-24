@@ -35,7 +35,7 @@ event211-02 第１話: 因縁の戦い
 巴: いいな！ Roseliaが本気で痺れるような曲作ろうぜ！
 つぐみ: うんっ、異議なし。やろう！
 蘭: ありがとう、みんな
-(Black cut)
+(Black transition)
 (Background change)
 
 [音楽事務所 スタジオ]

@@ -39,7 +39,7 @@ Kokoro: Oh, I'm sure they're alive somewhere. I imagine you could find one if yo
 Kanon: U-umm, do you... think so?
 Misaki: Okay, it's time we move on. At this pace, the sun will go down by the time we see the Happy Happy Island exhibition.
 All: Okay~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -60,7 +60,7 @@ Kaoru: Take care on your way home.
 Kanon: Thank you, Kaoru-san.
 Misaki: Make sure you all head straight home, okay?
 Hagumi: Got it! Bye-bye!
-(Black cut)
+(Black transition)
 Kokoro: I just had a fantast-erific idea! As we're walking, why don't we think of something that will make everyone happy?
 Kaoru: That is a splendid idea. We just may come up with an idea that will make everyone smile just as much as Happy will.
 Hagumi: Agreed! And you know what makes me happy? It's when I eat freshly fried croquettes from our shop!

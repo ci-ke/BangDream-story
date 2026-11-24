@@ -44,5 +44,5 @@ main064 第１３話: 新生活に彩りを
 花音: ん？　どうしたの？
 千聖: さっきの雑貨屋さんに寄って、 花瓶を買って帰りましょうか
 花音: ……うんっ。 そうだね、そうしようっ
-(Black cut)
+(Black transition)
 (Background change)

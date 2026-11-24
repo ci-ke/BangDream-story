@@ -29,7 +29,7 @@ Sayo: That can’t be true. You look even paler than before.
 Mashiro: W-Well, that’s because...
 Sayo: When it comes to these things, early treatment is key. Now, drink up!
 Mashiro: U-Ugh...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hotel Lounge]
@@ -41,7 +41,7 @@ Sayo: A party at your villa? Are you sure it’s okay for us to join?
 Kokoro: Of course! You’re all my friends, so don’t worry!
 Moca: So we’re all Kokoro-chan’s friends, huh... I feel like some of them might be crazy important people.
 Mashiro: I-Is it really okay for us to be somewhere like this...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsurumaki Residence - Villa]

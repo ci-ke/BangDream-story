@@ -31,16 +31,12 @@ Tsukushi: Rui-san's right. There's no point in showing off a new song that we ru
 Toko: S-seriously...?
 Mashiro: (... No new song...)
 Mashiro: (I know it's my fault for not writing the lyrics, but... is this really okay?)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Mashiro: U-um... Actually, could you give me a little more time? I'd like one more chance...
 Nanami: Are you saying... you'll write the lyrics in these two days, then?
 Mashiro: I can't promise anything, but... We're playing at CiRCLE, after all. It just doesn't feel right to give up that easily.
@@ -67,5 +63,5 @@ Nanami: I guess we can just meet here, right~? As for the time... How about arou
 Tsukushi & Toko: Okay!
 Nanami: Then I'll see you all then~. Shiro-chan, let's do our best.
 Mashiro: Y-yeah.
-(Black cut)
+(Black transition)
 (Background change)

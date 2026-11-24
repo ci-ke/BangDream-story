@@ -61,7 +61,7 @@ Gacha phrase: ふふふっ、 気合いが入ってる証拠だよ
 リサ: ふふっ、やっぱりAfterglowはいいバンドだね
 つぐみ: お待たせしました！ パン・デ・ローと紅茶になります
 つぐみ: ごゆっくりどうぞ！
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -97,5 +97,5 @@ Gacha phrase: ふふふっ、 気合いが入ってる証拠だよ
 つぐみ: ふふ、そうなんです。 実はモカちゃん、学校のプリントに落書きを……
 つぐみ: あっ、長々と私の話をしちゃってすみません！ えーっと、そうだ、注文！
 つぐみ: ご注文お伺いしますね
-(Black cut)
+(Black transition)
 (Background change)

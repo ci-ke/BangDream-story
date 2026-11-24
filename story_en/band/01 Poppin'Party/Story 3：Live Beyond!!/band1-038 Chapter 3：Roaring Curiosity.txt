@@ -31,7 +31,7 @@ Saya: Hey, guys, it's almost time. We've only got fifteen minutes before we're s
 Kasumi: Huh? Seriously?! It's already this late?! Let's hurry to CiRCLE!
 Arisa: Marina-san said It's a meeting to discuss the festival, right? We can't be late for it.
 Kasumi: C'mon, guys!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Lobby]
@@ -46,7 +46,7 @@ Saya: Fufufu, I know you keep our Poppin'Party merch stored away, Arisa.
 Rimi: I saw the flyer, t-shirt, and towel in a box case.
 Arisa: L-leave me alone~! My stuff, my business, alright?!
 Marina: Fufufu, it looks like we'll be going with the color variants then. Now then, there are some other things I'd like to discuss...
-(Black cut)
+(Black transition)
 (Background change)
 Marina: Thanks, I think we've figured out what merchandise we'll be going with for the festival. You were all a big help~.
 Kasumi: Is there anything else we can do for you?!
@@ -55,15 +55,15 @@ Marina: I have to be at a meeting to discuss the Rocking Star Festival, so maybe
 Kasumi: Huh...? Another meeting...?
 Marina: Mmhmm. I'm actually the organizer of the festival.
 Marina: The Girls Band Challenge was such an engaging experience that I wanted to try my hand at this one as well.
-(White cut)
-(CG insert: card_normal_1167)
+(White transition)
+(Illustration: card_normal_1167)
 Tae: Organizer...
 Rimi: Hm? What is it, Kasumi-chan, O-Tae-chan...?
 Kasumi & Tae: I want to go...
 Arisa: Huh?!
 Kasumi: What's wrong? It's not like we get a chance like this every day! Don't you wanna see what a meeting like that is gonna be like?
 Tae: I love the Rocking Star Festival so much that I want to go too!
-(White cut)
+(White transition)
 (Background change)
 Kasumi: Let's go, guys!
 Saya: I don't mind, but... Marina-san, will you be okay with us coming along?

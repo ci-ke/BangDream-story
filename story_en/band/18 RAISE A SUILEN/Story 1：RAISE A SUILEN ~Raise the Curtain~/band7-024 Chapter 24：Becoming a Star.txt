@@ -27,19 +27,19 @@ PAREO (Reona): Indeed♪
 LAYER (Rei): ... Okay. In that case...
 LAYER (Rei): Let's do this our way! We are...
 All: RAISE A SUILEN!!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Budokan - Stage]
 
 LAYER (Rei): (These applause are for all of us... I am here with my own band made up of the strongest musicians possible.)
 LAYER (Rei): We hope you'll enjoy... "Beautiful Birthday."
-(White cut)
+(White transition)
 (Background change)
 Band Member: Do you wanna perform with us at the budokan?
 Rei: The budokan...?
 Band Member: We need a temporary member, and if it's you, we don't have to worry about quality...
-(Black cut)
+(Black transition)
 (Background change)
 Rei: ... Phew.
 Rei: I'll be leaving now.
@@ -53,11 +53,11 @@ CHU² (Chiyu): Rei Wakana... I'm here to scout you. I want you to join my band.
 Rei: I'm sorry. I don't do bands. I only do temporary work.
 CHU² (Chiyu): Wait! It has to be you!
 CHU² (Chiyu): You deserve to stand in the spotlight as my vocalist. Let's change the world together.
-(White cut)
-(CG insert: card_normal_1024)
+(White transition)
+(Illustration: card_normal_1024)
 LAYER (Rei): (Right here, right now... These cheers are for us.)
 LAYER (Rei): (CHU²... Thank you... Thank you for bringing us here...)
 LAYER (Rei): (However... From now on...)
 LAYER (Rei): (I... will become...)
 LAYER (Rei): (RAISE A SUILEN's star!!)
-(White cut)
+(White transition)

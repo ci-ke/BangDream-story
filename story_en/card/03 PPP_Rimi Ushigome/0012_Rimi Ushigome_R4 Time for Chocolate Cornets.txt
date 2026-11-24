@@ -73,7 +73,7 @@ Rimi: I sometimes come here because they have a study space.
 Rimi: Um, would you mind if we studied together?
 Rimi: ... Really? Thank you!
 Rimi: Okay, let's go to the study space.
-(Black cut)
+(Black transition)
 Rimi: I guess there's no one here because it's still so early in the morning.
 Rimi: I'm glad you're here too.
 Rimi: I might've felt lonely studying in here by myself.
@@ -93,7 +93,7 @@ Rimi: But after about 30 minutes, O-Tae-chan said it was "nice and quiet" and th
 Rimi: The library staff came up and warned us that sleeping wasn't allowed in here...
 Rimi: ... Oh, if we talk too much the staff will warn us to keep it down.
 Rimi: Let's start studying.
-(Black cut)
+(Black transition)
 Rimi: I got a lot of study done!
 Rimi: You did too? I'm glad to hear it. Fufu.
 Rimi: Umm, do you still have time, {{userName}}-san?

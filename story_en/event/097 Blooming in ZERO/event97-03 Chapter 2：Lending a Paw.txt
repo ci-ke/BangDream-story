@@ -9,7 +9,7 @@ While searching for a hint for their next mission, Yukina gets separated from th
 Yukina: ...
 Yukina: I'm lost...
 Yukina: Good grief, how did this happen...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [10 Minutes Earlier]
@@ -32,10 +32,10 @@ Yukina: ...Phew. This event is much more troublesome than I expected...
 Yukina: The scenery is quite nice, though. I suppose it's a nice change of pace... Hm?
 Yukina: (I thought I saw a cat in that alley just now... One with a rare coat pattern...)
 Yukina: (I... want to pet it.)
-(Black cut)
+(Black transition)
 (Background change)
 Yukina: Sigh... It's nowhere to be found... Wait, where am I?
-(Black cut)
+(Black transition)
 Yukina: The paths around here twist and turn so much that it's hard to figure out where you are. Didn't I just pass this building before...? Oh, is that a child...?
 Girl: Daddy, Mommy... Where are you...?
 Yukina: That girl... Is she lost?

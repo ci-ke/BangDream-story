@@ -62,7 +62,7 @@ event311-05 第４話: るんっ♪
 イヴ: 大丈夫です！ アヤさんの心意気、しっかり伝わりました！
 麻弥: ジブンも、明日は最高の演奏をして 日菜さんの背中も押せるように頑張ります！
 日菜: みんな……ありがと！
-(Black cut)
+(Black transition)
 (Background change)
 
 [夜]
@@ -70,20 +70,16 @@ event311-05 第４話: るんっ♪
 紗夜: えっと、ピックケースと……予備の弦もあるわね
 紗夜: （荷物の確認も終わった。 あとは明日、ステージに立つだけ……）
 紗夜: …………
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 日菜: まあ、出るって言ってくれるとは思ってたけど、 おねーちゃんの口から聞きたかったんだ〜！
-(Black cut)
+(Black transition)
 (Background change)
 日菜: ねね、おねーちゃんは今日あたしの音を聴いてどう思った？
 日菜: おねーちゃんの言葉で聞いてみたいだけ！
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 紗夜: ……そうよね
 紗夜: （日菜との関係を、考えすぎるのはやめた。 けれど日菜に伝えなければいけないことはある）
 紗夜: （これまでの私のこと。あなたのこと。 ２人のこと……）

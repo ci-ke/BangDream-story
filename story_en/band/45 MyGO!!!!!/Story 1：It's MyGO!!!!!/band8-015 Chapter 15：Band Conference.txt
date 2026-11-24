@@ -16,7 +16,7 @@ Mutsumi: ...!
 Soyo: ... I'll call Mutsumi-chan when everyone else is gathered, so can you wait a little longer?
 Mutsumi: ...
 Soyo: Hehe, we've finally made a step forward, huh?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Class 1B]
@@ -34,7 +34,7 @@ Umiri: "Notoria", "Jasmine & Husky," and "Disruption".
 Taki: ... I have no idea even if you tell me the band names.
 Umiri: You're the one who asked. Anyway, congratulations.
 Taki: ... Still the same tough bird.
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG cafeteria]
@@ -83,7 +83,7 @@ Anon: What?
 Tomori: I didn't think we could come together again like this... Thanks to Anon-chan, I can be in the band again...
 Anon: ...! Yeah... you're welcome!
 Taki: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Way Home]
@@ -97,5 +97,5 @@ Tomori: ...?
 Tomori: ... See you.
 Taki: Eh...? Yeah... Be safe on your way back...
 Taki: ...
-(Black cut)
+(Black transition)
 (Background change)

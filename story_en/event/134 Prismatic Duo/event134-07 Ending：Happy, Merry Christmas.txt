@@ -11,19 +11,15 @@ Sayo watches Hina's live broadcast and receives a special message on-screen.
 Sayo: ...
 TV Host: Alright then~... Let's start asking the guests to share their Christmas memories!
 Sayo: ...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Rinko: No... I think it will become even more... beautiful...
 Rinko: The multitude of colors... dancing around... and reflecting off... of your prisms...
 Rinko: It will be... like a kaleidoscope...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Sayo: (I know what Shirokane-san said...)
 Sayo: (But I do not think I am Hina's equal yet.)
 Sayo: (There is still a wall between us, one that is not just about technique...)
@@ -34,7 +30,7 @@ Hina's Voice (Hina): ... That's basically what happened! And I was standing ther
 Hina's Voice (Hina): But that's when my sister, who had been looking for me, found me~!
 Hina's Voice (Hina): It made me so happy, I felt so boppin'♪
 Sayo: Hina...?
-(Black cut)
+(Black transition)
 (Background change)
 TV Host: What a heartwarming story! You and your sister must be very close~.
 Hina: Yeah! She even watches every show I'm in~...
@@ -46,32 +42,32 @@ Hina: Sorry, but I don't think I can give it up!
 Hina: I wanna spend Christmas with you!
 Hina: I'll be waiting for you after work... I'll have your present with me, so... come!
 Hina: Come and find me like you did before, okay?!
-(Black cut)
+(Black transition)
 (Background change)
 Sayo: ...
 Sayo: (Hina's waiting for me... once again...)
 Sayo: (Even though it was my fault that we lost all of that time... And even though I had decided that I would be the one to make up for it.)
 Sayo: I have to go... but where...?
-(White cut)
+(White transition)
 (Background change)
 Hina: Come and find me like you did before, okay?
-(White cut)
+(White transition)
 (Background change)
 Sayo: Like before... Wait, does she mean...?
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 Sayo: Huff, huff... Was this place always... so hard to find...?
 Sayo: But she's probably... no, she will be here. I am sure this is the spot.
 Sayo: She has to be here somewhere...!
 Sayo: ... Ah.
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 Sayo: ... Hina.
-(White cut)
+(White transition)
 (Background change)
 Sayo: ... Sorry I made you wait.
 Hina: It's alright, I haven't been waiting at all.
@@ -92,7 +88,7 @@ Sayo: Is this...?
 Hina: Hahaha, wow, wow! It's so pretty~!
 Hina: ... I was planning to have us come here at the end of our little outing.
 Hina: I've been wanting us to come and see this tree again, together.
-(White cut)
+(White transition)
 Hina: That's why... I acted a bit selfishly and begged them to let me have time to at least do this...
 Sayo: Sigh... Be sure to apologize to the people involved in the show, okay?
 Hina: Okay! ... Ehehe.
@@ -105,15 +101,15 @@ Hina: I'll give you your present later! It might be a bit heavy!
 Sayo: I can carry it... but do as you wish.
 Sayo: Shall we go home now, Hina?
 Hina: Yeah! We've got a cake waiting for us!
-(White cut)
+(White transition)
 (Background change)
 Sayo: ... I have finally learned to like the sounds that I create.
 Sayo: Although I have lost many things over the course of my long detour, some things have remained firmly in my grasp.
 Sayo: Using the sensation of what is in my hand as my guide, I continue moving forward with diligence and dedication...
-(White cut)
+(White transition)
 (Background change)
 Sayo: I hold on tightly so that we will never be separated again...
 Hina: ... Oh, yeah! I almost forgot something important!
 Hina: Merry Christmas!
 Sayo: ... Yes, Merry Christmas indeed.
-(White cut)
+(White transition)

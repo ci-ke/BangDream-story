@@ -110,12 +110,12 @@ Gacha phrase: 『瀬田薫』のシェイクスピアを 演じてみせるよ�
 薫: いつの間にか私は、シェイクスピアにとらわれすぎて 自分を見失っていたようだ
 薫: 私は、私らしく…… 『瀬田薫』のシェイクスピアを演じてみせるよ……！
 麻弥: はい！　がんばってください！
-(Black cut)
+(Black transition)
 (Background change)
 
 [『シェイクスピア』本番前]
 
-(Black cut)
+(Black transition)
 (Background change)
 薫: 『悩んでいる時点で、自分の中にその人物は生きている』……か
 薫: フフ、麻弥に助けてもらった礼を、しなければいけないね……
@@ -124,5 +124,5 @@ Gacha phrase: 『瀬田薫』のシェイクスピアを 演じてみせるよ�
 生徒: 瀬田さん、本番始まります！
 薫: ああ、ありがとう。今行くよ
 薫: さあ、シェイクスピアの舞台へ……！
-(White cut)
+(White transition)
 (Background change)

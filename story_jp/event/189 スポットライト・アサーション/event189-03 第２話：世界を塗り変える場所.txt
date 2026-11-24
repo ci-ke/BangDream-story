@@ -29,7 +29,7 @@ event189-03 第２話: 世界を塗り変える場所
 ひまり: え、いいの？
 ロック (六花): はい！ チケットは用意しておくので、よかったら来てください！
 ひまり: ありがとう！　みんなにも聞いてみるね！
-(Black cut)
+(Black transition)
 (Background change)
 
 [ライブハウス]
@@ -53,11 +53,11 @@ event189-03 第２話: 世界を塗り変える場所
 モカ: なんか～？
 蘭: ……………… ごめん、気のせいかも。なんでもない
 モカ: そう～？ それならいいけど～……
-(Black cut)
+(Black transition)
 (Background change)
 つぐみ: あ……っ
 ひまり: 始まるみたい……！
-(White cut)
+(White transition)
 (Background change)
 レイヤ (レイ): ………………
 レイヤ (レイ): ――ここから、世界を変えるよ

@@ -37,7 +37,7 @@ Tsugumi: Yeah. I wanna use the telescope to look at the moon.
 Kokoro: And I'll tell you everything I know! Come! Let's look together!
 Hina: Yeah, you too, Sis! Let's look at the stars together! I'll tell you all about them!
 Sayo: ... I suppose I should. The floor is yours.
-(Black cut)
+(Black transition)
 Hina: Thank you, Sis. If it wasn't for you, I might have lost the Astronomy Club.
 Sayo: I'm glad that you'll be able to keep it. However, you need to keep on top of things so that nothing like this happens again.
 Hina: Ehehe, I'll be careful~!
@@ -61,12 +61,12 @@ Hina: If only we were on the same page. That would be a lot more fun. But I'm no
 Sayo: Hina...
 Sayo: You know we don't have to feel the same about everything, right?
 Hina: Huh?
-(Black cut)
+(Black transition)
 Sayo: That star next to Orion. That one's part of the Gemini constellation, correct?
 Hina: Yeah...?
 Sayo: I did a small amount of research before coming here... Apparently, the siblings of that constellation each have a different sparkle.
 Sayo: Castor is blue and white. Pollux is orange. They're just like us. We're twins, but the way we shine is not the same.
-(Black cut)
+(Black transition)
 Sayo: But that's fine. We should all be brilliant in our own way.
 Hina: Sis...
 Sayo: The way they do it may differ, but both these stars still shine... We may not empathize with each other, but we can understand one another.

@@ -16,7 +16,7 @@ Kokoro: Oooh~! Amazing! The sky is so dreamy here, there and everywhere!
 Misaki: Kokoro~, what are you doing out on the engawa?
 Kokoro: Oh, Misaki! I was just looking at the stars!
 Kokoro: Look up there! The sky is overflowing with them!
-(White cut)
+(White transition)
 (Background change)
 Misaki: That's thanks to the nice weather we had today~. That reminds me, you're in Astronomy Club, right? Do you know a lot about constellations?
 Kokoro: Yep, I sure do!
@@ -34,7 +34,7 @@ Kokoro: That round shape there is...
 Misaki: Hagumi. Because it's like a croquette, right?
 Kokoro: Bingo! Next up, that brightest shining star above Hagumi is Michelle!
 Misaki: I see. Michelle is the backbone of Hello, Happy World!
-(White cut)
+(White transition)
 (Background change)
 Misaki: ... Man, why am I so in tune with what Kokoro is thinking...?
 Kokoro: Last but not least, that star shining in the distance over there is you, Misaki!
@@ -54,9 +54,9 @@ Kokoro: Don't worry! If that happens, Michelle will catch me!
 Misaki: I think relying on Michelle to that extent might put her under a lot of pressure~...
 Kokoro: Misaki! In that case, we need to find a shooting star!
 Misaki: Alright. I don't mind, but just don't fall asleep halfway, okay? It'll be me who has to carry you if you do~.
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 
 
 <My First Training Camp>

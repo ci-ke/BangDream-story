@@ -7,7 +7,7 @@ The subject of Hayamiya comes up during RAS's attempt at an online meeting.
 [Nyubara Residence - PAREO's Room]
 
 PAREO (Reona): Just have to load up the app... and join...
-(Black cut)
+(Black transition)
 (Background change)
 MASKING (Masuki): Sup, PAREO!
 LAYER (Rei): Hey, evening. Seeing your face on a screen feels so different.
@@ -29,7 +29,7 @@ LOCK (Rokka): Yes, I don't think you have anything to worry about! We have to ge
 PAREO (Reona): Fufu, true♪
 MASKING (Masuki): By the way, wasn't today the day the head of some music agency was comin' to your place, CHU²? How'd that go?
 CHU² (Chiyu): Oh, that...
-(Black cut)
+(Black transition)
 MASKING (Masuki): ... What the hell~?! No meanin' to music that can't make money?!
 LOCK (Rokka): While making a living is important... rejecting music that isn't about putting bread on the table is, well...
 PAREO (Reona): It is saddening, isn't it...?
@@ -43,12 +43,12 @@ LOCK (Rokka): M-Masuki-san, please try to calm down~.
 PAREO (Reona): There, there. Try taking a deep breath~.
 MASKING (Masuki): You guys actin' like you're all so mature~...!
 CHU² (Chiyu): Sigh~. I'm ending the meeting. Bye!
-(Black cut)
+(Black transition)
 (Background change)
 PAREO (Reona): Oh... CHU²-sama is gone now. Fufu, the exasperated look on her was so cute♪
 PAREO (Reona): (Although I am somewhat concerned about the agency... as long as we're together, I'm sure everything will be fine...)
 PAREO (Reona): ... Good night, CHU²-sama.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Port Town]
@@ -60,10 +60,10 @@ Reona: Right... I already circled high school and wrote down the schools I'm int
 Classmate: Figures~. I can't believe they expect us to be able to write down what we want to do with our lives already. Oh, didn't you want to become a doctor though?
 Reona: Ahaha, I don't know...
 Reona: (What I want to do with my life...)
-(Black cut)
+(Black transition)
 (Background change)
 LAYER (Rei): And I think it would be nice if I could eventually make a living just from playing with RAS...
-(Black cut)
+(Black transition)
 (Background change)
 Reona: (Being able to do that would be so wonderful... It would let us continue to get together at the studio to share the joys and hardships of playing music together...)
 Classmate: You're so lucky, Nyubara-san. With the grades you have, I bet your parents will let you be anything. The only thing I've got going is being athletic~.
@@ -80,12 +80,12 @@ Reona: (If everyone's goal is to "change the world," then I want to help make it
 Reona: (Make it come true... for them...?)
 Reona: Why did I just... think that...?
 Reona: ("Change the world" is supposed to be RAS's goal and our goal... isn't it, PAREO...?)
-(White cut)
+(White transition)
 (Background change)
 PAREO (Reona): Squeal~! That sounds absolutely wonderful~, CHU²-sama! I shall be with you every step of the way♪
-(White cut)
+(White transition)
 (Background change)
 Reona: ...
 Reona: (PAREO... What's our reason for playing music...?)
-(Black cut)
+(Black transition)
 (Background change)

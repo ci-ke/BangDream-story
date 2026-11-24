@@ -6,18 +6,16 @@ Kokoro and Charlotte. Precious memories from their childhood are soaked in the r
 
 Charlotte: It was about a year after I met Kokoro.
 Charlotte: I had to go to France because of my parents' work.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Charlotte: Ugh, no, I can't. I don't want to be separated from Kokoro-chan.
 Kokoro: Don't cry, Charley! Smile, smile!
 Kokoro: I'll make lots of smiles in Japan, and I want you to make lots of smiles in France!
 Kokoro: Then some day, both Japanese and French smiles will be connected!
 Charlotte: ... Yeah, I'll try my best. I'll make lots of smiles in France...
 Charlotte: My promise with Kokoro ... I decided to do my best to make the world smile too.
-(Black cut)
+(Black transition)
 (Background change)
 Charlotte: But... my activities were not accepted in France.
 Charlotte: Hey, listen! I've brought something that will make everyone smile!
@@ -27,7 +25,7 @@ Classmate C: She's like, in "a different world" at school or something...
 Charlotte: The more I tried to make them smile, the more they moved away from me.
 Charlotte: I didn't know how to make them smile.
 Charlotte: So I wrote a letter to Kokoro.
-(Black cut)
+(Black transition)
 (Background change)
 Charlotte: "I'm in pain because I can't make everyone smile."
 Charlotte: "How can I make everyone smile like you do?"
@@ -39,11 +37,9 @@ Charlotte: Your letter didn't mention anything about what I was going through.
 Charlotte: I thought to myself then,
 Charlotte: I shouldn't have done these smiling activities. If I hadn't done it, I wouldn't have been alone.
 Charlotte: I was left alone because I believed in Kokoro...!
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Misaki & Hagumi: ...
 Kanon & Kaoru: ...
 Kokoro: Charley...

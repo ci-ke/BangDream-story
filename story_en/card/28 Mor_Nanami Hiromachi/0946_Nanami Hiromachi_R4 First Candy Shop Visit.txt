@@ -31,7 +31,7 @@ Tsukushi: I've heard of these before, but it's my first time actually coming to 
 Toko: Patisserie sell western desserts, don't they? This place looks more like it sells Japanese sweets.
 Toko: Ah, I know! They must have some super original specialty items or something!
 Nanami: You won't know until you step inside~. Go and see for yourself!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Candy Store]
@@ -58,7 +58,7 @@ Tsukushi: I'm having fun just looking at all the cute and unique types of packag
 Nanami: I recommend that blue candy over there. It turns your tongue blue~.
 Toko: Seriously?! Ah~, I like everything I see, so maybe I'll buy it all.
 Tsukushi: Ah, I'll go ahead and buy something for Mashiro-chan and Rui-san, as well. They're going to be so surprised~.
-(Black cut)
+(Black transition)
 Toko: Alright, I've got what I want, so I'm gonna go pay now. My sweet tooth is killing me, so let's find a place downtown and eat 'em together!
 Nanami: Ah, Toko-chan. I think you'll have to wait a bit~.
 Toko: Huh? Why?

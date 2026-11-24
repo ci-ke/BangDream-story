@@ -14,7 +14,7 @@ LOCK (Rokka): (But my dream about the qualifiers felt real too. And everything p
 LOCK (Rokka): (Maybe the same thing will happen again...)
 LOCK (Rokka): That can't happen...! I won't let RAS end...!
 LOCK (Rokka): I have to do something... so that future doesn't come true for RAS!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Living Room]
@@ -43,7 +43,7 @@ PAREO (Reona): LOCK-san...
 PAREO (Reona): Yes... We must do what we can!
 PAREO (Reona): We shall ask Saki-san to speak to Walhalla's fans! Let's contact her during today's break.
 LOCK (Rokka): Okay!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Studio]
@@ -56,7 +56,7 @@ LOCK (Rokka): You were on the phone. Sorry, did we interrupt you?
 LAYER (Rei): Nope, I was finished... Ah, it's almost time. I need to get ready for rehearsal.
 LOCK (Rokka): ... It sounded like she accepted some kind of invitation.
 PAREO (Reona): Yes. I wonder what that call was really about...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shibuya Station]
@@ -71,28 +71,24 @@ PAREO (Reona): She left the studio right after rehearsals finished. Maybe she ha
 Saki: Sorry, I'm late... Hrm? You're by yourself?
 LAYER (Rei): ...? Yes. I just arrived.
 LOCK (Rokka): Huh? ... Saki-san?! Why is she meeting with LAYER-san?
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 LAYER (Rei): ... You want me...? I really appreciate the offer...
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 LOCK (Rokka): When she said "offer"- Don't tell me Walhalla is trying to take LAYER-san away from RAS...?!
 PAREO (Reona): Th-that cannot be...! LAYER-san would never do that to us.
 LAYER (Rei): ... Fufu. Walhalla is a great band.
 LOCK (Rokka): Why do they look so friendly with each other...?! Oh no. If there is a chance, even the tiniest chance, that LAYER-san does join Walhalla...
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): From now on, I'm with Walhalla... Got it?
 LOCK (Rokka): LAYER-san, how could you?!
 CHU² (Chiyu): Unbelievable... Fine... As of today, RAS is disbanded.
 CHU² (Chiyu): (RAS is disbanded... RAS is disbanded...)
-(White cut)
+(White transition)
 (Background change)
 LOCK (Rokka): No, no, no! I'm not gonna let that happen~!
 PAREO (Reona): LOCK-san?!

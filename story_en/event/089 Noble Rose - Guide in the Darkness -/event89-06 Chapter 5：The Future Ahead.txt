@@ -19,7 +19,7 @@ Ako: Ehehe, you mean it? Well, to someone who harbors the power of darkness... t
 Yukina: Time is about to be renewed for us. It'll be more of a count-up than a countdown. As it should be for something that will exist for so long.
 Sayo: It's almost time. Let's go.
 Rinko: O-okay...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Contest Venue]
@@ -33,13 +33,13 @@ Tomoe: Yeah. Hopefully getting through this contest will help her solve her prob
 Announcer: Next up is entry number twelve: Roselia.
 Himari: Here we go!
 Tomoe: Ako! You got this!!
-(Black cut)
+(Black transition)
 (Background change)
 Yukina: It's time. This is for our future...
 All: Yeah! Okay!
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 Tomoe: (Ako... You looked so worried the other day, but now that you're on stage, it looks like you're ready to get down.)
 Tomoe: (Good stuff. You keep showing me that no-nonsense type of cool that I wanna see!)
 Himari: Whoa! I know those other bands were awesome, but Roselia is on another level of cool as always!!
@@ -47,7 +47,7 @@ Tomoe: Yup! Everyone in the crowd is gettin' so pumped, and we're right there wi
 Ran: ...
 Himari: Ran's so serious. Makes sense. She has a lot of respect for Yukina-san.
 Tomoe: I know, right? Let's ask what she thought later.
-(Black cut)
+(Black transition)
 
 [After the Show]
 
@@ -58,7 +58,7 @@ Rinko: Strangely enough... I did not feel nervous at all. Now... we just have to
 Announcer: We will now announce the winners.
 Lisa: Here we go...!!
 Announcer: The winner of the judges' award is... entry number ten...
-(Black cut)
+(Black transition)
 Announcer: And finally, the winner of the contest. This band will be allowed to participate in Future World Fes in March next year.
 Yukina: ... This is it.
 Sayo: They haven't called our name for anything yet.

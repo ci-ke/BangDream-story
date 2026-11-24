@@ -23,7 +23,7 @@ Shino: Our dream has come to an end… Ugh… But that's why… I want to entrus
 Eve: Entrusting your dreams..!
 Eve: Moving forward, carrying the hopes of those who lost… That is the path we must follow!
 Eve: Shino-san, leave it to us! Carrying ViVidCanvas's regrets and feelings, Pastel✽Palettes will definitely take them with us to victory!
-(Black cut)
+(Black transition)
 (Background change)
 
 [The next day]
@@ -68,18 +68,14 @@ Nao: It's true that being an idol means you have to shoulder the expectations of
 Nao: And idols can't judge for themselves, what "resonable expectations" are. So… it's up to the adults around them to tell them.
 Nao: I don't think you girls as you are, are capable of shouldering ViVidCanvas' feelings.
 Chisato: (… Is that why Nao-san back then---)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Chisato: Indeed. The fans make the idols. It's only natural that we should strive to meet their expectations. We must put our fan's smiles first, and give it our all.
 Nao: …put the fan's smiles first?
 Nao: Shirasagi, are you saying that you think meeting your fan's expectations is the most important thing to you as idols?
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Chisato: (So this is what you were trying to tell me back then…)
 Hina: Hmm, is that so? So you had an acquaintance like that huh, Nao-san.
@@ -103,5 +99,5 @@ Chisato: We understand. Is that okay, everyone?
 Eve: Chisato-san, what is the meaning of this? We were…!
 Chisato: Eve-chan. We'll talk about this later, okay?
 Eve: Chisato-san…!
-(Black cut)
+(Black transition)
 (Background change)

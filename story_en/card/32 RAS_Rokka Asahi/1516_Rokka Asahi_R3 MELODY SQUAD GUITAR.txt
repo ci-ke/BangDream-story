@@ -63,7 +63,7 @@ PAREO (Reona): CHU²-sama, if you yell, you will run out of breath again!
 LOCK (Rokka): Oh no, we started talking and forgot about everything else...!
 MASKING (Masuki): It's not just CHU², the shrine's god might be waiting on us too.
 LOCK (Rokka): You're right. Let's hurry to the hall of worship together!
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -99,5 +99,5 @@ LOCK (Rokka): The more I think about it, I'm so glad I came here... and joined R
 Marina: Me too. I'm looking forward to what you and RAS do next!
 LOCK (Rokka): Thank you!
 LOCK (Rokka): Ah, look at the time... I have to get going. We're all rehearsing at CHU²-san's house soon!
-(Black cut)
+(Black transition)
 (Background change)

@@ -12,7 +12,7 @@ Gacha phrase: This is a serious problem, isn’t it?
 Eve: Wow! So this is the cafeteria at Keiho University...! Hina-san and Maya-san always eat here, don’t you?
 Hina: Yeah, that’s right. Oh! That table over there is spacious. Let’s sit there!
 Eve: Got it!
-(Black cut)
+(Black transition)
 Hina: I’ll just put this cardboard box here. Alright... phew!
 Hina: Ugh, that was heavy!
 Eve: We got so many materials, from magazines to videos, to use as references for our performance!
@@ -27,7 +27,7 @@ Hina: Yet when I’m there, they don’t say a thing, you know? The treatment is
 Eve: Hehe. That’s because they recognize Hina-san as a fellow club member.
 Hina: If that’s the case, I guess I can let it slide. Alright then, let’s start going through these materials!
 Eve: Yes! Let’s find hints to help us tackle our third-round dance performance!
-(Black cut)
+(Black transition)
 
 [Several Hours Later]
 
@@ -64,7 +64,7 @@ Hina: (There’s a clipping under the table. That was close—I almost lost an i
 Hina: (Huh, this article says... ‘The Truth Behind Marmalade’s Breakup! The Real Reason for Their Disbandment Is...’ —)
 Eve: Hina-san? What’s wrong?
 Hina: ...No, it’s nothing! Let’s go!
-(Black cut)
+(Black transition)
 (Background change)
 
 

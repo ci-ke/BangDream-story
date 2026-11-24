@@ -42,7 +42,7 @@ Eve: Hooray! You did it, Rinko-san! You hit it!
 Rinko: I... I did... I can't... believe it...
 Sayo: You really did. That last shot was remarkable.
 Rinko: ...! Th-thank you so much!
-(Black cut)
+(Black transition)
 (Background change)
 
 [After Club Activities]
@@ -63,7 +63,7 @@ Misaki: ... Sounds like you're planning something. Well, then this decision real
 Kanon: Same goes for me. What's most important is that you made your own choice.
 Eve: While it does make me a little sad... everyone's right. It's your decision, and I support it!
 Rinko: Th-thank you...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Midnight]

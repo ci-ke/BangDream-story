@@ -29,7 +29,7 @@ Hina: It is to me, though!
 Hina: Hm~, hmhmm~♪ I get to hang out with my big sister. This is gonna be great~!
 Sayo: Hello? Are you coming? If you don't want to go, that's fine with me...
 Hina: Ah~! I'm coming! I'm coming!!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Edogawa Music]
@@ -53,7 +53,7 @@ Sayo: I don't have any plans today, so yes, it's fine. Is there anything you wan
 Hina: Oh, oh! Actually, there's a guitar I've been meaning to show you over there!
 Hina: Hurry, this way!
 Sayo: Alright, I'm coming. Don't run in the store.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hikawa Residence - Sayo's Room]

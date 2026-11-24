@@ -55,7 +55,7 @@ Nanami: Yeah, yeah. I hope she gets your message~. Good luck, Tsu-chan.
 Tsukushi: Thanks! I'm going to have a busy schedule today. First, I have to hurry home and get my bike to go shopping!
 Toko: You're getting really into this, Fusuke~!
 Tsukushi: Of course I am! But first, I have to get through my afternoon classes. Alright, here I go~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]
@@ -76,7 +76,7 @@ Rui: It seems to be Futaba-san's cookbook.
 Nanami: What~?! Did she forget her cookbook~?
 Toko: Whoa, what a klutz!
 Mashiro: Wh-what should we do...?
-(Black cut)
+(Black transition)
 
 
 <More Than Words Part Two>
@@ -148,4 +148,4 @@ Rui: If that is what you wish, Futaba-san, I will not tell a soul.
 Tsukushi: Thank you, Rui-san! So what kind of sweets would you like?
 Rui: ... Red bean soup with mochi.
 Tsukushi: Red bean soup with mochi it is! Okay, I will make some for next time. Look forward to it!
-(White cut)
+(White transition)

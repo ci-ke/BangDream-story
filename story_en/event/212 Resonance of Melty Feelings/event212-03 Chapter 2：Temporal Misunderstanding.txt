@@ -20,7 +20,7 @@ Toko: Hold on a sec! It's on the tip of my tongue! If I remember correctly~... A
 Rui: Understood. We will be meeting at your house this Saturday at two o'clock.
 Toko: Make sure you're not late~! Later...!
 Rui: ... She is as boisterous as ever.
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Weekend - Saturday]
@@ -33,7 +33,7 @@ Rui: It is a pleasure to see you. Thank you again for your assistance with dress
 Toko's Grandmother: How kind of you to say so. I will lead you to the others now, so please follow me.
 Toko's Grandmother: They have been here since about an hour ago.
 Rui: (An hour ago...?)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Kirigaya Residence - Kitchen]

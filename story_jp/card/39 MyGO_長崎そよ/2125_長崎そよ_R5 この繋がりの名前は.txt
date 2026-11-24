@@ -29,19 +29,15 @@ Gacha phrase: ……それじゃあ、撮るよ
 そよ: （……なんて言ったけど。私もどうしようかな）
 そよ: （MyGO!!!!!以外で友達と呼べそうな学外の人なんて、 すぐに思い浮かばないし……）
 そよ: （そもそも、あの４人だって――）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 そよ: （何なのか、わからないし）
 そよ: ……面倒だなあ
-(Black cut)
+(Black transition)
 (Background change)
 
 [数日後]
@@ -55,9 +51,9 @@ Gacha phrase: ……それじゃあ、撮るよ
 そよ: （わざわざスタジオの予約より早く来たのに……）
 そよ: いるのは楽奈ちゃんだけかあ……
 そよ: （でも、楽奈ちゃんならまだお願いしやすいかな。 燈ちゃんはともかく、他の２人は……）
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 そよ: （うん、絶対何か言われるよね）
 そよ: （だったらきっと……今がチャンスかな……）
@@ -85,7 +81,7 @@ Gacha phrase: ……それじゃあ、撮るよ
 愛音: 『RiNG着いたよー』
 愛音: 『ともりんとりっきーも一緒！』
 そよ: ……はあ
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -126,7 +122,7 @@ Gacha phrase: ……それじゃあ、撮るよ
 そよ: ギターとベースだけじゃしょうがないでしょ。 それより……
 愛音: ？　それより？
 そよ: このあとちょっと、お茶しない？
-(Black cut)
+(Black transition)
 (Background change)
 
 [大階段]
@@ -161,7 +157,7 @@ Gacha phrase: ……それじゃあ、撮るよ
 愛音: 片手空いてる！　ピースしてピース！
 そよ: わかったから……それじゃあ、撮るよ
 そよ: はい、チーズ
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)

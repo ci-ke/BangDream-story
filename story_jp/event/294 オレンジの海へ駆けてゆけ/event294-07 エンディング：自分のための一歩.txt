@@ -21,13 +21,13 @@ event294-07 エンディング: 自分のための一歩
 蘭: ……それはさすがにドラマの見過ぎじゃない？
 巴: 別にいいだろ～、本当にそう思ったんだから
 一同: あはははっ
-(Black cut)
+(Black transition)
 (Background change)
 
 [宇田川家 玄関前]
 
 巴: すぅ……はぁ…… よしっ！
-(Black cut)
+(Black transition)
 (Background change)
 巴: ただいまー！
 あこ: おかえり、おねーちゃんっ
@@ -49,10 +49,8 @@ event294-07 エンディング: 自分のための一歩
 巴: おう！　それじゃ、風呂入ってくる！
 あこ: うん、いってらっしゃい！
 あこ: （……おねーちゃんの背中、ずっと見てたよ）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 あこ: おねーちゃん、おねーちゃん！ まってよ～～～！
 巴とあこの母: もう、急に走ったら危ないよ、巴
@@ -67,15 +65,13 @@ event294-07 エンディング: 自分のための一歩
 ともえ: やった～～～～！！ いってきまーす！
 あこ: あーっ、まってまって、おねーちゃ～～ん！！
 ともえ: しょうがないなあ。 ほら、あこ。て、だして
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 巴: ふんふふ～ん……♪
 あこ: （もうおねーちゃんは振り返らないし、 あこもおねーちゃんを呼ばない）
 あこ: （それでいい……それがいいんだ）
 あこ: たこせん、１個食べちゃおっ
 あこ: ……ふふっ。やっぱりおねーちゃんはカッコいいな……！
-(White cut)
+(White transition)
 (Background change)

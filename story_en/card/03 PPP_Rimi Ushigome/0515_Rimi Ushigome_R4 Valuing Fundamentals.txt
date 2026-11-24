@@ -12,21 +12,17 @@ Gacha phrase: Alright! Once more, from the top...!
 Rimi: ...~♪ ...~♪
 Rimi: ...! Sigh... I don't get it. This one part gives me trouble every single time.
 Rimi: If this keeps up...
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Tae: I thought we had something good going after our last show...
 Kasumi: Oh no, everyone's so divided~
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Rimi: ...! I-I can't let that happen...!
 Rimi: I've got to keep practicing. I'll try again from the top.
-(Black cut)
+(Black transition)
 Rimi: ...! Again with that one part... But why...?
 Yuri: Rimi, you there?
 Rimi: Hey, Sis. Sorry, was I being too noisy?
@@ -46,7 +42,7 @@ Yuri: What you need right now is a change of pace. Let's see... Why don't you ta
 Rimi: Y-yeah, but...
 Yuri: No buts. Time's running out, right? Hop to it! Let's get a move on!
 Rimi: Uhm... O-okay...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -112,7 +108,7 @@ Kanon: Hm? Ah, w-well... uhm... To tell the truth, I... was completely lost...
 Kanon: I'm trying to get to the train station, but... Rimi-chan, could you maybe just point me in the right direction?
 Rimi: Sure, leave it to me! ... Wait, you're lost?!
 Rimi: But don't you live in this neighborhood...?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [After Returning Home]
@@ -122,11 +118,11 @@ Rimi: But don't you live in this neighborhood...?!
 Rimi: (My own special way of relaxing. I mulled over it for a while, and... this is probably what's best for me.)
 Rimi: Working on music fundamentals. Attempting to hit that perfect sound... Yeah, this is what I need. I'll put extra care into tuning my bass.
 Rimi: ...
-(Black cut)
+(Black transition)
 Rimi: (Slowly trying to find the right pitch. All of those negative thoughts are washing away. More than that... I can feel myself getting pumped up.)
 Rimi: (Okay, it sounds in tune. Hearing it has got me antsy to start playing... And now for the G string... Alright, sounds good.)
 Rimi: Stay calm, and start from the beginning. One, and a two, and...
-(Black cut)
+(Black transition)
 Rimi: ...~♪ ... I did it! My fingers actually cooperated this time...!
 Yuri: Looks like someone got the rest they needed.
 Rimi: Sis!

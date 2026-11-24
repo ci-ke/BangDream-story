@@ -21,7 +21,7 @@ Chisato: Fufu, I'll be with the audience and wishing you the best.
 Himari: O-oh, about that! I have a bit of a request actually...
 Chisato: A request?
 Himari: I'm not sure it's okay to ask you this, but...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown - Concert Stage]
@@ -51,7 +51,7 @@ Mashiro: O-oh great... Please stop... This is so embarrassing~...
 Himari: Alright, I think it's about time we let our contestants sing~!
 Himari: Their schools may be apart, but their hearts are together, brought closer by practicing for this contest. Let the New Year's hymn by the three pure maidens echo in harmony!
 Chisato: (That was... interesting... It sounded like an enka music introduction...)
-(Black cut)
+(Black transition)
 Himari: Thank you very much! What an adorable trio we had the pleasure of listening to☆ Our next contestants are a duo!
 Kasumi: Happy New Year~! I'm Kasumi Toyama! We're so happy to be here♪ We'll be singing a song that'll give you sparkling, heart-thumping feelings~!
 Arisa: I-I'll do my best.
@@ -65,7 +65,7 @@ Kasumi: Wow~! Thanks, guys~!
 Himari: Just look at how energized our contestants are after those warm cheers!
 Himari: Same class, same band, two hearts beating as one. The sparkling, heart-thumping feelings they bring, a perfect way to start the year! Hear the melody of their hearts!
 Chisato: (Sh-she's doing it again... I feel like I'm watching an old music TV show... Did Himari-chan use what I think she did as a video reference...?)
-(Black cut)
+(Black transition)
 Himari: Thank you for that wonderful duet! I wish I could listen to it forever~...! Hm?
 Himari: It looks like our special guests have arrived! It's everyone's favorite... Michelle and Marie!
 Marie: We've come to see all of you~!
@@ -75,4 +75,4 @@ Kokoro: Mmm~, this looks like so much fun! Michelle, Marie, I wanna sing with bo
 Himari: K-Kokoro?!
 Chisato: (How is she going to deal with this unexpected turn of events?! She'll need all her skills as a host! Don't give up, Himari-chan...!)
 Himari: ... I-I know! I bet it'll be so much fun to sing together☆ Alright~! I'm going to sing too♪ Start the music~!
-(White cut)
+(White transition)

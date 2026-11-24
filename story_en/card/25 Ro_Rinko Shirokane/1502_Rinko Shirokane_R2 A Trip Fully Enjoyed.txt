@@ -19,7 +19,7 @@ Aya: A lot of people come here in kimonos! How nice~. I didn't even know such a 
 Sayo: It seems that if you write your wish on these objects that look like juggling bags and hang them at the site, your wish will come true.
 Chisato: In that case, should we all write our wishes down?
 Aya: Okay! Looks like you can get them over there. I'll go take a look!
-(Black cut)
+(Black transition)
 Aya: Starring in a TV drama... Or maybe being selected as a radio host... No, I should choose something more important to wish for!
 Aya: Ohhh~, what should I write~?
 Kanon: There's only one choice for me. "Make the world smile! "
@@ -63,7 +63,7 @@ Rinko: (... "To reach the top together.")
 Rinko: I hope this wish can really come true...
 Aya: Rinko-chan, over here~! Come on, hurry up!
 Rinko: Y-yes... I'm coming...!
-(Black cut)
+(Black transition)
 (Background change)
 
 

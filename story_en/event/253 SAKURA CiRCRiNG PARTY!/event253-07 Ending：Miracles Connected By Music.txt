@@ -31,7 +31,7 @@ Tomori: An album...
 Anon: Yeah. If you send a picture directly to the group chat, it'll get lost in the backlog, right? If you put it in an album, it's easier to look back at the pictures you took before.
 Tomori: I see, that's why it's an “album”...
 Tomori: Okay, I'll put my pictures in... from now on.
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: The group pictures of MyGO!!!!! are so nice~.
 Saya: We already took a lot of pictures of Poppin' Party at RiNG, didn't we?
@@ -60,11 +60,11 @@ Tomori: ...
 LOCK (Rokka): Oh...Tomori-chan, you're from MyGO!!!!!, right? I'm sure you won't be in the picture there....
 Mashiro: Well..if you'd like that..., you can go with us...?
 Tomori: Y-yes...!
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Yeah, you're all in! I'll take a picture! Ready, go!
 All: Yay!
-(White cut)
+(White transition)
 Kasumi: Wow~, a very nice picture! Thanks, everyone! I'll send you a message later!
 Arisa: Are you sure it's really okay? I hope it's not blurry.
 Kasumi: I'm sure it's fine. Here, take a look!
@@ -81,5 +81,5 @@ Tae: I think there have been many “surely's” and “maybe's” until now. An
 Arisa: O-Tae...
 Kasumi: I hope many more of these will happen in the future... Wonderful, sparkling, heart-pounding "miracles"!
 Kasumi: E-he-he... I wish you all the best from now on!
-(White cut)
+(White transition)
 (Background change)

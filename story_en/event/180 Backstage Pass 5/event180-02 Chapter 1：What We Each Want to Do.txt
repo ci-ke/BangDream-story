@@ -17,7 +17,7 @@ Tae: If not, wanna work on them together?
 LAYER (Rei): Oh, are you sure? If you're okay with it,  I'd love to. The deadline is tomorrow, right...?
 LAYER (Rei): I'd like to send them in today if possible... Let's give it our best shot.
 Tae: Yeah!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsukinomori Girls' Academy - Class 1A]
@@ -46,7 +46,7 @@ Mashiro: ... Hey, maybe this would work well as song lyrics.
 Tsukushi: Good idea!
 Mashiro: Umm, should we try and put our thoughts together...?
 Tsukushi: Sure, hold on. Let me grab a notebook.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]
@@ -75,4 +75,4 @@ Kaoru: Then what say we combine the two concepts to create "fleeting smiles"?
 Hagumi: Whoa~, that's awesome! It's like a Hello, Happy World! combo meal!
 Hagumi: Talking like this has made me realize there's lots of stuff I wanna say! Let's keep brainstorming together!
 Kaoru & Kanon: Certainly. Okay!
-(White cut)
+(White transition)

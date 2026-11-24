@@ -14,7 +14,7 @@ Classmate 2: She totally has! I mean, I couldn't believe it when you started bri
 Lisa: Hahaha~... Yeah... I guess it's not very Lisa, huh~...
 Classmate 1: Totally! I mean, you're so stylish, Lisa! Oh, speaking of! If you're not in the band any more, let's go get your nails done again! You can still play anyway, right?
 Lisa: Ah...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Cafeteria]
@@ -43,20 +43,16 @@ Ako: (Rin-rin... I always knew she was older than me, but... I feel like I'm jus
 Rinko: So... I want us to think up ways... that we can help fix things... together...
 Ako: ... Yeah. Yeah, Rin-rin! I'm gonna think super hard, too! Hmm... Mmm... What could we do...
 Rinko: ... Mmm... I wonder...
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Rinko's Chat: It might take more than just words to convince her.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Rinko: Something like...
 Ako: Something like...! ... Our music...!
-(Black cut)
+(Black transition)
 (Background change)
 Sayo: ......
 Sayo: (No... Still not good enough... I play and I play, and it hurts, but... this is all I have...!)
@@ -75,14 +71,14 @@ Hina: (Was she being sorta... kind, just then...?)
 Sayo: ...? ... A video from Udagawa-san...? ......!
 Sayo: (... When did I start... smiling like this during rehearsals...?)
 Sayo: ... What if Roselia really did split up...?
-(Black cut)
+(Black transition)
 (Background change)
 Classmate 1: Lisa~? You're spacing out again~. Come on, let's go get our nails done!
 Lisa: I... I...
 Lisa: ...? A video from Ako...? ......!
 Classmate 2: Lisa~~?!
 Lisa: ... I'm sorry. I can't go~. I know it must be hard to believe, but I am really serious about this band♪
-(Black cut)
+(Black transition)
 (Background change)
 
 [Minato Residence - Yukina's Room]

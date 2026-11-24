@@ -28,9 +28,9 @@ Gacha phrase: ……フヘヘ、 ありがとうございます！
 千聖: えぇ、麻弥ちゃんの知的な雰囲気がより増したと思うわ
 麻弥: ……フヘヘ、ありがとうございます！
 彩: それじゃ今日の記念ってことで、写真撮るね！ いくよ～！
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 
 

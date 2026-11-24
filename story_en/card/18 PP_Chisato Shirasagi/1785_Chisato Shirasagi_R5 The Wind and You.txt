@@ -26,18 +26,18 @@ Staff: We're about to shoot Chisato-san's scene next! Eve-san, please change and
 Eve & Chisato: Okay!
 Eve: I shall get changed then! Chisato-san, good luck with your photo shoot!
 Chisato: I will. Thank you.
-(Black cut)
+(Black transition)
 Photographer: Let's start! Please slowly walk from where you are.
 Chisato: (It brings back memories.)
 Chisato: (If I remember correctly, I wore a white dress for the trip with my family as well. And I had a hat just like this one.)
 Chisato: (But then, my ha-)
 Chisato: Oh, no...!
-(White cut)
+(White transition)
 ???: Don't worry! I'll catch your hat, Chii-chan! I promise...
-(White cut)
+(White transition)
 Kaoru: A newly-bought white dress and a straw hat. I thought I was seeing a dream of the past.
 Chisato: That voice...
-(White cut)
+(White transition)
 (Background change)
 Kaoru: Greetings. Oh, how you resemble your past self, Chisato.
 Kaoru: To think that we would meet here.
@@ -53,7 +53,7 @@ Kaoru: Indeed. Seeing the never-ending field of sunflowers and the sky so high..
 Chisato: ... You caught my hat faster this time, didn't you?
 Kaoru: It was already flying towards me. Perhaps returning this hat to you was my reason for coming all this way.
 Chisato: Thank you.
-(White cut)
+(White transition)
 (Background change)
 Chisato: ... This really is a wonderful place. It's unfortunate I only came back after all this time because of work.
 Kaoru: ... So it seems you are in the middle of a photo shoot. I apologize for intruding.
@@ -79,4 +79,4 @@ Chisato: (The bright sun, the chirping of the cicadas, the swaying of the path..
 Photographer: That expression was amazing! Okay then, now walk this way slowly!
 Chisato: Alright. I'll do my best...
 Chisato: (... I wonder what summer will be like this year.)
-(Black cut)
+(Black transition)

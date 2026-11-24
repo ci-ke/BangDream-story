@@ -37,10 +37,10 @@ MASKING (Masuki): W-Wait...
 LOCK (Rokka): Eh? Are those... tears!?
 LOCK (Rokka): D-Did I say something awful, Masuki-san!?
 MASKING (Masuki): No, it’s just, uh...
-(White cut)
+(White transition)
 (Background change)
 MASKING (Masuki): —I think I’m just really happy.
-(White cut)
+(White transition)
 (Background change)
 
 [Station Entrance]
@@ -71,6 +71,6 @@ MASKING (Masuki): Seriously!? That’s gonna be insanely fun! Come on, let’s g
 LOCK (Rokka): Yeah!
 CHU² (Chiyu): Hey, wait...! You two, hold it right there!!
 CHU² (Chiyu): Sigh~... Maybe I really do need to put leashes on those two.
-(White cut)
-(White cut)
+(White transition)
+(White transition)
 (Background change)

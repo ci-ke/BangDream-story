@@ -23,21 +23,17 @@ Tae: You don’t have to look so anxious... There’ll still be other staff arou
 Arisa: Y-Yeah...! I’ll handle things here, so you focus on your studio gig!
 Tae: Yeah, thanks! Alright, let’s get changed and head home.
 Arisa: (...Right. O-Tae’s got her studio musician work too...)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Tae: Also, Yotsuba—I'm still thinking about it, but going to college while doing studio work sounds kind of fun. Like living a double life.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Arisa: (...So she might go pro eventually? And maybe cut back on her hours at the shop...)
 Arisa: (Yeah, makes sense... That’s what she really wants to do...)
 Arisa: (What I want to do... Everyone else already knows. But me... I still don’t know where I’m headed...)
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -55,7 +51,7 @@ Arisa: It’s not that big a deal.
 Saya: Kasumi~, we gotta go or we’ll be late for our shift~.
 Kasumi: Oh right! Arisa, good luck at work!
 Arisa: Yeah, thanks.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Music Store]
@@ -88,5 +84,5 @@ Arisa: Yeah, you too, Rimi.
 Arisa: ...
 Arisa: ...Everyone else has already chosen their paths, but I still haven’t picked anything...
 Arisa: (It’s not like I seriously want a job related to instruments... So what do I want for my future...?)
-(Black cut)
+(Black transition)
 (Background change)

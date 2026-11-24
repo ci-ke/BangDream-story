@@ -19,7 +19,7 @@ SPACEが閉店する日。 不満げな楽奈に、オーナーは声をかけ�
 オーナー: いいかい
 オーナー: 居場所ってのはまた誰かが作る。 あんたはそんな人を自分で探すんだ
 楽奈: …………
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌年の冬]
@@ -34,7 +34,7 @@ SPACEが閉店する日。 不満げな楽奈に、オーナーは声をかけ�
 楽奈: …………
 楽奈: （あそこがいいのに）
 楽奈: （あそこが、よかったのに）
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌年の春]
@@ -73,14 +73,14 @@ SPACEが閉店する日。 不満げな楽奈に、オーナーは声をかけ�
 楽奈: （きっと伝わらない）
 楽奈: （わかってる）
 楽奈: （……でも）
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(Black cut)
-(White cut)
+(Black transition)
+(White transition)
 (Background change)
 楽奈: （バンド、やりたい）
 楽奈: （だから――）
-(White cut)
+(White transition)
 (Background change)

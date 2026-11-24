@@ -12,7 +12,7 @@ RinRin (Rinko): Not only did we avoid monsters for most of the way, but luck was
 Sayo: I was taken by surprise when that larger monster appeared though...
 Lisa: The 'field boss', was it? Yeah, totally with you on that one.
 RinRin (Rinko): But that doesn't happen often, just so you know ヾ(*´ω`)ﾉﾞ
-(White cut)
+(White transition)
 Yukina: ...? There's something sparkling over there.
 Lisa: An herb again, no?
 RinRin (Rinko): ...!!
@@ -30,7 +30,7 @@ RinRin (Rinko): Ako-chan, good luck! o(>ω<)o
 Demon Princess Ako (Ako): H-here I go... I'm gonna take it down with my strongest skill!
 RinRin (Rinko): Huh?! Σ(°д°lll) Ako-chan, that's not...
 Demon Princess Ako (Ako): Disciple of eternal darkness, ye who has broken away from the cycle of fate, I order thee. Break through the abyss with thy hazy eyes, and lure this creature into the eternal ravine... Deadly-!!
-(White cut)
+(White transition)
 Demon Princess Ako (Ako): Ahhh~!!
 Lisa: It got away!
 Demon Princess Ako (Ako): A-aww man~!
@@ -41,7 +41,7 @@ Lisa: While you were doing all of that, you could've attacked it instead...
 Demon Princess Ako & RinRin: ...
 Yukina: It might not be too late. Why don't we chase after it?
 RinRin (Rinko): Th-that's true. Let's go!
-(Black cut)
+(Black transition)
 
 [Deep Within Rogolo Mine]
 
@@ -56,7 +56,7 @@ Yukina: Is it alright for us to just be standing around?
 Sayo: We're fine as long as it doesn't spot us, correct?
 RinRin (Rinko): Too late! Everyone, hurry back to the entrance!
 Demon Princess Ako (Ako): Aww~!! Luminous Lepus~!!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Path Between The Rice Fields]

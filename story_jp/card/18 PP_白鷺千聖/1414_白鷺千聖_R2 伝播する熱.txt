@@ -51,10 +51,10 @@ Skill name: さすがのプロ魂
 千聖: （今日はゆっくりする予定だったけど…… やっぱり無理みたいね）
 たえ: 千聖先輩～！
 千聖: 今行くから、 人の名前をそんなに大声で呼ばないの
-(White cut)
+(White transition)
 (Background change)
 千聖: （でも、たまには、 こんな日があってもいいかもしれないわね）
-(Black cut)
+(Black transition)
 (Background change)
 
 

@@ -12,15 +12,11 @@ event254-02 第１話: 未来への道はいくつある
 有咲: ほ、本当ですかっ。 うれしいです……！
 先生: よかった、それじゃ話進めてもいいかしら？
 有咲: はい、もちろん……！ ――あ
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 有咲: （……あいつらって、どこの大学行くんだろ……）
 先生: 市ヶ谷さん？
@@ -32,7 +28,7 @@ event254-02 第１話: 未来への道はいくつある
 有咲: （……私の進みたい未来、か……）
 美咲 (ミッシェル): あ。いたいた市ヶ谷さーん。 会議はじまるよー
 有咲: 悪い、いま行く！
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌日]

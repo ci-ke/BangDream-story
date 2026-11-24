@@ -13,7 +13,7 @@ Maya: Since this feels like a good stopping point, why don’t we take a short b
 Aya: Whoa, it’s already this late!? With the meeting and everything today, the whole day just flew by~.
 Chisato: Now that you mention it, Aya-chan, you were called in early today for work stuff, right?
 Aya: Yeah, actually...
-(Black cut)
+(Black transition)
 Hina: Wow, the next “Hiru Joy♪” shoot’s at Toconut Park? Lucky~! That sounds like so much fun!
 Eve: Do you already know which fluffy mascot will be the guest?
 Aya: Nope, there are a few candidates, but nothing’s been decided yet.
@@ -60,7 +60,7 @@ Aya: H-hmm, alright! Just give me a second! I’ll get something ready that I ca
 Maya: Ah, Aya-san...! Off she goes.
 Chisato: Hina-chan, try not to tease Aya-chan too much.
 Hina: Okay~♪
-(Black cut)
+(Black transition)
 Aya: And that’s it from Toconut Park~! Bye-bye~!
 Eve: Farewell, de gozaru!
 Hina: See you later, poyo~!

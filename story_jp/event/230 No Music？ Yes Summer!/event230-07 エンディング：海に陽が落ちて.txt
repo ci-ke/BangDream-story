@@ -39,7 +39,7 @@ event230-07 エンディング: 海に陽が落ちて
 リサ: そのときは燐子も一緒にだよ。 思い出は共有しないと、でしょ？
 燐子: それなら、これは…… わたしたちの秘密、ですね……
 リサ: だねっ☆
-(Black cut)
+(Black transition)
 (Background change)
 
 [休み明け]
@@ -74,5 +74,5 @@ event230-07 エンディング: 海に陽が落ちて
 紗夜: では、湊さん。お願いします
 友希那: ええ――
 友希那: 練習を始めるわよ
-(White cut)
+(White transition)
 (Background change)

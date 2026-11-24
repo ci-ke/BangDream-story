@@ -49,7 +49,7 @@ Lisa: Fufu, thanks~, Kaoru! Oh yeah. Since we're all here, we should take a pict
 Himari: Oh~, great idea! We should totally do that!
 Maya: Wait, where's Minato-san, by the way?
 Lisa: Hmm~. I think I know where she is.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Roof]
@@ -79,7 +79,7 @@ Ran: Hey! Don't just suddenly hug me.
 Tomoe: Hmm? No real reason. I was just thinking that graduating from things one by one is how we'll become adults.
 Ran: Huh? That makes no sense at all. Anyway, enough of this. Let's go. We have a photo to be in, right?
 Tomoe: Yeah, everyone's waiting. Let's hurry up and go!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Class 3A]
@@ -104,7 +104,7 @@ Chisato: Yes. The next time we open our albums may be years or even decades from
 Sayo: Perhaps it will be the desire to once again see how the people we are "now" felt.
 Kanon: The feelings I have and the anticipation I feel over the future as the person I am now... Alright, I think I'm getting an idea of what I want to write.
 Kanon: ... Dear future Kanon Matsubara-san...
-(White cut)
+(White transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Courtyard]
@@ -136,4 +136,4 @@ Kasumi: Huh~? Why, why~?
 Misaki: Uh, why? Because~...
 Arisa: Oh, I'm fine now. Thanks, Okusawa-san. Shall we go, then, Rinko-senpai.
 Rinko: ... Yes... Let's go.
-(White cut)
+(White transition)

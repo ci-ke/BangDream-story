@@ -11,7 +11,7 @@ LOCK (Rokka): (I said I wouldn't give up yet, but things are still the same as b
 LOCK (Rokka): (But that can't be true... Even now, my sound is the only sound that doesn't fit with everyone else's...)
 LOCK (Rokka): Ah?!
 LOCK (Rokka): (Darn it! I missed the refrain! I've got to try to catch up to the others...!)
-(Black cut)
+(Black transition)
 Maki: Phew... Well, it looks like we made it through the set list alright more or less.
 LOCK (Rokka): Um, about the refrain in the last song...
 Aoi: Oh yeah, you killed it. I'm glad you're here. You always play perfectly.
@@ -44,7 +44,7 @@ LOCK (Rokka): ...
 Maki: So now you know! All you need to do is loosely match our sound, and we're good.
 Maki: Sorry. But you're so serious. It made it hard for me to bring it up. Alright, see you at the next practice, okay? Later.
 LOCK (Rokka): See you... later...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -58,5 +58,5 @@ LAYER (Rei): I see. How was practice? Any changes since we talked?
 LOCK (Rokka): Well... Umm...
 LOCK (Rokka): Sob... Sob~...!
 LAYER (Rei): Wh-what's wrong, LOCK?! Did something happen...?!
-(Black cut)
+(Black transition)
 (Background change)

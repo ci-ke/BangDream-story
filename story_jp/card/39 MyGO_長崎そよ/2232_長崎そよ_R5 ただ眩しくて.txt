@@ -7,16 +7,13 @@ Gacha phrase: （欲しくて、戻りたくて、 たまらなかったよ）
 
 (Character: 高松燈, 千早愛音, 長崎そよ)
 
-(Memory cut-in)
-
+(Flashback in)
 (Background change)
 燈: ありがとうございました……！
 愛音: 待って待って！　次はMyGO!!!!!のリハやるんだからー！
 そよ: 目、冷やさなきゃ……
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 そよ: （あの時のライト、思わず撮ったけど……）
 そよ: まぶしかったな……
@@ -67,16 +64,12 @@ Gacha phrase: （欲しくて、戻りたくて、 たまらなかったよ）
 愛音: じゃあ、先に楽屋に戻ってるね。 そよりんも遅れないでよー！
 そよ: はいはい
 そよ: …………
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 愛音: そよりんもやめんなよ！
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 そよ: （……MyGO!!!!!をやめなかったから）
 そよ: （迷いながらでも、前に進めたから…… ちゃんとCRYCHICを振り返ることができた）

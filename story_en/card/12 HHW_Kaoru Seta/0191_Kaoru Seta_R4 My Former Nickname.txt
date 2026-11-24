@@ -22,7 +22,7 @@ Kaoru: I see. If that's what you had in mind, I will not disappoint, for our fat
 Maya: Understood! Kaoru-san, let's find something awesome!
 Club President: Thank you. Once you two have decided on something, please let me know. With that, this meeting is adjourned. Everyone, have a wonderful evening.
 All: You too!
-(Black cut)
+(Black transition)
 Kaoru: Ahh... I've never quite anticipated a Culture Festival as I do at this very moment! Come to me now, long-awaited day!
 Maya: I know how you feel, but first, we have to decide on what to perform! The theater club always puts on a classical piece during the festival... What about this year?
 Kaoru: That is the tradition of the club. Wouldn't it be best if we create something magnificent that also holds true to those roots?
@@ -53,7 +53,7 @@ Maya: Do you think she'll do it?
 Kaoru: But of course! I'm certain she will gladly accept. They say one must strike while the iron is hot, and that's what I will do. I will phone Chisato. Please, leave her to me.
 Maya: Okay! Then I will let the president know what we decided on!
 Maya: Chisato-san as Juliet, huh? I can't wait!
-(Black cut)
+(Black transition)
 Kaoru: Ahh, Chisato. You've finally taken my call. Might you have been busy with work?
 Kaoru: Huh? That's wasn't why? Fufu... Oh, how you play hard to get. It is that wild side of you tha-...
 Kaoru: ... Hello? Hello? ... Disconnected...
@@ -76,7 +76,7 @@ Kaoru: For, to me, you are all the most precious of princesses.
 Student A & B: Sh-she's amazing!
 Kaoru: I will forever have open arms for two. Please grace me with your voices again someday.
 Kaoru: ... Now, I must take my leave. Farewell.
-(Black cut)
+(Black transition)
 Kaoru: Well, if it isn't {{userName}}-san. Greetings.
 Kaoru: You caught a glimpse of my conversation earlier?
 Kaoru: Please accept my apology for the commotion... Unfortunately, whenever anyone is confronted with my alluring presence, that is how they become.

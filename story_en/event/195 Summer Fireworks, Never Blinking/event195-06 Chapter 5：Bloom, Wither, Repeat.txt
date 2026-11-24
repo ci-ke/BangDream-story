@@ -33,14 +33,14 @@ Chisato: ...!
 Hina: Did you see that, Maya-chan?! That was a smiley face~! I didn't know there were fireworks like that~.
 Maya: I bet Hello, Happy World!'s faces would just light up if they saw that. Ah, now there's a heart!
 Chisato: (It seems like they couldn't hear that over the fireworks...)
-(Black cut)
+(Black transition)
 (Background change)
 Chisato: (... Fireworks are fleeting. Just like summer, they come and they pass you by.)
 Chisato: (Just as this same summer will never come again, we will continue to change.)
 Chisato: (The role I unconsciously felt I had to play in the band up until now... ended today.)
 Chisato: (But that's okay. It's proof that Aya-chan has worked to get closer to her dream.)
 Chisato: (And that's why we have to remember these moments forever. Because they only happen once.)
-(Black cut)
+(Black transition)
 (Background change)
 Aya: Chisato-chan?
 Chisato: What is it, Aya-chan?
@@ -68,11 +68,11 @@ Eve: The colors are so lovely.
 Aya: Wow! This one is even higher than the last one! And bigger too~! It looks like a sunflower!
 Chisato: Yes, it does. It looks like it's wrapping around the 5-colored fire-
 Chisato: (That's it...)
-(White cut)
+(White transition)
 Chisato: (If things are going to change from now on... then I just have to aim higher too. I'll shine even brighter than I do now.)
 Chisato: (If I grow, then the others will shine with me just as brightly. As long as we're together, then I'm sure...)
 Chisato: (We'll shine magnificently. Like big, colorful fireworks.)
-(White cut)
+(White transition)
 Aya: ...? What's the matter, Chisato-chan? You've been staring over this way...
 Chisato: It's nothing. The fireworks are just so beautiful...
 Aya: ...?
@@ -85,5 +85,5 @@ Maya: Yeah, let's go together again next year!
 Aya: It's a promise!
 Chisato: That it is.
 Chisato: (You can't just sit and watch as summer passes you by. That would be... such a waste.)
-(Black cut)
+(Black transition)
 (Background change)

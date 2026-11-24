@@ -19,7 +19,7 @@ MASKING (Masuki): (What RAS is to me is a special place where I can always go al
 CHU² (Chiyu): Not bad. Let's keep this up and deliver a perfect performance next time as well.
 MASKING (Masuki): You bet!
 MASKING (Masuki): (... Of course, that doesn't mean it's always smooth sailin'.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Studio]
@@ -44,7 +44,7 @@ CHU² (Chiyu): You've got until next week's meeting. If you can't give me someth
 CHU² (Chiyu): You're not going to tell me you don't think you can do it, are you?
 MASKING (Masuki): Heh, you're on!
 MASKING (Masuki): I'll give you an arrangement so good that you won't be able to find anythin' wrong with it if you tried!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Galaxy Ramen]
@@ -145,5 +145,5 @@ LAYER (Rei): Hm?
 MASKING (Masuki): Let's make our next show a good one.
 LAYER (Rei): Of course!
 MASKING (Masuki): Alright~... Just you see, CHU²! You're in for some convincin'!
-(White cut)
+(White transition)
 (Background change)

@@ -16,14 +16,14 @@ Mashiro: I figured no one would come to this event because all the bands are new
 Toko: Ah, that's probably because I posted about it online. See? Look at all the kids from our school.
 Nanami: Y-you really do have a lot of friends...!
 Tsukushi: Ah, looks like we're up. O-okay, let's go!
-(Black cut)
+(Black transition)
 Toko: Hey, everybody! We're Tsukinomori, or at least, that's our name for now!
 Toko: This is our first concert as a band, but I just know our performance will rock your world!
 Tsukushi: Uhm~, ahem. We hope you'll enjoy this song we put together.
 Mashiro: (Ooh, there really are a lot of people here. Standing on stage makes that even more obvious.)
 Mashiro: (Still, we did great during practice. As long as I just sing like I always do, it'll be fine...)
 Mashiro: (Besides, I'm finally on that sparkling stage...!)
-(White cut)
+(White transition)
 (Background change)
 
 [Live House - Dressing Room]
@@ -43,7 +43,7 @@ Nanami: What was that? Did you hear those cheers?
 Tsukushi: O-oh. I guess there is another band as popular as us.
 Toko: Looks like it... Why don't we go check it out?
 Mashiro: Y-yeah...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]

@@ -19,7 +19,7 @@ Ran & Yukina: I like it. It's good.
 Kasumi: Yay~!! It's decided, then! That's our final lyric!!
 Sayo: Is everyone ready? It's time to head to the stage.
 All: Ready!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Onstage]
@@ -30,7 +30,7 @@ Yukina: It's a song that all five bands came together to create.
 Ran: All of you who came to see our party today, and all of us who were lucky enough to perform for you, all shared a same single feeling today.
 Ran: We hope you'll feel it together with us now.
 Kokoro: So let's get going already!! Music, start!!
-(White cut)
+(White transition)
 (Background change)
 
 [Music Venue]
@@ -74,4 +74,4 @@ Ran: We were so in sync for that whole performance...
 Saya: But now...! Fufu... Hahaha! Kasumi, one more time!
 Kasumi: Hehehe... Okay. I'll say "ready, set..." Then you all come in with "cheers!" Ready... set...!
 All: Cheers!!
-(Black cut)
+(Black transition)

@@ -17,7 +17,7 @@ Yukina: ...
 Yukina: (Even when I was all by myself and writing music for the sake of revenge, I was at least able to follow my emotions when writing songs...)
 Yukina: (This, though, is unbearable... Compared to those days, trying to write this song now is beyond...)
 Yukina: ...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Campus Street]
@@ -33,7 +33,7 @@ Rinko: You... did...?
 Yukina: However...
 Yukina: ... Can I ask you to look at this score, Rinko? I want to hear your thoughts.
 Rinko: O-okay... May I have the score...?
-(Black cut)
+(Black transition)
 (Background change)
 Rinko: ...
 Rinko: This song...
@@ -74,4 +74,4 @@ Yukina: To throw away our pride as Roselia now means we'll likely never be ourse
 Rinko: Th-then...
 Yukina: Yes. I'll rewrite this song once more. It's the most Roselia thing to do...
 Yukina: And it's the path that I believe is right.
-(Black cut)
+(Black transition)

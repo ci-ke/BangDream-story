@@ -12,7 +12,7 @@ Mashiro: There must be something I can use as a hint... Huh? What's that monumen
 Mashiro: Isn't this engraving the school motto? I think I remember hearing it during the entrance ceremony.
 Mashiro: "Your spark will light the way." ... What did they say it meant again...?
 Mashiro: Still, a road lit by sparks sounds like a nice image for a song...
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -50,8 +50,8 @@ Tsukushi, Toko & Nanami: ...
 Mashiro: They're bad, aren't they...?
 Tsukushi: N-not at all. These lyrics are great...
 Mashiro: Huh...?!
-(White cut)
-(CG insert: card_normal_909)
+(White transition)
+(Illustration: card_normal_909)
 Toko: They aren't just great, they're fantastic! I can't say why I think they're so good, but I know that they are!
 Tsukushi: You really can't explain it...?
 Toko: What, and you can?
@@ -64,7 +64,7 @@ Tsukushi: Y-yeah! That's exactly what I was going to say!
 Toko: Are you sure~? Still, how did you come up with these lyrics, anyway?
 Mashiro: Uhm... This is what came to mind when I was reading the school motto...
 Tsukushi: You got all this from the school motto...?!
-(White cut)
+(White transition)
 (Background change)
 Mashiro: When I'm by myself, I tend to get lost in my own thoughts...
 Mashiro: Sometimes I imagine that I'm a tiny butterfly lost in a magnificent garden. Just a plain girl that somehow got into this famous school...

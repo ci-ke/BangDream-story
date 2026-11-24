@@ -37,7 +37,7 @@ Rinko: .........
 Saya: Something on your mind?
 Rinko: Fufu... no, it’s nothing...
 Saya: ?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]
@@ -69,5 +69,5 @@ Rinko: Now that you mention it... I think I heard something like that when Kitaz
 Saya: I don’t know if Michelle counts as “New Year-ish,” but she might be helping out again this year.
 Rinko: I see... and we don’t really have other leads right now, so... Shall we head back to the shopping street for now?
 Saya: Yes!
-(Black cut)
+(Black transition)
 (Background change)

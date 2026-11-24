@@ -36,7 +36,7 @@ event258-04 第３話: まだ沈まないで
 モカ・つぐみ: ……
 モカ: そろそろ練習、行こっか。 早く行かないとみんなに怒られちゃう
 つぐみ: うん、行こう
-(Black cut)
+(Black transition)
 (Background change)
 
 [上原家 ひまりの部屋]

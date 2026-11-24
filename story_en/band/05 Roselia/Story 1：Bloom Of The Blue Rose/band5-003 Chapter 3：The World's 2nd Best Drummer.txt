@@ -23,14 +23,14 @@ Ako: Don't worry. I know you don't like crowded places, Rin-rin. We'll leave jus
 Rinko: B-but...!
 Ako: It's almost time! Let's go!
 Rinko: I... I don't...
-(White cut)
-(CG insert: card_normal_99)
+(White transition)
+(Illustration: card_normal_99)
 Ako: I'll be right there with you, Rin-rin. I want to do this for you... to say thanks for all the time's you've helped me in the past.
 Rinko: ... Ako-chan...
 Ako: She's called Yukina, and she really is one of the coolest people ever! I just know as soon as you hear her voice, you'll be hooked just like me!
-(White cut)
+(White transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Live House]
@@ -50,7 +50,7 @@ Ako: ......! She... is so... cool...!
 Rinko: (... ?! That voice... I... ... I've never...)
 Sayo: (... I've never heard anything like it. Each and every word she sings... I can see their color, I can sense their smell, I can feel them filling out the hall...)
 Sayo: ... This is it... She's the one... I've finally found what I've been looking for...
-(Black cut)
+(Black transition)
 (Background change)
 
 [After The Show]
@@ -58,7 +58,7 @@ Sayo: ... This is it... She's the one... I've finally found what I've been looki
 Yukina: ... So? How was my performance?
 Sayo: I... don't know what to say. Your performance was better than any music I've ever heard before.
 Sayo: I want to join your band. And... I want us to perform at Future World Fes. I think together... we can achieve great things.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Live House - Outside]

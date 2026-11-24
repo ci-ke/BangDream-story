@@ -10,12 +10,12 @@ LAYER (Rei): Phew...
 Momoka: Thanks for helping out again today, LAYER-chan. I was worried after everything with JRF, but you haven’t lost your stride at all. You’re amazing~.
 LAYER (Rei): Thank you. Actually... there’s something I wanted to ask...
 Momoka: ?
-(Black cut)
+(Black transition)
 (Background change)
 Maya: The amp CHU²-san specified~... Oh, here it is.
 MASKING (Masuki): Thank you, Maya-san!
 Maya: No problem. I just happened to know someone. I can't attend, but I’ll be cheering you on via stream!
-(Black cut)
+(Black transition)
 (Background change)
 LOCK (Rokka): Hi, Asahi speaking!
 Maki: Rokka-chan, I found a studio that might be able to help with the equipment on your list. I’ll send you their contact info later. Just mention Mirror Dreams and it should be all good.
@@ -23,7 +23,7 @@ LOCK (Rokka): Thank you so much, Maki-san...! That really helps.
 Maki: Well, I still owe you. It won’t be easy, but good luck.
 LOCK (Rokka): Yes. And please say hello to Aoi-san and Yuka-san for me!
 LOCK (Rokka): ...Alright, let’s do this!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Studio - Living Room]
@@ -36,7 +36,7 @@ CHU² (Chiyu): Of course! We haven’t revealed the location yet, but the countd
 LAYER (Rei): The rest is up to our performance, whether it reaches people beyond the fans.
 MASKING (Masuki): All the more reason to give it our all! Let’s make this count!
 All: Yeah! You bet! Right!
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): (It's kind of surreal... We got all the gear without needing Mom’s help.)
 CHU² (Chiyu): (Most of it was secured by the others... not me...)
@@ -58,14 +58,14 @@ CHU² (Chiyu): When I was first told, “There’s no point in making music that
 CHU² (Chiyu): From the very start, our activities relied on money, connections... all of that. That first music video we shot? It was exactly like that.
 CHU² (Chiyu): We were so fortunate... and I didn’t even try to fully grasp how much I’d been relying on that.
 CHU² (Chiyu): I’ve always held my head high as a producer, but... I really am pathet—mmph!
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): CHU²... that’s enough. At the very least, I’ve never once thought our producer was pathetic.
 LAYER (Rei): I mean, even I’ve had my parents supporting me in music. Masuki, LOCK, and PAREO too... in one way or another, we’ve all had help.
 CHU² (Chiyu): I guess that’s true, but...
 LAYER (Rei): You know, when I saw how mad you got when someone said, “Music that doesn’t make money is meaningless,” it made me really happy.
 CHU² (Chiyu): Eh...
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): Maybe it’s because I’ve been doing music as a job for so long... it’s been a great experience, and I still feel happy when I get a gig.
 LAYER (Rei): But if I said I had no bitter memories about doing music as a job, I’d be lying.
@@ -93,5 +93,5 @@ CHU² (Chiyu): ...LAYER.
 LAYER (Rei): Hm?
 CHU² (Chiyu): One day, I’ll break free of this sugar-coated world.
 LAYER (Rei): Yeah. And no matter what happens, I’ll be right there with you... producer.
-(White cut)
+(White transition)
 (Background change)

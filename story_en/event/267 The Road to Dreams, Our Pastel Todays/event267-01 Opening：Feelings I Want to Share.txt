@@ -10,7 +10,7 @@ Aya: Oh no, Marmalade’s set already started! And the recording... whew, looks 
 Aya: Whoa, the choreography for the new song is super cute~! Let’s see... a big heart like this...
 Aya's Mother: Aya, did you put your backpack away? And take out your gym clothes too, okay?
 Aya: Okay, got it. I’ll do it later~!
-(Black cut)
+(Black transition)
 Ayumi: Once again... I'm Ayumi. The center of Marmalade, the citrus peach♪
 Aya: Wow~, Ayumi-san is so cute today too~!
 Ayumi: —Wait, do I really look that happy all the time!?
@@ -18,7 +18,7 @@ Aya: Yeah yeah. Ayumi-san’s smile is always sparkling, and just watching you m
 Ayumi: It’s all thanks to the fans. Just knowing they're cheering for me makes me smile without even trying!
 Aya: ...!
 Aya: Mom~! Where was the letter set again~!?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Rehearsal Studio]
@@ -36,10 +36,8 @@ Aya: .........
 Hina: Hey, Aya-chan. We’re starting over from the top!
 Aya: Ah, sorry...! From the top, okay!
 Chisato: (Aya-chan’s been pretty out of it lately... It’s no wonder, after hearing something like that...)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 Nao: The weight of expectations... from being an idol, and from all the people around idols... it broke her. And that... that’s what triggered the end for us.
 Pastel＊Palettes: .........
 Eve: So that’s why Nao-san always says, ‘Don’t let expectations weigh you down.’...
@@ -52,10 +50,8 @@ Aya: No...
 Nao: ...Okay, that’s enough of the gloom! Marmalade’s in the past, and I’ve come to terms with that.
 Nao: I know it might be tough after reading that article, but I want you all to shift gears and focus on TIS. That’s what Pastel＊Palettes needs to do right now, right?
 Aya: ...Yes. I understand...
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 Nao: —Okay, that one felt way better! You can totally do it when you try!
 Hina: Eh--? I don’t think it was that different from the last one though~.
 Maya: H-Hina-san!
@@ -70,18 +66,14 @@ Nao: Oh?
 Staff: Excuse me. Sorry to intrude. You’ve gotten a ton of fan letters since passing the TIS Third Round.
 Staff: I can bring them over after practice, but Aya-san, would you like to read them now?
 Aya: Ah... Of course, I—
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 Nao: The weight of expectations... from being an idol, and from all the people around idols... it broke her. And that... that’s what triggered the end for us.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 Aya: ...Actually, I think I’ll read them later.
 Hina: Whoa. It’s rare to hear you say something like that, Aya-chan.
 Aya: Eh? Uh... I just really want to focus on practice today, so I figured I’d read them later when I have more time~!
 Chisato: (Aya-chan...)
-(Black cut)
+(Black transition)
 (Background change)

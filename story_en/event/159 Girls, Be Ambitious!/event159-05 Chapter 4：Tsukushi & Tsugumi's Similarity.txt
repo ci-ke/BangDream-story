@@ -29,7 +29,7 @@ Tsugumi: Then, for lunchtime, could I ask you to focus on serving and clearing f
 Tsukushi: Huh...? Just that?
 Tsugumi: Lunchtime can get surprisingly crowded. So I thought you should focus on one thing for your first time.
 Tsukushi: I see... Okay.
-(Black cut)
+(Black transition)
 
 [Lunchtime]
 
@@ -61,10 +61,10 @@ Customer C: Umm, I'd like the cheese doria and...
 Tsukushi: Tsugumi-senpai... Eve-senpai...
 Tsugumi: Leave this to us, okay? I think the next food order should be about ready, so could I ask you to take care of that?
 Tsukushi: O-okay...
-(Black cut)
+(Black transition)
 (Background change)
 Tsukushi: (... I... wasn't able to handle things again...)
-(Black cut)
+(Black transition)
 (Background change)
 Eve & Tsugumi: Thank you very much! Please come again!
 Eve: Phew, things have finally calmed down. Today's lunch service seemed busier than normal.
@@ -89,5 +89,5 @@ Moca: The time has come for you to impart your Tsugurific path to Tsu-chan now t
 Tsugumi: Fufu, what does that even mean? But in that case, I think I might be able to talk to her.
 Tsugumi: Thanks, Moca-chan.
 Moca: You and I are friends~. Don't even worry about it~.
-(Black cut)
+(Black transition)
 (Background change)

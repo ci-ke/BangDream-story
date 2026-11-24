@@ -57,7 +57,7 @@ Arisa: ... Hey, Okusawa-san.
 Misaki: Yeah?
 Arisa: Could you take a look at my speech...? I'm not done yet, though...
 Misaki: ... Sure. If you're okay with me doing it.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Café]
@@ -86,5 +86,5 @@ Rui: ... Yes. I couldn't forget that sound.
 Rui: I'm sorry, I did not mean to talk about trivial things. My business here is done, so I'll take my leave...
 Rinko: Um... if you don't mind... would you like to... talk for a while longer...?
 Rui: ... If you wish, Shirokane-san.
-(White cut)
+(White transition)
 (Background change)

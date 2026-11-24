@@ -19,7 +19,7 @@ band8-008 第８話: 私がダメにした
 そよ: もう、立希ちゃんっ！ 燈ちゃん、がんばって！
 燈: うん……大丈夫
 燈: CRYCHICです。 『春日影』やります
-(White cut)
+(White transition)
 (Background change)
 
 [大階段]
@@ -61,11 +61,11 @@ band8-008 第８話: 私がダメにした
 愛音: ……燈ちゃんはバンド解散したの 自分のせいだって言ってたよね？
 愛音: CRYCHICに何があったの……？
 そよ: それは……
-(Black cut)
+(Black transition)
 (Background change)
 燈: （そよちゃんはああ言ってたけど……）
 燈: （やっぱりCRYCHICは、私がダメにしたんだと思う）
 燈: （思い出してみると、CRYCHICだけじゃない）
 燈: （もっとずっと、小さい頃から いろんなことが、うまくできなくて――）
-(Black cut)
+(Black transition)
 (Background change)

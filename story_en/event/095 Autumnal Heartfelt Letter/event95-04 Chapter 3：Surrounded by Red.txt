@@ -19,7 +19,7 @@ Yukina: You'll see what I can do.
 Sayo: Ushigome-san, we can do this. I am not sure if I can paddle very well, but let's try our best to show your sister this lovely scenery.
 Rimi: Y-yes!
 Hagumi: Alright, now let's go~!
-(Black cut)
+(Black transition)
 (Background change)
 Rimi: Ah...! These paddles are quite heavy, aren't they?
 Sayo: Yes. Please be careful not to lose balance.
@@ -38,7 +38,7 @@ Hagumi: One, two. One, two! ... Whoa, look! The leaves over there are so pretty!
 Ran: They are...! Minato-san, Hagumi, let's quickly paddle over that way.
 Hagumi: Okay! All together... One, two!
 Yukina & Ran: One, two. One, two...!
-(White cut)
+(White transition)
 (Background change)
 Rimi: Huff... huff... We've finally arrived... That was harder than I thought it would be... Hikawa-senpai, sorry I'm so slow at paddling.
 Sayo: Don't worry. The water was pushing back at us, so we needed much more strength than even I had anticipated. Now please, look at this breath-taking scenery spreading out in front of us.

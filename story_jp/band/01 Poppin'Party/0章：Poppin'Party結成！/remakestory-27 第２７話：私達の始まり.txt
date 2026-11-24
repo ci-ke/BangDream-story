@@ -47,7 +47,7 @@ SPACEでのライブ当日。 心を一つに、ポピパはステージに立�
 たえ: ばっちり
 香澄: よーし、じゃあいくよ！
 Poppin'Party: ポピパ！　ピポパ！ ポピパパピポパ〜〜〜！！
-(Black cut)
+(Black transition)
 (Background change)
 香澄: せーの
 Poppin'Party: Poppin'Partyです！
@@ -80,11 +80,9 @@ Poppin'Party: Poppin'Partyです！
 沙綾・りみ・有咲・たえ: よろしくお願いします！
 香澄: 聞いてください。『夢みるSunflower』
 沙綾: （ステージの上から星、見えたね、香澄……）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 香澄: ……あのね、ずっと考えてたんだけど、 さーやも一緒に文化祭で歌わない？
 沙綾: え……？
 香澄: 文化祭、一回だけでも。 バンドに入るとかじゃなくていいから、 さーやと一緒に歌いたい！
@@ -92,60 +90,46 @@ Poppin'Party: Poppin'Partyです！
 香澄: うん！　絶対に楽しいよ！
 沙綾: ……そうだね。 文化祭はわかんないけど、でも……
 沙綾: いつか、いつかね
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 たえ: （今、すっごく楽しい。 みんなとこのステージに立ててすっごく嬉しい）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 香澄: どうだった、おたえ？　ドキドキした？ SPACEに立てるくらい演奏上手くなったかな？
 たえ: ううん、演奏はまだまだ全然
 香澄: ええっ！？
 たえ: でも、気持ちは伝わってきたよ。 バンドと音楽と本気で向き合ってるって……
 たえ: だからかな。みんな、すごく輝いてた。 一緒に演奏してるうちに震えちゃうくらい
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 りみ: （ずっとステージに立つのが、みんなの前に立つのが怖かった。 でも、もう怖くない。ポピパのみんなと一緒だから……！）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 りみ: （香澄ちゃん、有咲ちゃん…… 私、このまま何もできないままでいいの……？）
 りみ: （かっこ悪くても、間違えても…… 私が今、できることしなくちゃ…… 香澄ちゃんも有咲ちゃんもがんばってるんだから！）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 有咲: （ちょっと前の私なら、こんなステージで 自分がライブするなんて、夢にも思わなかっただろうな……）
 有咲: （けど、こういうのも悪くない気分……）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 香澄: ね、ピアノやってた時、キラキラドキドキしてた？
 有咲: なんだよ、キラキラって…… まあ、それなりに楽しかったけど……
 香澄: だったら、もう一回やってみようよ！ バンドにはキーボードのパートもあるんだって！
 香澄: 私、有咲とキラキラドキドキしたい！ バンド、一緒にやろう！　絶対楽しいよ！
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 香澄: （すごい……！　すごいすごい！　星の海だ……！）
 香澄: （グリグリのライブで見た星空みたいなペンライトの光…… ステージの上からだと、こんなふうに見えるんだ……！）
 香澄: （バンド始めてよかった！　みんなに会えてよかった！ 今、私、キラキラドキドキしてる……！　できてるよ……！！）
-(White cut)
+(White transition)
 香澄: せーの
 Poppin'Party: ありがとうございました！
 Poppin'Party: 私達、Poppin'Partyです！

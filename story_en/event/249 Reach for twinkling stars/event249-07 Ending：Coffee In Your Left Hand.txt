@@ -7,13 +7,13 @@ LAYER says goodbye to PAREO and heads for the studio. The one who reaches out to
 [Studio - Large Room]
 
 LAYER (Rei): …
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): PAREO, are you sure you're okay...? I can stay with you a little while longer.
 PAREO (Reona): No, I've calmed down now... And I can't make you late for the support practice.
 PAREO (Reona): Good luck with your practice. Well, thank you very much for today.
 LAYER (Rei): Yeah... be careful on your way home. Call me anytime if you need anything.
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): (I couldn't say anything to PAREO... but I wonder what I should have said...)
 LAYER (Rei): (She sees things differently...)
@@ -36,15 +36,15 @@ Momoka: After all, the vocalist is the core of the band. If the core doesn't bre
 Rio: Ah, you're acting cool just because you're in front of LAYER-chan. You've been broken into pieces so many times before. You know just how much you put us through each time...
 Momoka: Hey! You don't have to say that in front of LAYER-chan~!?
 LAYER (Rei): …
-(White cut)
+(White transition)
 (Background change)
 Tae: The vocalist is... A star.
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): ... I'll have some coffee.
 LAYER (Rei): Mmm... Mmm... Haaah.
 LAYER (Rei): Thank you for the coffee. Shall we start practicing?
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s penthouse - Studio]
@@ -65,17 +65,17 @@ CHU² (Chiyu): But it's just... It's kind of desperate...
 CHU² (Chiyu): It sounds as if she's chasing after everyone else, trying not to be left behind.
 CHU² (Chiyu): Still, she's practiced hard and I can say it's "no problem"…
 CHU² (Chiyu): This is just a "no problem" sound...
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): I'm going to wait until PAREO either works out her problems on her own or she feels comfortable telling us.
 LAYER (Rei): And, of course, I want to follow up as much as I can.
 CHU² (Chiyu): I see…
 CHU² (Chiyu): That's your opinion, then.
-(White cut)
+(White transition)
 (Background change)
 CHU² (Chiyu): …
 CHU² (Chiyu): Is it really worth the wait? This boring sound…
 CHU² (Chiyu): PAREO's sound as it is, is it really necessary for the future of RAS...?
  (Chiyu): …
-(Black cut)
+(Black transition)
 (Background change)

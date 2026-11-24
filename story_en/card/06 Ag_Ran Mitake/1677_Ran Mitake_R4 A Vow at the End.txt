@@ -12,7 +12,7 @@ Gacha phrase: Today, we settle the score here.
 Ran: (She's not here...)
 Ran: (... Why am I going out of my way to find her...?)
 Ran: ... I'm going to the roof.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Roof]
@@ -68,20 +68,16 @@ Yukina: Yes, please look forward to it.
 Yukina: ... Thank you for your time. I have said what I wanted to, so I will excuse myself now. Goodbye.
 Ran: ... She said this might be the last time we talk up here, but after saying what she wanted, she left right away... I guess that's just how she is, though.
 Ran: ... The last time, huh...?
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Yukina: We vow to continue being a band that Afterglow can be proud of.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Ran: (To keep being a band that doesn't let Roselia down... What kind of band does Afterglow want to become...?)
 Ran: ... What do we need to do to create our own legend..?
-(White cut)
+(White transition)
 
 
 <Afterglow's Own Path>

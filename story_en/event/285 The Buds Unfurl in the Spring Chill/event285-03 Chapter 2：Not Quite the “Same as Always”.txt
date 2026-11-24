@@ -6,22 +6,18 @@ During lunch break on the rooftop, everyone eats together, but Tsugumi seems a b
 
 Tsugumi: Sigh...
 Tsugumi: (I thought I'd feel better after a night of sleep...)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Tsugumi: (Um, I should say something... Like "Good luck on your exam" or some kind of encouraging words...)
 Tsugumi: ......
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Tsugumi: ......
 Tsugumi's Mother: Tsugumi~? If you don’t leave now, you’ll be late~!
 Tsugumi: ...Okay...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Recess]
@@ -73,5 +69,5 @@ Tsugumi: Y-yeah!
 Tsugumi: (I wish I could say “You’ve got this, Ran-chan” with a smile like they do...)
 Tsugumi: (It sucks... feeling so confused that I can’t even support a close friend properly...)
 Tsugumi: (I really don’t like this...)
-(Black cut)
+(Black transition)
 (Background change)

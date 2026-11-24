@@ -40,7 +40,7 @@ MASKING (Masuki): Sounds awesome! Let’s do this!
 LAYER (Rei): We’ll need to give it our all, too.
 CHU² (Chiyu): All right then, practice starts now!
 PAREO (Reona): Yes, PAREO~♪
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -53,7 +53,7 @@ PAREO (Reona): Oh, it’s starting!
 PAREO (Reona): Hawa~~! Pastel＊Palettes-chan is shining bright again today~♪
 PAREO (Reona): Looks like the live performance will be at the end of the show. Got it!
 PAREO (Reona): Glow sticks ready, fans for each member prepped... Sigh~, I can’t wait to see what song they’ll perform~!
-(Black cut)
+(Black transition)
 PAREO (Reona): Kya~~~~! Been waiting for this~♪
 PAREO (Reona): Aya-chan’s double pistol! Got it~! Maya-san’s drumming... gives me chills~~!
 PAREO (Reona): Ah, Eve-chan’s keyboard solo...! That wink—absolutely perfect~~~!
@@ -69,7 +69,7 @@ Aya: Ah! It’s on the 23rd of next month~! We’re looking forward to seeing yo
 PAREO (Reona): The 23rd of next month... that's the day after RAS's live!?
 PAREO (Reona): What should I do...? I was planning to remake all my support fans and bags for the next live show...
 PAREO (Reona): No, there’s still time! I’ll practice for the RAS live and finish making all the Pastel＊Palettes-chan support goods—perfectly!
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -86,7 +86,7 @@ MASKING (Masuki): We’ve gotta keep up too!
 LAYER (Rei): Right.
 LOCK (Rokka): CHU²-san, can we run through it once more?
 CHU² (Chiyu): Of course! The live show is just around the corner—let's stay focused!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Nyubara Residence - PAREO's Room]
@@ -97,7 +97,7 @@ PAREO (Reona): Fufu. CHU²-sama praised me for this part... Today’s practice w
 PAREO (Reona): ...Ah! No time to bask in the afterglow!
 PAREO (Reona): Time to finish up my fan today! I’ve got tons of cute deco pieces... now how should I arrange them~?
 PAREO (Reona): Fufu. RAS practice was awesome, and I’m excited for Pastel＊Palettes’ show too... Is it okay to be this happy?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Live House - Stage]
@@ -134,7 +134,7 @@ MASKING (Masuki): You only get one chance to enjoy a live show. We’ll jam anot
 LOCK (Rokka): PAREO-san, tell us all about it afterward, okay?
 PAREO (Reona): Everyone...! Thank you so much...!!
 PAREO (Reona): I’ll take you up on that and have a great time!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Nyubara Residence - PAREO's Room]
@@ -142,14 +142,14 @@ PAREO (Reona): I’ll take you up on that and have a great time!
 PAREO (Reona): I have to report to CHU²-sama that I’ve returned home... “Thank you for your hard work at today’s live show. I’ve made it home safely.”
 PAREO (Reona): “I see. Go to bed early tonight. Bye.” Thank you, CHU²-sama.
 PAREO (Reona): Alright, now to finish my fan goods! I have to finish the bag I’ll bring to the show!
-(White cut)
+(White transition)
 (Background change)
 PAREO (Reona): Hmm hmm~♪ Aya-chan goes here... Chisato-san over there... Hmm... maybe here instead~.
 PAREO (Reona): No, putting them in their usual stage positions is best... Oh, but since they’ll probably perform "Unite! From A To Z☆", Eve-chan should go in the center!
 PAREO (Reona): A little more here... and shape it like a heart...
-(White cut)
+(White transition)
 (Background change)
 PAREO (Reona): All done~♪
 PAREO (Reona): Fufu, every day is filled with the things I love... I’m so lucky!
-(White cut)
+(White transition)
 (Background change)

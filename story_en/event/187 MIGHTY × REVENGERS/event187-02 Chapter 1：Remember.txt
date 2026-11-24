@@ -20,7 +20,7 @@ CHU² (Chiyu): I'm fine!
 LAYER (Rei): You don't need to be so worried. Our hard work has gotten us this far, so let's believe in that.
 LOCK (Rokka): You're right...!
 LAYER (Rei): Mhm... We'll be okay.
-(Black cut)
+(Black transition)
 (Background change)
 MC: Walküre High Light and RAISE A SUILEN! After careful consideration, the band that will proceed to the finals is...
 CHU² (Chiyu): Here it comes...!
@@ -36,13 +36,13 @@ LOCK (Rokka): Thank you! Um, you were on the keyboard, right...?
 CHU² (Chiyu): Saki, was it? Walhalla's leader, I believe.
 Saki: We really wanted to rock out at this music festival, but you guys destroyed us. Your performance was insane.
 CHU² (Chiyu): Thanks. You all weren't so bad. But……
-(Black cut)
+(Black transition)
 (Background change)
 
 [LOCK's Room]
 
 LOCK (Rokka): Ahhh~!
-(Black cut)
+(Black transition)
 (Background change)
 LOCK (Rokka): W-was that a dream...? Phew~...
 LOCK (Rokka): (It really felt like I was in the concert hall... I can still hear the music ringing in my ears. And... my heart's still racing.)
@@ -54,7 +54,7 @@ LOCK (Rokka): Oh, right. I found this at that shrine on my way back from the liv
 LOCK (Rokka): Sorry, good luck charm. You'll have to wait in my bag a little longer before I can return you.
 LOCK (Rokka): Hrm? A message from CHU²-san? "We're starting rehearsal an hour early, so get a move on..."
 LOCK (Rokka): Whaaat~?! Even if I leave now and go as fast as I can, I'll barely make it~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [One Week Later - The Day of the Qualifiers]
@@ -64,7 +64,7 @@ LOCK (Rokka): Whaaat~?! Even if I leave now and go as fast as I can, I'll barely
 LAYER (Rei): ... Thank you. We are RAISE A SUILEN.
 MASKING & PAREO: Pant, pant...
 LOCK (Rokka): (W-we played our hearts out... I-I have a good feeling about this...!)
-(Black cut)
+(Black transition)
 (Background change)
 MASKING (Masuki): Sigh~... These judges are sure takin' their sweet time annoucin' the results!
 LAYER (Rei): Masuki, how many times have you said that now?
@@ -76,7 +76,7 @@ CHU² (Chiyu): Ouchhh! Who put a folding chair here, of all places~?!
 PAREO (Reona): Are you okay?! Did you hurt yourself?!
 CHU² (Chiyu): I'm fine!
 LOCK (Rokka): (It's not kind of like my dream...! It's exactly like my dream...)
-(Black cut)
+(Black transition)
 (Background change)
 MC: After careful consideration, the band that will proceed to the finals is... RAISE A SUILEN!
 PAREO (Reona): We did it! Everyone, we did it!

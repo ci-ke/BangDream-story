@@ -56,11 +56,11 @@ Nanami: Seriously though, it was kind of a shock to hear that you wanted to set 
 Tsukushi: To tell you the truth... When we went to the department store, it sort of popped up in my head that... this might be kind of fun, you know?
 Nanami: Did you think of it at that cosmetics shop?
 Tsukushi: Yeah... When I saw myself with my hair down and that lipstick on, it made my heart race so fast... It made me really happy.
-(White cut)
-(CG insert: card_normal_1406)
+(White transition)
+(Illustration: card_normal_1406)
 Tsukushi: At the time, I was so embarrassed, I took everything off and redid my hair right away, but...
 Tsukushi: After I got home, it hit me that spending a whole day looking like that might have felt really nice.
-(White cut)
+(White transition)
 (Background change)
 Tsukushi: Which is why I thought that, if we could help others feel the same way I did at that shop here at this event today, it'd be a lot of fun...
 Mashiro: Tsukushi-chan... I think your plan worked out great.
@@ -71,7 +71,7 @@ Tsukushi: It's that time already?! I'll be right over after I clean up here! You
 Tsukushi: Thanks so much for coming today, Tsugumi-senpai, Eve-senpai! Please come watch us play if you'd like!
 Eve: Of course! Please style my hair after you are done! I am very much looking forward to it!
 Tsukushi: Sure!
-(Black cut)
+(Black transition)
 
 [Offstage]
 
@@ -89,8 +89,8 @@ Toko: Then let's go! The real deal starts here!
 Nanami: Now that I think about it, the whole idea for TOCO started from you wanting to do a show, didn't it?
 Rui: Anything left to Kirigaya-san will inevitably grow to ridiculous proportions.
 Toko: Phew... Ahh... Okay!
-(White cut)
+(White transition)
 (Background change)
 Toko: Good day and hi, everyone! We all having fuuun~?!
-(White cut)
+(White transition)
 (Background change)

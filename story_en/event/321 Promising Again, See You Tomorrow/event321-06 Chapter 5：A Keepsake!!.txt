@@ -10,8 +10,8 @@ Kasumi: Come on, come on! C'mon, Arisa, scoot closer or you won't fit on the scr
 Arisa: L-like this...? I mean, isn't this a little too close...?
 Kasumi: It's not too close~! Oh, the countdown started! Arisa, smile too!
 Countdown: Three... Two... One...
-(White cut)
-(CG insert: card_normal_2388)
+(White transition)
+(Illustration: card_normal_2388)
 Kasumi: Done~! Look, Arisa... We've got the biggest smiles!
 Arisa: Pfft... Kasumi, you're smiling way too much. Your mouth's wide open.
 Kasumi: And you're doing a tiny little peace sign~!
@@ -21,7 +21,7 @@ Kasumi: Okay, now I'll draw dog ears on my head~... Arisa, you're fine as a cat,
 Arisa: I don't care... Hey, wait, shouldn't we write the text first?
 Kasumi: Ah, you're right! Uhh... "Arisa & Kasumi Make-Up Anniversary☆"... Done!
 Arisa: Stop it, that's embarrassing! And don't put a heart between our names!!
-(Black cut)
+(Black transition)
 (Background change)
 Arisa: Kasumi~! Find the pen you wanted yet~?
 Kasumi: Just a sec~! They're all so cute, I can't decide~!
@@ -55,5 +55,5 @@ Arisa: If I see this ballpoint pen, I'm sure I'll remember today... and what hap
 Arisa: Then maybe we won't fight over stupid stuff anymore.
 Kasumi: Yeah, yeah! Then let's go take it up to the register together!
 Arisa: Yeah, yeah... Man, I can't say no to you. Fufu.
-(White cut)
+(White transition)
 (Background change)

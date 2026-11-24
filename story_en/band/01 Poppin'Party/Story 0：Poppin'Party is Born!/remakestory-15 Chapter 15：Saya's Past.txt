@@ -4,7 +4,7 @@ Saya looks back on the band she was once a part of named CHiSPA.
 
 (Character: Kasumi Toyama, Tae Hanazono, Rimi Ushigome, Saya Yamabuki, Arisa Ichigaya)
 
-(Memory cut-in)
+(Flashback in)
 
 [One Year Ago]
 
@@ -22,7 +22,7 @@ Natsuki: Oh, but do you think we'll make it to the studio in time?
 Saya: Sounds good to me! I think it could look really cute!
 Natsuki: Alright, then it's time to make haste!
 Saya: Ah, wait a sec', Natsu~!
-(White cut)
+(White transition)
 (Background change)
 Natsuki: Oh my god! Oh my god, oh my god! What do we do~?!
 Mayu: Ngh, I'm so nervous~.
@@ -51,10 +51,8 @@ Natsuki: What are you doing?! Go already!
 Mayu: Jun and Sana are waiting for you!
 Fumika: Don't worry about the show! Just hurry!
 Saya: O-okay! Sorry! I'm so sorry...!
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 
 [The Present]
@@ -69,7 +67,7 @@ Classmate A: She's still looking at the concert stage.
 Saya: The stage, huh...?
 Classmate B: If you're busy, we can go get her for you.
 Saya: ... No, don't worry. I'll do it.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Gymnasium]

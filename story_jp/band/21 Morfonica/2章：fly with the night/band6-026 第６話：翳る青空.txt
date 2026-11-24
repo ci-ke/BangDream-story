@@ -12,7 +12,7 @@ band6-026 第６話: 翳る青空
 ましろ: ……うん、これで完成かな
 ましろ: はあ、でも結構時間かかっちゃった…… あっ、練習！
 ましろ: どうしよう！　うう、遅刻だよ……！
-(Black cut)
+(Black transition)
 (Background change)
 
 [広町家 アトリエ]
@@ -64,5 +64,5 @@ band6-026 第６話: 翳る青空
 ましろ: …………！
 つくし: ましろちゃん……！
 ましろ: モニカを辞めるって……どういうこと？
-(Black cut)
+(Black transition)
 (Background change)

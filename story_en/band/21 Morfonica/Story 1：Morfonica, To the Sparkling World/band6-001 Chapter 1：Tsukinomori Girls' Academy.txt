@@ -10,7 +10,7 @@ Mashiro is admitted to the prestigious Tsukinomori Girls Academy. Will she be ab
 ???: The students here are the best of the best, some coming from rich families, while others have won various awards.
 ???: Countless students from other schools dream of coming here.
 ???: If I enter this school, then maybe even I...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsukinomori Girls' Academy - Hallway]
@@ -35,7 +35,7 @@ Mashiro: ...
 Tsukushi: You still haven't gotten used to the school building, right? Don't worry, as class president, I-
 Mashiro: Uhm, I'll be going now...
 Tsukushi: Huh...? Ah, w-wait, Kurata-san!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsukinomori Girls' Academy - Courtyard]
@@ -57,7 +57,7 @@ Tsukushi: Aha, let me guess, you're worried about something, right? Then let me 
 Mashiro: Huh...?
 Tsukushi: This is all part of my job as class president! Whatever it is, I'll do my best to solve your problem!
 Mashiro: W-well...
-(Black cut)
+(Black transition)
 Tsukushi: ... I see. You thought you'd be able to change yourself if you entered your dream school, so you worked hard to pass the entrance exam.
 Tsukushi: However, being surrounded by all these talented students has made you lose your self-confidence.
 Mashiro: Everyone in class is always talking about the contests and awards they've won...

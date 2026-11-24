@@ -18,7 +18,7 @@ Himari: Yeah!! No one can stop the power of friendship!
 Tomoe: What about Ran? Is she in class B with us?
 Moca: Ran is...
 Ran: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]
@@ -32,7 +32,7 @@ Ran: No need to cheer up when you're not down...
 Tomoe: Ran...
 Himari: Hey, we'll all go over to class A so we can hang out together. It'll be okay!
 Ran: Mhm...
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -47,12 +47,12 @@ Ran: ... Oh, okay. Thanks.
 Student 1: ... Man, I knew Mitake-san would be scary.
 Student 2: Yeah... She gives off that vibe like she's hard to talk to.
 Ran: ...
-(Black cut)
+(Black transition)
 Teacher: Alright, let's get started, class. Is everyone here? ... Oh? Where's Mitake-san?
 Student 1: Wait, what? But I just told her where we would be...
 Teacher: Does anyone know where Mitake-san is?
 Teacher: ... Well, this is not good…
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]
@@ -66,7 +66,7 @@ Himari: Then where could she be disappearing to?
 Tomoe: No clue. Apparently, Moca doesn't even know...
 Tsugumi: ... Something's not right. We should ask her tomorrow.
 Tomoe: Yeah, let's do that.
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]

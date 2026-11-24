@@ -13,7 +13,7 @@ event182-07 エンディング: 春に向かうスカート
 つぐみ: 今日はいらな〜い！ えっ、作ってくれたの？　昨日大丈夫だからねって言ったのに〜
 つぐみの母: でもほら、せっかく作ったんだから持っていきなさい。 つぐみの好きなおかず入れといたわよ
 つぐみ: わかった〜、ありがと。 それじゃ、いってきます！
-(Black cut)
+(Black transition)
 (Background change)
 
 [羽丘女子学園 昇降口]
@@ -51,18 +51,18 @@ event182-07 エンディング: 春に向かうスカート
 巴: え、まじか。ほらモカ、急がないと！
 モカ: え〜？　いまから急いでもね〜。 モカちゃんはモカちゃんのペースでいきま〜す。 それに廊下は走っちゃだめだしね〜
 つぐみ: ふふっ、モカちゃん。それ正解！
-(Black cut)
+(Black transition)
 (Background change)
 つぐみ: （羽丘が好き。 みんなで笑って過ごす、この学校が好き）
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 つぐみ: （楽しいことや、みんなのためになること、 先輩たちの代から受け継がれてきたこと。 このままずっと続いてほしい）
 つぐみ: （なら……私は私にできることやらなくちゃ）
 つぐみ: 失礼します
-(White cut)
+(White transition)
 (Background change)
 つぐみ: （向いてる向いてないじゃない、私が未来に向かわなくちゃ）
-(White cut)
+(White transition)
 (Background change)

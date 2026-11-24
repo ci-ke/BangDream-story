@@ -16,7 +16,7 @@ CHU² (Chiyu): ...... Sigh...... She's not here today... Come on, who's calling 
 CHU² (Chiyu): Hi
 MASKING: Oh, you finally got up. Get ready to go outside, we're going to play!
 CHU² (Chiyu): Huh...?
-(Black cut)
+(Black transition)
 CHU² (Chiyu): What the hell is going on here? You two came over to my house early in the morning. Explain it to me.
 MASKING (Masuki): Rei and PAREO are out alone. So we're going after them now!
 CHU² (Chiyu): LAYER and PAREO are...?
@@ -59,7 +59,7 @@ CHU² (Chiyu): I just happened to have a few things I wanted to buy, and I thoug
 MASKING (Masuki): Okay, okay. Well, the two of them are probably waiting for us, so let's get going!
 LOCK (Rokka): I'm looking forward to hanging out with you all, LAYER-san and PAREO-san!
 CHU² (Chiyu): That's not what I meant... Hey, listen up, both of you!
-(Black cut)
+(Black transition)
 (Background change)
 
 

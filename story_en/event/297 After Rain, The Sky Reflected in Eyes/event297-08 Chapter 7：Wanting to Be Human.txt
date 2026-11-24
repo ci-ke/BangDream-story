@@ -26,7 +26,7 @@ Soyo: So you knew where Mutsumi-chan lived.
 Taki: ...I heard from Anon.
 Soyo: ...I see.
 Servant: Um, if you’d like, would you care to wait inside?
-(Black cut)
+(Black transition)
 (Background change)
 Soyo: ...Is this the first time you two have met since then?
 Taki & Sakiko: ...
@@ -42,7 +42,7 @@ Taki: Even if we broke up, we were still bandmates once.
 Sakiko: Eh...
 Taki: I don’t know what Mutsumi thinks... it didn’t seem like she was enjoying the band.
 Sakiko: ...No. Mutsumi has been blaming herself for her careless words all this time.
-(Black cut)
+(Black transition)
 (Background change)
 Mortis: ...
 Soyo: Then why did she say that?
@@ -50,12 +50,12 @@ Sakiko: She didn’t enjoy it because she wasn’t satisfied with her guitar pla
 Soyo: ...No way.
 Sakiko: Mutsumi cared deeply about CRYCHIC.
 Mortis: ...!
-(Black cut)
+(Black transition)
 (Background change)
 Soyo, Taki & Sakiko: ...!
 Soyo: Mortis-chan...!
 Mortis: ...I’ll let you meet Mutsumi-chan.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Wakaba Residence - Mutsumi's Room]
@@ -79,7 +79,7 @@ Anon: Rehearsal is starting soon!?
 Anon: Weren’t we going to do this live properly~!?
 Taki & Soyo: ...
 Sakiko & Mutsumi: ...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG - Studio]

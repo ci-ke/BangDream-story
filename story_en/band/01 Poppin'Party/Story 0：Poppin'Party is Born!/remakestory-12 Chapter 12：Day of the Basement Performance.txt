@@ -26,7 +26,7 @@ Saya: O-okay, alright, I'll come by for a little bit.
 Kasumi: Yay~! Thanks, Saya!
 Tae: Maybe I should bring someone too then.
 Kasumi: You will? Wow! I can't wait! Make sure to introduce me, okay?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [At A Later Date]
@@ -43,7 +43,7 @@ Tae: In that case, I'll help you out by playing with you.
 Kasumi: Thank you, O-Tae.
 Rimi: I suppose we can start with that.
 Arisa: Yeah. Alright, on my count.
-(Black cut)
+(Black transition)
 Arisa: ... Huh. So that's what we can do.
 Kasumi: ... Wow! Wow wow wow! We were being a band!
 Arisa: What? Pretty sure this is a band.
@@ -57,7 +57,7 @@ Tae: Huh?
 Arisa: More nonsense comes from your mouth... I thought you said we were playing for Hanazono-san.
 Kasumi: Yeah, I know, but... it'd be even more heart-pounding if she were up there with us!
 Tae: Play? With you guys...?
-(Black cut)
+(Black transition)
 
 [Day Of The Show]
 
@@ -77,7 +77,7 @@ Tae: I have many of them at home.
 Kasumi: Awesome! I'd love to visit!
 Arisa: Guys, we're supposed to be putting on a performance. Everyone's already here.
 Kasumi: Yeah! Alrighty, let's get ready!
-(Black cut)
+(Black transition)
 Kasumi: Hello, my name is Kasumi Toyama! Thank you for coming to our show!
 Kasumi: O-Tae... Saya, Aa-chan, Yuri-san and Arisa's grandma... Today, we will make all of your hearts pound! Nothing would make us happier!
 Kasumi: Here we go! This is Choco Cornet Love!
@@ -87,7 +87,7 @@ Kasumi: (After all that practice, I'm sure we'll be fine!)
 Tae: (... Ah, there it is again. That feeling from all of our sounds coming together...)
 Tae: (It's like I can tell how they're all feeling through their music. I'm having so much fun. This excitement...)
 Tae: (Wait, does this mean that I...?)
-(White cut)
+(White transition)
 Kasumi: Woo! We played all the way through to the end!
 Arisa: That was crazy! That was so crazy!
 Rimi: But also really enjoyable!

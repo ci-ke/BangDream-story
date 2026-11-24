@@ -64,7 +64,7 @@ Moca: ...
 Moca: (Wow, I like the looks on all of their faces~.)
 Tomoe: Yo, Moca! Don't just stand there! You heard we're gonna try out this arrangement, right?
 Moca: My bad, my bad~. Okaaay, let's give it a shot~!
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -99,5 +99,5 @@ Marina: Uh... Looks like a small room will open up in five minutes, actually! Wh
 Moca: You don't even need to ask~. I'll take it~!
 Marina: Ahaha, then I'll let you know when the room's ready.
 Moca: Thanks~.
-(Black cut)
+(Black transition)
 (Background change)

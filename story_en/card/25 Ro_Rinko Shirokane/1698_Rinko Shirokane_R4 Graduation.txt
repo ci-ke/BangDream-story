@@ -19,7 +19,7 @@ Tae: I'll be sure to keep going to your shows. Next time, I'll bring Shiroppi an
 Saya: Rinko-senpai, congratulations on graduating.
 Saya: Back when we helped Himari with her perfect chocolate, I was secretly touched when you said you planned to tailor your chocolates for everyone in Roselia.
 Saya: Although considering everyone's individual needs may be simple, that doesn't make it easy, after all... I hope I can learn to be like you!
-(Black cut)
+(Black transition)
 (Background change)
 Ran: Shirokane-san, congratulations on graduating.
 Ran: I always admired how you would be reading a different book whenever I saw you. The genres always seemed to be different too...
@@ -35,7 +35,7 @@ Tomoe: The three of us should get together and geek out over manga again~!
 Tsugumi: Rinko-san, congratulations on your graduation.
 Tsugumi: I really admire how you always quietly lend a hand to those around you!
 Tsugumi: I'll bring you some handmade snacks again if they turn out good.
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: Rinko, congrats on graduating!
 Kokoro: You have such a nice smile when you're reading a book or doing a show!
@@ -43,12 +43,12 @@ Kokoro: I hope I get to keep seeing more of your smiles! I'm so looking forward 
 Hagumi: Rinko-senpai, congrats on graduating~!
 Hagumi: You always wear such cute clothes, and you look really good in them!
 Hagumi: Do you think those kinds of clothes would look good on me? The next time we meet, tell me where you buy them, will you?
-(Black cut)
+(Black transition)
 (Background change)
 Eve: Rinko-san, congratulations on your graduation.
 Eve: I noticed this when you were exploring the school's clubs, but your ability to follow through is incredible! I sense a samurai's spirit behind that strong will!
 Eve: I will learn from your example and be diligent every day!
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): ... Rinko, congrats on graduating.
 CHU² (Chiyu): Your ability to help bring Roselia's essence to life not just through sound, but also the outfits you design, is something I rate quite highly.
@@ -65,7 +65,7 @@ MASKING (Masuki): I think that sort of thing is real cool. If we ever get to per
 PAREO (Reona): Rinko-san, congratulations on your graduation!
 PAREO (Reona): I cannot help but admire the many lovely outfits that you design...! They truly are lovely!
 PAREO (Reona): If it's okay with you, do you think you could maybe share some details about your needlework sometime?
-(Black cut)
+(Black transition)
 (Background change)
 Mashiro: Rinko-san... um... congratulations on your graduation.
 Mashiro: Your sound is like the breeze that blows when you're under a tree on a hot day... or the brisk air that enters... when you open a window early in the morning...
@@ -82,19 +82,19 @@ Toko: I plan to achieve just as much, so let's hang out sometime! You totally ha
 Rui: Shirokane-san, congratulations on your graduation.
 Rui: I wish both Roselia and you personally the best with your endeavors.
 Rui: ... I hope you will continue to look after Morfonica.
-(Black cut)
+(Black transition)
 (Background change)
 Arisa & Misaki: Rinko-senpai, congratulations on your graduation.
 Arisa: Thank you so much for all the help with the student council. I was nervous at first... but now I'm glad I joined.
 Arisa: We'll take care of the school, so please just focus on your new environment and spreading your wings. I'll be wishing for your success.
 Misaki: So will I. And please enjoy your well-deserved rest. Being the student council president... probably wasn't easy.
 Misaki: If the stress from college or your new environment becomes too much, come downtown to unwind. I'm sure Michelle will love to see you too.
-(Black cut)
+(Black transition)
 (Background change)
 Ako: Rin-rin~! Congrats on graduating!
 Ako: I know our friendship was strong, to begin with, but I think stuff like Roselia and gaming has made it even more super strong!
 Ako: But we can make it even more super-duper strong, right? So let's keep leveling up together and aiming for the strongest of the strong~!
-(White cut)
+(White transition)
 (Background change)
 
 

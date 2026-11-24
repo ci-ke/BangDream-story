@@ -18,13 +18,13 @@ Ako: It says "Help." ... I wonder what's wrong.
 Rinko: Could it be... the ghost bassist...?
 Ako: Th-that's just a rumor! For now, let's send her a message asking what's wrong!
 Rinko: Y-yeah... you're right...
-(Black cut)
+(Black transition)
 Rinko: It's been a while... since you sent your message, but... she hasn't replied...
 Ako: What if Lisa-nee is in so much trouble that she can't reply?!
 Rinko: What...?
 Ako: I'm worried about Lisa-nee, so I'm gonna go to her house for a bit. I'm logging out for now!
 Rinko: W-wait, Ako-chan... I'll... go with you...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -47,7 +47,7 @@ Rinko: Y-yes... We just got a single message... asking for help...
 Lisa: Aw man~... I only meant to send that to Yukina. I must have panicked and sent it to the wrong chat.
 Lisa: I'm sorry, guys~. Why don't you come in for now?
 Ako & Rinko: ...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Imai Residence - Living Room]

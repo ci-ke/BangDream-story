@@ -49,7 +49,7 @@ Taki: ...Tomori?
 Tomori: ...I have to tell them.
 Tomori: They are lost, too, for sure...
 Tomori: So I need to... properly...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Takamatsu Residence - Tomori's Room]
@@ -58,15 +58,15 @@ Tomori: ...
 Tomori: Our paths have already split,
 Tomori: and we can't go back,
 Tomori: and all that's left is the fallen leaves piling up.
-(White cut)
+(White transition)
 (Background change)
 Tomori: I hope it reaches you.
 Tomori: I want you to keep smiling.
 Tomori: Somewhere... beyond.
-(White cut)
+(White transition)
 (Background change)
 Tomori: ..........
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]

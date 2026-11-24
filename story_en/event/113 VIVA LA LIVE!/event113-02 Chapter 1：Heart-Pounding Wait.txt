@@ -13,7 +13,7 @@ Kokoro: Let's hold hands until we get there!
 Yukina: That seems unnec- Then again, if that's safer, then maybe we should.
 Kasumi: Alright, everybody, hold on tight! Let's go to the dome~! Yay!
 Kokoro: Yay!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Sparkle Dome Entrance]
@@ -28,7 +28,7 @@ Kasumi: Yeah, I am! We came all this way, so I wanna get some stuff to remember 
 Aya: I'd like to see what they have too. It may be helpful in the future...!
 Yukina: The future, huh...? You have a point.
 Kokoro: Well, then let's get in line! Mmm~! I can't wait to see what kind of goods they have!
-(Black cut)
+(Black transition)
 
 [15 Minutes Later]
 

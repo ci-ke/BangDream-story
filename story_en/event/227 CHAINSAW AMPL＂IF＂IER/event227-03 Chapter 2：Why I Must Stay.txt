@@ -32,7 +32,7 @@ Toko: It's cool, it's cool! Everybody here's like that! Ah, let's get a picture 
 Rimi: Eeek... B-best friend...?
 Toko: We're a team now, right? So we'll have to look out for each other~.
 Rimi: ...!
-(Black cut)
+(Black transition)
 (Background change)
 Sayo: ... So, that is our mission. When we arrive at the destination, I will assign each of you...
 Rimi: (Best friends... Best friends...That's the first time anyone's said that to me.)
@@ -53,11 +53,11 @@ Rui: It appears that my kindness fails to reach you. Devils feed on those who ar
 Rimi: E-eeek~! It's a devil~!
 Rui: We have confirmed the appearance of the devil.
 Rimi: (What do we do? What do we do? What do we do? We'll be eaten! We have to run away before that happens...)
-(White cut)
+(White transition)
 (Background change)
 Toko: Ah, let's get a picture together! This'll be a special pic of Rimi and her new best friend☆
 Toko: We're a team now, right? So we'll have to look out for each other~.
-(White cut)
+(White transition)
 (Background change)
 Rimi: Best friends...
 Sayo: Everyone, we should find the devil's weakness fir-
@@ -72,7 +72,7 @@ Sayo: Rimi and Ran's sounds have dropped the devil to its knees.
 Toko: I'll land the final blow~!
 Ran: Like I'd let you!
 Rimi: Ahhh~!
-(White cut)
+(White transition)
 Sayo: You did well, Rimi.
 Rui: You moved wonderfully. I am sure with more training, you will be able to defeat the devils more efficiently.
 Rimi: Ah... Um, I...
@@ -88,4 +88,4 @@ Rimi: Y-yes! I heard that if you work for the GDS...
 Rimi: ... If you work for the GDS, you can eat the best quality meat!
 Ran: ... Excuse me?
 Toko: Ahahahaha! Rimi, you really are hilarious~!
-(White cut)
+(White transition)

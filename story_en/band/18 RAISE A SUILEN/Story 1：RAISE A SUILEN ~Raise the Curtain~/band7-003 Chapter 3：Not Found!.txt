@@ -15,7 +15,7 @@ PAREO (Reona): But CHU²-sama, were you not moved by Poppin'Party's show?
 CHU² (Chiyu): D-don't mention that!
 CHU² (Chiyu): We have to find a new guitarist. Otherwise we're stuck with fake guitar effects.
 LAYER (Rei): (Hana-chan...)
-(White cut)
+(White transition)
 (Background change)
 Tae: I talked to Poppin'Party about being your support guitarist.
 LAYER (Rei): That must mean you can play with us, right?
@@ -25,7 +25,7 @@ LAYER (Rei): I've been waiting for this day. I finally get to be in a band with 
 Tae: I want to hear your sound, Rei.
 LAYER (Rei): Any requests?
 Tae: That song.
-(White cut)
+(White transition)
 (Background change)
 Tae: ... I need to talk to you all. I want to quit being the support guitarist of RAS.
 LAYER (Rei): Huh...?
@@ -37,11 +37,11 @@ CHU² (Chiyu): Training...? Do you think this is some kind of game?!
 CHU² (Chiyu): Well, I'll have you know that I'm taking this band seriously! Do you think you can just do whatever you want?!  How self-serving do you have to be to quit after only playing with us for a while?!
 CHU² (Chiyu): If you're gonna play with us, you need to take it seriously!
 CHU² (Chiyu): Go take some time to cool off.
-(Black cut)
+(Black transition)
 LAYER (Rei): Don't listen to CHU². I know you were taking our band seriously, Hana-chan. Your devotion really did show.
 LAYER (Rei): ... Go back to Poppin'Party.
 Tae: Rei... I'm sorry...
-(Black cut)
+(Black transition)
 (Background change)
 MASKING (Masuki): Here, drink this. It's canned coffee.
 LAYER (Rei): ...
@@ -49,7 +49,7 @@ MASKING (Masuki): If you're that down in the dumps... How about I bake you a cak
 LAYER (Rei): Fufu, thanks, but I'm alright.
 MASKING (Masuki): PAREO's worried about you. She thinks you're out here cryin'.
 LAYER (Rei): I won't cry. I made a promise to Hana-chan.
-(White cut)
+(White transition)
 (Background change)
 CHU² (Chiyu): PAREO! Jerky!
 PAREO (Reona): Roger that! Coming right up~♪

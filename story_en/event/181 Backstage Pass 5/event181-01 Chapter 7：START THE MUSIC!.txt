@@ -32,7 +32,7 @@ Saya: Ah, Marina-san! Do you think you could give these to everyone else?
 Marina: So these are the famous bunny cornets! Fufu, they're adorable! I bet everyone's going to love them!
 Marina: Alright then! I'm counting on you all today!
 Poppin'Party: Okay!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Event Area - Outdoor Stage]
@@ -64,7 +64,7 @@ Marina: Alright. It's almost time for the event to begin, so I'm going to have t
 Marina: Ah, but safety first, okay?
 Maya: Thank you for watching out for us, but I am the Haneoka Theater Club Stage Director! You can leave the helping out and managing to me!
 Marina: Fufu, I suppose I can, huh? Alright, I'm counting on you!
-(Black cut)
+(Black transition)
 (Background change)
 
 [15 Minutes Later]
@@ -76,5 +76,5 @@ Kokoro: Yup, we're all good to go!
 Marina: Girls, thanks so much for all the work you've put in up until today. I know it's going to be a really busy day, but... have as much fun as you can, okay?
 Marina: Alright...! The CiRCLE THANKS PARTY is now... beginning~!
 All: Good luck~!
-(White cut)
+(White transition)
 (Background change)

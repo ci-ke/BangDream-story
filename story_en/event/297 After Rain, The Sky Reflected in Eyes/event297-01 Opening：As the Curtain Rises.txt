@@ -48,7 +48,7 @@ Oblivionis: ...
 Doloris: ...
 Anon: Whoa... that’s Uika from sumimi...!
 Soyo: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [After The Show]
@@ -57,15 +57,11 @@ Soyo: ...
 Anon: H-hey... wait up, Soyorin!
 Anon: ...No good, I lost her...
 Anon: (The members of Ave Mujica earlier...)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Anon: I knew it... ugh, what do I even do~!
 Anon: Right, I should contact Rikki first~!
@@ -78,7 +74,7 @@ Anon: Oh, and your friend was there too! The girl who came as the support bassis
 Taki: ...Don’t tell Tomori.
 Anon: Eh?
 Anon: ...She hung up!?
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -95,11 +91,9 @@ Anon: Uh, that... the sticky note. Were you leaving it for Sakiko-chan?
 Tomori: Yeah... I wanted to tell Saki-chan something.
 Anon: O-oh, I see~.
 Anon: (...Why a sticky note though... ah.)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Tomori: Sa-Saki-chan――
 Sakiko: ...
 Tomori: Read this notebook...
@@ -107,10 +101,8 @@ Tomori: I... couldn’t say what I wanted to say well... so I wrote everything d
 Tomori: So... here.
 Sakiko: No thank you.
 Sakiko: ——I wish you happiness.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Anon: (Oh... because she couldn’t say it properly the other day...)
 Classmate A: Ah, good morning, you two~!

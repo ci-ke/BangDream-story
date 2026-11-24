@@ -7,18 +7,14 @@ Ran worries about not understanding the others. Meanwhile, Lisa realizes that Mo
 [Mitake Residence - Ran's Room]
 
 Ran: ...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Moca: No, you have changed. And you've reached a place we don't even know about yet.
 Moca: You can see things that we're still blind to.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Ran: (You guys... Where are you? What can you see?)
 Ran: （Tell me... Please...）
 Ran: Hm...? Tsugumi?
@@ -33,7 +29,7 @@ Ran: ... Actually, never mind.
 Ran: (I was simply trying to write the lyrics the same way I always do. I've done all I can to figure out why the others don't understand them...)
 Ran: (Did I really have us five in mind when I was writing?)
 Ran: ... I just don't get it... Any of it.
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -48,7 +44,7 @@ Lisa: Moca... Is everything okay? You always complain about how much work it is 
 Moca: Hmm~... Are you sure~...?
 Lisa: I knew something was up! The way you're answering, it's like you're not even paying attention!
 Lisa: We get off at the same time today, right? Don't leave without me, you hear? You can talk to me about whatever's on your mind!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Restaurant]

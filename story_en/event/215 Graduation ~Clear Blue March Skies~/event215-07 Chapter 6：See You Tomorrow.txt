@@ -30,7 +30,7 @@ Lisa: ... Not fair... Why are you the one crying, Himari...?
 Lisa: Me too... I just told my boss I'd graduate with a smile...
 Lisa: If you're crying... I'll cry too...
 LAYER (Rei): Oh? Lisa-san and... Himari-chan?
-(Black cut)
+(Black transition)
 LAYER (Rei): I see. So that's what happened.
 Lisa: Ahaha~... I can't believe you saw something so embarrassing.
 Himari: Sniff... Sob...
@@ -52,7 +52,7 @@ LAYER (Rei): Being one makes me really happy. Please let me be one from now on t
 Lisa: LAYER... Mhm. Of course.
 Lisa: Huh...? Ahaha, what's happening...? My tears are falling again... This is so weird~...
 Lisa: ... Himari, LAYER, stop making me cry...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -92,5 +92,5 @@ Yukina: It has been a wonderful three years.
 Kasumi: I'm glad!
 Kasumi: Alright, please look forward to the surprise tomorrow!
 Yukina: Of course. I cannot wait.
-(Black cut)
+(Black transition)
 (Background change)

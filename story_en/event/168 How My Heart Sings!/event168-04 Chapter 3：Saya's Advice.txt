@@ -24,7 +24,7 @@ Rimi: Huh? What...?! W-what do we do, Kasumi-chan, O-Tae-chan? We're being swarm
 Kasumi: Here we go! The excitement is building! Come on over, everyone! We're gonna put on a play for you!
 Tae: Grandma Rimi, I'm heading out to slay the ogres. Could you mow the lawn in my absence?
 Rimi: Wh-what...? We've started already...?! G-gosh... I don't know what to do...
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Hours Later]
@@ -41,7 +41,7 @@ Rimi: It does too. It smells like...
 Rimi: Chocolate cornets! From Saya-chan's bakery!
 Kasumi: Hey, seeing as we're already here, we might as well drop by. We've earned a treat!
 Rimi: Okay! Sounds good to me!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yamabuki Bakery]
@@ -50,7 +50,7 @@ Saya: Welcome...! Oh, Kasumi and Rimi-rin? You don't normally come by at this ho
 Kasumi: Yeah! Rimi-rin and I were performing a play at the park!
 Saya: R-really...?
 Rimi: Yes, you see...
-(Black cut)
+(Black transition)
 Saya: Emcee training, huh? Interesting. That explains why you were laughing so loudly at school today, Rimi-rin.
 Rimi: Y-yes...
 Saya: Still, I remember you speaking without any hesitation when we gave self-introductions on the first day of our second year. Can't you do the same thing again?

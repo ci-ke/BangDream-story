@@ -6,7 +6,7 @@ event192-05 第４話: ビター・ベター・メモリー
 
 有咲: 『今日は、ミュージックスクールで同じピアノコースの子に 遊びに行こうとさそわれました』
 有咲: 『おばあちゃんとやくそくをしている日だったのでことわったら、 また今度遊ぼうねと言われました』
-(White cut)
+(White transition)
 (Background change)
 有咲の祖母: まあ、お友達ができたんだね
 有咲: 友達っていうか…… ちょっと話したりするくらいだよ
@@ -15,7 +15,7 @@ event192-05 第４話: ビター・ベター・メモリー
 有咲: ばあちゃん……？
 有咲の祖母: ピアノが上手になるより、卵焼きを上手に作るより大事なこと。 わかったかい、有咲
 有咲: ……ん。わかった
-(White cut)
+(White transition)
 (Background change)
 
 [花咲川女子学園 2-A教室]
@@ -56,22 +56,22 @@ event192-05 第４話: ビター・ベター・メモリー
 有咲: ………………
 香澄: 有咲！ 私たちのために、そんな嘘つかなくていいよ！
 有咲: 嘘……
-(White cut)
+(White transition)
 (Background change)
 ？？？: ――ばあちゃんの嘘つき！
-(White cut)
+(White transition)
 (Background change)
 有咲: ……あれ……？
 りみ: どうしたの、有咲ちゃん？
 有咲: 確か、前にも…… こんなこと、あったような……
 たえ: ？ あったっけ、こんなこと
 有咲: いや、みんなとじゃない…… みんなに出会う、もっともっと前に……
-(White cut)
+(White transition)
 (Background change)
 ？？？: ――おばあちゃん、急な用事が入っちゃって……
-(White cut)
+(White transition)
 (Background change)
 有咲: ――そっか……そういうことだったんだ…… あの時ばあちゃんは……
-(Black cut)
+(Black transition)
 (Background change)
 有咲: 私のために、約束を破ったんだ……

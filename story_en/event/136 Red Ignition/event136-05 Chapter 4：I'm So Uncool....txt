@@ -19,7 +19,7 @@ Tsugumi: Huh? Ah. No, it's nothing!
 Tsugumi: Actually, I was thinking of going to buy a drink, but would you like one, Tomoe-chan?
 Tomoe: Ah. Then I'll come with you. I wanna get some fresh air.
 Himari: We'll be waiting here!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Outside the Live House]
@@ -75,4 +75,4 @@ CHU² (Chiyu): That is fine. I don't particularly need your forgiveness.
 CHU² (Chiyu): Anyhow, I must be taking my leave. Farewell.
 Tomoe: W-wait... Argh!
 Tsugumi: Tomoe-chan...
-(Black cut)
+(Black transition)

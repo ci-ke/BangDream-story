@@ -21,7 +21,7 @@ Lisa: Recently whenever I see you... I think about the past. When we used to per
 Lisa: You were already so good at singing, and I... I had to practice so hard to keep up with you... But it was always so much fun...
 Yukina: I don't want to hear about the past. I have to go... I have things to do.
 Lisa: Yukina...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hikawa Residence - Sayo's Room]
@@ -39,7 +39,7 @@ Sayo: A text from Imai-san? ... What is this, a costume...? "Noble Knights of Da
 Sayo: Udagawa-san's idea from before... Sigh. I know we probably do need costumes, but... Perhaps I should tell her to cut the backstory.
 Sayo: ... Honestly. Just wasting all our time again.
 Sayo: (Roselia must become the best band it can possibly be. And me... I cannot let Hina be the better guitarist...!)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Minato Residence - Living Room]
@@ -51,7 +51,7 @@ Yukina: No. I'm fine.
 Yukina's Mom & Dad: ......
 Yukina: ......
 Yukina: (They know why I'm out so late every night. But they'll do anything to avoid bringing it up...)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Minato Residence - Yukina's Room]
@@ -60,7 +60,7 @@ Yukina: (Dad threw away all of his old music magazines... but I managed to keep 
 Yukina: ......
 Yukina: (I am going to become bigger than he ever was and... I am going to make him smile again...)
 Yukina: That's why... I don't have time for worries...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shirokane Residence - Rinko's Room]
@@ -70,7 +70,7 @@ Ako's Chat: Sayo-san said something a little more stylish would better suit the 
 Rinko: Stylish... Perhaps I did lean a little too close towards Ako-chan's own tastes…
 Rinko: (I've never been asked to do something like this by anyone other than Ako-chan before... I have to do my best...)
 Rinko: Costumes to suit all five of us...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Udagawa Residence - Living Room]
@@ -81,7 +81,7 @@ Ako: Yeah! We're gonna show the world our own musical style.
 Tomoe: That's got to be the best thing about being in a band, right? That feeling of coming together as one...
 Ako: I know what you mean! I started out thinking I wanted to become cool like you, sis... but now I feel like I really found my own place with Roselia!
 Ako: Ah... But Yukina-san still hasn't replied to me yet...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Imai Residence - Lisa's Room]
@@ -92,7 +92,7 @@ Lisa: ... Yeah, I didn't think so...
 Lisa: (We always used to talk across our balconies like this when we were kids... but recently...)
 Lisa: ......
 Lisa: (Oh, Yukina... What is really going on behind your curtains...?)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Minato Residence - Yukina's Room]

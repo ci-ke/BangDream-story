@@ -17,7 +17,7 @@ Staff: Pastel＊Palettes, get ready to go live!
 Maya: Here it is...!
 Aya: ... Come on. Let's go!
 All: Okay!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Onstage]
@@ -30,7 +30,7 @@ Audience Member: Is she lip-syncing again?
 Aya: ~~♪
 Audience Member: ... Wait, that note was off just then. Maybe she is really singing this time!
 Audience Member: They're really playing those instruments, too. An idol group that actually performs like a band? That's amazing!
-(Black cut)
+(Black transition)
 Aya: My name is Aya and I'm the vocalist for Pastel＊Palettes! Thank you all so much for coming today! But now... I'd like to make an apology.
 Aya: In our debut performance... we didn't really sing or play our instruments. We lied to our precious fans... and I just feel terrible. I'm really sorry, everyone!
 Aya: But for today's show, we've all been practicing really hard... and we are ready to perform for you completely live!
@@ -58,7 +58,7 @@ Audience Member: Me too! Pastel＊Palettes sure know how to pick 'em!
 Aya: (Amazing... The whole event suddenly feels so different...!)
 Chisato: So let's get back to our, of course 100% live, performance. Aya-chan, if you would be so kind.
 Aya: O-okay! Here we go guys~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]

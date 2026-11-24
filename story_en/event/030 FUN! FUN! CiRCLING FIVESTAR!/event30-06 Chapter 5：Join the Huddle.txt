@@ -10,7 +10,7 @@ Saya: Marina-san, we're back~.
 Marina: Oh, hey there! How was it? Did you get to stop by a lot of booths?
 Saya: Yep. We got to see a good number of them, thanks to you... Right, Kasumi?
 Kasumi: ... And you know what happened, Marina-san?!
-(Black cut)
+(Black transition)
 Marina: Oh, I see. That's quite something... You girls did go through the trouble of making the flyers by hand, after all...
 Kasumi: Man, did that throw me for a loop! But after hearing what O-Tae had to say, I realized we have to work hard! I guess you can say it got me fired up instead!
 Marina: Yeah! And that's what makes you Kasumi-chan!
@@ -50,7 +50,7 @@ Marina: ... A-alright, I will... It's kind of embarrassing with everyone looking
 Marina: ... Ahem!
 Marina: Now then, Poppin'Party! It's go hard or go home! Get pumped and rock the roof off this place!
 All: Popipa! Pipopa! Popipapa! Pipopa~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Event Venue - Stage]

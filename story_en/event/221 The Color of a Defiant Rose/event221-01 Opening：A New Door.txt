@@ -14,7 +14,7 @@ Rinko: The slow progress... might be something that can't be helped...
 Yukina: ... True. At least second period was slightly more advanced. What about your class, Rinko? You said it's taught by that professor you respect.
 Rinko: It is, and as always, class was extremely engaging... They're just so amazing at explaining pieces and teaching you how to play them...
 Yukina: Fufu, at least you seem quite satisfied, Rinko... Oh. A message from Lisa.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Campus Street]
@@ -31,7 +31,7 @@ Lisa: Huh. So, pretty much the opposite of international studies then. Ours are 
 Yukina: They sound like a good fit for you, Lisa. Anyway, do you think Harumi-san has asked us to come today to discuss the matter she mentioned previously...?
 Rinko: Hmm... Maybe everything has been finalized...
 Lisa: That has to be it! In any case, we better get going. Don't wanna be late, after all☆
-(Black cut)
+(Black transition)
 (Background change)
 
 [Music Agency - Staff Room]
@@ -80,4 +80,4 @@ Rinko: Oh, I'm sorry... I know we're discussing work now, but...
 Rinko: I'm just so happy... that we get to be involved with such a wonderful clothing brand... for our new challenge...
 Yukina: I see. Let's make sure we succeed then.
 Rinko: Yes...
-(White cut)
+(White transition)

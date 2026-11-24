@@ -16,7 +16,7 @@ Misaki: And according to the forecast, it is supposed to rain...
 Kasumi: I wonder if there will be any stands~. I really wanted to catch some goldfish before our show~...
 Kokoro: There's no point in worrying about that now! Let's just head over and see for ourselves!
 Kasumi: Yeah! You're right! Okay, shrine! Here we come~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shrine - Entry Path]
@@ -42,7 +42,7 @@ Misaki: ... Sigh~.
 Kasumi: Come on, guys! Hurry! Excuse me~! Could I get a candy apple, please~?
 Kokoro: Kasumi, I want one too!
 Misaki: Sigh~, this is too much... It's like they're just asking for me to make wisecracks. I'd be here all day trying to keep up with them...
-(Black cut)
+(Black transition)
 Kokoro: Mmm~!! That was so good! I love candy apples now!
 Kasumi: Weren't they delicious~? I think that was the best candy apple I've ever had!
 Misaki: Don't you think that might be because you've never eaten the two ingredients together before?
@@ -50,7 +50,7 @@ Kasumi: That's probably it! I can't believe I've always eaten them separately. W
 Kokoro: Hey, Kasumi, I want to try that goldfish thing you were talking about! Where's the stall for that?
 Kasumi: Ah, goldfish scooping, right?! We should do that right away, or else we might not have time before the show!
 Kasumi: Let's see... Now where could it be...? Ah! There it is! Come on, Kokoron! Let's go!
-(Black cut)
+(Black transition)
 Kokoro: So this is the goldfish game! Wow~, look at them all!
 Kasumi: I know, they're so cute~! All you have to do is grab the fish from this tank! Excuse me, Kokoron and I would like to play one game each, please!
 Booth Worker: Sure. Good luck.

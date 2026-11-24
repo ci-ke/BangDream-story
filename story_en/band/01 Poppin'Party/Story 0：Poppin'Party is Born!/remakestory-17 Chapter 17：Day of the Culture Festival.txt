@@ -18,7 +18,7 @@ Saya: A letter? From Kasumi...?
 Saya: Mom, this- Huh?! Are you alright?! You look so pale!
 Saya's Mom: Yeah, I'm fine... I just have to rest a little...
 Saya: ...! Mom!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Hallway]
@@ -28,7 +28,7 @@ Tae: Kasumi, you stopped by her house, right?
 Kasumi: Yeah, just for a second.
 Classmate: Everyone, the bread is here! Help bring it in!
 Kasumi: Ah, okay! We're coming!
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Good morning!
 Saya's Dad: Morning, Kasumi-chan. Think you could sign for the bread?
@@ -44,7 +44,7 @@ Kasumi: Huh?
 Saya's Dad: Sounds like she enjoys spending time with you all. If she's left to her own devices, she'll worry herself to death about what's happening at home. Can I ask you and your friends to keep looking out for her?
 Kasumi: Yes! Of course we will! Let her know that everything is fine over here!
 Saya's Dad: Okay, I'll be sure to tell her. Thank you, Kasumi-chan.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Class 1A]
@@ -56,7 +56,7 @@ Hanasakigawa Student: Which one would you recommend?
 Kasumi: Hmm~, the melon bread, the cream bread, the chocolate cornet, the red-bean bun, the milk danish-
 Hanasakigawa Student: Ahaha, so basically, all of them?
 Kasumi: Ehehe! Yep! Every single one!
-(Black cut)
+(Black transition)
 Rimi: H-huh? I messed up again. Ohhh, I can't get the hang of making latte art.
 Tae: Cute, a tanuki.
 Rimi: It was a panda, but then its face got all weird...

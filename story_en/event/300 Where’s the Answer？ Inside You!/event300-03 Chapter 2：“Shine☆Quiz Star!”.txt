@@ -25,7 +25,7 @@ Host: Hey now, isn’t it a little early to start celebrating?
 Performers: Ahaha!
 Maya: (Everyone laughed... Thanks to Aya-san, it looks like we’re off to a good start!)
 Host: All right, let’s kick things off with our first segment—“Flash☆Buzzer Star!”
-(Black cut)
+(Black transition)
 Host: Question 3! “Of this year’s Japanese holidays, the first is New Year’s Day—”
 Maya: (If they’re revealing the beginning up front, then the rest of the question must be asking about the last one! In that case—)
 Host: Guest team, go!
@@ -48,7 +48,7 @@ Performer B: If you get it right like that, it’s basically a confession of che
 All: Ahaha!
 Chisato: (Some shows require you to highlight the regular cast, but this program works by letting the guests shine too... that’s a relief.)
 Chisato: (Which is exactly why we need to step forward on our own.)
-(Black cut)
+(Black transition)
 Host: Question 6! “CT in CT scan stands for Computed Tomography. What does MRI stand for?”
 Hina: Oh, I know this one.
 Host: What!? Guest team!
@@ -56,7 +56,7 @@ Hina: “Magnetic Resonance Imaging”
 Host: Correct! How did you know that?
 Hina: Hmm, I think it was written in a pamphlet from my dad’s health checkup ages ago.
 Aya: The fact that you remember that is amazing, Hina-chan...
-(Black cut)
+(Black transition)
 Host: Question 9! “Among the Five Great Swords of Japan—considered the finest masterpieces among Japanese blades—Mikazuki and Dōjikiri—”
 Eve: Yes!!
 Host: The guest team is quick!

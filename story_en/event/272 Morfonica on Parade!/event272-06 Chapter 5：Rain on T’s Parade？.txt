@@ -13,7 +13,7 @@ Tsukushi: The parade stops at the castle plaza for a mini show, but that area ge
 Tsukushi: Apparently the area in front of the door where the parade comes out is a hidden gem!
 Nanami: You even looked into that? Tsu-chan, thank you so much.
 Tsukushi: No worries! I just wanted us to make fun memories together! Now let’s head over to our viewing spot!
-(Black cut)
+(Black transition)
 Toko: W-Wait, this is the hidden gem spot!? It’s the most crowded place today...!?
 Tsukushi: Huh? That’s weird... I guess it is the main parade, so maybe this is normal...?
 Mashiro: But there are way too many people here... We won’t see anything...
@@ -30,7 +30,7 @@ Mashiro: Yeah. You were so detailed when you talked about the parade earlier, it
 Nanami: Right right, I didn’t even know the parade stops for a show at the plaza.
 Tsukushi: The parade stopping for a show... Oh! Maybe!
 All: ?
-(Black cut)
+(Black transition)
 
 [Amusement Park - Central Plaza]
 
@@ -65,5 +65,5 @@ Tsukushi: I-I’m fine! Ugh~, you’re all so unfair~...!
 Toko: Well... Since you’re already crying, I’ll just say it!
 Toko: Thanks for everything, Fusuke!
 Tsukushi: That’s what I mean... You’re all too unfair~...!
-(White cut)
+(White transition)
 (Background change)

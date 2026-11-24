@@ -20,7 +20,7 @@ Yukina: So that means... you’re on a trip, then...?
 Sayo: Rather than a trip... I didn’t exactly plan for it to be one...
 Yukina: ...I’m sorry, but could you explain everything from the beginning?
 Sayo: Sorry, I’ll try to go over it step by step—
-(Black cut)
+(Black transition)
 Yukina: I see. No wonder you’re feeling disoriented... But I understand the situation now.
 Yukina: To think she’d drag you off on vacation like that... Tsurumaki-san’s boldness really is something else.
 Sayo: Yes, truly... Oh, but I’ll make sure this won’t interfere with the schedule.
@@ -56,7 +56,7 @@ Sayo: L-like this?
 Toko: Sayo-san, a little closer~! You too, Moca-san~!
 Toko: See, it looks better when we’re all squished in close!
 Moca: Okay~.
-(Black cut)
+(Black transition)
 Toko: Thank you so much! I wonder how it turned out~?
 Toko: Oh, it’s amazing! We’re all in it, and the background looks perfect too. Isn’t it great?
 Moca: Oh~... We really do look like we’re having fun...

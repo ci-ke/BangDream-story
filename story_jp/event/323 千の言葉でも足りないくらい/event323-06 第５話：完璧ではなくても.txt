@@ -20,16 +20,12 @@ event323-06 第５話: 完璧ではなくても
 千聖: （ベースを弾き続けて硬くなったこの指…… アイドルや女優としては完璧とは言えないかもしれない）
 千聖: （怪我をすることもあるし、この先弾き続ければ、 もっと形が変わるかもしれない）
 千聖: （完璧じゃない、私の指……）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 日菜: ていうか、千聖ちゃんって完璧なの？
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 千聖: そうね……きっと、完璧ではないと思うわ
 千聖: それでも私は、この指が誇らしい……ステージで滑らかに動いて、 ファンのみんなにパスパレの音を届けられる…… そんな指だから
@@ -40,7 +36,7 @@ event323-06 第５話: 完璧ではなくても
 千聖: （どうしたってブレーキをかけたがる自分はいる。 それはもう、認めるしかない）
 千聖: （でも、それでも……）
 千聖: 私の気持ちを、伝えさせてください――！
-(Black cut)
+(Black transition)
 (Background change)
 
 [後日]

@@ -12,20 +12,20 @@ event214-03 第２話: シロツメクサ
 燐子: ふふ……そういう気持ち、大事だよね……
 あこ: うんっ。 ……ライブのことも、こんなふうに進めばいいのに
 燐子: え……？
-(Black cut)
+(Black transition)
 (Background change)
 あこ: あこたち、事務所に入ってプロになったけど そんなに変わらなきゃいけないのかなぁって思ったんだ
 あこ: 持ってるアイテムもスキルも全部使って、全力で挑む。 それがRoseliaでしょ？
-(Black cut)
+(Black transition)
 (Background change)
 あこ: たくさんの人が関わってるから 『したい』ライブができないとか…… そういうの、なんかモヤモヤする
 あこ: 本当は、晴海さんやスタッフのみんな…… それにレーベルの人たちだって、 デバフになるようなものじゃないじゃん
 あこ: 本当は、あこたちを支えてくれる超超強力な バフのはずだもん
 燐子: あこちゃん……
-(Black cut)
+(Black transition)
 (Background change)
 あこ: あこはしたいな。お客さんと語り合うようなライブ
-(Black cut)
+(Black transition)
 (Background change)
 
 [数日後]
@@ -50,7 +50,7 @@ event214-03 第２話: シロツメクサ
 ？？？: ららら〜♪　らら〜〜〜♪
 リサ: ん？　子どもの声……？
 友希那: ……楽しそうな歌声ね
-(Black cut)
+(Black transition)
 (Background change)
 子供１: すっごーい！　ねえねえ、もういっかい！ もういっかい、うたって！
 子供２: こんどはいっしょにうたおう！ いくよ、せーのっ
@@ -61,17 +61,13 @@ event214-03 第２話: シロツメクサ
 リサ: ……ねえ、アタシたちもあんなふうに見えてたのかな？
 友希那: あんなふうに……？
 リサ: ほら、アタシと、友希那と、友希那のお父さんの３人で セッションしたとき
-(Black cut)
-
-(Memory cut-in)
-
+(Black transition)
+(Flashback in)
 (Background change)
 友希那の父: 友希那、歌は好きかい？
 ゆきな: うん！　だいすき！
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 友希那: ……そうかもしれないわね
 リサ: セッションしてると、いつもあっという間に 夕方になってたよね〜

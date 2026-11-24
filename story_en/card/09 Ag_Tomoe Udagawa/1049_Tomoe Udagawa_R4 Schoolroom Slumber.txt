@@ -33,7 +33,7 @@ Himari: Hmmm, I wonder where we should go~.
 Ran: Ah, there's the bell.
 Moca: Okay, take your seats~. And no sleeping during class, Tomo-chin~.
 Tomoe: Y-you don't have to tell me!
-(Black cut)
+(Black transition)
 Teacher: ... I will now continue reading. Starting on the third line of page eighty-seven...
 Tomoe: Yawn~...
 Tomoe: (Dude... Even after Moca got on my case, I'm still getting sleepy...)
@@ -41,7 +41,7 @@ Tomoe: (Only fifteen more minutes to go... You can do it... Stay awake...)
 Teacher: ... This character's state of mind as he gave this line was...
 Tomoe: (Stay awake... Stay... awake...)
 Tomoe: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]
@@ -67,7 +67,7 @@ Tomoe: Exactly, all I've got on me is one bowl of pork bone rame- Wait, pork bon
 Tomoe: Not sure where that came from, but I'm glad it's here! This should be more than enough to fill up Himari!
 Tomoe: Thank you for speaking with me, miss! I'll stop by later on my way home! All right. Hang on, Himari!
 Woman: Tomoe-chan, you'll spill your bowl if you run like that~!
-(Black cut)
+(Black transition)
 Tomoe: Mmm, this ramen smells good...! Better get it to Himari while it's still warm!
 Moca: Oh-hoh~? Tomo-chin, where are you going in such a hurry~?
 Tomoe: Moca?!
@@ -78,15 +78,15 @@ Moca: You sure? They've got the latest volume of that series you're collecting~.
 Tomoe: "Slam Dunks at Sunset"?! Right, I think I remember now...!
 Moca: Uh-huh. So yeah, come join me~.
 Tomoe: ... Well, maybe if I pop in and out really quick...
-(Black cut)
+(Black transition)
 (Background change)
 Himari: Ugh, I'll have to go through my shift on an empty stomach~. What am I gonna do, Tomoe~?!
-(Black cut)
+(Black transition)
 (Background change)
 Tomoe: No, I can't...! If I don't get this ramen to Himari, she's going to waste away!
 Tomoe: Sorry, Moca! It'll have to wait until next time!
 Moca: Alright, then~. See you, Tomo-chin~.
-(Black cut)
+(Black transition)
 Tomoe: Huff, puff... Hang in there, Himari...!
 Ran: Tomoe. Perfect timing.
 Tomoe: Ran, you too?!
@@ -104,7 +104,7 @@ Ran: Uncontrollable heat... Deep, richly colored clouds... Not bad.
 Tomoe: Hold on, did you just come up with some lyrics?!
 Ran: Yeah. Thanks to you, I can finally move forward.
 Tomoe: W-well, that's a relief! Alright, contact me if you run into any more trouble!
-(Black cut)
+(Black transition)
 Tomoe: Huff, puff...! Get ready to chow down on this pork bone ramen, Himari...!
 Tsugumi: I thought fall had already set in, but it's unusually hot today. I'd better hurry and water these so I can get back to helping Mom...
 Tomoe: Whoa, that's cold!
@@ -117,7 +117,7 @@ Tomoe: No, it's okay! So long as Himari's ramen is safe and sound!
 Tomoe: Anyway, I've gotta run! Himari is starving and needs my help!
 Tsugumi: Himari-chan?! Oh no...! Go get it to her right away, Tomoe-chan!
 Tomoe: I will! Thanks~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -128,7 +128,7 @@ Himari: Tomoe, that was fast...! Wait, is that bowl what I think it is...?!
 Tomoe: Huff, puff... I made it before your shift started...! Here, eat up. Piping hot pork bone ramen!
 Himari: Awww, for me...?! Thank you, Tomoe~!
 Tomoe: Haha, you're too much, Himari! Hahahaha...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Class 2A]
@@ -145,4 +145,4 @@ Himari: Yay~! I've been wanting some ramen since this morning!
 Tomoe: ... Oh well, whatever.
 Himari: Hey, what are you getting, Tomoe?
 Tomoe: Hm? Pork bone ramen for me, of course!
-(Black cut)
+(Black transition)

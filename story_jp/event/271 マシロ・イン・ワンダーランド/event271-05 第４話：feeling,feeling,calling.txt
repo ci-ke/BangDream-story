@@ -5,7 +5,7 @@ event271-05 第４話: feeling,feeling,calling
 (Character: 戸山香澄, 花園たえ, 倉田ましろ, 八潮瑠唯, 長崎そよ)
 
 つくし: ありがとうございましたー！
-(White cut)
+(White transition)
 (Background change)
 ましろ: ……あの、私が羽沢珈琲店にいる間、 たえさんは何をしてたんですか……？
 たえ: 私？　お店の前に着いたら、つくしに声かけられて。 みんなで話してたんだ
@@ -79,5 +79,5 @@ event271-05 第４話: feeling,feeling,calling
 香澄: も～！　どうしてそんなこと言うの！？ ましろちゃんもいなきゃ始まんないよ！
 ましろ: か、香澄さん、それってどういう……
 香澄: ――だってましろちゃんも、一緒に歌うんだもん！
-(Black cut)
+(Black transition)
 (Background change)

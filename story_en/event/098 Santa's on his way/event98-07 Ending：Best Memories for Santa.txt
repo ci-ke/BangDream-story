@@ -10,7 +10,7 @@ Michelle (Misaki): Huff... Puff... Huff...
 Michelle (Misaki): Hagumi~! Where are you~? C'mon, Hagumi~!
 Michelle (Misaki): Huff... Puff... Huff... I can't run in this outfit much longer... I need a break...
 Michelle (Misaki): I'll just pop into this alley for a second...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area - Back Alley]
@@ -34,10 +34,10 @@ Misaki: (I mean, she's not wrong, but... I'm not Santa...)
 Misaki: (Do I just come out as Michelle...? No, that's not right... Then Hagumi will just go back to looking...)
 Hagumi: C'mon, if you're Santa, say something!
 Misaki: (Wh-what am I supposed to do...?)
-(White cut)
+(White transition)
 (Background change)
 Kanon: All of that love and kindness that we receive on Christmas... Don't you think the people that deliver those feelings to us could be called "Santa?"
-(White cut)
+(White transition)
 (Background change)
 Misaki: (That's right... Then that means...)
 Misaki: (Even I... can be Santa!)
@@ -56,7 +56,7 @@ Hagumi: Okay! Got it! Thanks so much for coming today, Santa! Make sure you foll
 Hagumi: Okay, let's go!
 Michelle (Misaki): ... Sigh~, thank goodness... Who would've thought I'd end up having to play Santa...
 Michelle (Misaki): ... Oh, shoot! I need to hurry too!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsurumaki Residence - Christmas Concert Stage]
@@ -76,7 +76,7 @@ Hagumi: Whoa! Michelle?! Where did you come from?
 Kaoru: Michelle was concerned for your safety and ventured out in search of you.
 Hagumi: What?! Really?! Thanks, Michelle! Don't worry, I found Santa and brought him back!
 Michelle (Misaki): Yeah, I know. C'mon, isn't it about time we get started? Let's get onstage.
-(Black cut)
+(Black transition)
 Kokoro: Everyone, it's Christmas today! Are you all having the best day ever?!
 Kaoru: Fufu, our sincerest apologies for the delay. We'll be sure to deliver unto you a show so intense that even the snow will melt from our fiery passion!
 Hagumi: Santa, We know you're out there~! I hope you smile lots and lots with our concert tonight! Thanks so much for Christmas every year~!
@@ -84,4 +84,4 @@ Michelle (Misaki): Now, let the Hello, Happy World! Christmas Concert begin! Ho,
 Kanon: ... Ho, ho, ho?
 Kokoro: Come on, everyone! Get up and out of your seats! Happy! Lucky! Smile!
 All: Merry Christmas~!!
-(Black cut)
+(Black transition)

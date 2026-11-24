@@ -25,7 +25,7 @@ event188-03 第２話: スポットライト・フォー・ユー
 一同: おーっ！
 麻弥: あ、そろそろみたいですね。スタンバイしましょうか
 司会進行: ――ここでなんと！　 素敵なゲストからメッセージ映像が届いております！
-(White cut)
+(White transition)
 (Background change)
 彩: 結婚パーティにご列席のみなさ〜ん、 私たち――
 Pastel＊Palettes: Pastel＊Palettesです！
@@ -36,13 +36,13 @@ Pastel＊Palettes: Pastel＊Palettesです！
 彩: だからこそ！　お祝いしたい気持ちは メッセージビデオでは収まりません！
 彩: というわけで。 今から直接お祝いの言葉をお届けしに行きま〜〜す♪
 招待客A: えっ、それってまさか――！？
-(White cut)
+(White transition)
 (Background change)
 彩: みなさん、改めましてこんにちは！　
 Pastel＊Palettes: Pastel＊Palettesです！
 招待客B: わぁっ！　ご本人登場〜！！ 本物のPastel＊Palettesだ〜〜！
 彩: それでは聴いてください。 お祝いの気持ちを込めて歌います――♪
-(White cut)
+(White transition)
 (Background change)
 
 [数分後]

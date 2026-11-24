@@ -20,7 +20,7 @@ LOCK (Rokka): (But if we challenge them with our music, then I'm sure they'll un
 CHU² (Chiyu): We're on soon, so I'll say this one last time. The staff said that if there's trouble like before, we'll be disqualified. That absolutely must not happen.
 CHU² (Chiyu): Alright, everyone... Let's go!
 All: Okay! Let's do this! Yeah!
-(Black cut)
+(Black transition)
 (Background change)
 LAYER (Rei): Hello. We are RAISE A SUILEN...
 LOCK (Rokka): (It's so tense in here... The audience seems kind of on edge...)
@@ -45,11 +45,11 @@ CHU² (Chiyu): You people don't know a single thing about me...!
 CHU² (Chiyu): I'm going to shut you up...! That's a promise!
 LOCK (Rokka): ...!
 LAYER (Rei): ...~♪
-(Black cut)
+(Black transition)
 LOCK & MASKING: Pant... Pant... Pant...
 CHU² & PAREO: ...
 LAYER (Rei): Thank you... We are RAISE A SUILEN.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tokyo R Festival Finals - Offstage]
@@ -87,6 +87,6 @@ MASKING (Masuki): To cool off!
 LOCK (Rokka): (We practiced so hard for this...! Why did things turn out this way...?)
 LOCK (Rokka): (This is not happening! RAS means everything to me... There's no way that the RAS I love... ends like this!)
 LOCK (Rokka): (I have to save us... I have to save... RAS!)
-(Black cut)
-(Black cut)
+(Black transition)
+(Black transition)
 (Background change)

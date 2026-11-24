@@ -20,7 +20,7 @@ event271-03 第２話: play,play,stray
 たえ: ……あ！　もしかしたらあそこかも。 ましろ、行こう
 ましろ: えっ！ ま、また走るんですか……！？
 たえ: うん。 このあたりで、たくさんの楽器がある場所といったら――
-(Black cut)
+(Black transition)
 (Background change)
 
 [江戸川楽器店]
@@ -55,7 +55,7 @@ event271-03 第２話: play,play,stray
 (Background change)
 たえ: ――え？　ましろ、何言ってるの？ ましろって、変な子だったんだね
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 ましろ: でも……
 ましろ: （でも……たえさんなら…… 信じてくれるかも……）
@@ -85,5 +85,5 @@ event271-03 第２話: play,play,stray
 ましろ: 楽しいかどうか、ちょっとわからないですけど……
 ましろ: でも、たえさんならきっと聴けるようになります……！ だって、あんなに素敵な演奏をするんですから！
 たえ: うん、ありがと
-(Black cut)
+(Black transition)
 (Background change)

@@ -21,7 +21,7 @@ Hagumi: Wow! How did she do that...?!
 Kokoro: She must've used her famous magic!
 Happy Phantom Thief (Kaoru): Fufu... You have my word that I shall return to claim that which is precious.
 Happy Phantom Thief (Kaoru): Until that time, however, I bid you farewell!
-(Black cut)
+(Black transition)
 Hagumi: She disappeared...
 Kokoro: Misaki! Show us the letter!
 Misaki: S-sure...
@@ -62,7 +62,7 @@ Misaki: Huh... You would say that, wouldn't you? You've always been this way.
 Kaoru: Such is the nature of the individual known as Kaoru Seta. I do appreciate your concern, however.
 Kaoru: In any case, you should rejoin the others. There is much work to be done on my part.
 Misaki: ... Alright. Good luck.
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: We're ready for you, Miss Thief! You're welcome to strike from anywhere~!
 Hagumi: We'll stop you no matter what~!

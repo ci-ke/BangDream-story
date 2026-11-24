@@ -37,18 +37,14 @@ Gacha phrase: いつも蘭とは 真っ直ぐ向き合っていたいんだ
 つぐみ: あはは…… でも、ひまりちゃんがいれば本当に大丈夫だと思うな
 つぐみ: どんなときでも、ひまりちゃんは 私たちを私たちらしくいさせてくれるもん
 蘭: たしかに…… この前の話し合いの時もそうだったっけ
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 ひまり: よーし、それじゃAfterglow会議始めるよ～！
 巴・モカ・つぐみ・蘭: ………………
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 蘭: あの一言でガラッと空気が変わって、 余計な力が肩から抜けて話せた気がする
 ひまり: ホント？　そういうつもりで言ったわけじゃなかったんだけど そう言ってもらえてよかったよ～
 蘭: ひまりってさ、あたしたちが躊躇ってるときこそ 一歩踏み出してくれるんだよね

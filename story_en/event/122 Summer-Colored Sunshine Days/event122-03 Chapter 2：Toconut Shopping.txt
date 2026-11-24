@@ -12,7 +12,7 @@ Ran: Thanks, Tsugumi.
 Tomoe: Until it's time to hop on the water slide, let's check out some other stuff! Where should we go first? The lazy river?
 Himari: Ah, let's look at the shopping area first! We'll have more fun if we pick up some things!
 Tsugumi: Fufu. Let's go!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Toconut Park - Shopping Area]
@@ -40,7 +40,7 @@ Moca: Oho~, so you bought that water gun, after all.
 Ran: I tried to talk her out of it...
 Tomoe: C'mon, we're at the pool. You can't have fun at the pool without one of these! And besides, this thing is freaking cool!
 Tsugumi: Ahaha... You both wanted to buy something cool, but you ended up with totally different things...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Toconut Park]

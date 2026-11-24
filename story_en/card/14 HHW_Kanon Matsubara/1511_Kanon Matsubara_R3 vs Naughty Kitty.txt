@@ -16,7 +16,7 @@ Cat: Meow!
 Kanon: I knew it. What are you up to today? Out on a walk?
 Cat: Meow!
 Kanon: You're acting like you want to play. Is it because you want to walk with me? Well, I guess you can come along for a bit.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown - Back Alley]

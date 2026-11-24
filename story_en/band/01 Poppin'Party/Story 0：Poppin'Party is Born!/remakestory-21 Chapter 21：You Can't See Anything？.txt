@@ -27,7 +27,7 @@ Arisa: As if I'd let you!
 Saya: Okay, so when will we be having our next audition?
 Kasumi: Today!
 Arisa, Rimi, Tae & Saya: Huh...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [SPACE - Lobby]
@@ -44,7 +44,7 @@ Kasumi: ...? Hey, you guys, look at that monitor!
 Arisa: The monitor? Looks like there's a band playing on it.
 Tae: They're auditioning right now. At SPACE, you're allowed to watch others try out.
 Saya: That looks like... Ah, it's CHiSPA!
-(Black cut)
+(Black transition)
 (Background change)
 Owner: Your bassist was ahead of tempo. Your drummer was clearly overwhelmed. Your guitarist and keyboardist conceal their mistakes by being flashy and high-energy.
 Natsuki, Fumika, Mayu & Satomi: ...!
@@ -53,7 +53,7 @@ Natsuki, Fumika, Mayu & Satomi: ... Yes!
 Natsuki: We did... That was everything we could possibly do at the moment!
 Owner: ... You're in.
 Natsuki: Huh...? Oh, okay! Thank you so much!
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Yay! They did it, they passed! Nice one, Nat-chan!
 Arisa: Actually...?
@@ -89,7 +89,7 @@ Hinako: Well, I guess we can wait until later for the date. I'll give you one hi
 Rimi: We have to think...?
 Yuri: There's no right way to play music. It's different for everyone. You girls will have to find what works for Poppin'Party.
 Kasumi: I have to think as hard as I can...
-(Black cut)
+(Black transition)
 
 [That Night]
 

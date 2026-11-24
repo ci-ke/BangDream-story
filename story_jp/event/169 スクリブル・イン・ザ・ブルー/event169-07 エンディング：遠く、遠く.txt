@@ -44,12 +44,12 @@ event169-07 エンディング: 遠く、遠く
 モカ: ふっふっふ。 今日のモカちゃんをなめてると、ケガしちゃうよ〜
 蘭: あれだけパン食べたんだから、その分全力出してよね
 モカ: もっちろ〜ん！　モカちゃんにどーんと任せなさーい！
-(White cut)
+(White transition)
 (Background change)
 
 [ステージ袖]
 
-(White cut)
+(White transition)
 蘭: ……モカ
 モカ: んー？
 蘭: 一緒に、もっと遠くの景色を見にいこう
@@ -57,11 +57,11 @@ event169-07 エンディング: 遠く、遠く
 蘭: ふふ、それはモカもだから
 スタッフ: Afterglowさん、お願いします！
 蘭・モカ: はい はーい
-(White cut)
+(White transition)
 (Background change)
 蘭: こんばんは。Afterglowです
 蘭: 今日も飛ばしていくから、目を離さないで
 蘭: ……みんな、行くよ
 モカ: …………
 蘭: ――♪
-(White cut)
+(White transition)

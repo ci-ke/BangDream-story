@@ -11,7 +11,7 @@ event330-07 エンディング: みんなに届くように！
 イヴ: それじゃ、いこまい！
 Pastel＊Palettes: パスパレ入魂！　バーン！！！！！
 彩: みんな、今日は本当にありがとう！ 最後まで思いっきり楽しんでいってねー！
-(Black cut)
+(Black transition)
 (Background change)
 
 [公演後]
@@ -69,5 +69,5 @@ Pastel＊Palettes: あははっ
 彩: うん。みんなで一緒に――
 彩: 残りのツアーも、全力で駆け抜けていこうね！
 一同: おー！
-(White cut)
+(White transition)
 (Background change)

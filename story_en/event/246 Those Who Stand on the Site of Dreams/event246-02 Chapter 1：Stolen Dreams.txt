@@ -40,7 +40,7 @@ Aya: … Alright. Eve-chan, let's go. Nao-san, please take care of Shino-chan.
 Eve: Uhm… Shino-san, please use this handkerchief. It hasn't been used at all so it should be clean.
 Eve: Shino-san's performance today captured my heart. It was really, really good! Please… I hope you understand that…!
 Shino: …......
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ten minutes later]
@@ -84,5 +84,5 @@ Eve: … …
 Hina: Eve-chan, aren't you gonna change?
 Eve: S- Sorry! Yes!
 Chisato: … …
-(Black cut)
+(Black transition)
 (Background change)

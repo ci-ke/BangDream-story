@@ -38,7 +38,7 @@ MASKING (Masuki): Hey, any chance you could do me a favor...?
 Yukina: Yes?
 MASKING (Masuki): Is it all right if I touch your cat ears...?
 Yukina: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Hallway]
@@ -78,4 +78,4 @@ LOCK (Rokka): Ah, could we take a photo first as proof that we found you?
 Tsugumi: Oh yeah... We have to try to look our best... right?
 Himari: I don't see any problem with that! Tsugu! Let's just try to look as cute as we can!
 Kasumi: Gimme your best smiles! Ready~? Say cheese!
-(White cut)
+(White transition)

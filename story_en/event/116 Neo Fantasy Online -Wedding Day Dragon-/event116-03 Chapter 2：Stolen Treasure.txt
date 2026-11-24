@@ -15,7 +15,7 @@ Sayo: Well, that is how games are. I expected some sort of dramatic turn of even
 Lisa: Still, everyone in the village totally adores Princes Claire, and it wants to take her away~. I won't let that happen!
 Yukina: Lisa... Aren't you getting a little too into this...?
 RinRin (Rinko): Now that the story has progressed, we should return to the castle for now. ヾ(*´ω`)ﾉﾞ
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yorbei Castle]
@@ -43,7 +43,7 @@ Demon Princess Ako (Ako): Hmmm, let's see here. It says, "Retrieve the Tiara of 
 Demon Princess Ako (Ako): Sounds like a plan to me! Just click the accept button, and...
 King of Yorbei: Excellent! You have my thanks, adventurers! The thieves who stole the Tiara of Blessing have made their hideout in the Yorbei Mines to the east!
 Demon Princess Ako (Ako): Okay~! You can count on us! Alright, everyone, let's get to work!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yorbei Village]

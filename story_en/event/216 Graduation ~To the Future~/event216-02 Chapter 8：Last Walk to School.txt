@@ -32,7 +32,7 @@ Aya: It's not. I know where you're coming from, Kanon-chan.
 Chisato: This place has been our everyday. It's where we've belonged. Of course you can't put something like that behind you so easily... But that's what today is for.
 Kanon: Yes, it is, isn't it?
 Aya: Today, we're graduating from this school...
-(White cut)
+(White transition)
 (Background change)
 
 [Haneoka Girls' Academy - Front Gate]
@@ -70,5 +70,5 @@ Kaoru: Fufu... Fear not, for I already have a plan.
 Maya: A plan? What kind of-
 Kaoru: Ah, it seems we have tarried here for too long. To our classrooms, we must go immediately.
 Maya: Right, let's hurry.
-(White cut)
+(White transition)
 (Background change)

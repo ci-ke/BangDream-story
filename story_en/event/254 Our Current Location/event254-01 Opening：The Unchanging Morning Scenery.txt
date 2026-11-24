@@ -34,7 +34,7 @@ Arisa: !?! ...Well, I mean, you’re not exactly wrong or anything... ...Yeah, I
 Kasumi: Hehehe, right, right?!
 Arisa: Ughhh, enough already! This conversation’s over! I need to hurry up and get changed!
 Kasumi: Okayyy! I’ll wait while having breakfast!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Lunch Break]
@@ -64,7 +64,7 @@ Rimi: I totally get that feeling... It’s like, knowing you’re not alone is s
 Arisa: Yeah, that’s true...
 Arisa: (There was a time when I worried that Poppin’Party might change now that we’re in our third year...)
 Arisa: (But even now, we’re still spending time together like this. And from now on too...)
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]
@@ -77,5 +77,5 @@ Teacher: Oh, Ichigaya-san. Do you have a moment?
 Arisa: Yes, what is it?
 Teacher: Ichigaya-san, have you thought about applying for a recommendation?
 Arisa: Eh...
-(Black cut)
+(Black transition)
 (Background change)

@@ -14,7 +14,7 @@ Toko: The Santa Claus charm you found at that knick-knack shop, right? Oh, you a
 Lisa: Yeah. I dunno, I just wanted to put it on right away.
 Toko: Well, it is Christmas! It goes perfectly with your bag, and it's super cute~!
 Lisa: Fufu, thanks☆
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -60,7 +60,7 @@ Lisa: Huh?!
 Lisa: She ran off... I wonder what’s up with her...
 Kokoro: Lisa~! Over here! Hurry, hurry!
 Lisa: Ah, I’m coming~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [1 Hour Later]
@@ -80,15 +80,15 @@ Kokoro: It’d be a waste if you can’t smile on Christmas, right? That’s why
 Toko: Then leave it to me! I’ll produce the most unforgettable Christmas party ever!
 Lisa: Huh?! Toko?!
 Toko: Christmas has gotta be a super hype, special kind of day! Don’t you think so too, Lisa-san?
-(White cut)
+(White transition)
 (Background change)
 Lisa: Christmas is gonna be so fun~
 ???: ...I'm not looking forward to it. Christmas is too far away...
-(White cut)
+(White transition)
 (Background change)
 Lisa: (Could that kid be staying late too...?)
 Lisa: (I don’t know for sure, but if there’s anything I can do for the kids’ Christmas...)
 Lisa: Okay~, I’ll help too. Let’s make this an awesome Christmas party, all together!
 Kokoro: Yes! Let’s make it a happy Christmas party filled with smiles!
-(Black cut)
+(Black transition)
 (Background change)

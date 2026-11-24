@@ -4,8 +4,7 @@ She dreams of the past. Still unable to sort out her feelings, MASKING heads to 
 
 (Character: Rei Wakana, Rokka Asahi, Masuki Sato, Reona Nyubara, Chiyu Tamade)
 
-(Memory cut-in)
-
+(Flashback in)
 Rei: Hey, Sato-san... right? Could you try adjusting to us a little more?
 Masuki: Why? That’d just make it boring.
 Masuki: It’s not about matching one side or the other. If we all cut loose, our sound gets way more interesting.
@@ -14,10 +13,8 @@ Rei: We’re supposed to do exactly what we’re told, how we’re told. That’
 Rei: This isn’t about what’s interesting or not.
 Masuki: Hah? Then why are you even doing music?
 Rei & Masuki: ......
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 
 [Sato Residence - Masuki's Room]
@@ -27,7 +24,7 @@ MASKING (Masuki): (Back then, it always felt like we were standing shoulder to s
 MASKING (Masuki): (But even so...)
 MASKING (Masuki): Ugh~, forget it! No point overthinking this!
 MASKING (Masuki): Time to switch gears and focus on band practice. Just focus on what’s right in front of me—
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Studio]
@@ -47,7 +44,7 @@ LAYER (Rei): PAREO, let’s go. ...You too, LOCK.
 LOCK (Rokka): Ah, right...!
 MASKING (Masuki): ......!
 MASKING (Masuki): Ughhh~~, damn it!!!
-(Black cut)
+(Black transition)
 (Background change)
 LOCK (Rokka): That was loud...
 PAREO (Reona): What happened to Massu-san just now...?

@@ -8,12 +8,12 @@ event184-01 オープニング: ライブまで、あと１ヶ月！
 
 [音楽事務所 スタッフルーム]
 
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 晴海: （この日記を書き始めて、もう１ヶ月、か。 ふふ、いろいろなことがあったな――）
-(Black cut)
+(Black transition)
 (Background change)
 
 [Roseliaデビューライブ １ヶ月前]

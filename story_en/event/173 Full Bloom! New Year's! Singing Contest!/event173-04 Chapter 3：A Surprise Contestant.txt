@@ -42,7 +42,7 @@ Chisato: You seem to have gotten quite used to interviewing people though...
 Himari: I know, but please! Let's just say the next one's going to be a bit complicated...
 Chisato: Complicated...? I'm not sure what you mean by that, but I suppose I can go with you then.
 Himari: Thank you, thank you, thank you!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Mitake Residence - Living Room]
@@ -59,7 +59,7 @@ Himari: Come on~, so what if he does? Everyone would love to see him be in the e
 Ran: And that's exactly why I'm not letting it happen! Moca's totally going to joke about it.
 Himari: Aw~, can't you just let me talk to him a bit? It'd mean so much to me~.
 Ran: I want to help you, I really do... But not this. I just can't. Sorry.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -73,7 +73,7 @@ Chisato: I don't see why you have to try to be like me when there are plenty of 
 Chisato: You might even find someone that gives you clues for finding your own style.
 Himari: Okay! I'll try searching once I get home!
 Himari: Thank you so much for all your advice!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Uehara Residence - Himari's Room]
@@ -82,5 +82,5 @@ Himari: Chisato-senpai recommended that I watch some videos, but... I'm not sure
 Himari: Hmm~... Let's start by doing a search for "greatest emcees..."
 Himari: ...?!
 Himari: Th-this is it...!
-(Black cut)
+(Black transition)
 (Background change)

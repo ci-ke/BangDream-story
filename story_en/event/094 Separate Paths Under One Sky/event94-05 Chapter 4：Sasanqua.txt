@@ -14,14 +14,14 @@ Tsugumi: Ran-chan is working really hard on her piece, so let's go check it out 
 Tsugumi: Hope to see you there.
 Tsugumi: And... sent.
 Tsugumi: Moca-chan... Please. We want to see your smiling face again...!
-(Black cut)
+(Black transition)
 (Background change)
 Moca: ...
 Moca: (I'm scared. Talking to Ran and seeing her work is terrifying. But if I don't go, everyone will be even more worried.)
 Moca: (And that... is something I really don't want.)
 Moca: "Okey-dokey~. Thanks, Tsugu~."
 Moca: Alright. I'll go.
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -40,7 +40,7 @@ Ran: The participants are all young, so their entries have a fresh sense of styl
 Tomoe: Y-yeah, that's exactly what I said~! A ton of cool stuff everywhere.
 Tsugumi: Which one is yours, Ran-chan?
 Ran: Over here.
-(Black cut)
+(Black transition)
 Moca: ...
 Ran: This is my arrangement.
 Moca: ...

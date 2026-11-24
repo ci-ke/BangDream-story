@@ -32,7 +32,7 @@ Moca: Ah. If we drink all the tea now, we won't have any to enjoy with the cake~
 Ran: ... If you want some that badly, want me to swing by my place and grab a pack?
 Tsugumi: Oh, in that case, why don't we all go with you before going to my place?
 Moca: Ran, you rock~. Thanks~.
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -75,5 +75,5 @@ Lisa: If you're already done shopping, how about we go to the cashier together?
 Ran: Sure. It should be...
 Lisa: Ah, wait! I still need to buy cookie ingredients.
 Ran: Fufu, I'll keep you company.
-(Black cut)
+(Black transition)
 (Background change)

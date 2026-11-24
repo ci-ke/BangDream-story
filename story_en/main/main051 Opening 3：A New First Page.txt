@@ -19,7 +19,7 @@ Kasumi: Yeah! It's fine, right, {{userName}}-san?
 Rimi: Fufu, Mashiro-chan, let's go hand over the notebook together then.
 Mashiro: O-okay...!
 Kasumi: Alright~, let's go!
-(Black cut)
+(Black transition)
 (Background change)
 Marina: Fufu, so that's what that was all about. Thank you, girls. This'll come in really handy!
 Tsukushi: See, Mashiro-chan, I told you they would appreciate it,
@@ -33,7 +33,7 @@ Rui: ... Very well.
 Toko: Let's see what you wrote~... "Thank you for always assisting us in our endeavors." What the heck is this? Sounds like something a mom or dad would write.
 Rui: I simply wrote down my honest thoughts.
 Nanami: Not bad. Alright, my turn now~.
-(Black cut)
+(Black transition)
 Tsukushi: "Please continue to watch over Morfonica..." There! You're the last one up, Mashiro-chan.
 Mashiro: Ngh... This is such a big responsibility because everyone will see the first page... I wonder what I should write.
 Rimi: I think it's okay to just write whatever comes to your mind.

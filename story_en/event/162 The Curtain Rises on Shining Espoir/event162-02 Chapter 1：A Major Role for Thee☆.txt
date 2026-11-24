@@ -11,7 +11,7 @@ Kaoru: Now, does my beloved grape juice agree with your taste buds? Have you cal
 LOCK (Rokka): Yes, thank you. I'm sorry you had to see me like that.
 Maya: It's fine. Anyhow, LOCK-san, what exactly happened back there?
 LOCK (Rokka): Well...
-(Black cut)
+(Black transition)
 (Background change)
 
 [One Week Earlier]
@@ -40,7 +40,7 @@ Tsugumi: Rokka-chan, everybody is nominating you, but are you okay with that?
 LOCK (Rokka): I want to live up to everyone's expectations. I will do it! Please let me do it!
 Hina: Ohh, that's the spirit! We're counting on you, Rokka-chan♪
 LOCK (Rokka): Okay! I will do my best!
-(Black cut)
+(Black transition)
 (Background change)
 Maya: So that was your first announcement just before...?
 LOCK (Rokka): Yeah~. I made a complete mess of it~! I'm so stupid~!

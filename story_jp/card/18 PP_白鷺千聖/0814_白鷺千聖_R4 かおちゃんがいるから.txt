@@ -14,7 +14,7 @@ Gacha phrase: かおちゃんは優しいね
 千聖: （みんなのよく知っているあの『瀬田薫』でもない……）
 千聖: （表情も、仕草も、すべてが別人のようね）
 千聖: （薫。あなたはやっぱり……）
-(Black cut)
+(Black transition)
 (Background change)
 
 [公演後]

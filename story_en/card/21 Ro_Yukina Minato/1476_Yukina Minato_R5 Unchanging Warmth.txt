@@ -18,7 +18,7 @@ Yukina: ...! Snow...?
 Yukina: I should probably put on a scarf.
 Yukina: ... At least it'll keep me warm now. Good enough.
 Yukina: Hm? It looks like Lisa's already here to pick me up.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Minato Residence - Entrance]
@@ -41,7 +41,7 @@ Yukina: Lisa...
 Lisa: ... There, cuteness added!
 Yukina: Hm... Thank you.
 Lisa: All good now♪ Let's head to practice~☆
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -69,10 +69,10 @@ Lisa: Hey, Yukina. You're not cold, are you? I've got some honey-ginger throat d
 Yukina: I would. Thank you.
 Lisa: Sucking on it will warm you up real good. Makes them perfect for a cold day like this♪
 Yukina: Also helps keep your throat moist... Hm?
-(White cut)
+(White transition)
 (Background change)
 Lisa: Ah! It's started snowing again~.
 Lisa: We should hurry up before it gets any worse.
 Yukina: Yes, we should.
-(White cut)
+(White transition)
 (Background change)

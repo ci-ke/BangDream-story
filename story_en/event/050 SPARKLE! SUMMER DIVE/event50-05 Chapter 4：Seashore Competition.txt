@@ -26,7 +26,7 @@ Hagumi: You're so cool, Eve-chin!
 Kokoro: Eve, you must seek out the watermelon's voice!
 Eve: Fear not, everyone! I swear to avenge you!
 Arisa: ... Vengeance for what? It's a fruit, not a villain...
-(Black cut)
+(Black transition)
 Eve: My apologies, everyone... I have failed you...
 Eve: Revenge was not had... Clearly, my blade has dulled and my training is lacking! How very disappointing...
 Arisa: It didn't help that you fell flat on your face the second you stopped spinning...
@@ -37,7 +37,7 @@ Arisa: It's not exactly rocket science, you know!
 Marina: And last but not least, it's Arisa-chan's turn!
 Eve: Arisa-san, you must seek retribution! For our sakes!
 Arisa: Enough with the vengeance talk! I mean, I'll still try my best, so...
-(Black cut)
+(Black transition)
 (Background change)
 Arisa: (Wh-... J-just being blindfolded really does throw off one's sense of direction, I see...)
 Arisa: (Okay, think... I've spun around a full five turns and two-thirds of a turn, so just another one-third of a spin should face me the correct way...)
@@ -48,7 +48,7 @@ Hagumi: Don't give up, Aa-chan! Just a bit more!
 Arisa: (The original distance was five meters... so, it should be about... here?)
 Eve: Arisa-san! Strike now!
 Arisa: ... Here goes nothin'... Yah!!
-(White cut)
+(White transition)
 (Background change)
 Hagumi & Kokoro: ...!
 Eve & Tae: ...!

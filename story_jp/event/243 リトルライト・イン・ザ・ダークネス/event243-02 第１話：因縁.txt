@@ -32,7 +32,7 @@ event243-02 第１話: 因縁
 友希那: ……申し訳ないけれど、少し時間をもらえるかしら
 友希那: 少し、１人で考えたいの
 あこ: 友希那さん……
-(Black cut)
+(Black transition)
 (Background change)
 
 [帰り道]
@@ -68,5 +68,5 @@ event243-02 第１話: 因縁
 あこ: はい……お疲れさまです……
 あこ: （友希那さんを尊重する…… あこだってそうしたいけど……）
 あこ: あこ、どうすればいいのかな……
-(Black cut)
+(Black transition)
 (Background change)

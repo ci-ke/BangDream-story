@@ -13,7 +13,7 @@ Rinko: That's because there are... a lot of books on the subject... Uhm, would y
 Sayo: That won't be necessary. I should be able to-
 Sayo: (Maybe Shirokane-san is right. Leaving this to her... would allow me to focus on other matters...)
 Sayo: ... Actually, I... could use your help. If possible, would you mind...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Thirty Minutes Later]
@@ -46,7 +46,7 @@ Aya: No way! Not at all! This is a huge help!
 Aya: Thanks so much, Sayo-chan! If we all put our heads together, I know we can pull this event off!
 Sayo: Yes, I have no doubt that we can.
 Aya: Hehehe. Alright, let's get to it~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Night]
@@ -64,7 +64,7 @@ Aya: How did you know about that...?! Wait, I know. You must have heard it from 
 Aya: Thankfully, everything is going according to plan. I'm finally starting to understand these poems and what kind of mood they evoke, so I'm having a blast!
 Chisato: Oh my, you seem fairly confident. In that case, perhaps you could read me a poem that suits the mood right now.
 Aya: Huh?! I, uhm... Ah, how about this one?
-(Black cut)
+(Black transition)
 (Background change)
 Aya: "See how clear and bright... Is the moonlight finding ways... Through the riven clouds... That, with drifting autumn wind... Gracefully float in the sky..."
 Chisato: "Moonlight peaks through the clouds drifting along an autumn wind. How can I even begin to describe the beauty of such pristine radiance?" ... How accurate was my impression?
@@ -72,7 +72,7 @@ Chisato: ... Although tonight's moon is a little hard to see behind the clouds.
 Aya: True. But it's still very beautiful.
 Chisato: Yes, I agree.
 Chisato: The two of us, viewing the same moon together. It almost feels like a moon-viewing party.
-(Black cut)
+(Black transition)
 (Background change)
 Aya: Now that sounds like fun! Maybe I should go grab some dango and tea.
 Chisato: You can do that tomorrow. As I always say, avoid skipping breakfast, late-night snacking, and eating between meals.
@@ -81,6 +81,6 @@ Aya: ... This really is something special, though.
 Aya: Sure, there aren't any snacks. And we're both in different places, but here we are... chatting with each other and staring at the same night sky.
 Chisato: It also feels somewhat strange, but... I suppose this sort of moon-viewing will do just fine.
 Aya: Agreed! Hehehe.
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)

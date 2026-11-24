@@ -24,7 +24,7 @@ Tsugumi: Really?! Thank you, Tomoe-chan!
 Tsugumi: But where do I even start...? Do you think there are textbooks for manga?
 Tomoe: There's plenty of textbooks on art, so there's got to be books about how to draw manga, right?
 Tsugumi: That's true! Okay, then let's start by going to the bookstore!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall - Bookstore]
@@ -32,16 +32,16 @@ Tsugumi: That's true! Okay, then let's start by going to the bookstore!
 Tsugumi: Hm~, where should we look first?
 Tomoe: How about we split up? I'll go check out that shelf over there.
 Tsugumi: Good idea. I'll start looking around here!
-(Black cut)
+(Black transition)
 Tsugumi: How to draw manga... How to draw manga... Hmm~, looks like it's not in the reference section... Maybe in the technical books section?
 Tsugumi: Not here either... On to the next section!
-(Black cut)
+(Black transition)
 Tomoe: Now where would I be if I was a book on drawing manga~? Maybe the manga section? That'd be pretty lucky...
 Tomoe: ... Nope, didn't think so. Oh, the next volume of this manga's finally out!
 Tomoe: ... Wait, no, that's not what I'm here for.
 Tomoe: Let's see, art books would be- Oh! I didn't know they had a photography section!
 Tomoe: What beautiful scenery... Once we find what we're looking for, I'll have to come back and grab this.
-(Black cut)
+(Black transition)
 
 [10 Minutes Later]
 

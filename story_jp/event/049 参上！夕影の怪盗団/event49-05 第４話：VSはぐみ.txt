@@ -8,7 +8,7 @@ event49-05 第４話: VSはぐみ
 
 ひまり: ……あ！　スカーレット、見てあの扉！ あそこだけセンサーが張られてないよ
 蘭: ホントだ！　怪しいね……行ってみよう
-(Black cut)
+(Black transition)
 (Background change)
 
 [弦巻家 青の間]
@@ -16,7 +16,7 @@ event49-05 第４話: VSはぐみ
 蘭: なにここ？
 モカ: ピアノが一台ある……めっちゃ青いね。 あ……ちょうちょがいる
 ひまり: この部屋なんか怖い！　 多分関係ない部屋だよね、他の部屋探そうっ
-(Black cut)
+(Black transition)
 (Background change)
 
 [弦巻家 廊下]
@@ -25,7 +25,7 @@ event49-05 第４話: VSはぐみ
 モカ: 青い部屋ばっかりあるね〜
 蘭: 次でそろそろ正解引き当てたいんだけど……
 ひまり: よし、じゃあここも入ってみよう……っ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [スイッチャールーム]

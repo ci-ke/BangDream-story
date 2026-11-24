@@ -13,7 +13,7 @@ Kasumi: Rinko-senpai~!
 Rinko: T-Toyama-san...? Do you... need something?
 Kasumi: I have a question. What kind of chocolates does Sayo-senpai like?!
 Rinko: Ch-chocolates...? I'm a little confused...
-(Black cut)
+(Black transition)
 Rinko: So... You would like to give Hikawa-san something containing chocolate as a way of thanking her for teaching you how to make a roll cake...?
 Kasumi: Yeah! That's why me and Misaki-chan are looking into the kinds of chocolate stuff that Sayo-senpai and Tsugu like!
 Rinko: I see... But... in that case, wouldn't it be better to ask them directly...?
@@ -30,7 +30,7 @@ Rinko: What else...? Um... there was the time we went to a restaurant after prac
 Rinko: And she said something about their latte being easy to drink because it wasn't too sweet...
 Kasumi: Then it might be better to go with something that isn't too sweet! Anything else?!
 Rinko: Hmm... Let's see...
-(Black cut)
+(Black transition)
 
 [10 Minutes Later]
 
@@ -53,7 +53,7 @@ Kasumi: Let's go interview her right away! We need to find out what Tsugu likes!
 Kasumi: Thanks for all the information, Rinko-senpai! Let's go, Misaki-chan!
 Misaki: Huh? W-wait, stop tugging me...! And slow down~! There's no need to rush~!
 Rinko: Fufu... Good luck.
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -77,5 +77,5 @@ Marina: Ah, I'm glad you enjoyed yourself.
 Kasumi: Yeah! That's why me and Misaki-chan decided we're gonna thank Sayo-senpai and Tsugu by making them some stuff with chocolate!
 Marina: That's great. I'm sure they'll love it.
 Kasumi: I know, right? I'm so ready to make them some yummy chocolate goodies~!
-(Black cut)
+(Black transition)
 (Background change)

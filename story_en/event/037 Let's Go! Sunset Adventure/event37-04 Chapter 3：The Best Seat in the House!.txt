@@ -26,7 +26,7 @@ Ran: And I can't take the cold anymore.
 Moca: No~, my octopus crackers... My precious octopus... crackers...
 Ran: Moca, hurry up. It's freezing.
 Moca: My octopus crackers~...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Inside The Aquarium]
@@ -35,21 +35,21 @@ Himari: Wow! The jellyfish tank is so pretty! Gotta get a snapshot of this♪ Ah
 Tomoe: Haha... You're taking pictures here too, huh...?
 Moca: Oh... Hey, look~. I see turtles and stuff over there~. Let's go~.
 Ran: Okay, sounds good.
-(Black cut)
+(Black transition)
 Tomoe: ... Cool, I think we've seen everything. What should we do next? Head out?
 Tsugumi: U-uhm... If we still have time, do you guys want to see the dolphin show? It looks like it's going to start in a little bit.
 Ran: Oh yeah... You've always been a big fan of those, haven't you, Tsugumi?
 Himari: That's right! 'Kay, since we're here, we might as well check it out!
 Tsugumi: Thank you! The signs say it's this way! Follow me!
 Moca: Ah, Tsugu~... And she's gone. We better catch up~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Aquarium - Dolphin Show]
 
 Tsugumi: Look, the bleachers up front are empty! Is everyone okay with that?
 Himari: Of course! Let's get a VIP view of the show♪
-(Black cut)
+(Black transition)
 Tomoe: Oh, it's starting! These seats are great. Getting to watch from the front is always so much more intense. This was a fantastic idea, Tsugu!
 Tsugumi: ...
 Ran: Tsugumi... Looks like you've only got eyes for the dolphins, huh...?

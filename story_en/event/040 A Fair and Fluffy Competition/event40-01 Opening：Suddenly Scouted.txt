@@ -28,7 +28,7 @@ Agent: What are you saying? More people should know about Michelle! I'd love to 
 Misaki: That's quite the dream... Especially considering it's not the music world, but the mascot world you want to see her succeed in.
 Agent: Well, I'd like more people to know Michelle's roots as Hanasakigawa's mascot... Oh! Actually, on that note, I have something I want to ask of you.
 Misaki: Oh boy, I've got a bad feeling about this...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsurumaki Residence]
@@ -50,7 +50,7 @@ Kaoru: A marvelous idea! I shall begin composing an anthem for that very purpose
 Misaki: Ah~... Haha. I'll let Michelle know how you all feel. I'm going to head over and apply then.
 Kanon: Ah, I'll come too! My mom asked me to run some errands downtown...
 Kokoro: See you later, Misaki! Make sure to let Michelle know we'll be there!
-(Black cut)
+(Black transition)
 Kanon: Everyone's so supportive of Michelle, aren't they?
 Misaki: They sure are~... Welp, I'll do what I can.
 Hagumi: M-Mii-kun~! Kano-chan-senpai!

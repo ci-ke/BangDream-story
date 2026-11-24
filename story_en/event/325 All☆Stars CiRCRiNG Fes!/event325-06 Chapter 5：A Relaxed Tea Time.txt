@@ -20,7 +20,7 @@ Hina: What a pickle~.
 Mashiro: U-um...!
 Kanon: Mashiro-chan?
 Mashiro: I... might know a good place...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Café]
@@ -40,7 +40,7 @@ Tae: That sounds good~. It's decided. I'll have that.
 Himari: Me too, me too!
 Mashiro: Oh, then I'll get that too...
 Kanon: Has everyone decided? Excuse me~! We'd like to order~!
-(Black cut)
+(Black transition)
 
 [A Few Minutes Later]
 
@@ -73,5 +73,5 @@ Mashiro: I'm so glad I'm in this band...!
 Kanon: I'm glad I got to play with all of you too. With this lineup, I'm sure we'll put on a really great show.
 Himari: All right~, let's keep this up for the real thing~!
 Kanon, Hina, Tae & Mashiro: Yeah~!
-(Black cut)
+(Black transition)
 (Background change)

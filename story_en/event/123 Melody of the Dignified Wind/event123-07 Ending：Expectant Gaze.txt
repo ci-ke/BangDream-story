@@ -19,7 +19,7 @@ Tae: Hm? Aren't you going to get something to drink? I recommend the orange juic
 Sayo: ... Perhaps she is too relaxed.
 Misaki: Ahaha... Yeah.
 Kaoru: The concert is beginning. Let us bear witness to Toko-chan's moment in the spotlight.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Stage]
@@ -40,7 +40,7 @@ Sayo: Yes, that was her best performance yet! And here comes the highlight...
 Kaoru: She poured her heart into its mastery. I am sure her performance will be splendid...
 Kaoru: Fufu, it appears words are unnecessary. The cheers are a reflection of her efforts.
 Toko: Thanks for coming~! Our next gig's gonna be super awesome, so don't miss it either, okay?
-(White cut)
+(White transition)
 (Background change)
 
 [Live House - Reception]
@@ -67,4 +67,4 @@ Sayo: We were about to go to the dressing room. Are you sure you should be out h
 Toko: Ahaha, no biggie! So, what did you think? Was I awesome?!
 Sayo: ... Fufu.
 Sayo: ... Yes, you were. It was a very good concert.
-(White cut)
+(White transition)

@@ -58,7 +58,7 @@ Gacha phrase: すごく幻想的でキレイな絵だね
 香澄: はいはーい！ そのあと、CDショップに行きたいでーす！
 沙綾: オッケ～。 ましろもそれでいい？
 ましろ: はい
-(Black cut)
+(Black transition)
 (Background change)
 
 

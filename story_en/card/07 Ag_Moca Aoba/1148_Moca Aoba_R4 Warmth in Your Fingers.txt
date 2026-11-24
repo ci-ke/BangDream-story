@@ -45,7 +45,7 @@ Tomoe: I gotta swing by the dance club real quick, so you guys go ahead without 
 Tsugumi: Sorry, I need to take care of some student council work... I'll try to wrap it up as soon as I can and meet you there.
 Himari: Okay~! We'll grab some seats for you two♪
 Tomoe: Thanks! I'll try to be there as soon as possible!
-(Black cut)
+(Black transition)
 (Background change)
 Moca: Hm-hm-hmm~♪ To think that I'd get to enjoy the latest volume and some new buns at the same time~. Lunch couldn't get any better~.
 Himari: Fufu, you look so happy. Is that manga that good?
@@ -124,7 +124,7 @@ Himari: Let's surround her, Moca!
 Moca: Alrighty, Commander Hii-chan~.
 Ran: Hey, stop it with the cold fingers... Cut it out, guys.
 Moca & Himari: Ahahahaha.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Recess]

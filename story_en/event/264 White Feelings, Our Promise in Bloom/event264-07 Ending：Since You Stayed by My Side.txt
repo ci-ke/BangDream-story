@@ -24,13 +24,13 @@ Yukina: Then I’ll be the one to reach out and guide you.
 Yukina: When one of us is lost, the other leads the way. That’s how I want to keep walking forward with you.
 Yukina: Just like you’ve always done for me.
 Lisa: Yukina...
-(White cut)
+(White transition)
 (Background change)
 Yukina: You see, my daddy's in a band!
 Lisa: A band? What's that? Can I be in one?!
 Yukina: Okay, then the three of us should have a session! All of us can play and perform together.
 Lisa: Sessions are so much fun! Your daddy is good at singing and playing instruments too!
-(White cut)
+(White transition)
 (Background change)
 Yukina: ...Lisa, do you still love music?
 Lisa: …Yeah. I love it.
@@ -55,7 +55,7 @@ Lisa: I’m crying because I’m happy...
 Yukina: Oh... I see...
 Lisa: Seriously...! You really don’t get it sometimes...
 Yukina: ...Yeah. You’re right.
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -84,15 +84,11 @@ Lisa: Hehe. I wrote some amazing lyrics, so be ready!
 Ako: Yay! I can’t wait to hear them!
 Yukina: ...Before that, may I say something? About this song... no, about the album as a whole.
 All: !
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 Sayo: I believe the album's concept should include the feeling of "challenge".
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 Yukina: ...A lot has happened since we went pro.
 Yukina: Our debut live, the national tour... collaborations... Iikura-san... and All Music Fes.
 Yukina: So many things didn’t go the way we hoped. We struggled, suffered, got hurt...
@@ -104,5 +100,5 @@ Yukina: But even so, I want to walk that path—with all of you. As challengers.
 All: Yeah! Yes! Of course.
 Yukina: ...That’s why I need to ask again.
 Yukina: Are you all ready to completely devote yourselves to Roselia?
-(White cut)
+(White transition)
 (Background change)

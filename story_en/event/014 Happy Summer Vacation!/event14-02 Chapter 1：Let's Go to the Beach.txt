@@ -11,7 +11,7 @@ Himari: I guess I'll just have to invite people from outside the band instead!
 Himari: Who should I go with... Oh, I know! Lisa-senpai!
 Himari: We haven't been anywhere together yet, so this could be the perfect chance! Where's her number... Okay, got it!
 Himari: Oh, hello, Lisa-senpai~! Are you free this weekend?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station]
@@ -24,7 +24,7 @@ Lisa: The one I wore in middle school... That's definitely not happening now~...
 Lisa: Fufu~♪ Looks like I'm going to check out some swimsuits today!
 Lisa: I may as well buy a new one~! What kind should I get...?
 Lisa: Hmm, let's see what everyone's wearing this year... Oh my god, they're all so cute♪ Guess I'll just have to try some on!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall - Cafe]
@@ -41,7 +41,7 @@ Ako: Definitely! So, why don't we go to the accessory shop next... Huh...?
 Ako: Look, Rin-rin! Do you think that's Lisa-nee in that shop over there?
 Rinko: You're right... That's Imai-san... Is she looking at... swimsuits...?
 Ako: I wonder what she's up to~. Let's go say hi!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall - Swimwear Shop]

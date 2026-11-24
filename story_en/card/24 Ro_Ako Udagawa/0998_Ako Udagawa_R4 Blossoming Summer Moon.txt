@@ -42,7 +42,7 @@ Ako: Yay~! Thanks, Rin-rin!
 Rinko: Ah- Ako-chan, it's dangerous... to hug me so suddenly.
 Sayo: Unbelievable. Be careful not to mess around too much on the day.
 Ako: Ehehe. I will!
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later - Recess]
@@ -57,7 +57,7 @@ Tomoe: Oops, there's the bell. I'd better get to class, then. Have fun with your
 Yukina: ... So, Ako did fireworks with her family recently, then?
 Lisa: Seems that way... Has she always liked fireworks this much?
 Yukina & Lisa: ...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Meanwhile]
@@ -88,7 +88,7 @@ Sayo: Udagawa-san, the fireworks will get damp if you open them all at once.
 Sayo: Please open them one bag at a time.
 Ako: Ehehe, okay.
 Rinko: Fufu... So, shall we begin...?
-(Black cut)
+(Black transition)
 Ako: Look, Rin-rin! This one changes color halfway through!
 Ako: The one Lisa-nee's holding is super bright! Ahaha, wow, wow!
 Yukina: ...
@@ -128,4 +128,4 @@ Rinko: Fufu...
 Sayo: Sigh, unbelievable.
 Lisa: Are we ready? Here we go then~. Everybody, light your sparklers together~...
 Ako: Ready... Go!
-(Black cut)
+(Black transition)

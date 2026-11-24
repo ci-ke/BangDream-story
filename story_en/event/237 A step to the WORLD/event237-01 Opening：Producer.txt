@@ -41,7 +41,7 @@ PAREO (Reona): I aim to please~♪
 CHU² (Chiyu): We're going all out from start to finish. Don't expect me to sit around and wait if you lose focus and get left behind!
 All: Alright! Sure! Okay!
 CHU² (Chiyu): Hm...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -51,7 +51,7 @@ CHU² (Chiyu): Hm...?
 CHU² (Chiyu): ... Tomomi Hayamiya, CEO and producer of Hayamiya Production...
 CHU² (Chiyu): Sigh... I really don't have the time to be wasting on someone like her.
 CHU² (Chiyu): ... Well, looks like she's here.
-(Black cut)
+(Black transition)
 Hayamiya: ... If RAISE A SUILEN will sign with us, we're prepared to agree to any terms.
 Hayamiya: What do you say, Producer Tamade?
 CHU² (Chiyu): Just call me CHU².
@@ -88,5 +88,5 @@ Hayamiya: Let me just say that I find it hard to believe that you'll be changing
 CHU² (Chiyu): What...?!
 Hayamiya: You'll know what I mean soon enough. Oh, if you happen to want to sign with us anyway, you're welcome to get in touch with me anytime.
 CHU² (Chiyu): ...
-(Black cut)
+(Black transition)
 (Background change)

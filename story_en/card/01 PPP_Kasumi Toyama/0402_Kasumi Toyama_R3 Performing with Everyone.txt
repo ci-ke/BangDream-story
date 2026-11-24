@@ -50,7 +50,7 @@ Arisa: Could you order any more meat?!
 Saya: Alright, I'll take all of your orders and call the store.
 Kasumi: Thank you, Saya~!
 Kasumi: Ahh~... Just thinking about pizza makes me so much hungrier... We can just have a tiny bit of candy while we wait for it to get here~.
-(Black cut)
+(Black transition)
 
 [30 Minutes Later]
 
@@ -101,4 +101,4 @@ Kasumi: Yawn~.
 Kasumi: How weird... I'm so ready to pass out...
 Kasumi: But I've been training to pace myself...
 Kasumi: No, I can't... Wait, why? {{userName}}-san, why is this happening? Why am I so sleepy...?
-(Black cut)
+(Black transition)

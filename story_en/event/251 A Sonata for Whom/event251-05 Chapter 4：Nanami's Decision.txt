@@ -28,18 +28,14 @@ Nanami: Ruirui, where are you going?
 Rui: There's something I have to think about, so I'm going home first.
 Rui: I'll do what I can until the end.
 Nanami: （Ah--.)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Rui: ... There's nothing you can do right now.
 Rui: I'll do what I can. So--
 Rui: Hiromachi-san, please do what you can do.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Rui: Now, excuse me.
 Toko: Just what was she going on about...? I really don't get it.
@@ -51,7 +47,7 @@ Nanami: (I understand, Ruirui. What I can do now--.)
 Nanami: Everyone, can you hear me out for a bit?
 Mashiro: Nanami-chan...?
 Nanami: You know, Ruirui has always been--
-(Black cut)
+(Black transition)
 (Background change)
 Mashiro: ... To protect us students, she became the student council president...?
 Toko: Huh? That can't be...
@@ -68,19 +64,15 @@ Tsukushi: Valentine's Day...?
 Mashiro: Last year, we made chocolates together, right? Do you remember how we talked about the previous Chairwoman-sensei?
 Nanami: Well... that's when we all praised her since she valued our independence, right?
 Mashiro: That's right. At that time, Rui-san--
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Toko: Wow, talk about an awesome chairman! They're a total saint!
 Nanami: Mhmm. They really are great.
 Rui: ...
 Mashiro: ...?
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Mashiro: She looked so conflicted. I'm sure that at that time... she knew that the Chairwoman-sensei was going to change.
 Mashiro: I guess she was thinking about how she could protect the school.
@@ -92,7 +84,7 @@ Nanami: We are also Tsukinomori students. I want to think about it together.
 Toko: ...
 Toko: ... I'm going to ask Rui. It's faster to ask her if it's true or not.
 Tsukushi: Oh, Toko-chan! Wait..!
-(Black cut)
+(Black transition)
 Toko: Rui~!!
 Rui: ? Kirigaya-san...?
 Toko: Is it true that you became the student council president to stop the Chairwoman?
@@ -103,8 +95,8 @@ Rui: That's right. I follow the rules whether I accept them or not. That will al
 Rui: But I didn't want the Tsukinomori we know to change. That's what I thought at the time.
 Toko: So, why did you do that!?
 Rui: I'm sure it's because of--
-(White cut)
+(White transition)
 (Background change)
 Rui: I wonder if it's your influence.
-(Black cut)
+(Black transition)
 (Background change)

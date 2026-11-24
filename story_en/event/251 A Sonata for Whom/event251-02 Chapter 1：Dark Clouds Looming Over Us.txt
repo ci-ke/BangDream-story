@@ -47,7 +47,7 @@ Rui: ...... You guys are really curious. Why are you trying to get involved with
 Nanami: It's normal~. We're friends.
 Rui: I see... Let's go. I don't want to be any later for practice than we already are.
 Nanami: Yeah.
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -72,18 +72,14 @@ Toko: I-it doesn't make sense! There's no way we could be convinced by that reas
 Mashiro: ... How could you...
 Mashiro: This is... This is too terrible! ...... Ugh... Ugh...
 Toko: Shiro...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Mashiro: I love Tsukinomori... I love this place that gave me confidence.
 Mashiro: So-- I want to return the favor to Tsukinomori.
 Mashiro: I want to put on a live show at Tsukinomori Music Festival that will liven up the depressed Tsukinomori...!
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
-(Black cut)
+(Flashback out)
+(Black transition)
 (Background change)

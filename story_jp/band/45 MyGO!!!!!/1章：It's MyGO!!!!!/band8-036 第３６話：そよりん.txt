@@ -23,7 +23,7 @@ band8-036 第３６話: そよりん
 愛音: やめんなよーっ！
 そよ: やめて！
 そよ: なんなの……
-(Black cut)
+(Black transition)
 (Background change)
 
 [数日後]
@@ -56,5 +56,5 @@ band8-036 第３６話: そよりん
 立希: いや……うち５人は入らない
 そよ: …………
 そよ: ……なら、うちで話す？
-(Black cut)
+(Black transition)
 (Background change)

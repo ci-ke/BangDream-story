@@ -10,7 +10,7 @@ Hagumi: I got this huge shiitake mushroom today, and I bet it’d be amazing gri
 Hagumi: Alright, once I finish the laundry, I’ll start cooking... I’m home~! ...Wait, huh?
 Hagumi: There’s a letter stuck in the door... Who’s it from?
 Hagumi: ...Oh! This is...
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: Hagumi, I’m here!
 Hagumi: Kokoron! Welcome~!
@@ -23,7 +23,7 @@ Hagumi: Yay~! Let’s do all kinds of fun stuff!
 Hagumi: We can play cards, have a pillow fight, chat a bunch, and then...
 Kokoro: Yes, let’s do it all. And if we can’t finish tonight, there’s always tomorrow and the next day!
 Hagumi: Yeah! You’re right!
-(Black cut)
+(Black transition)
 (Background change)
 Hagumi: Wow, it’s so warm when we’re in the futon together. Are you warm too, Kokoron?
 Kokoro: I am! Super warm!
@@ -51,5 +51,5 @@ Kokoro: Now then, let’s chat until we fall asleep. What should we talk about?
 Hagumi: Hmm... Oh, yeah, the other day Mii-kun was...
 Kokoro: Then next time we’ll have Kanon and Kaoru too...
 Kokoro & Hagumi: ......... ...............
-(Black cut)
+(Black transition)
 (Background change)

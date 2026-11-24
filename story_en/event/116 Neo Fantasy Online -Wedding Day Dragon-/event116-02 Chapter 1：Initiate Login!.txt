@@ -29,7 +29,7 @@ Lisa: I can't help it~.
 Sayo: Fufu... Now then, shall we  get going? I believe the event quest begins by...
 Demon Princess Ako (Ako): We have to go talk to the king in his castle.
 RinRin (Rinko): The premise is that the king is recruiting strong, capable adventurers. (`･ω･´) Let's start by heading towards the castle.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yorbei Castle]
@@ -53,7 +53,7 @@ RinRin (Rinko): (*・ω・)(*-ω-)(*・ω・)(*-ω-) Mhm♪ When I stopped by Yo
 RinRin (Rinko): I bet gathering information from the villagers will somehow trigger it to open, and we'll be able to talk to whoever is inside that room. (´∀`∩
 Demon Princess Ako (Ako): Ah, I remember a locked door on the second floor of the tavern too! Good thinking, Rin-rin!
 RinRin (Rinko): Let's head in that direction, then. (ﾟ▽ﾟ*)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yorbei Village]
@@ -65,7 +65,7 @@ Sayo: It would appear that we have spoken to everyone we can, though...
 RinRin (Rinko): Ah! Look over there. (･-･*)♪ A woman is entering the tavern! Do you think she...?
 Demon Princess Ako (Ako): ... Is she heading to the second floor?!
 Lisa: Ah! She totally is! Let's follow her!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tavern - Second Floor Room]

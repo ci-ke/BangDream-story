@@ -11,7 +11,7 @@ Student B: Hey, isn't that girl the daughter of the comedian Wakaba? I've seen h
 Student C: I think her mom is a famous actress. She's just like a princess, I guess it makes sense she goes to Tsukinomori~!
 Sakiko: ...
 Mutsumi: Saki...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hazawa Coffee]
@@ -26,7 +26,7 @@ Sakiko: Would you please tell her that I moved out?
 Mutsumi: ...
 Sakiko: Right, you would never be able to pull that off, Mutsumi.
 Sakiko: I'm going to go now. Mutsumi, you shouldn't be a message carrier. Have a nice day.
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG Cafeteria]
@@ -67,5 +67,5 @@ Soyo: ...
 Soyo: ... Can you take a look at this?
 Anon: The video on your smartphone...?
 Soyo: Yeah, the quality is a little rough, but...
-(Black cut)
+(Black transition)
 (Background change)

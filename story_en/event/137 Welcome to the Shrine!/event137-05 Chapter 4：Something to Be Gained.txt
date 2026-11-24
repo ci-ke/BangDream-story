@@ -10,7 +10,7 @@ Arisa: Do you think Yukina-senpai will be alright? I kind of get the feeling she
 Kaoru: It is difficult to say... What can be said is that she volunteered willingly. She must have reasons of her own.
 Kaoru: Fortunately, the place from which she will be handing out treats to the children can be viewed from here. Let us witness her valiant attempt.
 Arisa: A-alright...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shrine - Front]
@@ -37,18 +37,18 @@ LAYER (Rei): Handing out snacks...?
 Child A: Snacks?! Gimme, gimme~!
 Child B: I want some too~!
 Yukina: Wait... Do not push! P-please form a line...
-(Black cut)
+(Black transition)
 (Background change)
 Arisa: Hmm, is it just me, or does it look like she's starting to lose her balance... I've got a bad feeling about this. I need to go help her...!
 Visitor: Pardon me, could I have this charm?
 Arisa: Huh? Charm? Ah, yes, right away!
 Kaoru: Do not fear. I shall go to her rescue.
 Arisa: Thanks, Kaoru-san!
-(Black cut)
+(Black transition)
 (Background change)
 Yukina: I-I did not expect so many children... Everyone, please take turns. Do not push... Ah!
 LAYER & Kaoru: Careful!
-(White cut)
+(White transition)
 Yukina: LAYER... Seta-san?
 LAYER (Rei): Phew... I'm glad you didn't fall.
 Kaoru: It is fortunate we arrived in time.
@@ -62,7 +62,7 @@ LAYER (Rei): Alright, then please line up before her!
 MASKING (Masuki): LOCK, Mashiro, let's go give them a hand.
 LOCK (Rokka): Yes!
 Mashiro: Huh? You want my help too...?!
-(Black cut)
+(Black transition)
 Arisa: Yukina-senpai~! Are you okay?
 Yukina: Yes, I am fine. I am almost done handing out the snacks.
 Arisa: I see. I'm glad you're not hurt. You had me worried when you almost fell down when the kids swarmed you.

@@ -4,7 +4,7 @@ remakestory-15 第１５話: 沙綾の過去
 
 (Character: 戸山香澄, 花園たえ, 牛込りみ, 山吹沙綾, 市ヶ谷有咲)
 
-(Memory cut-in)
+(Flashback in)
 
 [１年前]
 
@@ -22,7 +22,7 @@ remakestory-15 第１５話: 沙綾の過去
 沙綾: いいじゃん！　かわいいかも！
 夏希: じゃあダッシュで行くぞー！
 沙綾: あ、ちょっと待ってよ、ナツ〜！
-(White cut)
+(White transition)
 (Background change)
 夏希: やっばい！　マジやっばい！　どうしよう〜！
 真結: うう、すっごい緊張する〜
@@ -51,10 +51,8 @@ remakestory-15 第１５話: 沙綾の過去
 真結: 純達待ってるよ！
 文華: ライブはいいから、急いで！
 沙綾: う、うん！　ごめん！　ごめん……！
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 
 [現在]
@@ -69,7 +67,7 @@ remakestory-15 第１５話: 沙綾の過去
 沙綾: ライブの……
 クラスメイトB: 沙綾、忙しかったら、うちらが呼んでこよっか？
 沙綾: ……ううん、大丈夫。自分で行ってくる
-(Black cut)
+(Black transition)
 (Background change)
 
 [花咲川女子学園 体育館]

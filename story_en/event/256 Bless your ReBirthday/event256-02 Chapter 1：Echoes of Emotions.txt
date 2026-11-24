@@ -23,7 +23,7 @@ PAREO (Reona): Yes...
 LOCK (Rokka): Then I’ll wait! I’ll wait for you, properly...!
 CHU² (Chiyu): For now, let’s start practice. We’ll use programmed keyboard tracks for the time being.
 LAYER (Rei): Okay... Got it.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -34,7 +34,7 @@ LOCK (Rokka): I could tell PAREO was struggling, but this all feels so sudden...
 LAYER (Rei): Yeah, I didn’t expect it to turn out like this either. I think... maybe something shifted for her back then.
 LOCK (Rokka): Back then...?
 LAYER (Rei): On our way back from hanging out together... Actually, it was on the train—
-(Black cut)
+(Black transition)
 LOCK (Rokka): So that’s what happened...
 MASKING (Masuki): She wants to stay with everyone, even though she sees things differently from us, huh...?
 MASKING (Masuki): She’s always getting caught up in these nitpicky, annoying things to worry about~!

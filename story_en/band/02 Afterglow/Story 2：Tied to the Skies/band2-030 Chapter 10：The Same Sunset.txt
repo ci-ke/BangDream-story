@@ -10,7 +10,7 @@ Ran: ...
 Ran: ("I have something to tell you all. Come to the roof.")
 Ran: (... Nah. I just can't come up with the right words. What am I supposed to do?)
 Ran: Sigh... Here I am wasting time, yet again...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - School Gate]
@@ -29,7 +29,7 @@ Tomoe: ... Himari...
 Tomoe: Wanna go to the roof?
 Himari: Huh...?
 Tomoe: You know, 'cause the sunset's lookin' nice.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Roof]
@@ -49,8 +49,8 @@ Tomoe: Check this out.
 Himari: One of the photos... from Inoshima? It's the one Ran took. She used the monochrome filter, even though she was taking a picture of the sunset.
 Tomoe: Right. It came up when I was looking over our photos in the chat. It's the only one she's ever uploaded... Do you think this is what she sees when she looks at the sunset?
 Himari: Huh...?
-(White cut)
-(CG insert: card_normal_499)
+(White transition)
+(Illustration: card_normal_499)
 Tomoe: I'm... afraid...
 Tomoe: When I look at us now, I wonder if we all see the same thing when we gaze at the sky. I wonder if Ran... if you all like to watch the sun set...
 Tomoe: What if everything just keeps changing...?
@@ -58,7 +58,7 @@ Himari: T-Tomoe! Don't talk like that! That's not gonna happen! I'm sure of it!
 Tomoe: But look! We've been friends for so... so long, and now we can't understand each other?! How are we supposed to deal with something like that?!
 Tomoe: I can't stand to go through this kind of change... It's just too scary for me.
 Himari: Then don't! You don't have to!
-(White cut)
+(White transition)
 (Background change)
 Tomoe: Himari...?
 Himari: If you don't wanna change, just stay the way you are!

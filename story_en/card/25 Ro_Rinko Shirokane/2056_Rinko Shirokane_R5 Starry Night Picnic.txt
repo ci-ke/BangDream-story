@@ -26,7 +26,7 @@ Rinko: I didn’t notice at all... Looks like they’re doing a limited-time aut
 Ako: Wow~, the pumpkin tart looks so good~! They’ve got apple pancakes too, Rin-rin!
 Rinko: Even if we head home now, the game’s still under maintenance... Want to grab something to eat...?
 Ako: Yay~! Yes, please~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Restaurant]
@@ -77,7 +77,7 @@ Ako: Oh, really!?
 Rinko: Yeah. The new area and story will still be there later...
 Rinko: Let’s go together, Ako-chan...
 Ako: Rin-rin~...! Thank you!!
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -100,7 +100,7 @@ Holy Fallen Angel Princess Ako (Ako): So 11 to 3, huh... It just turned morning 
 RinRin (Rinko): Yeah.(・ω・*)(．_．)(・ω・*)(．_．) About 10 minutes of real time left till then.
 RinRin (Rinko): Want to check out some of our old screenshots while we wait?
 Holy Fallen Angel Princess Ako (Ako): Yes, let’s!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shirokane & Udagawa Residences]
@@ -115,12 +115,12 @@ Rinko: Fufu... Thanks...
 Rinko & Ako: !!
 Rinko: Ako-chan, was that just now...?
 Ako: That was the event chime, right!?
-(Black cut)
+(Black transition)
 (Background change)
 Holy Fallen Angel Princess Ako (Ako): Okay okay, what emote are we supposed to use again~!?
 RinRin (Rinko): The picnic emote!ヾ(。>д<)シ
 Holy Fallen Angel Princess Ako (Ako): Picnic! Got it~!
-(White cut)
+(White transition)
 (Background change)
 Holy Fallen Angel Princess Ako (Ako): Whoa~!
 Holy Fallen Angel Princess Ako (Ako): Wow, it's like stars are falling!
@@ -129,7 +129,7 @@ Holy Fallen Angel Princess Ako (Ako): It’s beautiful...! Thanks, Rin-rin~!
 RinRin (Rinko): Ako-chan...(*´ω｀*)
 RinRin (Rinko): No, thank you(*ﾉωﾉ)
 Holy Fallen Angel Princess Ako (Ako): ? What's with the sudden tone?
-(White cut)
+(White transition)
 (Background change)
 Rinko: I really enjoy seeing these events with you, Ako-chan...
 Rinko: Before I met you in NFO... I used to do these alone...
@@ -146,7 +146,7 @@ Ako: If it weren’t for you, I wouldn’t have even known the conditions to tri
 Ako: So let’s keep exploring new worlds together!
 Ako: NFO’s gonna keep updating and adding more fun stuff!
 Rinko: Yeah... You're right...
-(Black cut)
+(Black transition)
 (Background change)
 Holy Fallen Angel Princess Ako (Ako): Alright, now that we’ve seen the event, it’s time to head to the new area~!
 Holy Fallen Angel Princess Ako (Ako): Hey, Rin-rin, the new area starts just past here, right?
@@ -155,5 +155,5 @@ Holy Fallen Angel Princess Ako (Ako): Whoa~, I’m getting butterflies! Hey, Rin
 RinRin (Rinko): Sounds great（*´▽`*) It’s our first step into something new.
 Holy Fallen Angel Princess Ako (Ako): Ehehe, I wonder what kind of adventure awaits us. Alright, here we go~!
 RinRin & Holy Fallen Angel Princess Ako: Ready, set...!
-(White cut)
+(White transition)
 (Background change)

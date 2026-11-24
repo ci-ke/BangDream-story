@@ -65,7 +65,7 @@ Gacha phrase: つくしちゃんって、えらいよね。 絶対に自分を�
 巴: 大ピンチ！？
 蘭: どういうこと？
 つぐみ: ええと、そんなに大げさなことじゃないんだけど、 実は――
-(Black cut)
+(Black transition)
 (Background change)
 
 

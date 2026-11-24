@@ -55,7 +55,7 @@ Gacha phrase: よーし、波打ち際まで 行ってみよ～！
 透子: 独り占め……まあ、悪くないかも？
 つくし: じゃあ、寒くないように厚着していかないとね
 七深: やった～！ じゃあ行こう～
-(Black cut)
+(Black transition)
 (Background change)
 
 [電車]
@@ -67,7 +67,7 @@ Gacha phrase: よーし、波打ち際まで 行ってみよ～！
 つくし: いい詩が浮かぶといいね、ましろちゃん
 瑠唯: ……あと１５分くらいでつきそうね
 七深: ふふ、楽しみだな～
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -94,7 +94,7 @@ Gacha phrase: よーし、波打ち際まで 行ってみよ～！
 ましろ: なんで靴、脱いでるの……？
 七深: だって…… せっかく来たんだから、冬の海のこと全部知りたくない？
 ましろ: あ、ななみちゃん……！
-(White cut)
+(White transition)
 (Background change)
 七深: あ、砂冷たいけど、思ったより冷たくないかも～。 なんか不思議な感じ～
 七深: よーし、波打ち際まで行ってみよ～！
@@ -107,7 +107,7 @@ Gacha phrase: よーし、波打ち際まで 行ってみよ～！
 透子: ほら、シロも！
 つくし: ちょ、みんなちょっと待ってよ～！ ほら、るいさんも！　見てるだけってのはなしだからね！
 瑠唯: ……わかったわ
-(Black cut)
+(Black transition)
 (Background change)
 つくし: ちょ、ちょっと休憩……
 ましろ: うう……足が冷たい……
@@ -142,5 +142,5 @@ Gacha phrase: よーし、波打ち際まで 行ってみよ～！
 七深: ふふっ
 瑠唯: ……広町さん、どうして笑っているの？
 七深: ううん、なんでもない！
-(Black cut)
+(Black transition)
 (Background change)

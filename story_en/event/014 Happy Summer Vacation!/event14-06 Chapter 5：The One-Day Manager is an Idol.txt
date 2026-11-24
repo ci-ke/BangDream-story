@@ -32,7 +32,7 @@ Rinko: ... Uh... oh... I... S-sure.
 Manager: Great, thanks, everyone! You've saved the day! Let's get started then!
 All: Okay!
 Rinko: (Wh-what... should I do...?)
-(Black cut)
+(Black transition)
 Himari: Ako-chan and I will handle the tables! Okay, Aya-san?
 Ako: Aya-senpai! What do we have to do for the tables?
 Aya: Basically just take orders, and serve the food to the customers.
@@ -40,7 +40,7 @@ Ako: Take orders, serve food... Got it! I'll give it a try!
 Himari: We can do it, Ako-chan! ... Ah, a customer is calling us. I'll go take their order!
 Aya: Thanks, Himari-chan~! Okay, Ako-chan. Why don't you take this yakisoba to that table of four over there.
 Ako: Got it~! I'll do it right now~!
-(Black cut)
+(Black transition)
 Lisa: Okay, I can handle the kitchen♪ Let's see what orders we have... Two ramens, a yakisoba, and a curry!
 Lisa: I guess I just have to heat up the curry, and I can prepare the yakisoba while the noodles boil...
 Himari: Lisa-senpai, three orders of yakisoba!
@@ -52,7 +52,7 @@ Aya: That's right~! The collaboration drinks are really popular.
 Lisa: Okay, once this yakisoba is ready, I'll go check on the drinks♪ The food orders aren't coming in so much either now.
 Aya: Really?! Great, thanks a lot!
 Lisa: Got it! Okay, drinks... They make them at the counter over there... Hmm?
-(Black cut)
+(Black transition)
 Rinko: (Wh-what... am I supposed... to do...? I've... never had a... job before...)
 Lisa: Rinko~♪ Could you give me a hand?
 Rinko: Ah... I-Imai-san...

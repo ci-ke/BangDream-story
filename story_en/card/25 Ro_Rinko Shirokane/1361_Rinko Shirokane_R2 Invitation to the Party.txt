@@ -11,7 +11,7 @@ Skill name: Illuminated by the Gentle Light
 Yukina: I wonder which shops sell Christmas decorations.
 Sayo: There's a shop with Christmas goods on the third floor. It's usually a general goods store, but it seems to turn into a Christmas specialty store this time of the year.
 Rinko: Okay... Let's go there, then...
-(Black cut)
+(Black transition)
 
 [Christmas Shop Entrance]
 

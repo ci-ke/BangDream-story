@@ -7,7 +7,7 @@ event339-07 エンディング: そうして２人は家に帰る
 RAISE A SUILEN: はぁ、はぁ、はぁ……
 レイヤ (レイ): ――ありがとうございました、 RAISE A SUILENでした……っ！
 観客: わぁああああああああああっ！！！
-(Black cut)
+(Black transition)
 (Background change)
 パレオ (令王那): はぁ……はぁ……
 レイヤ (レイ): すごい……歓声、やまないね……
@@ -29,7 +29,7 @@ RAISE A SUILEN: …………
 マスキング (ますき): お前ら、みんな…… っひでー顔……！　あははははっ
 パレオ (令王那): マッスーさんこそ……！ ふふふ……っ
 RAISE A SUILEN: あははははっ……！
-(Black cut)
+(Black transition)
 (Background change)
 
 [空港]
@@ -53,16 +53,16 @@ RAISE A SUILEN: あははははっ……！
 パレオ (令王那): はいっ！
 チュチュ (ちゆ): ふぅん……そう。 気を付けて帰りなさいよ
 パレオ (令王那): ありがとうございます。 では、いってきます！
-(Black cut)
+(Black transition)
 (Background change)
 
 [港町]
 
-(Black cut)
+(Black transition)
 (Background change)
 パレオ (令王那): お父さん、お母さん、ただいま！
 令王那の母: おかえりなさい。 旅行、大丈夫だった？　ずっと心配して――
 パレオ (令王那): お母さん
 パレオ (令王那): あのね―― 聞いてほしいことが、あるんだ
-(White cut)
+(White transition)
 (Background change)

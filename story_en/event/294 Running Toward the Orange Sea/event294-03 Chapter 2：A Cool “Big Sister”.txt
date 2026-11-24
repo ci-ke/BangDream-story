@@ -14,10 +14,8 @@ Tomoe: (No good. First, I’ll just grab my uniform from the closet—)
 Tomoe: Whoa! ...Sigh~... Seriously—why now of all times...!
 Tomoe: Sigh... okay, first gather up all the stuff that fell over...
 Tomoe: Hm...? The Nin-Vincible keychain... This is...
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Hero: —That’s far enough!!
 Tomoe & Ako: Waahh~~!! So cool~~~!!
@@ -44,14 +42,12 @@ Tomoe: After Ako stopped crying, Mom said, “You both did great,” and bought 
 Ako: Sis, you were so cool! Like a hero!!
 Ako: I’m gonna be cool like you, sis~!
 Tomoe: Seeing her smile like that made me happier than anything else.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Tomoe: (We never saw the hero defeat the villain—but that was fine. As long as Ako was smiling, that was all that mattered.)
 Tomoe: ...Can I really be the “cool big sister” today?
-(Black cut)
+(Black transition)
 (Background change)
 Ako: Ah... sis. Morning...
 Tomoe: O-oh... morning. Toast for breakfast today, huh.
@@ -67,7 +63,7 @@ Tomoe: (...There it is again—that face. Being fussed over like this just makes
 Tomoe: ...You’re kind, Ako.
 Ako: ......
 Tomoe & Ako: ......
-(Black cut)
+(Black transition)
 (Background change)
 Moca: ...Tomo-chin’s kinda late, huh~.
 Ran: ...She’ll be here soon.

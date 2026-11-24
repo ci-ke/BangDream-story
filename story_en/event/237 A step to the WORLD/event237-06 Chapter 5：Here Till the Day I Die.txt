@@ -37,7 +37,7 @@ LAYER (Rei): LOCK... Let her be for now.
 LOCK (Rokka): B-but...
 MASKING (Masuki): ...
 LAYER (Rei): Masuki...? Hey, now's probably not the best time...!
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): ... What?
 MASKING (Masuki): Uh~... I don't really know either. I just kinda came.
@@ -70,16 +70,16 @@ CHU² (Chiyu): I-I'm not...
 MASKING (Masuki): Then stop lookin' at the ground!
 MASKING (Masuki): There ain't no way for someone who always looks down to change the world!
 CHU² (Chiyu): ...!
-(White cut)
+(White transition)
 (Background change)
-(White cut)
-(CG insert: card_normal_1836)
+(White transition)
+(Illustration: card_normal_1836)
 MASKING (Masuki): The only place you should be lookin' is straight ahead with your head high and that bratty smirk on your face.
 MASKING (Masuki): Isn't that the kinda person our producer is supposed to be, CHU²?
 CHU² (Chiyu): ... You sure have some nerve telling me what to do... Who gave you the right anyway...?!
 CHU² (Chiyu): Argh~... I've had just about enough!
 MASKING (Masuki): Ow!
-(White cut)
+(White transition)
 (Background change)
 CHU² (Chiyu): That was some big talk.
 CHU² (Chiyu): Let's see if you can back it up. I'm going to work you to the bone until... no, even after we change the world.
@@ -89,7 +89,7 @@ CHU² (Chiyu): ...!
 CHU² (Chiyu): PAREO, ticket!
 PAREO (Reona): Y-yes! I assume you mean a ticket for our concert?
 CHU² (Chiyu): Of course! And get me an envelope while you're at it!
-(Black cut)
+(Black transition)
 (Background change)
 LAYER (Rei): What are you going to do, CHU²?
 CHU² (Chiyu): Issue a challenge. I'm inviting Ms. Hayamiya to our concert.
@@ -100,9 +100,9 @@ LAYER (Rei): I see... Looks like we're going to have to make sure our performanc
 LOCK (Rokka): Yes...!
 CHU² (Chiyu): We're going all out. Expect to be pushed to your absolute limits during rehearsals! You fall behind, don't expect anyone to wait!
 All: Got it! Sure! Okay.
-(Black cut)
+(Black transition)
 (Background change)
 PAREO (Reona): (Now that CHU²-sama is back to being herself, everyone is so much more focused...)
 PAREO (Reona): (If I let my worries paralyze me, I'm going to be a burden to everyone. I mustn't let that happen...!)
-(Black cut)
+(Black transition)
 (Background change)

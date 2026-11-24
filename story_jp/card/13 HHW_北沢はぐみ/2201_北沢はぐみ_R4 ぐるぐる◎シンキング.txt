@@ -9,7 +9,7 @@ Gacha phrase: うーん…… うーん……？
 
 はぐみ: コロッケサークル……じゃなかった、 下町文化研究会、楽しかったー！
 はぐみ: えーっと、次はどこにしようかな～…… ……あ！　このサークルって……
-(Black cut)
+(Black transition)
 (Background change)
 
 [アイドル研究会 部室]

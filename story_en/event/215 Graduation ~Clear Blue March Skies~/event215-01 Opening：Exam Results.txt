@@ -35,7 +35,7 @@ Aya: ... ... ...
 Aya: ... It's there...
 Aya: It's there... Thank goodness...
 Aya: Ooh~... I did it~!
-(White cut)
+(White transition)
 (Background change)
 
 [Walking Home]
@@ -81,5 +81,5 @@ MASKING (Masuki): When I heard you passed your entrance exams, I was seriously h
 MASKING (Masuki): Like, it made me wanna talk to you more through our music, y'know... There are still so many things I wanna say to you.
 MASKING (Masuki): So, let's do that again sometime!
 Maya: Masuki-san... Yes, definitely!
-(White cut)
+(White transition)
 (Background change)

@@ -29,7 +29,7 @@ Rimi: Nuh-uh!
 Kasumi: So... It has to do with me...?
 Rimi: N-no... I'm sorry...!
 Kasumi: Ah, Rimi-rin!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Recess]
@@ -62,7 +62,7 @@ Kasumi: I'll trade you too, if you want.
 Arisa: No thanks!
 Saya: Ahaha, I'm sorry. This is just too cute.
 Arisa: No it's not!
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]
@@ -77,7 +77,7 @@ Rimi: Kasumi-chan!
 Kasumi: Ohh, a tourist!
 Kasumi: Hello! I'm Kasumi, and I play the guitar!
 Tourist: What?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]

@@ -20,7 +20,7 @@ Kanon: Oh, um, there's actually something I want to ask you...
 Saya: ...? Sure, what is it?
 Kanon: Um... you wouldn't happen to have any balloons at the bakery... would you...?
 Saya: ... Uh, what?
-(Black cut)
+(Black transition)
 Saya: So they said they want to use a ton of balloons for your new song's music video, huh? Yeah, I can see how suddenly being told that might be a bit of a problem.
 Kanon: Fufu. On the flip side, though, it'll probably also make our music video really great if we can pull it off.
 Kanon: Unfortunately, we found out we don't have anywhere near enough balloons. That's why we've split up to find some, but...
@@ -82,7 +82,7 @@ Kanon: I'm sorry about the sudden call...
 Tsugumi: No, no, you don't need to apologize! Anyway, it might take some time for people to bring the balloons, so please make yourselves comfortable in the meantime.
 Tsugumi: Oh, and here's some coffee from me. On the house!
 Kanon: Wow, thank you, Tsugumi-chan!
-(Black cut)
+(Black transition)
 Tsugumi: Here you go! Including the ones we have, this should be all the balloons!
 Tsugumi: ... There isn't as much as I'd expected though. Will this be enough?
 Kanon: It's hard to say... We still might be kind of short...
@@ -107,7 +107,7 @@ Kanon: Hagumi-chan told me there's a really nice candy store around here that's 
 Tsugumi: And a candy store would have balloons for sale...!
 Saya: Ugh, I can't believe I totally forgot! She might be back by now.
 Kanon: L-let's try going to her store!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Candy Store]
@@ -140,6 +140,6 @@ Saya: We understand, Kanon-senpai. Isn't that right, Tsugu?
 Tsugumi: Together with everyone downtown, we'll be looking forward to seeing that wonderful music video of yours!
 Kanon: Saya-chan, Tsugumi-chan... Ma'am...
 Kanon: Thank you all for everything! Bye!
-(Black cut)
+(Black transition)
 (Background change)
 Kanon: Alright~, time to get busy...! Fufu.

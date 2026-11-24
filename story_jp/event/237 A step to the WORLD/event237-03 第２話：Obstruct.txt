@@ -44,10 +44,10 @@ event237-03 第２話: Obstruct
 チュチュ (ちゆ): 偶然なわけないじゃない。『Midnight-Peaky』は 早宮プロダクション所属のアーティストよ
 マスキング (ますき): それって、まさか……！
 レイヤ (レイ): うちのライブにわざと被せてきたってこと……？
-(White cut)
+(White transition)
 (Background change)
 早宮: 私の今の言葉はすぐにご理解いただけると思いますよ。 そのうえで当事務所に所属したくなったら、 いつでもご連絡ください
-(White cut)
+(White transition)
 (Background change)
 チュチュ (ちゆ): やってくれたわね、あの女……！
 ロック (六花): ど、どうしましょう？ 私たちも何かしんと……！
@@ -60,9 +60,9 @@ event237-03 第２話: Obstruct
 チュチュ (ちゆ): ……次までに調子を戻しておくこと。 これはプロデューサーとしてのオーダーよ。いいわね？
 パレオ (令王那): は、はいっ！
 チュチュ (ちゆ): OK, bye
-(Black cut)
+(Black transition)
 (Background change)
 チュチュ (ちゆ): こんなことでワタシが頭を下げに行くとでも思っているの？ RASも舐められたものね……
 チュチュ (ちゆ): 向こうがその気なら、徹底的にやってやるわ。 あんな奴の思い通りになんて、絶対ならない！！
-(Black cut)
+(Black transition)
 (Background change)

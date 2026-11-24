@@ -13,7 +13,7 @@ Lisa: Okay, well, it's been a while...
 Lisa: Ah, Yukina~? You're in your room, right?
 Lisa: You wanna come out to the balcony like we used to?
 Lisa: Sweet! Okay, then I'll be right out!
-(Black cut)
+(Black transition)
 (Background change)
 Lisa: Wow~, it really has been a long time since we last talked like this~.
 Yukina: It has indeed. So what brought this on?
@@ -34,7 +34,7 @@ Lisa: Well, you overcame that stuff, and so did I. That's all that matters, righ
 Yukina: Thank you again, Lisa. It makes me so happy to be able to talk with you like this again.
 Yukina: I don't know what would've become of me if you weren't around. I'm glad that I was able to stand on the Future World Fes stage with you. I mean it... Thank you.
 Lisa: ...
-(Black cut)
+(Black transition)
 (Background change)
 Lisa: ... I'm so glad I was able to play at Future World Fes.
 Lisa: I never gave up and always chased after you, which led me here... Everything we went through made me grow as a person. I'm so happy it all happened.
@@ -57,13 +57,13 @@ Lisa: I used to have no confidence, but butting heads with you changed that. Tha
 Yukina: I changed as well, you know. Without you, Roselia would never have been born, and I would have been hung up on my feelings about my father forever...
 Yukina: So I'm the one that should be thanking you. Thank you, Lisa.
 Lisa: Yukina...
-(Black cut)
+(Black transition)
 (Background change)
 Yukina: If there's ever a time when it seems like you're about to make the wrong choice, I'll stop you. Just like you've guided me this whole time, I want to be able to do the same for you.
 Lisa: And I still want to be there for you. Whenever you feel lost or worried, I'll be sure to lend a hand.
 Yukina: I hope that we can continue down the path that awaits us, hand in hand.
 Lisa: Yeah. I'm looking forward to it, Yukina.
-(Black cut)
+(Black transition)
 
 
 <What I Want to Do>

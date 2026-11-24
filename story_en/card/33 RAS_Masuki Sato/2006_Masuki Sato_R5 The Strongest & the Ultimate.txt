@@ -19,7 +19,7 @@ LAYER (Rei): It’s rare to see you this puzzled, CHU².
 LOCK (Rokka): Should we try playing it again? Maybe we’ll figure out what’s missing.
 CHU² (Chiyu): Sounds good. MASKING, give us a count.
 MASKING (Masuki): You got it! Let’s go!
-(Black cut)
+(Black transition)
 LAYER (Rei): Huff... huff... CHU², how was it?
 CHU² (Chiyu): Still no good. Something’s missing...
 LOCK (Rokka): What could it be...? Hmm...
@@ -62,7 +62,7 @@ LAYER (Rei): Yeah. Try thinking of yourself as a bowl of ramen...
 PAREO (Reona): I am a seasoned egg... seasoned egg...
 LOCK (Rokka): I’m chashu... heavy, rich meat...
 MASKING (Masuki): Here we go!
-(Black cut)
+(Black transition)
 CHU² (Chiyu): What was that performance...?
 LOCK (Rokka): CHU²-san, how was it...?
 CHU² (Chiyu): It was exactly what I’ve been looking for...!
@@ -73,7 +73,7 @@ MASKING (Masuki): Alright, let’s run it back before we forget how that felt!
 PAREO (Reona): Yes, PAREO~!
 CHU² (Chiyu): Wait! “Somehow it worked” doesn’t give us reproducibility!
 CHU² (Chiyu): Ramen music theory... I'm going to break it down properly, so just give me a moment!
-(White cut)
+(White transition)
 (Background change)
 
 

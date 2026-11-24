@@ -28,7 +28,7 @@ LOCK (Rokka): It's like... the mood between them is unbearable...
 MASKING (Masuki): Ah... I'm thirsty, so I'm gonna head to a vendin' machine.
 PAREO (Reona): I-I am feeling thirsty as well, so I will go with you!
 LAYER (Rei): You two~! The train is coming soon, so be careful!
-(Black cut)
+(Black transition)
 MASKING (Masuki): Hmm~... Should I get somethin' hot or somethin' cold?
 PAREO (Reona): It is hard to choose between the two during this season. As we are going to a live house, I believe a cold drink would be best...
 MASKING (Masuki): Yeah, you're right... Guess I'll go with orange juice. What about you, PAREO?
@@ -63,7 +63,7 @@ MASKING (Masuki): ... Alright! Let's hurry, PAREO! Gimme your bag!
 PAREO (Reona): Huh? But...
 MASKING (Masuki): I'm the one with more power. You just run and don't worry about anythin' else!
 PAREO (Reona): Okay!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -73,11 +73,11 @@ PAREO (Reona): Massu-san, please hurry! Faster, faster~!
 MASKING (Masuki): Rarghhh!
 High Schooler A: Eek!
 High Schooler B: What was that? They were so fast...!
-(Black cut)
+(Black transition)
 PAREO (Reona): Pant, pant, pant...! We will make it if we keep up this pace!
 MASKING (Masuki): How're ya that fast when you're wearin' thick-soled shoes?!
 PAREO (Reona): It is so I do not disappoint CHU²-sama! Love conquers all~!
-(Black cut)
+(Black transition)
 (Background change)
 PAREO (Reona): Ah! That is it. It is that bus currently stopped at the bus stop!
 MASKING (Masuki): Oh crap! It's about to leave! Hold that bus~!

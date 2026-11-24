@@ -16,7 +16,7 @@ CHU²: ...? I couldn't hear what you just said. Where are you now anyway?
 LAYER: Where, huh...? Where do you think I am?
 CHU²: Huh? Is this supposed to be some kind of guessing game?
 LAYER: Nice idea, actually. Fufu, here's the question then. "Where am I now?"
-(White cut)
+(White transition)
 (Background change)
 
 [A Few Days Earlier]
@@ -50,7 +50,7 @@ MASKING (Masuki): Exactly. Not like we can't all practice the song on a differen
 LOCK (Rokka): It's too bad we won't be together when we practice it for the first time... but I'll make sure to have my part down perfectly for when we finally do get to!
 PAREO (Reona): As will I~! Everything we can do without you, we shall do, so you can go right ahead and focus on playing with the other band♪
 LAYER (Rei): Guys... Thanks. Alright, I'll go give them a hand.
-(Black cut)
+(Black transition)
 (Background change)
 
 [... Present Day]
@@ -117,7 +117,7 @@ LAYER (Rei): Mm-hmm. We came here before we joined RAS.
 MASKING (Masuki): So I've been there with you... and it's like a planetarium...
 MASKING (Masuki): Got it! The roof of the live house!
 LAYER (Rei): Bingo!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Live House - Roof]
@@ -130,14 +130,14 @@ LOCK (Rokka): We did it, CHU²-san! We were able to figure it out by putting our
 CHU² (Chiyu): What makes you even think it was us...? It was just MASKING remembering.
 PAREO (Reona): Fufu, but it was entertaining, wasn't it? Thank you very much for the fun game♪
 LAYER (Rei): And thank you for playing along. Looking at this view from here brought back a lot of memories...
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): Before joining RAS, I'd come up here after helping out other bands and take in the sights at night.
 LAYER (Rei): Seems like ages ago... Things look so different for some reason though. Like everything's brighter.
 LAYER (Rei): The night sky, the buildings... They're all sparkling. Just like our shows.
 LAYER (Rei): Ah. I figured it out...
 LAYER (Rei): Before RAS, this used to just be another view at night. But now, I see it as something beautiful because I've experienced what it's like to be on stage with you guys.
-(White cut)
+(White transition)
 (Background change)
 MASKING (Masuki): Rei...
 LAYER (Rei): Fufu, I kind of miss you all now. Which is weird, considering we'll see each other soon enough at practice next time.
@@ -155,4 +155,4 @@ LAYER (Rei): Alright, see you later then.
 LAYER (Rei): Fufu... Gotta hurry.
 LAYER (Rei): ("Where am I now?" Huh... I just realized there's another answer.)
 LAYER (Rei): (I'm with RAISE A SUILEN now.)
-(White cut)
+(White transition)

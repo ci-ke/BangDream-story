@@ -11,12 +11,12 @@ Rimi: It's finally time, huh? I'm so excited to see everyone~.
 Tae: This is going to go great. I was already shaking with excitement at rehearsal.
 Saya: Okay, then before we change, let's get that intro corner set up!
 Kasumi: Yeah, let's do it! Our spot is right next to reception, so I'm sure everyone will take a look!
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: So let's start with this!
 Arisa: Kasumi, make sure that doesn't end up crooked, got it?
 Kasumi: I know, I know~♪
-(White cut)
+(White transition)
 (Background change)
 Rimi: Gosh, there are so many memories in these pictures.
 Kasumi: You can tell how good our lunch boxes are just from our faces in this picture!
@@ -24,7 +24,7 @@ Saya: We're making great faces in all of our pictures... It was so hard to choos
 Tae: This picture of the basement's great. It's our home base, after all.
 Arisa: Never thought my place'd end up being shown off like this...
 Saya: Alright, then next, we can put this stand here~...
-(White cut)
+(White transition)
 (Background change)
 Kasumi: That should be good! To Poppin'Party, there's no bread like Yamabuki Bakery's bread, right?
 Saya: Fufu, thanks. How about we eat these after the concert?
@@ -44,7 +44,7 @@ Arisa: Of course she would...
 Rimi: We've still got to put up this sign and poster, right?
 Tae: Leave it to me!
 Saya: I'll hold the stand steady for you.
-(White cut)
+(White transition)
 (Background change)
 Kasumi: Wow, wow!! Look how big Poppin'Party is written on this!
 Arisa: Of course it is. We made it together, didn't we? By the way, this blank poster for guest comments... What're we gonna do if no one writes anything on it?
@@ -57,7 +57,7 @@ Rimi: It's supposed to be, but... I'd like it if we could let everyone know we w
 Saya: Come on, Arisa. We'll all write something. It might help the guests feel more comfortable joining in, too.
 Arisa: Well, I guess...
 Kasumi: And now all that's left is the decorations!
-(White cut)
+(White transition)
 (Background change)
 Rimi: It looks so festive now~!
 Arisa: We really gonna be okay with this? Kinda looks childish, don't you think...?
@@ -79,4 +79,4 @@ Tae: Bring it in, Arisa.
 Arisa: Sheesh, fine.
 Kasumi: Let's make this the best show ever, everyone!
 All: Popipa! Pipopa! Popipapa! Pipopa!
-(White cut)
+(White transition)

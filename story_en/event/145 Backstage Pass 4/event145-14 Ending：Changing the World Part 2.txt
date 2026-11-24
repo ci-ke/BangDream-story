@@ -15,7 +15,7 @@ LAYER (Rei): Right! Let's have fun! That means you too, LOCK!
 LOCK (Rokka): Okay!
 MASKING (Masuki): Oh yeah. If we're takin' a break, why don't we check out that booth?
 PAREO (Reona): Oh, yes, please~! Though I think setting up is taking a bit longer than expected... Ah, here we are!
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): Wow! This is really well done!
 LOCK (Rokka): Our silhouettes look so cool!
@@ -23,13 +23,13 @@ PAREO (Reona): Hm... Is the RAS logo too big?
 MASKING (Masuki): What's wrong with it bein' big?! It stands out. I like it.
 LOCK (Rokka): Um, CHU²-san. Could we stay and watch them finish setting up?
 CHU² (Chiyu): Sure. We still have time. Witness the exhibition I envisioned coming to life in front of your eyes!
-(White cut)
+(White transition)
 (Background change)
 LOCK (Rokka): Ah, the monitor's here!
 LAYER (Rei): They'll be playing our music video on there, right?
 PAREO (Reona): Not just the video! We've set up the entire floor so that it will positively echo with the sound of our music, too!
 MASKING (Masuki): Heh... This'll get 'em real pumped up for our show!
-(White cut)
+(White transition)
 (Background change)
 LOCK (Rokka): Are those flyers the ones for today's show?
 CHU² (Chiyu): What? Why would they be for today's show? There'd be no point!
@@ -40,7 +40,7 @@ CHU² (Chiyu): Jeez, forget our next show. We've still got today's show to focus
 LAYER (Rei): Fufu. Right!
 MASKING (Masuki): Whoa! Would ya look at that!
 PAREO (Reona): Ohhh, I've been waiting for this~!
-(White cut)
+(White transition)
 (Background change)
 MASKING (Masuki): It's huge!
 LOCK (Rokka): It's ginormous!
@@ -55,7 +55,7 @@ LOCK (Rokka): I feel like we've already seen everything we discussed, though...
 PAREO (Reona): Yes, I also assumed we were finished~...
 CHU² (Chiyu): Hmph... Naïve, all of you. This is what RAS is capable of when we get serious!
 CHU² (Chiyu): Come on!
-(White cut)
+(White transition)
 (Background change)
 LOCK (Rokka): Wow~!
 MASKING (Masuki): This is... crazy.
@@ -74,4 +74,4 @@ PAREO (Reona): That's not true! With the five of us, I feel like there's nothing
 CHU² (Chiyu): Of course! We're RAS, the best band in the world! The band that's going to change the world!
 CHU² (Chiyu): You're all ready, right?
 MASKING, LAYER, PAREO & LOCK: Yeah! Yup! Yes!
-(White cut)
+(White transition)

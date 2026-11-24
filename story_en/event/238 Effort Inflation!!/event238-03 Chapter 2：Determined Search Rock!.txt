@@ -38,7 +38,7 @@ LOCK (Rokka): I can't believe you have each club's schedule in your head...! Jus
 Tsugumi: I always check it so I remember... Wait, if we don't hurry, they might go home!
 LOCK (Rokka): You're right. I'll ask them right away~!
 Himari: Whoa... Rokka is totally fired up...
-(Black cut)
+(Black transition)
 LOCK (Rokka): Pant, pant... Pant, pant... I made... the drink for everyone...!
 Tsugumi: We finished deciding the combinations!
 Himari: You guys~! Thanks a lot! You helped so much~!
@@ -55,7 +55,7 @@ Himari: Of course, I will. Thanks a lot, you two!
 LOCK (Rokka): Himari-senpai... She really cares about her underclassmen. I think that's why the manager could be honest and tell her about it.
 Tsugumi: Mhm. She never fails to look after others, after all!
 Tsugumi: Alright, let's get the entrance painting back.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Hallway]

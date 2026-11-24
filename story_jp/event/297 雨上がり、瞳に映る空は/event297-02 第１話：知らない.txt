@@ -26,7 +26,7 @@ Ave Mujicaの正体を知った MyGO!!!!!。それぞれの想いは……
 燈: ……祥ちゃん……私の歌詞は、心の叫びだって…… 自分たちの歌だ、って
 燈: けど、この曲は……
 燈: 知らない祥ちゃんの、叫び……
-(Black cut)
+(Black transition)
 (Background change)
 
 [数週間後]
@@ -38,7 +38,7 @@ Ave Mujicaの正体を知った MyGO!!!!!。それぞれの想いは……
 通行人B: わかる、睦ちゃんやばいよね！
 通行人A: ね！　今日のMフロ絶対観なきゃ！
 そよ: ……睦ちゃん……
-(Black cut)
+(Black transition)
 (Background change)
 (Background change)
 司会者: ええ〜っ！？　演奏中のやつ、あれ全部アドリブなの！？
@@ -49,7 +49,7 @@ Ave Mujicaの正体を知った MyGO!!!!!。それぞれの想いは……
 モーティス: ふふふっ♪
 (Background change)
 そよ: ……え……？
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌日]
@@ -64,7 +64,7 @@ Ave Mujicaの正体を知った MyGO!!!!!。それぞれの想いは……
 海鈴: 順調ですよ。スケジュールはテレビ出演や取材の予定で 埋まっています
 海鈴: ……燃え尽きる前の線香花火みたいですね
 立希: ……？
-(Black cut)
+(Black transition)
 (Background change)
 
 [数日後]

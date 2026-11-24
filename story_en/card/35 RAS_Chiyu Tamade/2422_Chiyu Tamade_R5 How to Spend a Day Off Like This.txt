@@ -17,7 +17,7 @@ CHU² (Chiyu): Come to think of it, she said she couldn't come today because she
 CHU² (Chiyu): Haa~...
 MASKING: CHU², you here~?
 CHU² (Chiyu): MASKING? What do you want at a time like this...?
-(Black cut)
+(Black transition)
 (Background change)
 MASKING (Masuki): Oh, you're up. How's it going?
 CHU² (Chiyu): ...Fine, I guess.
@@ -36,7 +36,7 @@ MASKING (Masuki): You've still got time in your schedule, right? You're not gonn
 CHU² (Chiyu): H-hey, wait...! I said I'm fine, didn't I?!
 MASKING (Masuki): Come on, let's go, CHU²!
 CHU² (Chiyu): MASKING! Listen to me~~~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall - Arcade]
@@ -71,7 +71,7 @@ CHU² (Chiyu): Well, that much is only natural.
 MASKING (Masuki): If you hadn't lost time at the start, you might've placed even higher. Wanna go again?
 CHU² (Chiyu): Heh heh, fine by me. Next time, I'll take first place!
 MASKING (Masuki): Haha, that's the spirit, CHU²!
-(Black cut)
+(Black transition)
 
 
 <An Unfamiliar Break, Pt. 2>
@@ -87,7 +87,7 @@ MASKING (Masuki): Glad to hear it. Guess bringing you here was worth it.
 MASKING (Masuki): Hey, do you have time after this? There's a place nearby Tomoe told me about, and I've been wanting to check it out. Come with me to just one more spot.
 CHU² (Chiyu): Oh, fine. Since we've come this far, I'll stick with you until the end today, MASKING.
 MASKING (Masuki): Thanks, CHU². Then let's get going.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Candy Store]
@@ -100,7 +100,7 @@ MASKING (Masuki): Hello, Tomoe told us about this place.
 Candy Lady: Oh, so you're Tomoe-chan's friends. Please, take your time and enjoy yourselves.
 MASKING (Masuki): Thank you. C'mon, CHU², let's head in.
 CHU² (Chiyu): Yes, pardon the intrusion.
-(White cut)
+(White transition)
 (Background change)
 MASKING (Masuki): Whoa, so this is the place everyone's been talking about...!
 CHU² (Chiyu): Huh... So this is what it looks like inside.
@@ -113,7 +113,7 @@ MASKING (Masuki): Whoa, talk about nostalgic! You put it in your mouth and blow,
 CHU² (Chiyu): What's the point of making candy play a sound...?
 Candy Lady: Fufu, there wasn't much entertainment back in the day. We'd play with them, then eat them afterward.
 CHU² (Chiyu): A toy and a snack in one... In a way, that's efficient.
-(White cut)
+(White transition)
 (Background change)
 CHU² (Chiyu): ...Oh? Hey, what's that over there?
 MASKING (Masuki): Oh, they've got katanuki too.
@@ -140,7 +140,7 @@ Candy Lady: Fufu, I'm so happy. It's been a long time since I've seen a kid enjo
 CHU² (Chiyu): ...
 MASKING (Masuki): CHU².
 CHU² (Chiyu): ...Thank you, ma'am. I appreciate the wonderful gift.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]

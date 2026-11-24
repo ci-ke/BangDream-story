@@ -32,7 +32,7 @@ Poppin'Party: オーナー！！
 まりな: これが噂の『うさコロネ』かぁ！　 ふふっ、かわいい～！　みんな絶対喜ぶよ！
 まりな: 今日は１日よろしくね！
 Poppin'Party: はいっ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [イベント会場 屋外ステージ]
@@ -64,7 +64,7 @@ Poppin'Party: はいっ！
 まりな: あ、あと怪我だけには気をつけてね
 麻弥: ご心配ありがとうございます、まりなさん。 でも羽丘演劇部の舞台監督を見くびってもらっては困ります。 みなさんのフォローを含め、こちらは任せてください！
 まりな: ふふ、そうだったね。　 それじゃあ任せたよ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [１５分後]
@@ -76,5 +76,5 @@ Poppin'Party: はいっ！
 まりな: みんな、今日まで一生懸命準備してくれて本当にありがとう。 今日はすごく忙しくて大変な１日になると思うけど…… みんなも思いっきり楽しんでね！
 まりな: では……！！ CiRCLE THANKS PARTY！　開場しまーす！
 全員: よろしくおねがいしまーすっ！
-(White cut)
+(White transition)
 (Background change)

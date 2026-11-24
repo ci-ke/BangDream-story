@@ -39,7 +39,7 @@ event02-01 オープニング: 古びたカセットテープ
 リサ、あこ: は～い
 燐子: は、はい……
 紗夜: わかりました
-(Black cut)
+(Black transition)
 (Background change)
 
 [湊家 友希那の部屋]

@@ -18,7 +18,7 @@ Saya: This way.
 Arisa: Wait, that’s...
 Kasumi: Ah...
 Rimi: Fufu. I see.
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: There it is—the gym.
 Saya: Yeah, the place where the five of us first became Poppin'Party.
@@ -40,7 +40,7 @@ Arisa: Hah!? Wait—what if clubs are using it right now...!?
 Tae: If they are, they are.
 Rimi: Come on, Arisa-chan, let’s go.
 Arisa: Geez... Just a peek, okay!?
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Wow~~~, we’ve got the whole place to ourselves~~!
 Tae: See? I told you it’d be free.
@@ -82,5 +82,5 @@ Kasumi: Great idea, O-Tae! Let’s do that!
 All: ......
 Kasumi: Alright, here we go! One, two—
 Poppin'Party: We’re Poppin’Party!!
-(White cut)
+(White transition)
 (Background change)

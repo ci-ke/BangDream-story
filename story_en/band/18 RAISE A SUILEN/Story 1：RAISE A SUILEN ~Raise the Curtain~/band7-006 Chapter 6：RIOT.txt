@@ -12,16 +12,16 @@ MASKING (Masuki): Is that one chick here? You know, the one with glasses.
 Yoshiko: Rokka-chan? She was cleaning the floor up until a second ago... Maybe she's on the stage.
 MASKING (Masuki): The stage? ... Hm? I can hear somethin' comin' from inside...
 MASKING (Masuki): Is she... playin' guitar...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Galaxy - Stage]
 
 LOCK (Rokka): Sigh~...
-(Black cut)
+(Black transition)
 (Background change)
 PAREO (Reona): Do you not have any interest in bands?
-(Black cut)
+(Black transition)
 (Background change)
 LOCK (Rokka): I...
 LOCK (Rokka): (I want bandmates who I need to be in a band with. People I can't see myself without...)
@@ -34,7 +34,7 @@ MASKING (Masuki): They need to hear your "R・I・O・T."
 LOCK (Rokka): Wh-who are you talking about...?!
 MASKING (Masuki): Come on, put this helmet on. We're goin'.
 LOCK (Rokka): G-going where?! Eek~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Studio]
@@ -64,7 +64,7 @@ LOCK (Rokka): (Th-this is amazing... I can feel their sound crashing over my bod
 LOCK (Rokka): (This is the music of RAS... Playing their songs really shows you how incredible they are...)
 LOCK (Rokka): (I must... I need to match them...!)
 CHU² (Chiyu): ...
-(White cut)
+(White transition)
 LOCK (Rokka): Huff... Puff...
 LOCK (Rokka): (I-it's been so long since I played music with others... It felt so... good...!)
 LAYER (Rei): She did well, don't you think? She's really easy to play with.

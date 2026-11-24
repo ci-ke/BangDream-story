@@ -37,7 +37,7 @@ Yukina & Lisa: Huh?!
 Marina: Fufufu. I'm just so happy today, I have the urge to play the guitar.
 Lisa: Whoa~, we've never played with you before, Marina-san! I'd love to! How about you, Yukina?
 Yukina: Fufu... Yes, absolutely.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ichigaya Residence - Basement]
@@ -67,4 +67,4 @@ Kasumi: Arisa...
 Arisa: And when we finish that... I'll play one more song with you.
 Kasumi: Okay! Ngh... Arisa... I love you~!
 Arisa: Ugh, quit hugging me!
-(White cut)
+(White transition)

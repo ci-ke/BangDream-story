@@ -15,7 +15,7 @@ Kasumi: Of course!
 Hina: Hold on, you guys~. Scuba diving sounds fun and all, but aren't you forgetting the main reason we're here~?
 Tae: Ah, right! We have to make the perfect postcards...!
 Hina: You bet we do! The ones for sale over there are specifically for the marine mailbox. Let's go.
-(Black cut)
+(Black transition)
 Hina: Time to buy postcards~! I wonder which one would be best for Sis~.
 Lisa: Wow, they've got art on them. Is this landscape from the ocean here...? So pretty~.
 Maya: Are these postcards... made from plastic? So that is how they can be taken underwater.
@@ -44,7 +44,7 @@ Kasumi: So I should treat it like one of our shows... Alright~. I'll start off w
 Lisa: I think I'll also follow Hina's example and jot down whatever comes to mind.
 Maya: I will do the same!
 Hina: Now you're getting it, guys! Fill those postcards with all the memories we made today~!
-(Black cut)
+(Black transition)
 
 [5 Minutes Later]
 

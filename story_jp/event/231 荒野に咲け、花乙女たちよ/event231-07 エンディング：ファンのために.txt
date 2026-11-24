@@ -17,7 +17,7 @@ event231-07 エンディング: ファンのために
 司会: さあ審査員のジャッジが終わり、 そして今……一般投票の集計が完了いたしましたっ！
 司会: それでは発表します！ 東京アイドルサミットAブロック１回戦！ 勝ち上がるのは以上のグループですっ！！
 Pastel＊Palettes: …………っ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [TISの楽屋]
@@ -70,9 +70,9 @@ Pastel＊Palettes: お疲れ様でしたっ！
 ナオ: でも考えるべきことが増えたってことは覚えておくよ。 それじゃ帰ろっか
 千聖: ……は、はい……
 彩: …………
-(Black cut)
+(Black transition)
 (Background change)
 彩: （東京アイドルサミットAブロック１回戦、１０グループ中 ７位で勝ち残ったPastel＊Palettes）
 彩: （勝ち上がることで、 パスパレは今よりもっと強くなれる。 勝ち上がることでもっと輝ける）
 彩: （この時の私たちは――そう信じて疑ってなかった）
-(Black cut)
+(Black transition)

@@ -21,7 +21,7 @@ Tsugumi: ... Guys, did you hear something? It sounded like someone dragging thei
 Ran: Oh no... Is there something behind u-...
 Zombie: Ughhh...!!
 Tomoe, Ran, Tsugumi & Himari: A-ahhh~!!
-(Black cut)
+(Black transition)
 Moca: We're okay here. Somehow we outran that thing... These zombies are crazy scary~.
 Tsugumi: Yeah, they are. For a moment, I thought they might actually be real...
 Himari: Ugh~, I so don't want to be here anymore~. I've screamed so much my throat hurts...!
@@ -41,7 +41,7 @@ Tomoe: (Huh?! Is that what I'm like?!)
 Tomoe: (But I guess maybe I really would act like that...)
 Ran: No, no, no! I can't take this anymore!
 Tomoe: Ah, Ran! Where are you going? Wait for us~!
-(Black cut)
+(Black transition)
 Tomoe: Um... A-are you okay~? Ran?
 Ran: I hate this...
 Tomoe: We lost the others~. C'mon, Ran. Stand up~.
@@ -73,4 +73,4 @@ Tomoe: Hehe, I guess so. We've all known each other forever, so I can guess what
 Moca: Keep it up~, Moca-chan No. 2.
 Tsugumi: What's wrong, you two?
 Tomoe: Nothing, nothing at all~.
-(Black cut)
+(Black transition)

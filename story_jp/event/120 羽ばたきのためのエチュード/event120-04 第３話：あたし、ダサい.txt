@@ -22,7 +22,7 @@ event120-04 第３話: あたし、ダサい
 七深: ……とーこちゃん、がんばってるみたいだね
 ましろ: うん。最近毎日、ギター持ってきてるもんね
 つくし: でも……だからこそ今日のバンド練習、心配だなあ。 この前みたいにバチバチしないといいけど……
-(Black cut)
+(Black transition)
 (Background change)
 
 [広町家 アトリエ]
@@ -54,10 +54,10 @@ event120-04 第３話: あたし、ダサい
 ましろ: だからるいさん、あんなに上手なんだね
 透子: ……楽譜って、あんなになるまで使うんだ
 つくし: ？　透子ちゃん？
-(White cut)
+(White transition)
 (Background change)
 透子: ……あたし、ダッサ
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌朝]

@@ -31,7 +31,7 @@ Hina: Sis, there's so much I want to tell you! But I can't put it into words...!
 Sayo: It's okay. We have our guitars.
 Sayo: Tell me with your sound. I've listened to your playing so many times... I'll know what you mean.
 Hina: ...! Yeah!
-(Black cut)
+(Black transition)
 (Background change)
 MC: Now then, the final act at Cross×Point Fes. is a special band formed just for this festival!
 MC: Tonight, where the paths of girl bands filled with their own unique charm all cross, please enjoy this special live show you can only see right here!
@@ -40,9 +40,9 @@ Hina: (Thanks for giving me so many wonderful words.)
 Hina: (But... I still don't know if what I've done is really something you can make sound that cool.)
 Hina: (I chased after you too much and made you mad... and I'm sure I made you feel awful, too.)
 Hina: (So I agonized over it a lot. But...)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 Hina: (What I've always wished for is the same thing I wrote on that tanzaku back then.)
 Hina: (All I want is to keep smiling and getting along with you, Sis.)
@@ -63,7 +63,7 @@ Sayo: (I used to do nothing but yearn for your sound, jealous of it... I never o
 Hina: (I wanna play more and more! I don't want it to end yet!)
 Sayo: (Ah, this is so fun...! I want to keep playing like this forever... Hey, Hina.)
 Hina: (Ahaha, playing with Sis is the most fun, after all! Boppidy boppin'♪!)
-(White cut)
+(White transition)
 (Background change)
 Sayo: Hey, Hina! What was that last ad-lib?!
 Sayo: We had to end the song, but you rewound it over and over...!
@@ -90,13 +90,13 @@ Sayo: Yeah. Let’s play a whole lot.
 Sayo: Ah... but won't you get bored if it's only one song?
 Hina: Nope! I could play it tens of thousands of times and never get tired of it!
 Sayo: Even so, that would be wasting your sound.
-(White cut)
+(White transition)
 (Background change)
 Sayo: ...Hina, I love the way you play.
 Hina: Huh...
 Sayo: Your sound that changes colors freely and shines brighter than anything... I've always loved it.
 Sayo: That's why I want to play all kinds of songs together.
-(White cut)
+(White transition)
 (Background change)
 Hina: ...Sis...
 Hina: Sniff... Waaaaah...!
@@ -104,7 +104,7 @@ Sayo: Hina...?! Why are you crying?
 Hina: Sniff... Waaaah... 'Cause... I've been waiting, and waiting to hear you say that...!
 Sayo: I'm sorry... Looks like I've kept you waiting for a long time.
 Hina: Sniff, sniff... Thanks, Sis...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -123,5 +123,5 @@ Sayo: You smiled first, didn't you, Hina?
 Hina: Nooo, you did~!
 Sayo & Hina: Fufu...
 Sayo & Hina: .........Fufufu... Hahahaha!
-(White cut)
+(White transition)
 (Background change)

@@ -31,7 +31,7 @@ Aya: Ah, right! Well, umm... It tastes like a dream!
 Chisato: Fufu. That's an interesting expression. Do you mean it's so sweet and delicious that you feel like you're dreaming?
 Aya: Yes! That's it! That's how good it is!
 Chisato: And there you have it. This amazing candy shop is like something out of a dream. Now, back to the studio.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency]
@@ -74,5 +74,5 @@ Aya: We know, Chisato-chan! To have a great time at the fireworks festival, we'l
 Hina, Eve & Maya: Yeah!
 Chisato: Good, let's give it our all.
 Chisato: (It seems like summer this year is far from over yet.)
-(White cut)
+(White transition)
 (Background change)

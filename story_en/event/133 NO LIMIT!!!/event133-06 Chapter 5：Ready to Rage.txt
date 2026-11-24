@@ -19,7 +19,7 @@ LOCK (Rokka): Hahaha... I don't know whether to be happy or terrified...
 MASKING (Masuki): Does it matter? It's like havin' two toys that you can smash together with all your might, and they still won't break.
 CHU² (Chiyu): Enough with the pointless chatter! Stop wasting your breath! Once more!
 LAYER, MASKING, LOCK & PAREO: Okay! Yeah! Understood!
-(Black cut)
+(Black transition)
 LAYER (Rei): ...~♪
 CHU² (Chiyu): Okay! We'll stop here for today. The others have already left, so you should go get some rest too.
 LAYER (Rei): CHU², does it look like I'm satisfied yet...?
@@ -56,7 +56,7 @@ LAYER (Rei): ... Huh?
 CHU² (Chiyu): You've always been able to give what I've asked of you, exactly as I've ordered... but that isn't enough for RAS to become the best.
 CHU² (Chiyu): Go past the border lines you created. That is where your existence as a star lies.
 LAYER (Rei): Then that's what I'll do.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Solo Concert - Day of the Event]
@@ -79,4 +79,4 @@ CHU² (Chiyu): (LAYER... Not bad...!)
 CHU² (Chiyu): (This is what I've been waiting for! LAYER, show me how deep that desire goes!)
 LAYER (Rei): (I still can't see the music I want to make or my path to becoming the star.)
 LAYER (Rei): (But I can't let these feelings, these urges, come to an end! All I want right now is to let loose!)
-(White cut)
+(White transition)

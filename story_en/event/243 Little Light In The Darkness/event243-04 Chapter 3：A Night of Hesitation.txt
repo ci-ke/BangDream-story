@@ -39,7 +39,7 @@ Sayo: What if you have two things that are important to you and you can only pro
 Hina: Then... I don't know.
 Sayo: I suppose even you have times when you get lost.
 Sayo: But, that's true... It's precisely times when we can't decide, that we have to face it head on. Seriously, and straightforwardly...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Minato Residence - Yukina's Room]
@@ -48,7 +48,7 @@ Yukina: (As Roselia, as a professional, I will walk together with that person. T
 Yukina: (The expression on everyone else's face at that time... I wonder if I made the right choice...)
 ???: Yukina~? Can you hear me?
 Yukina: Lisa ...?
-(Black cut)
+(Black transition)
 (Background change)
 Lisa: Ah, you're awake? Thank goodness~.
 Yukina: What's wrong?
@@ -70,5 +70,5 @@ Lisa: Yukina, you've already decided to work with Iikura-san, right? As a profes
 Yukina: ...Yes.
 Lisa: If Yukina decided to do so, then... I'm okay with that, too.
 Yukina: Lisa…
-(White cut)
+(White transition)
 (Background change)

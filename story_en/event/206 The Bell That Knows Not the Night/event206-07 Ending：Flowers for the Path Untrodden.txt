@@ -9,7 +9,7 @@ Kaoru: I believe the last time you were here was when you were in "Romeo and Jul
 Chisato: Yes... It feels like so long ago.
 Kaoru: And yet, it is a memory that remains just as clear as the day it happened... Thank you for coming today.
 Chisato: It's not like I had a choice. You gave me a ticket.
-(White cut)
+(White transition)
 (Background change)
 Kaoru: Fufu, I did, didn't I...?
 Chisato: ... Is everything alright? This isn't very like you.
@@ -41,13 +41,13 @@ Chisato: And whenever I would see the current you, I would miss that Kao-chan be
 Chisato: But I was wrong... Kao-chan is here, isn't she?
 Chisato: Inside a true entertainer who is assertive yet caring, who makes everyone smile, themselves included. This is where that kind, timid, admirable Kao-chan is.
 Chisato: So...
-(White cut)
+(White transition)
 (Background change)
 Kaoru: Are you really okay with this...?!
-(White cut)
+(White transition)
 (Background change)
 Prince (Kaoru): "Wait... Are you truly okay with this?"
-(White cut)
+(White transition)
 (Background change)
 Chisato: (Yes, I am okay with this... I like how things are.)
 Chisato: So I hope we can continue our relationship, Kaoru.
@@ -89,4 +89,4 @@ Kaoru: ... I should rejoin the theater club. It is almost time to head out for c
 Chisato: I might as well go ahead and hand in my application since the application period for Yotsuba Women's University has already begun.
 Chisato: Well then, good luck to both of us.
 Kaoru: Yes, good luck. Let us continue to remain fleeting.
-(Black cut)
+(Black transition)

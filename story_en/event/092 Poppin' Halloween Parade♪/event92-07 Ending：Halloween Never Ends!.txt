@@ -39,7 +39,7 @@ Kasumi: What? Ah, this? It's candy. I got so much that it won't all fit in my ba
 Saya: I got quite a lot too~. If we put all our candy together, we'd probably have a considerable amount. I wonder if we can eat it all...
 Arisa: ...Ah, you know where we need to go then?
 Saya: Hm? Where?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]
@@ -60,4 +60,4 @@ Saya: Fufufu♪ ... Makes sense to me. It is Halloween, after all!
 Kasumi: Ah, Saya! Jun-jun and Sanan are coming!
 Saya: Jun~! Sana~! Happy Halloween!
 All: Happy Halloween!
-(Black cut)
+(Black transition)

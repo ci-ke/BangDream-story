@@ -14,7 +14,7 @@ Rinko: Alright...
 Sayo & Lisa: ...
 Ako: ...
 Yukina: (It's obvious what we must do today. That is to focus on all the sounds and voices in the venue.)
-(Black cut)
+(Black transition)
 (Background change)
 Rinko: And to finish it, I'll just add on this accessory... Okay. It's done...
 Ako: Thanks, Rin-rin!
@@ -35,7 +35,7 @@ Yukina: (That's why I want you to show me. Show me the flowers as they begin to 
 Ako: ...Yukina-san... Yukina-san!
 Ako: It's time. C'mon, let's go!
 Yukina: ... Right.
-(Black cut)
+(Black transition)
 (Background change)
 Staff: All members of Roselia are here!
 Staff: We're also ready over here! Everyone, we're glad to be working with you again today!
@@ -51,7 +51,7 @@ Yukina: ... The five of us are what complete Roselia. However, the five of us al
 Yukina: I trust everyone knows... what Roselia must do today.
 All: Yes! Yeah!
 Yukina: ... Let's go.
-(White cut)
+(White transition)
 (Background change)
 Yukina: Good evening. We are Roselia.
 Yukina: Tonight is certain to be a special night. And all of you are coming with us.

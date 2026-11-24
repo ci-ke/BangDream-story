@@ -16,11 +16,9 @@ Arisa: And you just called me Arisa...! How do you know my name?!
 Kasumi: That's what your grandma was calling you, so that must be your name, right?! Arisa♪
 Arisa: So this was her doing, huh...? Okay, so? What do you want?
 Kasumi: I wanna keep talking about yesterday!
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Kasumi: ... A band!
 Kasumi: They're so shiny and sparkly! A band! Let's start a band!
 Arisa: Excuse me?! Absolutely not!
@@ -31,17 +29,15 @@ Rimi: Ichigaya... san?
 Kasumi: Ichigaya...?
 Arisa: ...! Gimme back the guitar!
 Kasumi: Huh? Ah, wait~! Uhhh, Ichigaya-san!
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 Kasumi: I tried chasing after you, but it was too dark to see the stickers.
 Arisa: Stickers?
 Kasumi: Yep. Oh, look. Like the one here in the shape of a star.
 Arisa: That sticker... Oh, now's my chance!
 Kasumi: ... Huh? Arisa? Wait, why'd you take off running?! H-hold on! Don't leave me~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Hallway]
@@ -55,7 +51,7 @@ Saya: What are you doing? Are you and Ichigaya-san friends or something?
 Kasumi: Ah, Saya! Oh, do you know Arisa?
 Saya: I guess you could say that. In a way, she's famous around these parts. She's been a top student since our first year in middle school, but they say she's always absent.
 Kasumi: Oh... Well, yesterday...
-(Black cut)
+(Black transition)
 Saya: Okay, so that's how you know her.
 Kasumi: Mhm, we're gonna start a band!
 Kasumi: When we were at that live house, everything was so sparkly and heart-pounding!
@@ -63,7 +59,7 @@ Kasumi: You wanna join, Saya? We'll just do things on our days off if after scho
 Saya: I'm okay. But it's nice to hear you found your sparkling, heart-pounding thing.
 Saya: You have my support!
 Kasumi: Thanks, Saya! Alright, Arisa and I are gonna make an awesome band~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Recess]
@@ -87,7 +83,7 @@ Kasumi: I wish I could put on a show of my own!
 Rimi: Yeah...
 Kasumi: Yay! Let's do it~!
 Rimi: ... Huh?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Courtyard]

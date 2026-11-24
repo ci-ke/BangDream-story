@@ -19,7 +19,7 @@ Tsugumi: She was acting strange all day today. We're really worried!
 Kanon: I see...
 Tsugumi: Please, if you know something, tell me!
 Kanon: W-well, yesterday...
-(Black cut)
+(Black transition)
 Kanon: ... And that's all I know.
 Tsugumi: Gotcha. So that's what's going on...
 Kanon: She seemed really fixated on that high-quality chocolate...
@@ -49,7 +49,7 @@ Tsugumi: Kanon-san...
 Kanon: Don't worry, leave it to me.
 Tsugumi: Alright, I'm counting on you.
 Kanon: Okay, see you later! ... Uhm, actually, which way is the bookstore?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]

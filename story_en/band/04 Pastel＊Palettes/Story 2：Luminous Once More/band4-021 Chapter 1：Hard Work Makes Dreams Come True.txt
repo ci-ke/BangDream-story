@@ -14,7 +14,7 @@ Aya: G-got it!
 Aya: (Sigh... I want to see everyone so badly~. Still, if they're working hard, I should be too!)
 Teacher: Are you ready? Let's begin!
 Aya: Okay~!
-(Black cut)
+(Black transition)
 
 [One Hour Later]
 
@@ -30,10 +30,9 @@ Maya: A promotion event for a music store. Sigh~... I was so anxious... Being al
 Aya: I'm sure you did great, Maya-chan! I'll have to work extra hard so I can get more independent work too...!
 Maya: That's the spirit...! Although, I'm a little worried about rehearsals for our joint concert coming up, if we're being honest...
 Aya: I know what you mean... We didn't even know about this event until recently.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
+(Flashback in)
 
 [Several Days Earlier]
 
@@ -54,11 +53,9 @@ Hina: It's just one song, so no big deal, right? Just rehearsing the songs we al
 Eve: Events like this don't happen every day. This is our chance to challenge ourselves! Let's give it everything we've got.
 Hina: Exactly~. We should at least try. Right, Chisato-chan?!
 Chisato: I-I suppose you're right... We might as well give it a shot, and see where it goes from there.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Aya: Well, we've already decided to participate, so we'll just have to push through, no matter what!
 Maya: You're right. If Eve-san was here, she'd tell us "A warrior never goes back on their word."
 Aya: Ahaha, yeah! Totally! Okay~! Talking to you has made me feel better! I'm going to do my best!

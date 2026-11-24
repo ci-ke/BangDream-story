@@ -45,7 +45,7 @@ Gacha phrase: ……っ！　蘭まで泣くなよ～！
 蘭: いいよ
 モカ: 異議なーし
 ひまり: じゃあ、決まりだね。 駄菓子屋にゴーゴー！
-(Black cut)
+(Black transition)
 (Background change)
 
 [駄菓子屋]
@@ -83,7 +83,7 @@ Gacha phrase: ……っ！　蘭まで泣くなよ～！
 つぐみ: えっと、チョコとスナックは外せないよね。 蘭ちゃんはどうする？
 蘭: え、あたしは……
 蘭: ……まあ、こういうのもいいか。 これが、いつも通りだしね
-(Black cut)
+(Black transition)
 (Background change)
 
 

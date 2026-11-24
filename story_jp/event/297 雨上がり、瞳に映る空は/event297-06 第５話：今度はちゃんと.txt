@@ -35,7 +35,7 @@ event297-06 第５話: 今度はちゃんと
 モーティス: 睦ちゃんは何にもわかってない！
 睦: お願いだから、祥に会わせて……
 そよ: ちょっと、どこ行くの……っ
-(Black cut)
+(Black transition)
 (Background change)
 モーティス: ダメだって言ってるでしょ！
 睦: 祥と話がしたいの……
@@ -57,7 +57,7 @@ event297-06 第５話: 今度はちゃんと
 そよ: 撮らないでください！
 睦: …………
 そよ: 大丈夫だから、大丈夫……
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌日]
@@ -80,7 +80,7 @@ event297-06 第５話: 今度はちゃんと
 祥子: CRYCHIC？　Ave Mujica？ そんなもの知りません
 祥子: 睦など……知りませんわ
 燈・愛音: え……
-(Black cut)
+(Black transition)
 (Background change)
 
 [とあるアパート]
@@ -92,19 +92,15 @@ event297-06 第５話: 今度はちゃんと
 祥子の父: ……祥子、帰ってきてくれたのか？
 祥子の父: ……祥子？
 そよ: ！？
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 祥子: ただの学生でしかないあなたに、 他人の人生を抱えきれますの
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 そよ: ……っ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG スタジオ]

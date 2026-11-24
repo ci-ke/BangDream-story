@@ -14,7 +14,7 @@ Gacha phrase: いえ、違う。 もっときれいな言葉が……
 ？？？: ～～～♪
 千聖: 誰かもう来ているのかしら？
 千聖: あっ、この曲は……私の――
-(Black cut)
+(Black transition)
 (Background change)
 彩: ……うん。だいぶ感じがつかめてきたかな
 千聖: お疲れさま、彩ちゃん

@@ -8,7 +8,7 @@ MASKING invites LOCK to a jam session at Galaxy. However...
 
 LOCK (Rokka): I know I have the opening shift, but I might've come too early... The door probably isn't even open.
 LOCK (Rokka): H-huh? It's open?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Galaxy - Studio]
@@ -26,7 +26,7 @@ MASKING (Masuki): Let's do a session together.
 LOCK (Rokka): What?! I can't! If I start now, I won't make it in time for work.
 MASKING (Masuki): It'll be fine. We'll finish by then. C'mon.
 LOCK (Rokka): Eek~, w-wait~!
-(Black cut)
+(Black transition)
 MASKING (Masuki): Haha! The way you play is always intense as hell!
 LOCK (Rokka): Th-thank you very much!
 LOCK (Rokka): (Masuki-san's drumming is drowning out everything...! Her music's so wild and free...)
@@ -38,7 +38,7 @@ LOCK (Rokka): Huh...?! Ah, it's already time for work! I'm sorry, I completely f
 MASKING (Masuki): Don't worry about it. I got a bit carried away. Anyway, good luck with work.
 LOCK (Rokka): Th-thank you very much... Masuki-san! Let's do this again sometime!
 MASKING (Masuki): Sure thing. I'll take you on any time.
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Studio]
@@ -60,10 +60,10 @@ CHU² (Chiyu): It's time to begin practice. Is everyone present?
 PAREO (Reona): Of course, CHU²-sama♪
 CHU² (Chiyu): Okay. Starting today, we'll begin working on our new song. Everyone get ready...
 LOCK & MASKING: Okay. Sure.
-(Black cut)
+(Black transition)
 CHU² (Chiyu): We'll do this once from the top. Keep going even if you make mistakes. Now then... Let's start!
 LOCK (Rokka): (I need to pay attention to the drums...!)
-(Black cut)
+(Black transition)
 CHU² (Chiyu): That'll do for today. Considering this was your first time, it was an acceptable performance. Let's continue next time.
 LOCK (Rokka): Thank you very much...
 PAREO (Reona): Is everything okay, LOCK-san? Something appears to be bothering you~.

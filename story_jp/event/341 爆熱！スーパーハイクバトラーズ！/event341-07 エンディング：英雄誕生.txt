@@ -53,5 +53,5 @@ event341-07 エンディング: 英雄誕生
 薫: 私も同じ意見さ
 こころ: 薫！　花音！ どうしたの？　２人とも、早く行きましょう！
 花音: ふふっ。 うん、今行くよ
-(White cut)
+(White transition)
 (Background change)

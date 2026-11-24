@@ -22,7 +22,7 @@ Rimi: Yup! You make your own farm, start your own store, and make friends with l
 Saya: Fufu. Want to take a look, then?
 Rimi: Yeah!
 Kasumi: Okay~! Let's head inside, everyone~! Excuse me~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Seminar Room]
@@ -40,7 +40,7 @@ Seminar Student: Wow...! You even pay attention to little details like that, huh
 Rimi: Puzzle games...?
 Seminar Student: We actually made our own puzzle game for the festival, you see. If you've got time, we'd love for you to give it a try!
 Kasumi: Oh! Yeah, I wanna play, I wanna play~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Seminar Room - Hallway Outside]

@@ -19,7 +19,7 @@ band1-004 第４話: 理由が知りたい！
 有咲: 小学生かよ……
 香澄: 有咲も一緒に食べるんだよー
 有咲: くっつくな！
-(Black cut)
+(Black transition)
 (Background change)
 
 [下校中]
@@ -47,7 +47,7 @@ band1-004 第４話: 理由が知りたい！
 香澄: 確かめに行こう！
 たえ: 行く。これは最優先事項
 香澄: ポピパキャンディーのためにー！
-(Black cut)
+(Black transition)
 (Background change)
 
 [商店街]

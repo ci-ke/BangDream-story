@@ -23,7 +23,7 @@ LAYER (Rei): Are you sure it's okay for me to visit? I know this is a bit sudden
 Tae: Don't worry. All are equal in the eyes of Hamburg steaks.
 LAYER (Rei): ... Fufu, I see. You learn something new every day. I appreciate the invitation then.
 Tae: You're welcome. Let's go.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanazono Residence - Tae's Room]
@@ -51,7 +51,7 @@ LAYER (Rei): Nice. Want to write a song then?
 Tae: Yeah. I wanna make it the Hanazono Land entrance music.
 LAYER (Rei): Since I've got my bass, can I join too?
 Tae: Of course! Let's play together!
-(Black cut)
+(Black transition)
 Tae: We did it... We have the Hanazono Land entrance music...!
 LAYER (Rei): It turned out pretty good, didn't it? Fufu, I always have fun spending time with you.
 Tae: I'm glad you're back to normal, Rei.

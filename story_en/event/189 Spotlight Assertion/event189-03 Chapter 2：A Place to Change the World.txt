@@ -29,7 +29,7 @@ LOCK (Rokka): ... Hey, I know! Why don't you come to our concert? You could brin
 Himari: Huh? Are you sure?
 LOCK (Rokka): Yes! I'll set aside some tickets for you, so please come!
 Himari: Thanks! I'll ask the others!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Live House]
@@ -53,11 +53,11 @@ Ran: N-nah. It's nothing. Something just feels...
 Moca: Feels~?
 Ran: ... Sorry, I'm probably imagining things. Forget it.
 Moca: Really~? If you say so~...
-(Black cut)
+(Black transition)
 (Background change)
 Tsugumi: Ah...
 Himari: Looks like it's gonna start...!
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): ...
 LAYER (Rei): From here on out, we're gonna change the world.

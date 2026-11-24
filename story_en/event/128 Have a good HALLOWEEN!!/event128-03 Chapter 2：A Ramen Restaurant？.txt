@@ -20,7 +20,7 @@ Ako: This feels more like a ramen restaurant than a café...
 LOCK (Rokka): She's acting like she does at work...
 Ako: They were scared of King at first, but just look at them now. It's like they're her pupils and she's their master.
 LOCK (Rokka): Fufu. She even came to check on us to make sure we're okay.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Hallway]
@@ -30,7 +30,7 @@ LOCK (Rokka): Mmhmm! We're lucky we found spots where they'll stand out quite a 
 Asuka: I hope we get a lot of customers... Hm? Is that who I think it is...?
 LOCK (Rokka): ...? What's wrong, Asuka-chan? You're just staring outside without saying a word...
 Ako: Did something happen?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Front Gate]
@@ -44,7 +44,7 @@ Asuka: Hey! What are you doing here already?!
 Kasumi: It's the Halloween festival! I couldn't wait to see you guys!
 Kasumi: Oh yeah! Want me to come help? I'll do anything~!
 Kasumi: Ah! Is that you by that window? Hey, Aa-chan~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Hallway]

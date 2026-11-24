@@ -27,7 +27,7 @@ Aya: (I am Aya, from Pastel＊Palettes. I am not the same person I once used to 
 Aya: (I've been practicing stage patter for three years now. I don't even have to sing, but I've learned every lyric we have. Nothing can go wrong...!)
 Event Staff: Pastel＊Palettes, you're up next! Please come up and wait backstage.
 All: Okay!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Onstage]
@@ -64,7 +64,7 @@ Eve: Is that the end of the show?
 Hina: ... I guess it has to be. Let's get out of here.
 Maya: O-okay...!
 Aya: ......
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]

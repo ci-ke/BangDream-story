@@ -46,7 +46,7 @@ Skill name: 舞い降りる春
 蘭: 別に。 ……まあ、今回もあたしなりの気持ちを込めてみるつもり
 モカ: ねー、蘭が曲作ってるとこ、もうちょっと見ててもいい～？
 蘭: はいはい、勝手にすれば
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -74,5 +74,5 @@ Skill name: 舞い降りる春
 蘭: そういう思い出があると、 作品に気持ちもこめやすいし
 蘭: まあとにかく、 アドバイスありがと……参考になった
 蘭: 今度の個展で出す予定だから。 ま、暇だったら観に来てよ
-(Black cut)
+(Black transition)
 (Background change)

@@ -66,5 +66,5 @@ main065 第１４話: Hello, Neｗ World!
 こころ: ん～～～～！！！　　未来のことを考えたら、 なんだかじっとしてられないわ！
 こころ: ねえ、みんな行きましょう！
 美咲 (ミッシェル): 行くってどこに……？ あ、ちょっとこころ！
-(Black cut)
+(Black transition)
 (Background change)

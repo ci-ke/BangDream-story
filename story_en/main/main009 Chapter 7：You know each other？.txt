@@ -8,7 +8,7 @@ Pastel＊Palettes and Hello, Happy World! practice together. What is revealed?
 
 Aya: Oh no! I can't be late, not for our joint practice... I have to hurry...!
 Aya: Hya~?! Was that noise... from the studio...?! What is going on in there?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Studio]
@@ -32,7 +32,7 @@ Chisato: I've been on TV and in movies. You're a stage actor. I'm not quite sure
 Misaki: Kaoru-san just got very politely served, and I'll bet anything she didn't even notice.
 Hagumi: So when are we gonna start rehearsing? I just can't wait to get started!
 Misaki: Grr... I guess there's only one thing for it...
-(Black cut)
+(Black transition)
 Michelle (Misaki): Okay everyone, gather up~!
 Kokoro: Ah! Michelle! You finally came!
 Michelle (Misaki): We're here to learn all about professionalism from Pastel＊Palettes today, so let's all be on our best behavior~.
@@ -70,10 +70,10 @@ Aya: We are... Hello, Happy World! Nice to see you all♪
 All: ......
 Chisato: ... Like I say, every band has its own personality. Not everything we do is necessarily correct.
 Aya: Aww~, Chisato-chan! Don't be so mean~!!
-(Black cut)
+(Black transition)
 (Background change)
 Aya: Ah, {{userName}}-san! Hello. We just had a joint rehearsal together with Hello, Happy World! At one point, Kokoro-chan said...
-(Black cut)
+(Black transition)
 Aya: ... Isn't that funny~? But I think we all got a little bit closer today, and the Hello, Happy World! girls said they learned a lot from us, too! I was so happy!
 Aya: Being able to be a role model for someone, having an influence on their lives... It's something I would love to do.... Hehehe.
 Aya: Anyway, what is it you're doing here, {{userName}}-san? Ah! Are they the posters for our event? Wow~, they're amazing!

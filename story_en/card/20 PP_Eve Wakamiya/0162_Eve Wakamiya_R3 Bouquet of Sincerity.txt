@@ -16,7 +16,7 @@ Eve: Over here~!
 Chisato: Ahh, Eve-chan. Headed home?
 Eve: Yep. Do you wanna walk together?
 Chisato: Sure. Let's go.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]

@@ -12,7 +12,7 @@ Tsugumi: I wonder if it's still unlocked.
 Moca: Don't worry, we're good. It looks like we can get in~.
 Himari: What a relief...!
 Tomoe: Okay, let's go get that textbook.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - 1B]
@@ -34,7 +34,7 @@ Himari: Found it! I found my textbook!
 Tsugumi: I'm so glad~...
 Himari: Thanks, guys~! Now I can get my homework done~!
 Ran: Let's get out of here, right now.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Entrance]
@@ -48,7 +48,7 @@ Ran: ... Huh?
 Tomoe: What's up, Ran?
 Ran: The door's locked...
 Himari: No way...! What about the other doors?!
-(Black cut)
+(Black transition)
 Tsugumi: All the doors have been locked from the outside... The security guard might have come around and locked the doors without knowing we were here...
 Himari: So that means we're...
 Tomoe: L-locked in...?!

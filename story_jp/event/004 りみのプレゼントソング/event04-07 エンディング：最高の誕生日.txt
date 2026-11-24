@@ -25,7 +25,7 @@ event04-07 エンディング: 最高の誕生日
 香澄: それじゃあ、みんな行くよー！
 りみ・沙綾: オーーーーー！
 たえ・有咲: オーーーーー！
-(White cut)
+(White transition)
 (Background change)
 
 [演奏終了後]
@@ -64,7 +64,7 @@ event04-07 エンディング: 最高の誕生日
 ゆり: ほら、いつまでも泣いてないで、 笑顔笑顔
 ゆり: あの子を見習いなよ？　あの子の笑顔、最高だったから
 たえ: ……え？　……私？
-(Black cut)
+(Black transition)
 (Background change)
 
 [帰り道]

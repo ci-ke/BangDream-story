@@ -6,7 +6,7 @@ Slashing through a devil with a sound only she can make...!
 
 Ran: ...!
 Ran: Huff... Huff...
-(White cut)
+(White transition)
 (Background change)
 Ran's Father: Even if you bring this home, it still might not be able to play music.
 Ran: It will be alright if we fix it.
@@ -29,11 +29,11 @@ Moca, Himari, Tomoe & Tsugumi: Yay~!
 Ran: Fufufu.
 Moca: Ah, you finally smiled~.
 Ran: Ah... Yes. I'm happy...!
-(Black cut)
+(Black transition)
 (Background change)
 Ran: (... It's the rest of the dream I always have. I've woken up before the most important part so often that I forgot about it for a long time...)
 Ran: (I couldn't remember... the day my music was born.)
-(Black cut)
+(Black transition)
 (Background change)
 Sayo: ... See? You did it.
 Sayo: A focused sound with a firm essence... It possessed the razor sharp edge of a Japanese sword that had been hammered into perfection.
@@ -46,7 +46,7 @@ Toko: There's still one really scary one left! It's so freaking powerful I can f
 All: ...?!
 Sayo: What is this heavy ominous presence...?!
 Ran: It's above us. The devil is right above us...!
-(White cut)
+(White transition)
 (Background change)
 ??? (Ran): ...
 Ran: Are you... the Music Devouring Devil...?
@@ -79,4 +79,4 @@ Sayo: Yes. The music it has eaten so far will be used to attack us.
 Toko: What the heck is up with that~...? Attack with your own music, you loser~!
 Sayo: However, if that is the case, then there is only one way to defeat it...
 Ran: I'll feed it so much freaking music it'll choke on it!
-(Black cut)
+(Black transition)

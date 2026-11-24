@@ -31,7 +31,7 @@ Tsugumi: Let’s just swing by for a bit. Yamabuki Bakery’s bread is essential
 Moca: You’re the best, blessed Tsugu-sama~.
 Tomoe: Jeez, fine. Moca, make it quick.
 Moca: Yeees~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yamabuki Bakery]
@@ -83,7 +83,7 @@ Marina: Hello, Tsugumi-chan.
 Tsugumi: Ah, Marina-san, {{userName}}-san! Just finished with work?
 Marina: Yeah, we had a meeting outside. Thought we’d take a little break.
 Tsugumi: Thank you for your hard work! Right this way, please!
-(Black cut)
+(Black transition)
 (Background change)
 Tsugumi: Thanks for waiting. Here are two iced coffees and two seasonal fruit tarts.
 Marina: Wow, they look delicious! There’s even a chocolate flower on top.

@@ -13,7 +13,7 @@ remakestory-10 第１０話: 契約違反！
 香澄: 有咲、様子が変だったから……
 たえ: お昼の？
 香澄: うん…… ごめん、おたえ！　私、行って来る……！
-(Black cut)
+(Black transition)
 (Background change)
 
 [市ヶ谷家]
@@ -31,7 +31,7 @@ remakestory-10 第１０話: 契約違反！
 有咲: ……今回だけだからな。 今度、またやったら絶対ゆるさ……
 香澄: 有咲〜〜！！
 有咲: うわあ！！！ まだ入っていいって言ってねぇ！！
-(Black cut)
+(Black transition)
 (Background change)
 
 [市ヶ谷家 蔵]
@@ -62,7 +62,7 @@ remakestory-10 第１０話: 契約違反！
 たえ: うん、すごく美味しそうだった。 ほら、有咲とりみも早く行こうよ
 りみ: え、えっと……
 有咲: 人んちで勝手に仕切んなー！
-(Black cut)
+(Black transition)
 (Background change)
 
 [帰り道]

@@ -18,7 +18,7 @@ Lisa: Anything else I can do...?
 Lisa: Hm...? A message?
 Lisa: ...Oh, right! I set that online order to convenience store pickup!
 Lisa: It should still be okay... I’ll go grab it real quick.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Convenience Store]

@@ -23,7 +23,7 @@ CHU² (Chiyu): The plan is to perfect our performance of our current songs so th
 CHU² (Chiyu): Be prepared, people. Practice is going to be even tougher than usual.
 MASKING (Masuki): Heh, I ain't plannin' on holdin' back, so you're the one that had best be prepared, CHU².
 CHU² (Chiyu): Let's get started. Into the booth.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Galaxy Ramen]
@@ -50,7 +50,7 @@ Shopkeeper: ... It makes me so happy to see you with such great friends.
 MASKING (Masuki): H-hey, what are you gettin' all teary-eyed for?!
 Shopkeeper: It's just that I've known you since you were a little girl, and I've seen what you've been through, so...
 MASKING (Masuki): Cut it out, will you? Anyway, we should start eatin' before the noodles get soggy.
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Living Room]

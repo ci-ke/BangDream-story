@@ -21,7 +21,7 @@ Hagumi: It’s still warm...
 Hagumi: ...............
 Hagumi: It’s... Dad’s cooking...
 Hagumi: ...Dad...
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -46,16 +46,16 @@ Kanon: Yeah. Your dad’s really worried about you too, you know...
 Hagumi: Dad’s... worried about me...?
 Kaoru: Yeah, I’m sure of it. So if you just talk to him, I know you two will understand each other—
 Hagumi: But...
-(White cut)
+(White transition)
 (Background change)
 Hagumi's Father: —There’s no way you can live on your own, Hagumi.
 Hagumi: —That’s not true! I can...!
-(White cut)
+(White transition)
 (Background change)
 Hagumi: ...Dad’s never gonna understand! Come on, Kokoron, let’s go!
 Kokoro: Huh?
 Misaki: Wait, Hagumi!?
-(Black cut)
+(Black transition)
 (Background change)
 Misaki: She went this way, right!?
 Kanon: Yeah, I think she ran toward the treehouse...

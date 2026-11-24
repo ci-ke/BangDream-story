@@ -46,7 +46,7 @@ Tae: Once you fall under this spell, something that brings happiness will happen
 Tae: You are getting sleepy... very sleepy~.
 Rimi: Fufufu, this seems more like hypnosis than magic.
 Saya: Ahaha, yeah. I think I actually am getting sleepy though.
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Yawn~... Me too~...
 Tae: I think I've fallen under my own spell...
@@ -55,7 +55,7 @@ Kasumi: Arisa, Arisa! Did you get everything?
 Arisa: Yeah. Let me put them down here.
 Saya: Hey, O-Tae, how long is the spell supposed to keep me asleep? Sounds like Arisa's back already~...
 Tae: ... You've slept long enough! Three, two, one... Arise, Saya.
-(Black cut)
+(Black transition)
 (Background change)
 Saya: Wow! There's all this stuff on the table...!
 Kasumi: Ta-dah~! Cakes for the celebration~!

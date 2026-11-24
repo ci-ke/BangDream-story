@@ -21,7 +21,7 @@ Rui: It is the same for me. That day, during that session with you, I felt there
 Rui: However, I could never recapture that sound. The more I played, in the fact, the further it seemed to drift away from me.
 Rui: I grew frustrated and disappointed with myself... Slowly, playing the violin even became suffocating.
 Rui: (And so, I...)
-(White cut)
+(White transition)
 (Background change)
 Rui's Mother: Rui, maybe it's time to stop playing the violin, don't you think?
 Rui: ...
@@ -29,29 +29,29 @@ Rui's Mother: You've just entered middle school. Now might be a good time.
 Rui's Mother: There are other areas you excel at. Maybe it's better for you to focus your time on them instead.
 Rui's Mother: And... you seem to be in such pain now.
 Rui: ... I understand. Tomorrow's competition will be my last if I fail to earn a gold prize.
-(Black cut)
+(Black transition)
 (Background change)
 Rui: (... The next day, when I realized my name had not been called from onstage, what I felt was a relief.)
 Rui: (I could finally quit the violin and stop chasing that sound...)
 Rui: (I would no longer have to be hurt... by what I loved...)
 Rui: (It was Shirokane-san that let me reach up and touch that sound. That sound was never something I should have sought.)
 Rui: (I knew all along, yet I refused to see it.)
-(White cut)
+(White transition)
 (Background change)
 Rui: (Because I still wanted to be number one at what I loved...)
-(Black cut)
+(Black transition)
 (Background change)
 Rinko: I see... I did not know...
 Rui: It was my fault all along, but at least I learned some valuable lessons.
 Rui: I learned that emotions should not be prioritized over reality, and I learned the danger of following paths leading into the unknown.
 Rui: That said... there is something I have discovered by taking up the violin like this once more.
 Rui: My belief that emotions should not be prioritized over reality remains unchanged.
-(White cut)
+(White transition)
 (Background change)
 Rui: But I now know that disappointment is not necessarily the only outcome of prioritizing emotion.
 Rui: Being in a band has taught me this. I recognize how contradictory these beliefs are... Yet, even so, I want to see what lies beyond.
 Rui: That is why I will resume my pursuit of that sound once more.
-(White cut)
+(White transition)
 (Background change)
 Rinko: ... I'm so happy...
 Rinko: That I was able to once again remember... the joy of playing the piano... That your love of the violin has remained...
@@ -65,7 +65,7 @@ Rinko: Fufu...
 Rui: ...?
 Rinko: ... It has been a long time... since you last asked me to come and see you... perform on stage...
 Rui: ... Indeed, it has...
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)

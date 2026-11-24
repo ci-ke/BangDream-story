@@ -43,11 +43,11 @@ Arisa: Cut. It. Out~!
 Kasumi: We did it! Our feelings reached her!
 Kokoro: Yeah! She should be okay now!
 Misaki: Judging from the way her lips moved, I'm pretty sure that was a "cut it out..." Well, knowing Ichigaya-san, I'm sure she'll be fine.
-(Black cut)
+(Black transition)
 Arisa: (Argh, those guys~! I dunno how they could do something so embarrassing!)
 Arisa: (... Well, thanks to them, I don't feel as tense anymore... Anyway, yeah...)
 Arisa: (I need to show the upperclassmen how we feel. It's their graduation, after all.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Gymnasium]
@@ -60,9 +60,9 @@ Himari: Sniff. Thanks, Tomoe... but it's okay. I have two more boxes...
 Ran: ... Nice. Seems our leader is well-prepared.
 Tomoe: Yeah. Oh, looks like it's about to begin.
 Tsugumi: "The graduating students are entering. Current students and guests, please welcome them with a round of applause."
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 Tsugumi: "Opening address. Everyone, please rise."
 Tsugumi: "The Haneoka Girls' Academy Graduate Certificate Awards Ceremony will now commence."
@@ -78,7 +78,7 @@ Tsugumi: "Maya Yamato."
 Maya: Yes.
 Tsugumi: "Kaoru Seta."
 Kaoru: Yes.
-(White cut)
+(White transition)
 (Background change)
 Arisa: "Chisato Shirasagi."
 Chisato: Yes.
@@ -90,10 +90,10 @@ Arisa: "Kanon Matsubara."
 Kanon: Yes.
 Arisa: "Aya Maruyama."
 Aya: Yes.
-(White cut)
+(White transition)
 (Background change)
 Arisa: "Graduating students of Hanasakigawa Girls' Academy, as of this moment..."
 Tsugumi: "To all third-year students of Haneoka Girls' Academy..."
 Tsugumi & Arisa: "... I hereby declare that you have completed your high school curriculum. Congratulations."
-(White cut)
+(White transition)
 (Background change)

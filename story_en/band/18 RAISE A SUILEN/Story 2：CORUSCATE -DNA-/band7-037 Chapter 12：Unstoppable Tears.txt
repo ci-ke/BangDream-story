@@ -6,8 +6,8 @@ Overcome with emotion, CHU²'s tears flow. It is the same for the others.
 
 [CHU²'s Penthouse - Living Room]
 
-(White cut)
-(CG insert: card_normal_1373)
+(White transition)
+(Illustration: card_normal_1373)
 CHU² (Chiyu): What's with you...?
 CHU² (Chiyu): What's with all you people?!
 CHU² (Chiyu): ... Sniff...
@@ -16,7 +16,7 @@ CHU² (Chiyu): Why won't you leave me alone?!
 CHU² (Chiyu): Why does it hurt so bad to hear your words?!
 CHU² (Chiyu): Why...?
 CHU² (Chiyu): Why won't the tears stop...?
-(White cut)
+(White transition)
 (Background change)
 PAREO, LOCK & MASKING: CHU²-sama! CHU²-san! CHU²!
 LAYER (Rei): I guess your body can't lie either.
@@ -24,7 +24,7 @@ LAYER (Rei): Those tears are the biggest proof of our time together in RAS.
 LAYER (Rei): I never doubted it, but I'm still so glad to see it... Our time in RAS is a part of you too, CHU².
 CHU² (Chiyu): Sob~.
 PAREO (Reona): CHU²-sama~.
-(White cut)
+(White transition)
 CHU² (Chiyu): ... Sniff.
 PAREO (Reona): Would you like me to fetch you another box of tissues, CHU²-sama?
 CHU² (Chiyu): No, I'm fine now...
@@ -50,7 +50,7 @@ MASKING (Masuki): ... You're such a crybaby, y'know?
 LAYER (Rei): Real funny, Masuki. You were crying earlier too.
 LAYER (Rei): ... Sigh~. I'm feeling a bit overwhelmed. Is it alright if I step out for some air?
 MASKING (Masuki): Huh, it's startin' to look pretty good outside. Mind if I come with? Actually, let's all go!
-(Black cut)
+(Black transition)
 (Background change)
 LOCK (Rokka): Ah~, this feels mighty nice~.
 MASKING (Masuki): Been a while since we've looked at the view from here at night.

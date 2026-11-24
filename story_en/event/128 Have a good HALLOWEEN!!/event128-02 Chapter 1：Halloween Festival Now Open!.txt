@@ -40,7 +40,7 @@ MASKING (Masuki): ... You better know I'm not gonna go easy on your guys or tole
 LOCK (Rokka): I-I'm glad you won't!
 MASKING (Masuki): Good! I'm getting fired up! Eat up before the noodles get soggy!
 LOCK (Rokka): Yes! Thank you!
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Day of the Halloween Festival]

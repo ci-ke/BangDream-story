@@ -22,7 +22,7 @@ Kanon: Walking the distance of one station shouldn't be too bad. I think we can 
 Chisato: ... True. We don't even know when the train will resume operation. I think your idea is the best option. Let's do it.
 Kanon: Okay, follow me to the exit, Chisato-chan. Over here.
 Chisato: Wait, Kanon! That gate is for transfers only!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]

@@ -18,7 +18,7 @@ Yukina: Fufu, me too. There should be some restaurants near the station. Let’s
 Ako: Oh! In that case, why don’t we try a local place while we’re at it?
 Yukina: Sure, I don’t mind. Let’s have a look around.
 Ako: Then it’s time for a lunch quest—let’s go~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Local Eatery]

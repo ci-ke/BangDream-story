@@ -36,36 +36,36 @@ band8-011 第１１話: CRYCHIC
 そよ: 睦ちゃん、カラオケ好きなの？
 立希: 歌うんだ……
 燈: …………
-(White cut)
+(White transition)
 燈: 眩しい
-(White cut)
+(White transition)
 祥子: お部屋の明かりが次々に変わって…… ミラーボールまでありますわ！
 そよ: 他にも色んな照明があるよ。 ここ押すと、ピンクから黄色に変わって～
 祥子: まあ！　チカチカ点滅し始めましたわ！
-(White cut)
+(White transition)
 燈: 優しい
-(White cut)
+(White transition)
 立希: だから、この中から歌いたいの選んで……そう。 で、送信のところを……あ
 祥子: あら？　音が消えてしまいましたわ。 私の番じゃありませんの？
 そよ: 燈ちゃん、割り込み予約押しちゃった？
 祥子: 気にしないでください。 それよりほら、燈が歌う番ですわ
-(White cut)
+(White transition)
 燈: 美しい
-(White cut)
+(White transition)
 祥子: とても素敵な歌声でしたわ、燈！
 そよ: 緊張も解けてきたんじゃない？
 立希: ……スタジオよりはマシ
 睦: よかった
 祥子: それでは、次は私の番ですわね！ 張り切って歌いますわ！
-(White cut)
+(White transition)
 燈: 温かい
-(White cut)
+(White transition)
 祥子: ……ふぅ！ いかがでしたか、私の歌！
 立希: 歌うかマラカス振るかどっちかにして
 睦: ぶっ……！　ふふふ……！
 そよ: わぁ、睦ちゃんが笑ってる～
 祥子: 睦は笑いますわよ
-(White cut)
+(White transition)
 (Background change)
 
 [羽沢珈琲店]
@@ -92,5 +92,5 @@ band8-011 第１１話: CRYCHIC
 燈: あ……
 燈: 心の、叫び……
 祥子: ええ、洗練された心の叫びを、 たくさんの人に聴いていただきましょう
-(Black cut)
+(Black transition)
 (Background change)

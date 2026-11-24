@@ -13,7 +13,7 @@ Kokoro: ... Oh? There's lots of people over there!
 Eve: It seems there's something going on... I can hear something like a chant...
 Kokoro: That sounds fun! Let's go take a look, Eve!
 Eve: Ah, Kokoro-san...! Wait for me~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shrine - Courtyard]
@@ -29,7 +29,7 @@ Eve: Huh?! I-I... I'm sorry, I've never done this before...
 Parishioner: Ahaha, don't worry about it. Making mochi brings good luck. If you give it a try, something good might happen.
 Eve: B-but...
 Kokoro: Why not? Let's try it, Eve! This looks really fun!
-(Black cut)
+(Black transition)
 Kokoro: Hi-yah!
 Eve: You really can hear the sound of the mochi flattening when you hit it!
 Kokoro: Look! The mochi stretches thiiis much! This is so fun! Give it a try, Eve!
@@ -41,7 +41,7 @@ Eve: O-okay! Smiling Brings Good Fortune, as they say!
 Eve: (S-smile... I have to smile...! But I just can't stop thinking about my pouch...)
 Kokoro: Eve~! Smile~!
 Eve: O-okay~!
-(Black cut)
+(Black transition)
 Eve: Phew... Making mochi... was really hard work...
 Kokoro: Yeah, but also so much fun!
 Eve: Y-yes... I guess it was fun, but... we still couldn't find my pouch in the end...
@@ -50,7 +50,7 @@ Eve: K-Kokoro-san...?! W-wait...! What about my pouch...?
 Eve: She's gone... Everyone does seem to be having lots of fun over there, but I'm not in that kind of mood right now...
 Eve: ... Ah! Could it be that Kokoro-san is trying to take me somewhere happy to make me smile so that good fortune comes my way...?
 Eve: ... I-I see. I have no choice but to leave myself in Kokoro-san's hands! K-Kokoro-san, wait for me!
-(Black cut)
+(Black transition)
 
 [Shrine - Kite Area]
 
@@ -61,7 +61,7 @@ Eve: Wh-what is it, Kokoro-san? Please tell me!
 Kokoro: If we ride the kite up into the sky and search from there, we'll definitely be able to find your pouch!
 Eve: Wh-what a wonderful idea...! I've seen ninjas do the same thing in period dramas when they need to see what's inside a castle!
 Kokoro: Okay, I'll go ask if we can do it!
-(Black cut)
+(Black transition)
 Eve: They said no... I thought it was a great idea...
 Kokoro: There's nothing to be disappointed about! They said we can take part in the kite flying show, didn't they? I'm sure it'll be fun!
 Eve: But... we still haven't found my pouch... I'm not sure I should be...

@@ -13,13 +13,13 @@ LOCK (Rokka): You like games?
 MASKING (Masuki): Probably as much as the next person.
 MASKING (Masuki): That one looks like it's for shooting zombies with guns. Let's give it a shot.
 LOCK (Rokka): It looks like a Bio Panic shooting game. I haven't played this one in a while, so I might be a bit rusty.
-(Black cut)
+(Black transition)
 LOCK (Rokka): Going there will be dangerous!
 MASKING (Masuki): Why? I can take care of myself. It's just a bunch of zombies... Whoa, crud! I'm surrounded!
 LOCK (Rokka): That's why I warned you!
 MASKING (Masuki): Ugh...! LOCK... It's all up to you... now...
 LOCK (Rokka): M-Masuki-san~...! I'll avenge you!
-(Black cut)
+(Black transition)
 LOCK (Rokka): I can't believe we died on the third stage~... I really am out of practice.
 MASKING (Masuki): You seem pretty experienced...
 LOCK (Rokka): Back when I lived with my parents, I used to go to the arcade with the rest of my old band. We even cut practice short to do so...
@@ -33,7 +33,7 @@ MASKING (Masuki): Anyway, wanna try that crane game over there? I've been eyein'
 LOCK (Rokka): Sure. Ah, doesn't the stuffed animal in the back look like the character from this morning's movie?
 MASKING (Masuki): Seriously...? We gotta bring it home with us then.
 LOCK (Rokka): M-Masuki-san, slow down~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall]
@@ -58,7 +58,7 @@ MASKING (Masuki): Yeah. I'll bake you one with lots of cinnamon. You'll love it.
 LOCK (Rokka): Do you think you could add some vanilla ice cream too?
 MASKING (Masuki): Ohhh, not bad! Can do!
 LOCK (Rokka): Yay~, I can't wait!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Studio]

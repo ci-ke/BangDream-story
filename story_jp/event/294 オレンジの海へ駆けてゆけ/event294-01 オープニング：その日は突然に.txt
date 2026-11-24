@@ -4,18 +4,14 @@ Roseliaのライブで告げられた あこからの言葉に、巴は――
 
 (Character: 美竹蘭, 青葉モカ, 上原ひまり, 宇田川巴, 羽沢つぐみ, 湊友希那, 宇田川あこ)
 
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 巴: ほら、スティックの持ち方はこう。 もっと優しく持つんだ
 あこ: わあ！　動かしやすい！ ありがとう、おねーちゃん！
 あこ: あこ、おねーちゃんみたいな カッコイイドラマーになるんだっ！
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 あこ: 誰かに憧れるのは、もうやめます
 あこ: そして――
@@ -26,19 +22,15 @@ Roseliaのライブで告げられた あこからの言葉に、巴は――
 モカ: トモちん……
 友希那: ――♪
 巴: （今の、聞き間違いじゃないよな……？ 憧れるのを、やめるって……）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 あこ: あこ、おねーちゃんみたいにかっこよくなる～！
-(White cut)
+(White transition)
 (Background change)
 あこ: ――――……
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 巴: （あれが……今の、あこ……）
 巴: （そうだよな……あこはプロのドラマーで、 これだけ大きなステージで演奏してる…… なのにアタシは……）
@@ -50,7 +42,7 @@ Roseliaのライブで告げられた あこからの言葉に、巴は――
 巴: で、でもまだライブが……
 ひまり: 今は巴の方が大事！！ ほら、行くよ
 つぐみ: すみませんっ、通してくださーい……！
-(Black cut)
+(Black transition)
 (Background change)
 
 [会場近くの広場]

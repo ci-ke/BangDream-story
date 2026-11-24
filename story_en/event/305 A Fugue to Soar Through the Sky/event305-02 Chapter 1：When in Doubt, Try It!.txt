@@ -22,7 +22,7 @@ Rui: If you just tried to imitate them now, any phrase would end up being a poor
 Toko: ...Well, well! If you're gonna say all that, just watch for a sec.
 Tsukushi: Toko-chan?
 Toko: I practiced a little bit. So! First, listen!
-(Black cut)
+(Black transition)
 Toko: ...How's that!
 Rui: ...
 Mashiro: Um... It's cool, but it's a little different from the person in the video... I think...
@@ -53,7 +53,7 @@ Nanami: I'll help out if there's anything I can do too~.
 Toko: Thanks! Well, just sit back and wait like you're on a mud ship!
 Tsukushi: Toko-chan, it's steady ship, not mud ship...
 Rui: (Kirigaya-san... Same as always. I feel like I can already see how this will turn out.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Kirigaya Residence - Toko's Room]

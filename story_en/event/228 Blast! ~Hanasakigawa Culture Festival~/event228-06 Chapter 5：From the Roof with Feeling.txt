@@ -29,7 +29,7 @@ Kasumi: If there is, then you should just say it all out loud! Shout your heart 
 Eve: What I... wish to say...
 Kasumi: Come on! Let's enjoy the culture festival!
 Eve: K-Kasumi-san...?! P-please do not pull me~...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Roof]
@@ -40,7 +40,7 @@ Kasumi: Eve-chan, did you decide what to shout out?
 Eve: What to... shout out...?
 Eve: I... I...!
 Eve: Umm, committee members...! I wish to shout as well...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Sports Field]
@@ -53,7 +53,7 @@ Lisa: Oh, it's Eve!
 Ako: Oh yeah! Hey~, Eve~!
 Maya: Ooh, Eve-san will be confessing next! How exciting!
 Hina: I wonder what she'll say~. Hey~! Eve-chan~, you can do it~!
-(Black cut)
+(Black transition)
 (Background change)
 Eve: (What I... wish to say is...)
 Eve: Exhale... Inhale...
@@ -61,8 +61,8 @@ Eve: Everyone~! Hello~! I am Eve Wakamiya from Class 3B~!
 Eve: Umm...! I decided to take part even though I did not apply~!
 Eve: Please let me say something here today...! ... I have a secret I wish to confess...!
 All: ...!
-(White cut)
-(CG insert: card_normal_1770)
+(White transition)
+(Illustration: card_normal_1770)
 Eve: I am... actually not that diligent~!
 Eve: From the preparation period until today, everyone around me has been saying how diligent I am and how I've been working hard for the culture festival...
 Eve: However, there was a time when I almost slacked off doing committee work~!
@@ -70,7 +70,7 @@ Eve: When I had to get up early and attend a meeting... I thought of wanting to 
 Eve: And while I was patrolling, I actually wanted to eat the cotton candy and candy apples...!
 Eve: I'm... I'm...! I'm not as diligent as you all think I am~...! Please forgive me~!
 Eve: I hope that despite this side of me, you will continue to accept me regardless~!
-(White cut)
+(White transition)
 (Background change)
 All: ...
 Tsugumi: Uh... Umm~...
@@ -84,7 +84,7 @@ Chisato: Fufu... But I'm somewhat relieved.
 Maya: Yeah. Hearing Eve-san's honest confession made me a little happy.
 Chisato: Yes. She's in three clubs, works part-time, and is an idol... We tend to think she's amazing, but...
 Aya: She's just a regular high schooler, huh?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Roof]

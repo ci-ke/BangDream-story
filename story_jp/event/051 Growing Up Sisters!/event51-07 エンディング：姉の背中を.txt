@@ -23,7 +23,7 @@ event51-07 エンディング: 姉の背中を
 蘭: 別に……
 ひまり: 一件落着したところで、そろそろ片付けよっか！ まだ早い時間だし、このあとつぐの家でお茶したいな
 つぐみ: うんっ。そうしよっか
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE ロビー]

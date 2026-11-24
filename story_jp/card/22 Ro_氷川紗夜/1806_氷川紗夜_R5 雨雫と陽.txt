@@ -10,7 +10,7 @@ Gacha phrase: 『雨はずっと、嫌いだった』
 紗夜: 『コバルトブルーの空のふちから、湧き上がっている入道雲』
 紗夜: 『不恰好な綿菓子のように、それはむくむくと膨れていって』
 紗夜: 『いつかこの街を呑むんじゃないかと、ほんの少し怖くなった』
-(Black cut)
+(Black transition)
 (Background change)
 
 [とある街]
@@ -54,7 +54,7 @@ Gacha phrase: 『雨はずっと、嫌いだった』
 つぐみ: 早速それを……えっと、カメラの高さは…… 向きも……よし
 つぐみ: 紗夜さん、準備できましたよ！
 紗夜: ……はい、お願いします
-(White cut)
+(White transition)
 
 [数十分後]
 
@@ -64,7 +64,7 @@ Gacha phrase: 『雨はずっと、嫌いだった』
 紗夜・つぐみ: ！？
 つぐみ: さ、紗夜さん。今のって……
 紗夜: ……そういえば少し、空が暗いような……！
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -75,7 +75,7 @@ Gacha phrase: 『雨はずっと、嫌いだった』
 紗夜: 『癇癪を起こしたみたいに、どおっと降る雨だった』
 紗夜: 『私の胸につかえたままの、口にすると苦い言葉も』
 紗夜: 『この雨に溶けて、流れてくれたら』
-(Black cut)
+(Black transition)
 (Background change)
 
 [路地裏]
@@ -108,7 +108,7 @@ Gacha phrase: 『雨はずっと、嫌いだった』
 紗夜: 『雨はずっと、嫌いだった』
 紗夜: 『弱くて、脆くて、痩せっぽっちな自分の輪郭が、 浮き彫りになってしまうようで』
 紗夜: でも、今は――
-(White cut)
+(White transition)
 (Background change)
 つぐみ: なかなか止みそうにないですね……
 紗夜: ……羽沢さん。車まで走りませんか？
@@ -128,5 +128,5 @@ Gacha phrase: 『雨はずっと、嫌いだった』
 紗夜: ええ……それじゃあ、せーので
 つぐみ: はいっ……！
 紗夜・つぐみ: せーのっ！
-(White cut)
+(White transition)
 (Background change)

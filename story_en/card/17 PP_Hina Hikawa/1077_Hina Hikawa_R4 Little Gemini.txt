@@ -71,7 +71,7 @@ Hina: ...? Did you say something?
 Sayo: No, I did not. Let's go home now. I am sure everyone is waiting for us.
 Hina: Okay! You're probably right!
 Hina: Our Christmas is only getting started, after all!
-(White cut)
+(White transition)
 
 
 <A "Merry" Christmas>

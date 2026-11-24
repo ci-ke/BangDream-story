@@ -9,12 +9,12 @@ Gacha phrase: If I was granted a wish...
 
 [Haneoka Girls' Academy - Class 2A]
 
-(White cut)
+(White transition)
 (Background change)
 Ran: (... What a blinding sunset...)
 Ran: ...
 Ran: (I think I'm starting to remember something... What could it be...?)
-(White cut)
+(White transition)
 (Background change)
 Himari: So it must mean something! You agree with me, right, Ran?
 Ran: Sorry... what are you talking about?
@@ -34,16 +34,12 @@ Himari: Since then, I've been curious about what dreams mean, so I found this dr
 Tomoe: Huh, never seen a site like this before. Let's see, dissecting omens in your dreams... Whoa, they've got an interpretation for everything...
 Moca: Well, in your dreams, anything is possible~.
 Ran: (The meaning of dreams...)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Tsugumi: Okay, Himari-chan. What does it mean if you, say, dream about flying?
 Himari: Umm, hold on a second...
 Himari: It seems like flying can mean different things depending on the situation.
@@ -84,7 +80,7 @@ Tsugumi: Ah, you're right! It says a sunset can be interpreted differently depen
 Tomoe: Interesting~... In that case, you'll need to tell us more, Ran~.
 Moca: Now commencing an exclusive interview with Professor Ran-chan~! How do you feel about the sunset you witnessed~?
 Ran: For the last time, I hardly remember it.
-(Black cut)
+(Black transition)
 
 
 <Tales of Dreams Come True>

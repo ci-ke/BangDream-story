@@ -10,7 +10,7 @@ Gacha phrase: （おたえが働いてる姿…… なんか新鮮だなぁ）
 [花咲川女子学園 廊下]
 
 有咲: （生徒会室に来るのも久しぶりだな。 さてと……）
-(Black cut)
+(Black transition)
 (Background change)
 有咲: 失礼しまーす……
 美咲 (ミッシェル): あ、市ヶ谷さん。お疲れさま

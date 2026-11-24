@@ -25,7 +25,7 @@ Hina: Wow, it's loaded with fruit. Looks so good~!
 Chisato: Fufu, it does. Well then... shall we dig in?
 Hina: Mmm~! The sweet-and-tangy acai and the refreshing yogurt go together so well!
 Chisato: (This should make the food review go smoothly... Thank goodness we managed to stay on track.)
-(Black cut)
+(Black transition)
 
 [20 Minutes Later]
 
@@ -43,7 +43,7 @@ Chisato: Fufu. That makes me really happy to hear.
 Hina: Perfect and dependable, huh. But Chisato-chan is surprisingly-
 Chisato: Hina-chan. We’ve got another thing on the schedule, so shall we get going soon?
 Hina: Oh, right. See you later~♪
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency]

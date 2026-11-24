@@ -12,7 +12,7 @@ Gacha phrase: ……あむっ
 楽奈: ずっとさむい
 楽奈: さむくて、ねむい
 楽奈: ……きらい
-(Black cut)
+(Black transition)
 (Background change)
 
 [花咲川女子学園 中等部 3-A教室]
@@ -22,10 +22,10 @@ Gacha phrase: ……あむっ
 楽奈: ……ん……ひなたぼっこ
 クラスメイト: う、うん。窓際だもんね
 楽奈: ……もういい？　おやすみ
-(Black cut)
+(Black transition)
 (Background change)
 楽奈: あったかいの、足りない
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG エントランス]
@@ -74,7 +74,7 @@ Gacha phrase: ……あむっ
 燈: 体、あったかくなった……？
 楽奈: なった。ライブやる
 そよ: ……ほんとに元気になるんだ……
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -95,7 +95,7 @@ Gacha phrase: ……あむっ
 立希: 燈、気にしなくていいから
 楽奈: （もっと、弾きたい）
 立希: …………っ！　ああ、もう！
-(Black cut)
+(Black transition)
 (Background change)
 
 [繁華街]
@@ -122,7 +122,7 @@ Gacha phrase: ……あむっ
 立希: ちょっと、大きな声出さないで……！
 楽奈: …………
 楽奈: さむい
-(Black cut)
+(Black transition)
 (Background change)
 楽奈: ……あったかい
 愛音: うーん、やっぱおでん？ でもホットスナックも……
@@ -140,7 +140,7 @@ Gacha phrase: ……あむっ
 愛音: あ、楽奈ちゃん肉まんにするの？ うわー、そっちもありだな〜
 楽奈: 違う。あんまん
 愛音: しぶ〜
-(Black cut)
+(Black transition)
 愛音: わ、見て、雪降ってる！
 そよ: ほんとだ……積もらないといいけど
 楽奈: さむい……
@@ -160,11 +160,11 @@ Gacha phrase: ……あむっ
 そよ: 何？
 愛音: ううん？
 楽奈: ……ふふん
-(White cut)
+(White transition)
 (Background change)
 楽奈: おもしれーバンド
 楽奈: ……あむっ
 楽奈: ……さむい
 楽奈: さむいけど、あったかい
-(White cut)
+(White transition)
 (Background change)

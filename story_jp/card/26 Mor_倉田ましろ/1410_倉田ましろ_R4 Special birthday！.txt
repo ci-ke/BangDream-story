@@ -29,9 +29,9 @@ Gacha phrase: わっ、あ、ありがとう……！
 透子: その話は後で！　てかまだシロの写真撮ってないじゃん！ シロ、いい感じのポーズよろしく！
 ましろ: え、え……い、いい感じのポーズって、どうしたら……？
 透子: あ、それいいじゃん！　そこでストップ！ それじゃ撮るよ～！
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 
 

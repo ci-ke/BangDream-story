@@ -31,7 +31,7 @@ event228-07 エンディング: 文化祭ライブ！
 夏希: うん。見てる
 香澄: よーし！　それじゃ、ポピパの今、 この体育館でぜんぶ見せよう！ いくよ～……！
 Poppin'Party: ポピパ！　ピポパ！　ポピパパピポパ―！
-(Black cut)
+(Black transition)
 (Background change)
 
 [ステージ]
@@ -41,7 +41,7 @@ Poppin'Party: Poppin'Partyです！
 香澄: 文化祭、盛り上がってますかー！？
 香澄: それでは聴いてください。 私たちの、始まりの曲
 Poppin'Party: 『STAR BEAT!～ホシノコドウ～』！！
-(Black cut)
+(Black transition)
 (Background change)
 
 [屋上]
@@ -71,7 +71,7 @@ Poppin'Party: 『STAR BEAT!～ホシノコドウ～』！！
 有咲: ……ったく～、最後まで騒がしいやつ……
 沙綾: でも、おかげで、最高の文化祭になったね
 有咲: ……まあな
-(Black cut)
+(Black transition)
 (Background change)
 
 [中庭]
@@ -95,5 +95,5 @@ Poppin'Party: 『STAR BEAT!～ホシノコドウ～』！！
 イヴ: ふふふ、なんだか私たちだけで食べるなんて、 ちょっぴり悪い子になった気分です
 香澄: いいんだよ～、これも実行委員の特権！　がんばった分のご褒美！ 文化祭の神様がくれたご褒美だよ！
 イヴ: ですね！　それでは、参りましょう！
-(White cut)
+(White transition)
 (Background change)

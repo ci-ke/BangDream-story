@@ -23,7 +23,7 @@ Anon: (Oh, shoot~...! I didn't think she and that girl from yesterday were acqua
 Anon: Well, you know...  I'm sorry for saying bad things about your friend...
 Soyo: It's okay. It's natural to be surprised when someone says something like that to you out of the blue.
 Soyo: Oh yeah, let's not just stand here, why don't we go to the cafe over there and have some tea?
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG Cafeteria]
@@ -85,5 +85,5 @@ Anon: Oh, that's totally fine! Can I have your contact information?
 Soyo: Yes, sure!
 Anon: (Yay~~~~!! I love you Soyo-san!!)
 Soyo: ... I see, Tomori-chan turned down your offer~. I guess she's such a sensitive girl~
-(Black cut)
+(Black transition)
 (Background change)

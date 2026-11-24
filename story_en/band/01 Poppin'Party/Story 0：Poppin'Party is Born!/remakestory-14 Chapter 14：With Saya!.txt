@@ -21,7 +21,7 @@ Saya: Okay...
 Kasumi: Hello~!
 Saya's Mom: Sounds like Kasumi-chan and the others are here. Go ahead, don't keep them waiting. Time for culture festival fun♪
 Saya: I told you, we don't have to make such a big deal out of this.
-(Black cut)
+(Black transition)
 (Background change)
 
 [That Night]
@@ -44,7 +44,7 @@ Rimi: Ah, Arisa-chan, hold on.
 Tae: Alright, I'm leaving too. I'll send the song once I'm done with it.
 Kasumi: I wonder if Arisa can't sleep without her pillow.
 Saya: Ahaha, she's a funny one.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yamabuki Residence - Saya's Room]
@@ -55,13 +55,13 @@ Saya: Wow, that's a big responsibility.
 Kasumi: I know~... But I have to do my best!
 Saya: Fufu. Oh, check out this note from Ushigome-san. It says, "You can do it, Kasumi-chan."
 Kasumi: Aww, Rimi-rin! That makes me so happy! Alrighty, time to get down to business!
-(Black cut)
+(Black transition)
 Kasumi: Ohh, I think I'm getting a headache.
 Saya: Ahaha, maybe you should take a little break.
 Kasumi: Yeah. Ah, hey, is it okay if I go on the balcony and look at the stars?
 Kasumi: They're really bright tonight! I might be able to come up with something after looking at them!
 Saya: Ahaha, yeah. Maybe you'll get that sparkling and heart-pounding feeling.
-(Black cut)
+(Black transition)
 (Background change)
 Saya: ... So, is it working?
 Kasumi: Yes, I can tell this will be a great song♪
@@ -84,7 +84,7 @@ Saya: One day. The time will come.
 Kasumi: Okay! It's a promise!
 Saya: That reminds me. What about the band name? What did you all decide in the end?
 Kasumi: Heh heh heh...
-(Black cut)
+(Black transition)
 (Background change)
 
 [At A Later Date]

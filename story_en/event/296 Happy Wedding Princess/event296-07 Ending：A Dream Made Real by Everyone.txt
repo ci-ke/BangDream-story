@@ -11,7 +11,7 @@ Himari: Wow~... I look so pretty...! It doesn’t even feel like me...!
 LOCK (Rokka): Sorry to cut your daydream short, but time’s ticking—let’s hurry to the venue at full speed!
 Himari: I’m scared my hair’s gonna fall apart if we run~!
 Toko: You gotta sprint like lightning and keep it flawless! Let’s go!!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Chapel Overlooking the Ocean]
@@ -42,13 +42,13 @@ Himari: Ugh... I’m not supposed to cry... Why’d you have to say something so
 Toko: No, Himari-san! If you cry now, it'll take me forever to fix your makeup again!
 Saya: Ah, right—time! Toko, once you touch up Himari’s makeup, bring her over to the window. That’s where we’ll shoot.
 Toko: Got it! I’ll fix her up at light speed!
-(White cut)
+(White transition)
 (Background change)
 Saya: —Himari, turn this way just like that. Yep... perfect.
 Himari: O-okay...! My heart’s pounding all over again~...!
 Himari: So this is what it feels like when a dream comes true...! Fufufu...
 Saya: Beautiful smile...! Alright, I’m taking the shot—!
-(White cut)
+(White transition)
 (Background change)
 
 [The Next Day]
@@ -73,5 +73,5 @@ Aya: It has such a cute ring to it, doesn’t it? Blessed Kiri-sama, blessed Rok
 Himari: Right? Everyone, feel free to use it too!
 LOCK (Rokka): I’m still not used to this~!
 All: Ahahaha!
-(White cut)
+(White transition)
 (Background change)

@@ -27,18 +27,14 @@ Rui: Kurata-san? Is there something on my face?
 Mashiro: Ah, no, that’s not it...
 Rui: I see. As long as that’s not it.
 Mashiro: (Rui-san is acting totally normal today...)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Rui: The song I gave the band includes the skills we’ll need to one day perform this piece.
 Rui: I... want to perform the song I gave you with Morfonica someday. That’s the destination I’m aiming for now.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Mashiro: (I’m the one writing the lyrics for that song...)
 Mashiro: (I’ve always written the lyrics first, and Rui-san would compose after... But now that the music’s already done... how do I even approach this?)
 Toko: Shiro, what’s wrong~?
@@ -46,7 +42,7 @@ Tsukushi: Are you tired, maybe?
 Mashiro: Ah, sorry, I’m fine...! Let’s keep going.
 Mashiro: (I need to stay focused on this song for the live...!)
 Rui: ..................
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -55,18 +51,14 @@ Rui: ..................
 
 Mashiro: (I couldn’t concentrate at all in morning classes...)
 Mashiro: (The piece Rui-san entrusted to me... I could really feel her strong emotions in the score...)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Rui: When the time comes and you feel like you want to perform this song live, I want you to write the lyrics for it.
 Rui: Until then, I’m entrusting this song to you.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Mashiro: (But... now our roles are reversed from usual...)
 Mashiro: I wonder if I’ll be able to meet Rui-san’s expectations...
 Classmate A: Hey, Kurata-san, do you have a sec?
@@ -90,7 +82,7 @@ Nanami: Fufu. C’mon, let’s go. Toko-chan and the others are waiting.
 Mashiro: Okay!
 Mashiro: (For now, I’ll keep moving forward on the path ahead... because I believe it leads to the song Rui-san wants Morfonica to perform someday.)
 Mashiro: (And when that time comes... we’ll show everyone a version of Morfonica no one’s ever seen before...!)
-(White cut)
+(White transition)
 (Background change)
 
 

@@ -24,7 +24,7 @@ Classmate: Oh yeah, that’s true... Oh! I got this flyer yesterday.
 Tomori: ?
 Classmate: It’s for a new planetarium show!
 Tomori: ...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Filming Location]
@@ -43,7 +43,7 @@ Uika: (When’s my next call time again...?)
 Uika: (Looks like I’ve still got a little time.)
 Uika: Excuse me, sir?
 Uika: Would it be alright if I changed the destination?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Planetarium]
@@ -56,7 +56,7 @@ Tomori: Oh, that...
 Uika: Wah—
 Tomori: ...Ah.
 Uika: Sorry... Wait, is that you, Tomori-chan?
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -98,7 +98,7 @@ Tomori: ?
 Uika: Ah, I should get going. Sorry for taking up your time.
 Tomori: ...It’s fine.
 Tomori: See you.
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG - Dressing Room]
@@ -113,7 +113,7 @@ Soyo: Tomori-chan. Let’s go.
 Tomori: ...Yeah.
 Tomori: (That’s why.)
 Tomori: Through this song, I’ll—
-(Black cut)
+(Black transition)
 (Background change)
 
 [Concert Hall - Dressing Room]
@@ -128,7 +128,7 @@ Doloris: Yeah... I’m ready anytime.
 Doloris: (I’m a puppet. A singing puppet.)
 Doloris: (For the one and only god who found me in the dark.)
 Uika: Through this song, I’ll—
-(White cut)
+(White transition)
 (Background change)
 Tomori & Uika: Express it. Dedicate it.
-(White cut)
+(White transition)

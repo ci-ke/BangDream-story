@@ -24,7 +24,7 @@ PAREO (Reona): CHU²-sama, coming here every so often is not a bad thing. Eating
 PAREO (Reona): Oh, there is a large table that is vacant! Please give me a moment!
 PAREO (Reona): Wipe the table down, and adjust the chairs~...♪ I have finished! Master, please take a seat over here♪
 CHU² (Chiyu): Wh-what's gotten into you? Sigh... Fine...
-(Black cut)
+(Black transition)
 LOCK (Rokka): Hmm... Hmm~...
 PAREO (Reona): Fufu. LOCK-san, you seem quite troubled.
 LOCK (Rokka): I am... The food and drink that I want are from different stalls. I can't choose between them...
@@ -41,7 +41,7 @@ CHU² (Chiyu): But PAREO, what about your food?
 PAREO (Reona): There is nothing to worry about. The food I was planning to get is from the same stall that I will be ordering our drinks from♪
 CHU² (Chiyu): Fine. If you say so.
 PAREO (Reona): Of course! I will go and order now! Please wait a moment♪
-(Black cut)
+(Black transition)
 PAREO (Reona): I have returned~!
 PAREO (Reona): LOCK-san, here is your "Limited Edition Honey & Honey Café Au Lait." Apparently, it is surprisingly bitter, so I brought an extra packet of liquid sweetener for you!
 PAREO (Reona): And here is your café au lait, LAYER-san. I brought an extra packet of liquid sweetener for you as well.
@@ -93,7 +93,7 @@ CHU² (Chiyu): Hold on. There's barely anything left for you to eat. You gave aw
 PAREO (Reona): No, no, I promise it is nothing to worry about! I am just delighted that everyone can have a taste~!
 MASKING (Masuki): You sure? ... Well, if you really say so.
 CHU² (Chiyu): Yeah... I suppose.
-(Black cut)
+(Black transition)
 LOCK (Rokka): That was delicious~.
 LAYER (Rei): What do we do with the plates, again? Err... It looks like we return them to their respective stalls.
 PAREO (Reona): CHU²-sama, I will return yours! Leave it to me!
@@ -125,7 +125,7 @@ CHU² (Chiyu): I know, but anyone can tell that you're not at your best right no
 PAREO (Reona): Ngh... No...
 CHU² (Chiyu): We'll stop here today. Everyone, do what you can to not catch a cold. OK?
 LOCK (Rokka): Got it!
-(Black cut)
+(Black transition)
 MASKING (Masuki): Right, let's go.
 LAYER (Rei): I hope you'll feel better soon. See you.
 PAREO (Reona): Thank you. See you again...
@@ -141,7 +141,7 @@ CHU² (Chiyu): H-hey, don't hug me where everyone can see! ... Wait, huh?
 PAREO (Reona): I will hug you once I recover from my cold! Thank you for your kindness, CHU²-sama!
 CHU² (Chiyu): O-okay... Go get some rest then.
 PAREO (Reona): I will! ... Fufufu♪
-(Black cut)
+(Black transition)
 (Background change)
 
 [Train]

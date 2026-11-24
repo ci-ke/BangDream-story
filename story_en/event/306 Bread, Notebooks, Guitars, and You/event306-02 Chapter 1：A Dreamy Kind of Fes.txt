@@ -9,7 +9,7 @@ Afterglow mid-practice at CiRCLE. The moment break time hits, the conversation t
 Tomoe: ...!
 Moca: (...Ah, Tomo-chin's playing a different phrase again.)
 Moca: (She looks like she's having fun. Guess I'll-)
-(Black cut)
+(Black transition)
 Himari: Hey, Tomoe~! Moca too! You're throwing in way too many different phrases!
 Ran: This is too sloppy, totally not working.
 Tsugumi: Fufu. Tomoe-chan started the ad-libbing, right?
@@ -47,7 +47,7 @@ Ran: You two are saying that?
 Moca: Huh~?
 Himari: Okay you two, we don't have time so pick up your guitars! We're doing one more song. Ready?
 All: Yeah! / Yeah!
-(Black cut)
+(Black transition)
 (Background change)
 Himari: Marina-san, thanks for having us. We're done with Studio A!
 Marina: Thanks for coming, everyone. How was practice?
@@ -73,5 +73,5 @@ Himari: Yes! Everyone, let's do our best for our first live in a while!
 Tomoe: Yeah! We gotta start thinking about the set list!
 Ran: Let's increase our practice too. Marina-san, which days is the studio open-...
 Moca: ...Fufu~.
-(White cut)
+(White transition)
 (Background change)

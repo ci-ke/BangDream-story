@@ -10,11 +10,11 @@ Charlotte: Good morning, everyone.
 Classmate A: Good morning, Charley-chan! You're able to come to school now!
 Classmate B: I thought you were not feeling well since you had been absent for a long time. We were all worried about you.
 Charlotte: I'm sorry for worrying all of you. But I'm fine now.
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: I'm so glad Charley came to school again.
 Misaki: I know you're glad, but... don't go charging at Misono-san.
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]
@@ -47,16 +47,14 @@ Hagumi: Does it have anything to do with wanting to take revenge on Kokoron?
 Charlotte: ... If you want to know so badly, I'll tell you.
 Charlotte: Why do I hate smiles? Why do I want to take revenge on Kokoro Tsurumaki?...
 Charlotte: I met Kokoro Tsurumaki when I was very young.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Charlotte: Make the world full of smiles?
 Kokoro: Yes, if the whole world became full of smiles, wouldn't it be wonderful?
 Charlotte: At first I didn't know what Kokoro wanted to do.
 Charlotte: But ...
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: Today, I'm going to make your maids at home smile!
 Charlotte: Well, how do you ... do it?
@@ -70,7 +68,7 @@ Charlotte: Eh, huh~!?
 Charlotte: I was fed up with being taken all over the place, but...
 Charlotte: What Kokoro did was always beyond my imagination. And she never lost sight of her dream to make the world smile.
 Charlotte: I started to... admire Kokoro.
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: Today we are having a party at my home! People from different countries are likely to be coming!
 Charlotte: Um, Kokoro-chan... I tried to do something to make everyone smile...
@@ -79,11 +77,9 @@ Charlotte: I thought if there is happy music, everyone will be able to smile... 
 Kokoro: Oh, my! So it was Charley who invited them here!
 Kokoro: There are a lot of people at my home who have musical instruments I don't know about, and I've been so excited all day!
 Charlotte: Ehehe, I wish I could do something like Kokoro-chan... I tried to imitate you a little bit...
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Charlotte: ...Before I knew it, I was chasing a dream to make the world smile.
 Charlotte: I was not sure at first, but while I was bringing smiles to various people with Kokoro, I started to think that I wanted to make the world smile.
 Charlotte: Someone else would smile because of what I did... It was those moments when my heart was filled with warmth.

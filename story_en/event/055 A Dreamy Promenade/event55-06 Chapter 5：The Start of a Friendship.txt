@@ -23,7 +23,7 @@ Chisato: Alright, let's just calm down first...!
 Kanon: It even comes in a tasty roasted-soybean flavor~!
 Chisato: Matsubara-san, just wait a s-
 Kanon: Fueee, please forgive me~!
-(Black cut)
+(Black transition)
 Kanon: Sorry about that. I thought you were an upperclassman...
 Chisato: So that's why you panicked like you did. I was rather surprised by the whole ordeal.
 Kanon: Uhm, thanks... for helping me carry that stack of papers all this way.
@@ -45,7 +45,7 @@ Chisato: Huh? With me?
 Kanon: Y-yeah, of course. If that's alright, I mean...
 Chisato: ... Yes, I'd be delighted.
 Kanon: Great! I hope you end up liking them.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Lunch Break]

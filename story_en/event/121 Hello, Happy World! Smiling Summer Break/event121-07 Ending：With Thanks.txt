@@ -31,7 +31,7 @@ Kanon: Ahaha, I see. I hope she enjoys the concert.
 Michelle (Misaki): Me too.
 Kokoro: Alright then, everyone, here we go! Happy! Lucky! Smile!
 Hello, Happy World!: Hooray!
-(White cut)
+(White transition)
 (Background change)
 
 [Residence of Misaki's Grandma]
@@ -67,4 +67,4 @@ Misaki: Ah, okay, I get it. Let's talk about it on the train!
 Kanon: Fufufu.
 Misaki's Grandma: Misaki-chan, take care of yourself. Come visit me anytime.
 Misaki: Yep, you too, Grandma! I'll be back.
-(Black cut)
+(Black transition)

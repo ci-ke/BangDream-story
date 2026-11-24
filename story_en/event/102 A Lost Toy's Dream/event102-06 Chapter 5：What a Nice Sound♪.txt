@@ -30,7 +30,7 @@ Arisa: Well, I guess I get it. More or less.
 Saya: Now it all makes sense~... This excitement must be why we all like being in a band so much~.
 Rimi: Even as high schoolers, we can get the same excitement from our shows that we got from toys as kids... We're pretty lucky, huh?
 Arisa: ... Hm? And just like that, we're here. C'mon, let's go.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Toy Hospital]
@@ -59,4 +59,4 @@ Staff: Hm~... I just fix toys, so I don't know much about that sort of stuff... 
 Kasumi: This flyer... Isn't this a toy museum?
 Rimi: It looks like they've got a bunch of toys on display... Kasumi-chan! Why don't we go take a look? It really does seem like we might be able to find something there.
 Kasumi: Yeah, you're right! Okay, then let's go to the toy museum!
-(Black cut)
+(Black transition)

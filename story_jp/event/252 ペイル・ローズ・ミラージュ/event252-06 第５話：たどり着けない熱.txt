@@ -20,7 +20,7 @@ Roseliaファン: Roseliaがんばって～！
 リサ: ……！　うんっ！！
 友希那: それでは１曲目。 聴いてください――
 友希那: ――♪
-(Black cut)
+(Black transition)
 友希那: （演奏は問題ない……観客と私たちの熱がうまく合わさって 心地よい一体感を生んでいる）
 リサ: （練習通りに体が動く…… 当然だよね、オルフェスのためにみんなでずっと 練習してきたんだから）
 リサ: （今のRoseliaの全力、 ちゃんと出し切れてる……！）
@@ -39,22 +39,18 @@ Roseliaファン: Roseliaがんばって～！
 燐子: （……だめ、今は集中しよう…… わたしたちは、今に向き合うと決めたんだから……っ）
 友希那: （最後まで全力で……いえ、その先へ……！ 灰になるまで……！）
 友希那: ――♪
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
-(White cut)
+(Flashback in)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 友希那: （あなたはいつもこれをやっていたのね。 真っすぐで、無茶苦茶で、でも確かに燃え盛る熱。 まるでその場にいる人たちを全員残らず焼き尽くすような……）
 友希那: （ああ……なんて難しいのかしら……）
-(Black cut)
+(Black transition)
 友希那: ――はぁ、はぁ……Roseliaでした。 ありがとうございました……
 一同: …………
-(Black cut)
+(Black transition)
 (Background change)
 
 [AMF ステージ袖]

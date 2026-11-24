@@ -34,21 +34,20 @@ Kaoru: Eureka!
 Hina: Yeah, that's gotta be it!
 Maya: Huh? Hina-san? What are you getting excited about?
 Hina: Uhm, you see~...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
+(Flashback in)
 
 [Several Months Ago]
 
 Hina: Whoa, the sky is so clear tonight~! Good thing I brought my telescope. Let's set up somewhere and do some stargazing~!
-(Black cut)
+(Black transition)
 (Background change)
 ？？？: Ooo, ooo~...!!
-(Black cut)
+(Black transition)
 (Background change)
 Hina: ...? What was that? I'm pretty sure that's the direction of the well.
-(Black cut)
+(Black transition)
 (Background change)
 ？？？: Ooo~, ooo~...!! A curse upon you... A curse upon this world...!!
 Kaoru: ... Phew. What a splendid performance, if I do say so myself. Ah~, so fleeting...
@@ -57,7 +56,7 @@ Kaoru: Huh...?
 Hina: Hey, what are you doing here so late~?!
 Kaoru: Wha-?! Wh-wh-wha- Ah!!
 Hina: Huh? Hey, watch out! You might trip and fa- Wh-whoa!!
-(Black cut)
+(Black transition)
 Hina: Urgh, ow... Are you okay?
 Kaoru: Y-yes... Wh-what's this? A little kitten...? You appeared out of nowhere, I thought you might be a gho-...
 Hina: A what?
@@ -66,10 +65,8 @@ Kaoru: To think I would be so clumsy as to trip and fall into this well... And w
 Hina: No, it's my fault for surprising you like that. I'm sure glad this well was filled in though~.
 Hina: Huh? Wait, we're gonna be in the same class starting April, right...?
 Kaoru: Ahh~, I knew I'd seen you before, little kitten...
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Maya: ... So that's how it happened.
 Hina: And that's when I first started talking to Kaoru-kun.
@@ -92,4 +89,4 @@ Maya: If the cursed well isn't one of the seven mysteries of Haneoka Girls' Acad
 Kaoru, Lisa & Ran: ...!
 Maya: Thanks to Kaoru-san and Hina-san, one mystery has been lost. It still lurks within the school somewher-
 Lisa: Waaah~! Th-that's enough! I don't wanna hear anymore~!!
-(Black cut)
+(Black transition)

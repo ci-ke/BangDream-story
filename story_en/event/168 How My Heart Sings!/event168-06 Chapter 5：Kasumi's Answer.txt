@@ -23,7 +23,7 @@ Kasumi: Alrighty! Now that Rimi-rin's emcee skills are looking good, do you wann
 Arisa: Let's not go overboard! We should prepare for tomorrow by heading home and having an early night.
 Saya: Oh, come on. We can at least indulge in some sweets. Right, Rimi-rin?
 Rimi: Sure. Ah, then before that, I'm going to review the video we just took of me emceeing.
-(Black cut)
+(Black transition)
 Rimi: ...
 Kasumi: Rimi-rin, what are you doing? Come over here and eat these snacks with us.
 Tae: Oh? Rimi, your face is pale.
@@ -45,7 +45,7 @@ Kasumi: Ah... I've got it! When I emcee, I always-
 Saya: What is it, Kasumi?
 Kasumi: I've gotta go to Rimi-rin's house!
 Saya: Huh? W-wait a second, Kasumi!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ushigome Residence - Rimi's Room]

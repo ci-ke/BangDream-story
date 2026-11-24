@@ -18,7 +18,7 @@ Hina: Being able to go flower-viewing while we're working seems like a bonus~!
 Chisato: Hina-chan. I might seem harsh, but this will be for work. Please think of that first, and-
 Hina: I know~. I won't do anything like last time, so relax~.
 Chisato: I see. I am relieved to hear that. Well then, shall we get going?
-(Black cut)
+(Black transition)
 (Background change)
 
 [On-Location Filming]
@@ -43,7 +43,7 @@ Aya: Huh? I'm not very confident though~...!
 Eve: ...? Why are they having Aya-san do it instead of Chisato-san...?
 Maya: Hm... The staff member may have something in mind...
 Chisato: ...
-(Black cut)
+(Black transition)
 Haruka: So... Aya-chan. I want you to wait for me here. Then I will know this is a place I can come home to.
 Aya: O-okay...! I'll wait for you to come buck... Ah.
 Staff: Okay, cut! Wow, what great footage!
@@ -68,5 +68,5 @@ Eve: I feel sorry for Aya-san...
 Chisato, Hina, Eve & Maya: ...
 Hina: ... This doesn't feel very boppin'~.
 Chisato: Hina-chan...
-(Black cut)
+(Black transition)
 (Background change)

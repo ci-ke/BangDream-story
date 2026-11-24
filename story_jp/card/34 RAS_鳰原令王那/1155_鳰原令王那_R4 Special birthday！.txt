@@ -27,9 +27,9 @@ Gacha phrase: 誕生日を覚えていてくれたなんて パレオ感激で�
 ロック (六花): あ、それなら写真撮りましょう！ パレオさん、こっち向いてください！
 パレオ (令王那): こんな感じでしょうか！
 ロック (六花): わあ、とってもかわいいです！ じゃあ撮りますよー！　はい、チーズっ
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 
 

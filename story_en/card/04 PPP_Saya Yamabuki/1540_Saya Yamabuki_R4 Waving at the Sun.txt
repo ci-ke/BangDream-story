@@ -16,7 +16,7 @@ Saya: Mmm~...! Alright, I should go help out at the bakery...
 Saya: Oh, Mom?! Did you hear me talking to myself?
 Saya: ... Really? I don't have to help today?
 Saya: Ah, okay... I guess I'll go somewhere then.
-(Black cut)
+(Black transition)
 
 [Downtown]
 
@@ -117,5 +117,5 @@ Saya: ... Alright.
 Saya: ... Ah, Kasumi? Yeah, it's me.
 Saya: ... The morning glories at my place were blooming...
 Saya: ... So, I was wondering, if you happen to be free today...
-(White cut)
+(White transition)
 (Background change)

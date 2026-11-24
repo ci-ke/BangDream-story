@@ -46,7 +46,7 @@ Rinko: I'm sorry...?
 Sayo: Here, the activity report. I became carried away with our conversation and forgot to hand it to you.
 Sayo: Anyhow, Shirokane-san. See you again after school.
 Rinko: Ah... Yes, of course...
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Studio]
@@ -59,7 +59,7 @@ Sayo: (I've never even considered something so far in the future or pictured mys
 Sayo: (My life after that point...)
 Yukina: ...
 Sayo: ...
-(Black cut)
+(Black transition)
 Ako: Mmm~, I nailed it! Hey, Rin-rin, what did you think of that last bit?!
 Rinko: It was really amazing... But you also accented a different part during the middle of the song... didn't you...?
 Ako: You noticed~! I had a feeling you might!
@@ -71,5 +71,5 @@ Ako: Sayo-san~, are you sure you were even listening?
 Yukina: This is a good place to stop. Let's take a short break... Sayo.
 Sayo: ...? Yes?
 Yukina: Can we talk a little?
-(Black cut)
+(Black transition)
 (Background change)

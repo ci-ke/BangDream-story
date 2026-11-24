@@ -42,7 +42,7 @@ LOCK (Rokka): I will do something about my mood on my own! Thank you for listeni
 Maya: Ah, LOCK-san!
 Kaoru: Let's go, Maya. First, let us do what we must do.
 Maya: Ah, okay.
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Hours Later]
@@ -52,11 +52,11 @@ Maya: In the end, we couldn't even decide on the script...
 Maya: I'm worried about the script, but I'm also worried about LOCK-san. She was doing so well, so I'm not sure what happened.
 Kaoru: Perhaps it was not her true aspiration.
 Maya: What do you mean?
-(White cut)
+(White transition)
 (Background change)
 Kaoru: Standing on a grand stage, it is easy to get caught up in one's role.
 Kaoru: Pressure and responsibility can blind one from seeing one's true aspirations.
-(White cut)
+(White transition)
 (Background change)
 Maya: I see. I think I more or less understand that feeling.
 Kaoru: It reminds me of a certain somebody that I used to know.

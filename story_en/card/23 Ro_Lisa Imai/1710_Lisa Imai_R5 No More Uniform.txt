@@ -12,7 +12,7 @@ Gacha phrase: Alrighty, I'll be off!
 Lisa: Let's see. I've got my pencil case and notepad... I put my pouch in there, too...
 Lisa: Ah, my information session documents! That was close~. I almost forgot the most important thing. Okay... I'm not forgetting anything else.
 Lisa: Alrighty, I'll be off!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Campus Street]
@@ -63,7 +63,7 @@ Chisato & Aya: ... Fufu.
 Lisa: Hm? Is something wrong?
 Chisato: Fufu. I just thought that you worry too much yourself.
 Lisa: Huh...? A-ahaha... You've got a point there! I guess I'm in no position to judge either~.
-(Black cut)
+(Black transition)
 
 
 <Beside Me on My New Path, Pt. 2>
@@ -92,7 +92,7 @@ Lisa: Hey, I've got an idea! Do you guys have plans after this? Since we're toge
 Chisato: How nice. In that case, what do you think of going to the café along Campus Street? They have a lunch menu for students.
 Aya: That's the place with stylish terrace seating, right? I was curious about that spot~!
 Lisa: Well then. Let's go to that café!
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Hours Later]
@@ -128,4 +128,4 @@ Yukina: Th-that was... very helpful. Thank you.
 Lisa: Fufu. You're welcome☆ Well then, shall we get going?
 Yukina: Right.
 Lisa: Yukina... Let's keep working hard together.
-(White cut)
+(White transition)

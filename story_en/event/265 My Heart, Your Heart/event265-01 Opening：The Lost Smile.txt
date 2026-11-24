@@ -13,18 +13,14 @@ Kokoro: Hmm...
 Misaki: ...Kokoro, you’ve been sitting there with your arms crossed for a while now. Just eat your lunch already.
 Kokoro: You're right. I do want to eat. I’m really hungry.
 Kokoro: But—
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Charlotte: Because I believed in you, I have no more smiles in my daily life!
 Charlotte: Kokoro Tsurumaki! I'll never forgive you for taking away my smile!
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Kokoro: ...Did I really take her smile away?
 Misaki: So that’s what you’ve been thinking about?
 Kokoro: Yes. If I did, then I have to give it back.

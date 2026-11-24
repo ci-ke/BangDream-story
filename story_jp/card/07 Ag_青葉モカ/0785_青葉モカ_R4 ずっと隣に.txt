@@ -11,7 +11,7 @@ Gacha phrase: あたしの目から見えてるものを 大事にしたいな�
 
 モカ: 蘭、お待たせ～
 蘭: うん。 それじゃ、行こっか
-(Black cut)
+(Black transition)
 (Background change)
 
 [住宅地]

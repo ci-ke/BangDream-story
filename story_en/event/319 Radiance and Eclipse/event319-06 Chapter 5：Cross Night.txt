@@ -42,10 +42,10 @@ LAYER (Rei): (I'm "RAS's LAYER," so...)
 MASKING (Masuki): Rei...?
 LAYER (Rei): Ah...
 LAYER (Rei): (Right... Whenever I'm next to Masuki, I've always been "Rei Wakana.")
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): That's why I didn't want us to drift apart...
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): ...Whatever. It's fine. I get it now.
 MASKING (Masuki): Wh-what's with you all of a sudden?
@@ -56,8 +56,8 @@ LAYER (Rei): Or I swear I'll never forgive you.
 MASKING (Masuki): "I'll never forgive you"... Seriously?
 MASKING (Masuki): Jeez... Fine by me! Just don't you go slacking off, you hear?!
 LAYER (Rei): ...Yeah.
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): (Until that day... see you, "Rei Wakana".)
-(White cut)
+(White transition)
 (Background change)

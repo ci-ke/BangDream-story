@@ -14,7 +14,7 @@ Rimi: ... Yes.
 Kasumi: ...! Well then, Rimi-rin! Take it away!
 Rimi: Okay...! Let's go, everyone!
 Poppin'Party: Popipa! Pipopa! Popipapa! Pipopa!
-(White cut)
+(White transition)
 (Background change)
 
 [CiRCLE Stage]
@@ -23,7 +23,7 @@ Rimi: Everyone! Hello! We're Poppin'Party! I, Rimi Ushigome, will be your emcee 
 Rimi: (Everything is okay. I can do this...! After all, my bandmates supported me...!)
 Kasumi: (Rimi-rin... You've got this...!)
 Rimi: This is our first song, "Dreamers Go!"
-(Black cut)
+(Black transition)
 Rimi: Huff... puff... That was our fourth song, "Mirai Train"! Thank you for listening!
 Saya: (Looking good, Rimi-rin. You haven't stumbled once so far...!)
 Tae: (Your voice is clear and your head is held high.)
@@ -70,6 +70,6 @@ Rimi: We are~...!
 Poppin'Party: Poppin'Party!
 Rimi: It's now time for our final song! It's a new one!
 Rimi: ...
-(White cut)
+(White transition)
 Rimi: Everyone, raise your voice, and let's go!
-(White cut)
+(White transition)

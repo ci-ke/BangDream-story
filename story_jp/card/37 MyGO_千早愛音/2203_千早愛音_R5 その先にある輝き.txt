@@ -13,7 +13,7 @@ Gacha phrase: うわ〜！　本物！ Ave Mujicaのにゃむちだ！
 愛音: 準備OK！　待ってろ新作春コスメー！
 愛音: （衣装担当として、こういうのもチェックしとかないとね）
 愛音: （それに、もしかしたら……）
-(White cut)
+(White transition)
 (Background change)
 客A: ねえねえ、あれ……あそこにいるの……！
 客B: ほんとだ、MyGO!!!!!の……！ どうする、声かけちゃう？
@@ -23,11 +23,11 @@ Gacha phrase: うわ〜！　本物！ Ave Mujicaのにゃむちだ！
 愛音: 愛音……千早愛音です。 今はギターと……衣装デザインを、少し
 スカウトマン: 素晴らしい！　今すぐうちの事務所に入ってちょうだい！
 愛音: え〜？　そんな、困っちゃうな〜……
-(White cut)
+(White transition)
 (Background change)
 愛音: （なーんてことがあるかも……！）
 愛音: それじゃ、行ってきまーす！
-(Black cut)
+(Black transition)
 (Background change)
 
 [繁華街]
@@ -44,7 +44,7 @@ Gacha phrase: うわ〜！　本物！ Ave Mujicaのにゃむちだ！
 にゃむ: …………
 にゃむ: （そーだ）
 にゃむ: （爆買いしてやろ。ウミコみたいに）
-(Black cut)
+(Black transition)
 (Background change)
 
 [デパ地下]
@@ -92,7 +92,7 @@ Gacha phrase: うわ〜！　本物！ Ave Mujicaのにゃむちだ！
 愛音: あの、最後にもうひとつだけ。一緒に写真、いいですか？
 にゃむ: （まあ……それくらいならいっか）
 にゃむ: もちろん〜
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG ステージ]
@@ -113,7 +113,7 @@ Gacha phrase: うわ〜！　本物！ Ave Mujicaのにゃむちだ！
 愛音: （バンド。やるって決めたんだし）
 燈: ――『碧天伴走』
 愛音: 本気でやらなきゃ――
-(Black cut)
+(Black transition)
 (Background change)
 
 [ステージ]
@@ -127,7 +127,7 @@ Gacha phrase: うわ〜！　本物！ Ave Mujicaのにゃむちだ！
 アモーリス: （ムカつく配役に、ムカつく筋書き）
 アモーリス: （でも、上等）
 にゃむ: 本気でやらなきゃ――
-(White cut)
+(White transition)
 (Background change)
 愛音・にゃむ: 前に進めない 生き残れない
-(White cut)
+(White transition)

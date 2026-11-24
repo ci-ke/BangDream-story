@@ -15,7 +15,7 @@ Hina: Yup, Hikawa. Sayo Hikawa. My sister. She never tells me anything herself, 
 Lisa: ...? Sure, but... why won't Sayo talk to you?
 Hina: Hmm... That's not important, really. So how is she when she's playing with you guys? Does she look happy? Is she having fun?
 Lisa: Oh, umm... Yeah, she is... Just the same as usual, really...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Day Of The Live Show]
@@ -30,7 +30,7 @@ Ako: ... Wait, what? Are you getting nervous too, Lisa...?
 Lisa: I... Of course I'm not, no~. You know me, you've been on stage with me before at dance recitals, right? Hahahaha...
 Lisa: (... She said, putting on a brave face... I really am getting nervous, though...)
 Lisa: Okay, let's go~! We're running out of time. We don't want those two getting mad at us!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]
@@ -47,7 +47,7 @@ Ako: Roselia's Drummer of Darkness is ready to give it all she's got, too! Rosel
 Yukina: It's a rose and a camellia. A blue rose, to be specific... ... That is my image of our band...
 Ako: Your image...?
 Rinko: (A blue rose... If I remember rightly, they symbolize achieving the impossible...)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Onstage]
@@ -61,7 +61,7 @@ Rinko: (Strange... I was feeling so nervous... but now... I'm... I'm really enjo
 Lisa: (... There really is something special about this band. I perform so much better with everyone than when I'm alone...!)
 Sayo: (Imai-san has gotten a lot better already. Udagawa-san and Shirokane-san, too... I can feel the music stronger than ever...!)
 Yukina: (... I think we can do it. I think this band can do it!)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walk Home]
@@ -74,7 +74,7 @@ Lisa: Haha☆ I suppose the drummer does move around the most on stage~♪ How a
 Sayo & Yukina: ......
 Sayo: All this band needs is skill and determination to reach our goals. Anything else is just...
 Lisa: Okay, I know! But still! We can't keep up our skill and determination to reach our goals on an empty stomach now, can we♪
-(Black cut)
+(Black transition)
 (Background change)
 
 [Restaurant]
@@ -91,8 +91,8 @@ Lisa: ......! I... Th-thank you...
 Yukina: It's true. The whole band has improved well, in such a short time, too. That goes for you too, Ako, Rinko.
 Yukina: If we are to go forward together, the five of us... Ako, Rinko... Lisa. It's time we told you about our goal.
 Lisa: ......! Yukina...
-(White cut)
-(CG insert: card_normal_83)
+(White transition)
+(Illustration: card_normal_83)
 Sayo: I think you're right. It is the whole reason we started this band, after all. It's time we all got on the same page.
 Yukina: We need to place third in a band contest, to earn the right to play at Future World Fes. To do that, I need all of us to improve our skills as much as we can.
 Yukina: I'll send you all our rehearsal schedule later today. I can tell you that it leaves no time for anything other than music. Anyone who can't keep up will be left behind.

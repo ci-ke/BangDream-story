@@ -25,15 +25,15 @@ Kanon: All the bands so far have been really amazing.
 Michelle: Indeed. Maybe it’s the openness of the outdoor setting, but everyone seems more relaxed than usual.
 Hagumi: Ah—look over there, everyone!
 Michelle: H-Hagumi-chan...! Shhh!
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: Charley, she came! I’m so glad I gave her that ticket!
-(Black cut)
+(Black transition)
 (Background change)
 Misaki: (Misono-san... she has that “Well, I did get handed a ticket, so I had no choice” kind of look...)
-(Black cut)
+(Black transition)
 (Background change)
 Hagumi: And look over there—Akari and the softball team are here too! So are the kids who were on Hello, Happy Channel!
 Kaoru: Looks like our high school juniors and even some college little kittens are here too. The anticipation in their eyes... so fleeting...
@@ -48,7 +48,7 @@ Marina: Fufu, that’s reassuring. Alright, Hello, Happy World! Please head to t
 Kokoro: Yes! Everyone, let’s go!
 Kokoro: Happy! Lucky! Smile~~!
 Hello, Happy World!: Yay~~!!
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: Alright, now it’s time for a live show from us, Hello, Happy World!
 Kokoro: Let’s all have fun together, with smiles shining bright like the sun~~!!
@@ -67,7 +67,7 @@ Michelle: K-Kokoro-chan~! Jumping down like that is dangerous...!
 Audience Member: Whoa~~~~!!
 Kanon: Fufu, everyone looks like they’re having fun...! This kind of thing is just so Kokoro-chan.
 Kokoro: Keep it up, everyone! Now clap your hands and spin around!
-(Black cut)
+(Black transition)
 MASKING (Masuki): Ahaha, the front row is going wild! You don’t usually see someone jump into the crowd at a fest.
 LOCK (Rokka): But everyone looks like they’re having so much fun~!
 PAREO (Reona): LOCK-san, let’s clap along too, all together!
@@ -78,7 +78,7 @@ CHU² (Chiyu): They’re still totally chaotic, but each member’s personality 
 CHU² (Chiyu): That kind of offbeat performance style is what defines Hello, Happy World!, isn’t it?
 PAREO (Reona): CHU²-sama, watching calmly is wonderful too, but it’s only by joining in that you can truly enjoy it! Come on, together now—clap, clap!
 CHU² (Chiyu): W-why would I do something like that...!?
-(Black cut)
+(Black transition)
 Kokoro: —Whew! Thanks, everyone! It was so much fun being close to all your smiling faces!
 Hagumi: From up here too, everyone’s smiles were shining like today’s sunny sky!
 Kaoru: The fleeting beauty of your smiles fills my heart. Thank you.
@@ -99,5 +99,5 @@ Michelle: That’s not what “flying” means at all~~~~~!!
 Kokoro: Fufufu, Michelle is telling us she feels the same way!
 Kokoro: If you ever feel an empty hole in your heart and start feeling lonely, just call out to us!
 Kokoro: If we sing together, your smile will shine brighter than ever!
-(White cut)
+(White transition)
 (Background change)

@@ -38,7 +38,7 @@ LOCK (Rokka): Doesn't it seem like the procession keeps getting closer? If we ju
 Eve: Everyone, let us move to the edge of the road and let it pass by! Please hold hands with each other so we do not get separated!
 Ako: O-okay, got it! Rokka, gimme your hand!
 LOCK (Rokka): Eep, we're getting swallowed by the sea of people~!
-(Black cut)
+(Black transition)
 LOCK (Rokka): Pant, pant... It finally passed us by... It took everything I had not to get swept away by the surging crowd~...
 Ako: Rokka, are you okay?
 LOCK (Rokka): Yeah, it was because you and Eve-senpai held onto my hand... Were you okay, Ako-chan?
@@ -49,7 +49,7 @@ Eve: This is terrible! The two of them were swept away by the lion dance process
 Ako & LOCK: What?!
 Eve: I was holding hands with Hagumi-san, but I could not withstand the force of the procession and accidentally let go...
 Eve: Ohh, Hagumi-san~! Tae-san~!
-(Black cut)
+(Black transition)
 Hagumi: O-Tae, are you okay?! You're not getting squished, right?!
 Tae: Yeah, somehow...! But forget about me. Are the croquettes okay?
 Hagumi: They're fine! I've been holding them in front of me to protect them!
@@ -63,5 +63,5 @@ Tae: I'm entrusting Saya's sentiment-filled bread to you.
 Hagumi: O-Tae, you can't let go of my hand! O-Tae!!
 Tae: Hagumi... Deliver the charms... to our seniors...
 Hagumi: O-Tae~!!
-(Black cut)
+(Black transition)
 (Background change)

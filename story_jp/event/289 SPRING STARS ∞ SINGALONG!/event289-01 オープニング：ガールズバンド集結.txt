@@ -78,5 +78,5 @@ event289-01 オープニング: ガールズバンド集結
 まりな: はい！
 まりな: それじゃあみんな、改めて今日一日 よろしくお願いします！
 一同: よろしくお願いします！
-(Black cut)
+(Black transition)
 (Background change)

@@ -48,13 +48,13 @@ Gacha phrase: だ、誰ですか、こんな時に ドアを叩くなんて！
 紗夜: ……単なる見間違いでしょう。 私はもう行くわよ
 日菜: はーい、いってらっしゃ～い
 紗夜: ええ、行ってきます
-(Black cut)
+(Black transition)
 (Background change)
 
 [住宅地]
 
 紗夜: ……単なる噂、よね……？
-(Black cut)
+(Black transition)
 
 
 <心霊徹底対策マニュアル>

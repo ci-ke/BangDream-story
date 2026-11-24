@@ -17,7 +17,7 @@ Tsukushi: Hmm, maybe...
 Nanami: Tsu-chan, don’t you still have somewhere you want to stop by~? No need to hold back with me.
 Tsukushi: Jeez, what’s that supposed to mean? But, okay, I’ll take you up on that offer.
 Tsukushi: I saw something earlier that caught my eye...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Knick-knack Shop - Patchwork Workshop]
@@ -35,7 +35,7 @@ Nanami: Hmm, what should I do~? Excuse me, is this one difficult?
 Staff: That’s the pinwheel pattern. For a first try, I think it’s just right.
 Nanami: I see. Then I’ll go with this one~.
 Staff: Certainly. Then I’ll explain how the process goes. First—
-(Black cut)
+(Black transition)
 Nanami & Tsukushi: ......
 Nanami: ...Ah.
 Tsukushi: ? What’s up, Nanami-chan?

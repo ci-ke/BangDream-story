@@ -22,7 +22,7 @@ Ako: Hmm~... Well~... Oh, how about a card?
 Tomoe: You mean write a card for everyone? I guess Seta-senpai gives those out too. I think Himari looks forward to it every year.
 Ako: Yeah, exactly! That way, the kids you give gifts will have something to hold onto that shows your appreciation. I think a lot of them would be happy with that, no?
 Tomoe: Yeah, I think you're right. I've never done something like that for White Day, but I can give it a shot!
-(Black cut)
+(Black transition)
 Ako: This one looks like a Roselia card. It's got musical notes on it. And this one has a drum on it! Pretty cool, huh?! Then there's this one with the flowers on it~.
 Tomoe: Wow... They've got a bunch...
 Tomoe: But since they're coming from me... Ah, I think something simple like this with a space to write on would work.
@@ -58,7 +58,7 @@ Tomoe: You know it! Alright, time to get fired up! These gifts aren't gonna prep
 Marina: {{userName}}-san, thanks for accompanying me on my shopping trip.
 Tomoe: Haha, okay! So you like this, huh?!
 Marina: Hm? Isn't that Tomoe-chan over there?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown - Back Alley]

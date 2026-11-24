@@ -23,7 +23,7 @@ Toko: Let's take a picture before that! To remember our arrival in the mountains
 Nanami: Agreed~! Everyone, get in close to Toko-chan~. Ah, I'll be on the edge~.
 Mashiro: Um, like this?
 Toko: Looking good! All that's left is to get the mountains in the shot~... Okay, here we go~!
-(White cut)
+(White transition)
 Nanami: Wow, that looks great~. Toko-chan, send it to us too!
 Toko: Okay~. I'll post it to the group chat right now... H-huh? It's not sending!
 Rui: I told you in the car that this area would have no service, did I not?
@@ -46,7 +46,7 @@ Tsukushi: Are you sure it's okay...?
 Nanami's Dad: It's your summer vacation after all, so it'd be a waste if you didn't enjoy it. Go on and get your fill of swimming.
 Tsukushi: I see... Thank you very much! We'll take you up on the offer then.
 Nanami: Well then, should we head over? Let's go, you guys~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Forest - Mountain Stream]
@@ -82,5 +82,5 @@ Tsukushi: So I'll pass. Why don't you go with them, Mashiro-chan? I'll be playin
 Mashiro: ... Then I guess I'll stick to the shallows too.
 Mashiro: I'm a little tired from the ride out here. Let's wade around together, Tsukushi-chan.
 Tsukushi: Mashiro-chan... Okay, thanks.
-(Black cut)
+(Black transition)
 (Background change)

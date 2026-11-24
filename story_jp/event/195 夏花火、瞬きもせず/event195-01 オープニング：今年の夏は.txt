@@ -31,7 +31,7 @@ Pastel＊Palettes: Pastel＊Palettesです！
 千聖: ふふっ、面白い表現ね。 夢かと思ってしまうくらい、甘くて美味しいってことかしら？
 彩: そう！　それ！　 それくらい美味しいってこと、です！
 千聖: と、いうわけで。 夢みたいに素敵なキャンディショップのご紹介でした。 それではスタジオにお返しします
-(Black cut)
+(Black transition)
 (Background change)
 
 [アイドル事務所]
@@ -74,5 +74,5 @@ Pastel＊Palettes: Pastel＊Palettesです！
 日菜・イヴ・麻弥: おーっ！
 千聖: ええ、がんばりましょう
 千聖: （今年の夏も、まだまだ暑い日が続きそうね）
-(White cut)
+(White transition)
 (Background change)

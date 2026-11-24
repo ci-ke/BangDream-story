@@ -18,7 +18,7 @@ event295-05 第４話: あの日の文化祭ライブ
 有咲: そっちは……
 香澄: あっ……
 りみ: ふふ。 そっか
-(Black cut)
+(Black transition)
 (Background change)
 香澄: 見えてきたね、体育館
 沙綾: うん、私たち５人が、初めてポピパになった場所
@@ -40,7 +40,7 @@ event295-05 第４話: あの日の文化祭ライブ
 たえ: その時はその時だよ
 りみ: ほら、行こう、有咲ちゃん
 有咲: ったく……ちょっとのぞくだけだからな！
-(Black cut)
+(Black transition)
 (Background change)
 香澄: わぁ～～～～、貸し切りだ～～～！
 たえ: ほらね、空いてたでしょ
@@ -82,5 +82,5 @@ event295-05 第４話: あの日の文化祭ライブ
 一同: …………
 香澄: それじゃいくよ！ せーのっ！
 Poppin'Party: 私たち、Poppin'Partyです！！
-(White cut)
+(White transition)
 (Background change)

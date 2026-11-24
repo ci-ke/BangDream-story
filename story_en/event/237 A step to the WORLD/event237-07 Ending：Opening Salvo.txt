@@ -20,7 +20,7 @@ CHU² (Chiyu): Sigh... It's clear from the look on your face that you don't want
 PAREO (Reona): I-I'm very sorry, CHU²-sama...! However, I will help our concert succeed, and I give you my word that I will no longer be a burden during rehearsals...!
 CHU² (Chiyu): ... Fine. Seriously...
 CHU² (Chiyu): You can be such a knucklehead...
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Day of the Show]
@@ -41,7 +41,7 @@ CHU² (Chiyu): Shut up, MASKING!
 LAYER (Rei): Fufu. It's about time. We should get going.
 LAYER (Rei): ... Let's do this our way. We are...
 RAISE A SUILEN: RAISE A SUILEN!
-(Black cut)
+(Black transition)
 (Background change)
 Audience: RAS! RAS!
 CHU² (Chiyu): Hi! Thanks for coming to our show today. I know there's a bit more free space than usual, so let's make sure we fill the entire place with our energy instead!
@@ -63,5 +63,5 @@ LAYER (Rei): Here we go... "Invincible Fighter."
 CHU² (Chiyu): (This song is our challenge to you. RAS will never crumble or become yours.)
 CHU² (Chiyu): (We'll "change the world!")
 CHU² (Chiyu): (And we're doing it our way...!)
-(White cut)
+(White transition)
 (Background change)

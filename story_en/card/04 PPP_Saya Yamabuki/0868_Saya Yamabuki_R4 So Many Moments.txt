@@ -17,7 +17,7 @@ Moca: Whoa~. That thing is thick~.
 Saya: I got kind of carried away, and before I knew it, my photo count was off the charts.
 Aya: That just shows how many wonderful moments we shared together! I can't wait to see them...♪
 Chisato: Fufu. Before we do, however, let's finish ordering first.
-(Black cut)
+(Black transition)
 Moca: Now that we're loaded up on drinks and sweets, let's get this thing started~.
 Saya: Hmmm, let's see. Should I lay them out on the table?
 Moca: I don't see why not~. I'll help. Give me half~.
@@ -55,7 +55,7 @@ Yukina: ... Or it could be said that recording her own activities was never Yama
 Aya: For real?! Now that's the real crime here!
 Aya: And it's too late to fix that now... Hmmm... I know! Let's hold a photo session for her right now!
 Saya: Huh?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]
@@ -71,7 +71,7 @@ Saya: ... How's this?
 Aya: Perfect! You nailed it!
 Saya: Hahaha...
 Saya: (This is embarrassing, but also a lot of fun... I think.)
-(Black cut)
+(Black transition)
 
 [1 Hour Later]
 

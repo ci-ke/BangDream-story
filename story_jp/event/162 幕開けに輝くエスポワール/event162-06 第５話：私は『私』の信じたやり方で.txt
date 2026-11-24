@@ -37,17 +37,13 @@ event162-06 第５話: 私は『私』の信じたやり方で
 (Background change)
 ロック (六花): 私自身でちゃんと期待に応えたい……
 麻弥: （！　そうか、あの時の――！）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 薫: 麻弥、君という主人公をハッピーエンドに導くには どうすればいいと思う？
 薫: ステージから客席に降りて、君という人間を 客観的に見てごらん。 君の幕をあげることができるのは君だけだよ
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 麻弥: （中等部の時、初めて照明係のチーフを任命されて、 プレッシャーで全然うまくいかなかったことがあったっけ）
 麻弥: （前任の先輩のやり方を守らなきゃってそればかり追いかけて。 うまくやれてもそれは先輩のやり方でしかなくて、 『ジブン』がどこにもなかった）

@@ -26,7 +26,7 @@ Lisa: "Awesome! Where are you right now? At home? Want me to head over?"
 Yukina: I'm out. I'll head to your place.
 Lisa: Got it! I'll be waiting~!
 Yukina: Yes. See you later.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Riverside Path]
@@ -90,7 +90,7 @@ Yukina: She was carrying a ton of ingredients for tsukimi dango. Poppin'Party's 
 Lisa: Ahaha, nice~ You can't have a moon-viewing without dango☆
 Lisa: Now I wanna take a look too. Let's see...?
 Lisa: ...Whoa! It's huge...! Hey, Yukina, look too!
-(White cut)
+(White transition)
 (Background change)
 Yukina: You're right... It's so big, and so bright... It has a lot more presence than usual.
 Lisa: Right? It's so pretty...
@@ -102,7 +102,7 @@ Lisa: Of course I do. I've never forgotten a single day we spent together.
 Lisa: Every last one is precious to me.
 Yukina: Yes... And from now on too... I'd like us to keep making memories together.
 Lisa: Yeah, of course.
-(White cut)
+(White transition)
 (Background change)
 Yukina: Oh, right. I bought some tsukimi dango before we came here. Want to share?
 Lisa: Huh?! That's pretty thoughtful for you, Yukina!
@@ -123,5 +123,5 @@ Lisa: No, no! Of course not! A Roselia moon-viewing sounds great! Let's do it!
 Lisa: Look, look. Rinko and the others said they wanna do it too.
 Lisa: I'm already excited~. Next year, should we make our own dango?
 Yukina: Fufu... That might not be a bad idea.
-(White cut)
+(White transition)
 (Background change)

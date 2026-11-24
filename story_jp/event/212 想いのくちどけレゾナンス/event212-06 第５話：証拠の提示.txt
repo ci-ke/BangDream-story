@@ -20,7 +20,7 @@ event212-06 第５話: 証拠の提示
 透子: 流された！？
 ましろ: るいさん、ほんとはそのために来たんだもんね
 つくし: それじゃ、透子ちゃんのお部屋に移動しよっか。 いいセトリになるようがんばろ～！
-(Black cut)
+(Black transition)
 (Background change)
 
 [帰り道]
@@ -80,5 +80,5 @@ event212-06 第５話: 証拠の提示
 瑠唯: あなたの都合を押し付けないで
 透子: ねー、カフェ行こうよ～。一生のお願い！
 瑠唯: はぁ……
-(Black cut)
+(Black transition)
 (Background change)

@@ -49,7 +49,7 @@ Gacha phrase: 立希ちゃんも、 歌ってみる……？
 そよ: どうせもうちょっとかかるだろうし……って
 燈: …………
 そよ: もう聞こえてないか
-(Black cut)
+(Black transition)
 (Background change)
 
 

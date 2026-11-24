@@ -21,13 +21,13 @@ Misaki: You startled me~... What is it, Hagumi? Why are you so flustered?
 Hagumi: Umm, the egg... It's gone missing!
 Misaki: Huh?! Does that mean you lost it?
 Hagumi: I had it with me at the start of recess! But then I took a nap in the courtyard and...
-(White cut)
+(White transition)
 (Background change)
 Hagumi: Mumble... Grass is so tasty... Ehehe...
 Hagumi: Hm...? Yawn~... Huh? It's still early~... I think I'll sleep for a little longer.
 Hagumi: Oh, that's right. I should hold the egg... Come here, eggy...
 Hagumi: ... Huh? It's gone... Th-the egg... It's gone missing!
-(Black cut)
+(Black transition)
 (Background change)
 Hagumi: And so I came to find you right away...!
 Misaki: I get the gist of the situation. Since it's gone missing at school, maybe one of the other students took it by accident. They might've mistaken the bag the egg was in for their own.
@@ -50,7 +50,7 @@ Hagumi: Mii-kun, hurry!
 Misaki: Yeah, yeah, I'm on my way!
 Arisa: See you later...
 Arisa: ... All this for a kitchen timer.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Courtyard]
@@ -70,6 +70,6 @@ Misaki: Did you have something in mind?!
 Hagumi: R-really?! Sayo-senpai, do you know something?!
 Sayo: It may not be related to Kitazawa-san's egg... but lately, there have been incidents of students' belongings being taken by a crow that has built its nest in the courtyard.
 Hagumi: A crow...?
-(White cut)
-(White cut)
+(White transition)
+(White transition)
 Hagumi: Ahhh~! That's it!

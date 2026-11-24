@@ -7,7 +7,7 @@ After another successful recording session, the girls fall into lively conversat
 [All Fun and Games - Television Studio]
 
 Aya: And that's all for today's All Fun and Games! Be sure to check us out next time, okay~? Bye~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]
@@ -35,7 +35,7 @@ Chisato: Sigh. I wonder if she really does... Fufufu.
 Chisato: Anyhow, I should get going as well. Goodbye.
 Maya: Goodbye! Let's go to the agency then, Aya-san!
 Aya: Good luck, Chisato-chan.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Train]
@@ -62,7 +62,7 @@ Maya: Huhehe, I can't miss that one for sure. I wanna know what our fans thought
 Aya: The response was pretty positive! It'd be nice to work with the trainees again. It's been a while since we last did.
 Maya: Yeah!
 Maya: Ah, looks like we're at the station. I'll read through these posts properly later.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency]
@@ -78,5 +78,5 @@ Staff: Thank you! Let me go call them in.
 Aya: Call them? What's going on?
 ???: Pardon me! Hello, Aya-san, Maya-san! It's been a while!
 Aya & Maya: ...!
-(Black cut)
+(Black transition)
 (Background change)

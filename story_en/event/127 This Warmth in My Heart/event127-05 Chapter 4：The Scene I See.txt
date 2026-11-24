@@ -17,9 +17,9 @@ Lisa: ... Hey, Yukina, Sayo. That session...
 Yukina: Yes... It was nothing like the new song.
 Sayo: Indeed. The intensity I felt when we watched that video was present in that performance...
 Yukina: (... But that wasn't all. As I listened to her perform, there was an image in my mind...)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 Yukina: (But why...?)
 LAYER (Rei): Mira-san, isn't it almost time?
@@ -36,7 +36,7 @@ Yukina: ... Pardon me, Mira-san. There's something I would like to ask...
 Mira: Sorry, Minato-san! It'll really have to wait! Just message me or something!
 Lisa: ... And she's gone.
 Yukina: ... Yes.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Restaurant]

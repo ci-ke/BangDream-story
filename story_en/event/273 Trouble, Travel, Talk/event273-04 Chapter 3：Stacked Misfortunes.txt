@@ -16,7 +16,7 @@ Ako: Ah, right! You gave it to Lisa-nee... In that case, use the ticket machine 
 Yukina: Yes, I’ll do that. ...Now, the fare to our destination is—
 Announcer: An express train is arriving on platform 1 shortly—
 Ako: Wah, Yukina-san! Let’s just buy the cheapest ticket and settle the fare later!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station - Train Platform]
@@ -25,7 +25,7 @@ Ako: This way, Yukina-san!
 Yukina: Platform 1...
 Yukina: Ako, wait a moment. We’re supposed to be—
 Ako: Let’s talk after we’re on board!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Inside the Train]
@@ -65,7 +65,7 @@ Ako: Then why not let Lisa-nee plan your outfits for you?
 Yukina: If I did that... she’d get way too into it, and that’s kind of scary.
 Ako: Ahaha, yeah, true!
 Ako: (Fufu. It’s really refreshing and fun chatting with Yukina-san like this...!)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Inside the Station]

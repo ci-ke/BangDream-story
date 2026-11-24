@@ -38,7 +38,7 @@ Lisa: I think I’ve come to feel even more strongly that who I am now is becaus
 Sayo: ...I think I understand how you feel.
 Sayo: (But while Imai-san expresses her gratitude so openly... have I really managed to do that myself?)
 Sayo: (Have I truly been able to express my own feelings...?)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Later That Night]
@@ -48,24 +48,20 @@ Sayo: (Have I truly been able to express my own feelings...?)
 Sayo: Okay, I'm done with Shirokane-san's card. Just Imai-san’s left now...
 Sayo: (I put Imai-san’s card off because... I didn’t know what to write...)
 Sayo: (When I think about it, how much have I actually shared with her recently...?)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Sayo: ... Imai-san and Shirokane-san, are you okay? I was worried because you didn't come back to the dressing room.
 Ako: Lisa-nee, your eyes are bright red... are you okay...?
 Lisa: D-don't worry about me!
-(White cut)
+(White transition)
 (Background change)
 Lisa: Sorry about last time! Starting today, I’ll be back to normal!
 Sayo: I don’t mind about last time, but... are you really okay...?
 Lisa: Yeah, I am. I mean, I know it might not look like it... but I’ve sorted out a lot.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Sayo: (Saying “I believed and waited” might sound nice, but...)
 Sayo: (Wasn’t I really just relying on Imai-san’s strength and everyone else’s kindness...?)
 Sayo: ......
@@ -76,6 +72,6 @@ Sayo: (Are those really the words I want to say to Lisa now...?)
 Sayo: (This sounds like...)
 Sayo: (This is just me trying to make myself feel better. A self-serving excuse...)
 Sayo: ...Honestly, I can’t believe myself.
-(White cut)
+(White transition)
 (Background change)
 Sayo: (What I really want to say to her is—)

@@ -23,7 +23,7 @@ Soyo: Huh? Soyorin?
 Anon: Don't quit --!
 Soyo: Stop it!
 Soyo: What's with her...
-(Black cut)
+(Black transition)
 (Background change)
 
 [A few days later]
@@ -56,5 +56,5 @@ Tomori: Again at Taki's house?
 Taki: No...  Five people won't fit in my house.
 Soyo: ...
 Soyo: ...  Then do you want to talk at my house?
-(Black cut)
+(Black transition)
 (Background change)

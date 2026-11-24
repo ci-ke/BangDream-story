@@ -24,7 +24,7 @@ Gacha phrase: ……幸せ？
 燈: ？
 クラスメイト: プラネタリウムの、新しい上映プログラム！
 燈: ……！
-(Black cut)
+(Black transition)
 (Background change)
 
 [撮影現場]
@@ -43,7 +43,7 @@ Gacha phrase: ……幸せ？
 初華: （まだちょっと、余裕ありそうかな）
 初華: すみません、運転手さん
 初華: 行き先、変えても大丈夫ですか？
-(Black cut)
+(Black transition)
 (Background change)
 
 [プラネタリウム]
@@ -56,7 +56,7 @@ Gacha phrase: ……幸せ？
 初華: わっ
 燈: ……あ
 初華: すみません……って、あれ。燈ちゃん？
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -98,7 +98,7 @@ Gacha phrase: ……幸せ？
 初華: あ、そろそろ行かなきゃ。 ごめんね、付き合ってもらっちゃって
 燈: ……大丈夫
 燈: またね
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG 楽屋]
@@ -113,7 +113,7 @@ Gacha phrase: ……幸せ？
 燈: ……うん
 燈: （だから）
 燈: 歌で、私は――
-(Black cut)
+(Black transition)
 (Background change)
 
 [ライブ会場 楽屋]
@@ -128,7 +128,7 @@ Gacha phrase: ……幸せ？
 ドロリス: （私は人形。歌う人形）
 ドロリス: （闇から見つけ出してくれた、ただひとりの神のため）
 初華: 歌で、私は――
-(White cut)
+(White transition)
 (Background change)
 燈・初華: 伝えたい 捧げたい
-(White cut)
+(White transition)

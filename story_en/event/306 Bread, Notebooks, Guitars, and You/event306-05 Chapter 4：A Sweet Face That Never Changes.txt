@@ -19,7 +19,7 @@ Tomoe: Watching Moca makes me hungry too. I'll add a Napolitan.
 Tsugumi: One Napolitan. What about you, Himari-chan?
 Himari: Then... the seasonal cake...
 Tsugumi: Okay. Mom~, we'd like to add to our order-
-(Black cut)
+(Black transition)
 Tsugumi's Mother: Here's the seasonal cake. The Napolitan will be ready in a bit.
 Himari: Wow, looks delicious...! Thank you!
 Himari: Alright, time to dig in! *munch*...
@@ -57,7 +57,7 @@ Moca: (Special but not special. Maybe the kind that could get lost in the wind.)
 Moca: (But I'm sure ordinary days like this will keep going on and on.)
 Moca: Mmm-hmm♪
 Ran: ...Fufu.
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -65,12 +65,12 @@ Ran: ...Fufu.
 Ran: (The flower arrangement gathering ended earlier than I thought.)
 Ran: (...Huh, that savory smell...)
 Ran: ! This bakery...
-(White cut)
+(White transition)
 (Background change)
 Moca: I couldn't read the name 'cause it was in a foreign language~. It's near RiNG, the shop with the blue roof~.
-(White cut)
+(White transition)
 (Background change)
 Ran: So this was it...
 Ran: ...
-(Black cut)
+(Black transition)
 (Background change)

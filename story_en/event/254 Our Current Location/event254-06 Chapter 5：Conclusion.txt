@@ -13,17 +13,13 @@ Arisa: The festival paperwork isn’t done yet either... And on top of that, I s
 Arisa: Sigh... Career planning survey... What should I even write?
 Arisa: ...Maybe Yotsuba Girls University after all.
 Arisa: The Yotsuba Girls band members looked like they were having so much fun... I guess I just want Poppin'Party to stay like that.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Teacher: Ichigaya-san, make sure to think carefully about the future you want to pursue.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Arisa: ...I *am* thinking about it seriously...
 Arisa's Grandmother: Arisa, you're back? Why are you sitting here in the dark? There's some snacks—want some?
 Arisa: Ah, yeah...
@@ -35,21 +31,17 @@ Arisa's Grandmother: Hehe, What’s going on? You’re acting funny, Arisa.
 Arisa: (If I told her I might get a recommendation for Keiho,  Grandma would definitely be happy...)
 Arisa: (The whole reason I even applied for student council was because  I thought it’d lead to opportunities like this...)
 Arisa: (When I went for the campus tour, the atmosphere was amazing, and considering my academic abilities... choosing Keiho really seems like the right decision...)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Kasumi: Yeah! Let’s create the best song together!
 Arisa, Tae, Saya & Rimi: Yeah!!
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Arisa: But... what if I end up being the only one going to Keiho...? That would be...
 Arisa: I don't want that...
-(Black cut)
+(Black transition)
 (Background change)
 
 [A few minutes later]
@@ -90,7 +82,7 @@ Rimi: Yeah...! I’ll do my best!
 Arisa: (“No matter what happens, Poppin'Party is still Poppin'Party”... huh.)
 Arisa: (...That’s right. Poppin’Party has to stay together, no matter what.)
 Arisa: (...Alright. In that case, I’ll—)
-(Black cut)
+(Black transition)
 (Background change)
 Arisa: (“First choice: Yotsuba Women’s University”)
-(Black cut)
+(Black transition)

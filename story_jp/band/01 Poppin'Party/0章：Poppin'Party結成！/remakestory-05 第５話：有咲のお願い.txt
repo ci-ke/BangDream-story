@@ -24,7 +24,7 @@ remakestory-05 第５話: 有咲のお願い
 有咲: 行くよ
 香澄: 行くって……どこに？
 有咲: 楽器屋！
-(Black cut)
+(Black transition)
 (Background change)
 
 [数時間後]
@@ -46,7 +46,7 @@ remakestory-05 第５話: 有咲のお願い
 香澄: お財布お財布……あ！ ギターの修理代に使っちゃったから、 あと300円しかない……
 有咲: やっぱ売る
 香澄: ダメ〜〜〜！！
-(Black cut)
+(Black transition)
 (Background change)
 
 [市ヶ谷家 蔵]
@@ -57,7 +57,7 @@ remakestory-05 第５話: 有咲のお願い
 香澄: 鍵？　２個付いてるけど……
 有咲: １個は地下室の鍵
 香澄: 地下室？
-(Black cut)
+(Black transition)
 (Background change)
 香澄: わあ！　何ここ！　すごい！ レコードがいっぱい！　おっきいスピーカーも！
 有咲: こっちはスピーカーじゃなくてアンプ

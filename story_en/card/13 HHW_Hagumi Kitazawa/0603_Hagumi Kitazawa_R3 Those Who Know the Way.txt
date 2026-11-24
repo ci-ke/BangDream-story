@@ -68,7 +68,7 @@ Hagumi: There's a store I really want to go to today, but now I'm lost...
 Marina: That's not good. Should we help you find it?
 Hagumi: Would you?! Thank you!
 Marina: No problem! Then... why don't we look at the map over there? You can tell us which store you want to go to using that.
-(Black cut)
+(Black transition)
 Hagumi: Uhm... Ah, here it is! This is the store I'm looking for!
 Marina: Ah~, I see what happened. This part of the mall is pretty over-crowded, so it can be hard to tell the halls from the shops.
 Marina: I'm going to guess that you thought this part was another shop, but it's actually the hallway to the store you were looking for.

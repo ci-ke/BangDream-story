@@ -42,15 +42,11 @@ event148-07 エンディング: 寄り添い、導く、心地よい音
 瑠唯: 考え方の相違ね。 私には理解できないわ
 つくし: それでもいいの！ 考え方が違っても、私達にとって、 るいさん達が一番だったのは変わらないんだから！
 瑠唯: …………
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 橘先輩: 八潮さんのことをちゃんと見ているのね。 素敵な友達だわ
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 七深: るいるい？
 瑠唯: ……なんでもないわ
 透子: そんじゃ、演奏会も無事終わったことだし、 帰りにどっか寄ってくか！
@@ -66,5 +62,5 @@ event148-07 エンディング: 寄り添い、導く、心地よい音
 つくし: そういうわけで、講堂にレッツゴー！
 瑠唯: …………
 瑠唯: 好きにして
-(Black cut)
+(Black transition)
 (Background change)

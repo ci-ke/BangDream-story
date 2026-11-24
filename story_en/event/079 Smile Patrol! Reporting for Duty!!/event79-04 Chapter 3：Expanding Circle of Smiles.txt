@@ -23,7 +23,7 @@ Hagumi: So! First, hold the marble like this. See? Then, give it a flick...
 Kanon: I was so caught up in playing that I didn't notice our new recruit. I wonder when that happened.
 Misaki: Just take a look around. It's like every kid in the park wants in on the action...
 Kokoro: Come on, you won't smile by standing around and watching~! Grab some marbles and play with us! We have more than enough for everyone!
-(Black cut)
+(Black transition)
 Kid: Here goes~! Pow! Kyahaha, awesome~! I hit two with one shot~!
 Hagumi: Check it out, Kokoron! We did it~! That kid is all smiles now!
 Kaoru: The effect has spread much further than that. Every single child in the park is beaming with a joyous grin. Ahhh, what a fleeting sight to behold.
@@ -36,7 +36,7 @@ Kid: Here, for you. It's a thank you gift for playing with me today!
 Kokoro: Is this that manga you were reading earlier? Are you sure you want to give that away?
 Kid: Uh-huh! I'm done reading it, anyway. And you gave me a lot of free marbles, too!
 Kokoro: Oh! You don't mind? Wow, I couldn't be happier! I'll take good care of it!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Street]
@@ -46,14 +46,14 @@ Hagumi: Yep, sure did! The Smile Patrol really is doing an important job!
 Misaki: So, what's our next mission? I'm assuming we're nowhere near done yet...
 Kokoro: Ah, I see someone over there who is in need of a smile! This looks like a job for the Smile Patrol!
 Misaki: ... Hm? Wait, isn't that... Aoba-san?
-(Black cut)
+(Black transition)
 Moca: Ohhh~. This is bad~. What should I do~?
 Kokoro: Moca~! Hello~!
 Moca: Hm? Well, well. Is that Hello, Happy World! I spy?
 Kokoro: Fufufu, you are both right and wrong! Today, we are the Smile Patrol!
 Moca: Oh-hoh, how amusing. Could you decipher that for me, Misaki-chin~?
 Misaki: U-uhhh, it's kind of a long story...
-(Black cut)
+(Black transition)
 Moca: I see~. And that's when you found me~.
 Kokoro: Why the long face, Moca? The Smile Patrol should be more than capable of turning that frown upside-down!
 Moca: Oh no, I think this will one stump even experts like yourselves. I've lost something very precious.

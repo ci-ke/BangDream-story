@@ -16,7 +16,7 @@ Hina: Listen to this! My school trip was suuuper fun~!
 Sayo: Yes, yes. I'll listen to your recount, so put your luggage down and change first.
 Hina: Yeah~, I know~!
 Sayo: Good grief...
-(Black cut)
+(Black transition)
 Hina: Sorry to keep you waiting! Um, where did I leave off at?
 Sayo: You still have yet to tell me anything. Come now, I've made us some tea. So take a seat first.
 Sayo: Let's have the snacks you bought as we talk.
@@ -63,7 +63,7 @@ Sayo: That may be so, but... Sigh. You don't listen to reason once you start ins
 Sayo: Very well. Why don't we come up with a plan again sometime soon?
 Hina: Yay! I love you, Sis!
 Sayo: Whoa! Hina...! Don't suddenly hug me... Good grief.
-(White cut)
+(White transition)
 (Background change)
 
 

@@ -44,7 +44,7 @@ PAREO (Reona): No, no, that's one of the decorations for LOCK-san's surprise par
 LOCK (Rokka): N-n-n--n-n-n-no, PAREO-san! If you tell everyone now, the surprise won't be a surprise anymore!
 LOCK (Rokka): And it's not supposed to be a surprise party for me... Wait... For me...?
 LOCK (Rokka): Huh?! What's going on?!
-(Black cut)
+(Black transition)
 LOCK (Rokka): ... I see, so the party was originally going to be for me.
 CHU² (Chiyu): And your excuse when LOCK found out was a surprise party for all of us.
 PAREO (Reona): Yes, exactly.

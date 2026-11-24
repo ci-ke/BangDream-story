@@ -19,7 +19,7 @@ Chisato: ...
 Staff: We believe this would be an amazing opportunity for you and your career. How about it, Chisato-san? Will you do it?
 Chisato: ... May I have some time to think it over?
 Staff: Of course. Please take your time.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency - Hallway]
@@ -40,7 +40,7 @@ Aya: That's right, you got a call from the talent agency at the café too. Did s
 Chisato: N-no. It wasn't anything major. Just a normal call. Well then, good luck, Aya-chan.
 Aya: Yeah, thanks! See you later!
 Chisato: (... For Aya-chan to notice something's wrong, I really must seem off. How careless of me.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency]
@@ -48,7 +48,7 @@ Chisato: (... For Aya-chan to notice something's wrong, I really must seem off. 
 Aya: Good morning! Thank you for having me today!
 Photo Crew Member: Thank you for coming, Maruyama-san. Now then, shall we begin with the interview?
 Aya: S-sure! Let's get started!
-(Black cut)
+(Black transition)
 Photo Crew Member: ... Alright, that brings us to our next question. Going forward, what kind of idol would you like to become?
 Aya: Uhm... Well... I-I'd like to continue working hard as a member of Pastel＊Palettes!
 Photo Crew Member: I see. Is there anybody you look up to in general?
@@ -59,7 +59,7 @@ Aya: What do I need to do...? W-well, you see... Uhm...
 Photo Crew Member: Is that, perhaps, your first goal? Finding out what you need to do?
 Aya: Y-yes! That's it... I think! I want to work hard and someday become someone who can surpass her!
 Photo Crew Member: Alright, that's a wrap! Thank you for your time. The photoshoot is next, so please move to the makeup station...
-(Black cut)
+(Black transition)
 (Background change)
 
 [After the Photoshoot]

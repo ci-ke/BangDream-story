@@ -56,7 +56,7 @@ Gacha phrase: ケンカ、しよっか
 モカ: （あたしはこれからも蘭の隣で、 ずっと一緒にAfterglowを続けたい）
 モカ: （一緒に、もっと遠くの景色を見に行きたい……）
 モカ: （だから……蘭、ごめんね）
-(Black cut)
+(Black transition)
 (Background change)
 
 

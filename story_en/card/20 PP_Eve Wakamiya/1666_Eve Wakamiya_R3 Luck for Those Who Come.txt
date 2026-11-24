@@ -74,7 +74,7 @@ Eve: Okay!
 
 Eve: ...
 Marina: Huh? That person over there... Is that Eve-chan?
-(Black cut)
+(Black transition)
 Eve: ... Phew. That should be perfect. It is about time that I get going.
 Marina: Eve-chan!
 Eve: Ah... Marina-san and {{userName}}-san! Happy New Year!

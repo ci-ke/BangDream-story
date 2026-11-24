@@ -28,7 +28,7 @@ Kasumi: Hehehe... I couldn't control how hyped I am.
 Tae: I want to try! "Hello~! I hope you'll cheer us on~!"
 Hina: Okay, let's investigate this mermaid rumor one more time!
 Kasumi: Right on! Let's go... to the Mermaid Cavern~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Mermaid Cavern - Nearby Coastal Rocks]
@@ -65,4 +65,4 @@ Lisa: I don't think Tae and the others got a good look...
 Maya: They were not as quick to notice it as we were...
 Maya: Does that mean it was a... m-m-mermaid...?
 Lisa: No, it can't be... There's no way... Right...?
-(Black cut)
+(Black transition)

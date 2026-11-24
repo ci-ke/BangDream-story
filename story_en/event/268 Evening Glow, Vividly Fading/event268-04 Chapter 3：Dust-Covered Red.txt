@@ -42,7 +42,7 @@ Tsugumi: If you’re happy, we’re happy too!
 Ran: I-I said stop, it’s embarrassing...!
 All: Fufu...
 Ran: ...Fufu...
-(Black cut)
+(Black transition)
 (Background change)
 Ran: (Four of them, playing as an instrumental band...)
 Ran: (What kind of song will it be...? Will the vibe at the show feel different?)
@@ -55,18 +55,14 @@ Ran: (Every day, words and melodies come to me. But that alone has started to fe
 Ran: (Once I start writing, the words overflow—their faces, the warmth of the classroom, the road home with the five of us...)
 Ran: .........
 Ran: (But why...? I’ve written so many lyrics before, and this feels totally different...)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Moca: Making some headway, are we~?
 Ran: You could say that. Guess I should thank the sun.
 Moca: Aren't you glad we all worked on them together?
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Ran: ...Oh... right...
 Ran: (This song... won’t be an Afterglow song.)
@@ -76,5 +72,5 @@ Ran: (If I wanted to play, I could. I could turn it into lyrics and sing it.)
 Ran: (But no one would ever hear it. I can’t share it with my dearest childhood friends. I can’t play with them anymore. That’s all.)
 Ran: (But feeling sad about that would be wrong. I chose all of this myself.)
 Ran: ...Was I always this greedy...?
-(Black cut)
+(Black transition)
 (Background change)

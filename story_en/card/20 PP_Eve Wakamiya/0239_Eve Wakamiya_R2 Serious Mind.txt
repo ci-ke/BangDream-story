@@ -19,7 +19,7 @@ Eve: Home-improvement...! That's a good idea!
 Maya: Alright, then let's go and decide what to buy together!
 Eve: Okay! Thank you, Maya-san!
 Maya: No problem. I was hoping to get help deciding as well.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall - Home-Improvement Store]
@@ -29,7 +29,7 @@ Eve: If we do our preparing here, I'm sure we can overcome anything on that dese
 Maya: Yeah, but we should think carefully about what we buy...
 Maya: Ah, looks like they have a bunch of useful things over there. Let's go, Eve-san.
 Eve: Okay!
-(Black cut)
+(Black transition)
 Eve: Hmm, this looks like it'll come in handy too... Ah, I think I'll buy this as well!
 Maya: (E-Eve-san's basket got full really quickly...)
 Maya: E-Eve-san... You're gonna buy all of this?

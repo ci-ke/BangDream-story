@@ -22,7 +22,7 @@ Tae: Let's go somewhere again. I have a feeling a lot of fun things will happen 
 Saya: Hina-san, congratulations on graduating.
 Saya: I'm really amazed by how you're always so true to yourself and capable of taking initiative.
 Saya: I want to learn from you and be that way so that I can expand my world!
-(Black cut)
+(Black transition)
 (Background change)
 Ran: Hina-san, congratulations on graduating. Also, thanks for being the student council president.
 Ran: I had my doubts when you became president, but looking back, it wasn't bad at all.
@@ -39,7 +39,7 @@ Tomoe: I hope I get the chance again. I'm especially interested in hearing about
 Himari: Hina-senpai, congratulations on your graduation!
 Himari: Each time I enjoy our cafeteria's great selection of offerings, it reminds me of your amazing accomplishment!
 Himari: Ehehe, thanks for doing that and so many other fun things. I'm really glad you were our student council president!
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: Hina, congrats on graduating! I bet tonight's stars will all be celebrating your graduation!
 Kokoro: It'd be great to go and see the stars with you again. I'm sure there'll be lots of new discoveries to make!
@@ -49,12 +49,12 @@ Hagumi: I hope I get to keep learning from you!
 Misaki: Hina-san, congratulations on graduating.
 Misaki: I have to say you're rather unique and free-spirited...
 Misaki: But this last year at Haneoka was probably fun because you were the student council president. Oh, also, I hope you had a great three years in high school.
-(Black cut)
+(Black transition)
 (Background change)
 Ako: Hina-chin, congrats on graduating!
 Ako: Thanks for planning all sorts of fun stuff as Haneoka's student council president! They helped me become really close with my classmates!
 Ako: Keep doing what you enjoy, even in college!
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): Hina, there's no denying that you're amazing on the guitar...
 CHU² (Chiyu): You have an unpredictable sound that doesn't fit into any mold... I can actually appreciate that.
@@ -71,7 +71,7 @@ MASKING (Masuki): If you'd like, let's do a session sometime!
 PAREO (Reona): Hina-chan, congratulations on your graduation...!
 PAREO (Reona): You truly are the trickster of Pastel＊Palettes...! Your freedom makes even predicting what you will do next impossible, and that makes my heart throb very much!
 PAREO (Reona): Keep using your wonderful imagination to surprise us, no, surprise the world and even the universe...! There's no limit to what you and Pastel＊Palettes can do...!
-(Black cut)
+(Black transition)
 (Background change)
 Mashiro: Hina-san, congratulations on your graduation...!
 Mashiro: I'm someone who always worries about how others will see me if I make a mistake...
@@ -88,12 +88,12 @@ Toko: I was no slouch, though, don't you think? Let's do a show together again!
 Rui: Hikawa-san, congratulations on your graduation.
 Rui: Your sound when you perform on stage is assertive and considerably unique.
 Rui: However, I believe those qualities are also what made your guitar performance memorable. I wish you the best.
-(Black cut)
+(Black transition)
 (Background change)
 Eve: Hina-san, I cried very much!
 Eve: I cried very, very much... That's why I would like for us to smile together a dozen times as much for every tear I've shed!
 Eve: Hina-san... Congratulations on your graduation!
-(White cut)
+(White transition)
 (Background change)
 
 

@@ -11,7 +11,7 @@ band8-007 第７話: バンドの話
 生徒C: 確か、お母さん大女優なんだよね。 超お嬢様だし、やっぱ月ノ森に通ってるんだな～
 祥子: …………
 睦: 祥……
-(Black cut)
+(Black transition)
 (Background change)
 
 [羽沢珈琲店]
@@ -26,7 +26,7 @@ band8-007 第７話: バンドの話
 睦: …………
 祥子: はぁ……睦にはそんな芸当はできませんわね
 祥子: 私はもう行きます。 睦、伝書鳩になってはいけませんわ。 ごきげんよう
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG カフェテリア]
@@ -67,5 +67,5 @@ band8-007 第７話: バンドの話
 そよ: ……これ、見てもらえる？
 愛音: スマホの動画……？
 そよ: うん、ちょっと画質が荒いけど……
-(Black cut)
+(Black transition)
 (Background change)

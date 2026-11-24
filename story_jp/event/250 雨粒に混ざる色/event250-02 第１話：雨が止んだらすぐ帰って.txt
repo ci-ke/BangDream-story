@@ -56,5 +56,5 @@ event250-02 第１話: 雨が止んだらすぐ帰って
 楽奈: ギリギリ
 そよ: みんなこっち、ついてきて
 愛音: はーい
-(Black cut)
+(Black transition)
 (Background change)

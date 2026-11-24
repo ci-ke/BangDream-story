@@ -15,7 +15,7 @@ Kokoro: Misaki~! Kanon~! Hagumi~! Hurry up~! Let's get on the merry-go-round!
 Kaoru: I, once again, have the desire to meet with the fleeting, wooden horse that spared me a glance.
 Misaki: Okay~, yes yes, we're coming.
 Kanon: Fufu. Come on, Misaki-chan!
-(Black cut)
+(Black transition)
 Hagumi: Ahh~, that was fun~! And there sure are a lot of people!
 Misaki: Apparently, it's been pretty lively since the last time we came here.
 Kokoro: There are smiles everywhere you look! It's a super-duper happy place!
@@ -27,7 +27,7 @@ Hagumi: Hey, we should go see the wall!! I wanna see the pictures we drew again!
 Kokoro: I'm all for it! Let's get to it!
 Kanon: Uhhh... It was that way, wasn't it?
 Misaki: Kanon-san, no! The other way! This way!
-(Black cut)
+(Black transition)
 
 [Mural]
 

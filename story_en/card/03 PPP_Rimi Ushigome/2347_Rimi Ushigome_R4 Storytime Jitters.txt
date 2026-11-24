@@ -27,7 +27,7 @@ Arisa: I don't mind that much... but are you sure you want me? I have no clue wh
 Rimi: Of course! I’m happy just having you listen...! Arisa-chan, thank you!
 Arisa: I-it’s not like it’s something to thank me for...
 Rimi: Well then, can you listen right away?
-(Black cut)
+(Black transition)
 Rimi: O-okay, I’ll try reading it...!
 Rimi: “Th-th... this is Santa... Santa lives in Santa Clau...”
 Rimi: S-sorry... Can I start over one more time...?
@@ -40,7 +40,7 @@ Rimi: Phew...
 Arisa: Feel any calmer?
 Rimi: Yeah... I-I’m okay now...! All right, here I go.
 Rimi: “...This is Santa Claus Village, where Santa lives...!”
-(Black cut)
+(Black transition)
 Rimi: ...And that's it. S-so... how was it?
 Arisa: Hmm... Let's see...
 Rimi: ...It was totally terrible, right? I messed up a bunch, and I kept stumbling over my words...
@@ -66,7 +66,7 @@ Arisa: C-come on, enough about me! You were gonna practice reading it out loud, 
 Rimi: Yeah! Then I'll start from the beginning.
 Rimi: Phew...
 Rimi: "This is Santa Claus Village, where Santa lives..."
-(White cut)
+(White transition)
 (Background change)
 
 

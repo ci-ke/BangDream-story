@@ -17,10 +17,8 @@ Tsugumi: Eve-chan, looks like you're here as a customer today.
 Eve: Hello, Tsugumi-san and Himari-san...
 Tsugumi: Huh? What's wrong, Eve-chan? You seem a little down... Did something happen?
 Eve: You see...
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Kendo Club Advisor: ... Wakamiya-san. You are much stronger now than when you first started.
 Eve: Yes! Thank you!
@@ -28,10 +26,8 @@ Kendo Club Advisor: ... However, there's one thing I've noticed... It seems you 
 Eve: Huh? Wh-what is missing from my zanshin?
 Kendo Club Advisor: There is no benefit to me simply giving you the answer. This is something you must figure out by yourself. Understand?
 Eve: Y-yes...
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Eve: And that's what happened...
 Chisato & Kanon: I see...

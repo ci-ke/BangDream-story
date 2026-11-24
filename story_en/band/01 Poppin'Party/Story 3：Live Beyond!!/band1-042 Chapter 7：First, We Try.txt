@@ -19,7 +19,7 @@ Yuri: I feel the same way. I guess there's no telling until you try, huh? Fufufu
 Rimi: ... Ah.
 Yuri: Hm? What is it?
 Rimi: Nothing! It's nothing! Thanks!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Courtyard]
@@ -42,8 +42,8 @@ Tae: We never did anything like that, so I haven't either.
 Rimi: That's what I thought. We don't fully understand the difficulties the owner is talking about because we've never actually done it ourselves.
 Rimi: Before my sister went overseas, I was worried because I didn't know how things were going to work out. But I learned a lot by actually trying.
 Rimi: So...
-(White cut)
-(CG insert: card_normal_1165)
+(White transition)
+(Illustration: card_normal_1165)
 Rimi: Why don't we just try streaming a performance?
 Arisa: ... Huh?
 Saya: I don't know much about that sort of thing, but is it that easy?
@@ -51,7 +51,7 @@ Rimi: Not if we're trying to do a proper stream, but we can do something similar
 Saya: I see. That makes sense...
 Rimi: I think it will do us a lot of good to gain first-hand knowledge of the difficulties.
 Kasumi: That's a great idea! I wanna try it out too! It's not our style to just sit around thinking anyway!
-(White cut)
+(White transition)
 (Background change)
 Kasumi: We need to remember who we are and keep tackling things head-on!
 Rimi: Yes! That's what makes us Poppin'Party!

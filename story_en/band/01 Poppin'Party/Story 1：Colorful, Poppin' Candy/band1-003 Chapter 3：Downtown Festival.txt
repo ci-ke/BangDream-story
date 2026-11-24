@@ -49,8 +49,8 @@ Tae: I might eat Arisa.
 Arisa: Well don't!
 Saya: It's nice to see everyone getting along, at least.
 Kasumi: ... Ah!
-(White cut)
-(CG insert: card_normal_3)
+(White transition)
+(Illustration: card_normal_3)
 Kasumi: Do you think they could make star-shaped candies?
 Rimi: Star-shaped?
 Kasumi: Yeah! Like our band logo!
@@ -60,7 +60,7 @@ Saya: That would be perfect for us.
 Rimi: I think that sounds great. What do you think, Arisa?
 Arisa: Star-shaped candies? Fine, if you must... It does sound like something we'd do.
 Kasumi: Yay!
-(White cut)
+(White transition)
 (Background change)
 Kasumi: I'm so excited, I can't wait for the festival to start♪
 Arisa: Calm down, Kasumi.

@@ -8,15 +8,11 @@ Has the worst outcome been averted? After all of LOCK's struggles, what future a
 
 LOCK (Rokka): (Wh-what do I do now...? The concert hall is dead silent...)
 LOCK (Rokka): (In the end... I couldn't change anything...)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 CHU² (Chiyu): As of today, RAS is disbanded...
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 LOCK (Rokka): Ngh...!
 CHU² (Chiyu): ... Pfft.
 All: Ahahahahahahahahahaha!
@@ -48,7 +44,7 @@ LAYER (Rei): Since when did you become such a crybaby...?
 PAREO (Reona): But when we were on stage, LOCK-san was like RAS's hero.
 LAYER (Rei): I guess that would make her... our crybaby hero, then?
 LOCK (Rokka): Ngh~, I'm so happy~...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shrine]
@@ -101,5 +97,5 @@ MASKING (Masuki): ... Hey, LOCK.
 LOCK (Rokka): What is it, Masuki-san?
 MASKING (Masuki): This... is how RAS oughta be, huh?
 LOCK (Rokka): Yeah!
-(Black cut)
+(Black transition)
 (Background change)

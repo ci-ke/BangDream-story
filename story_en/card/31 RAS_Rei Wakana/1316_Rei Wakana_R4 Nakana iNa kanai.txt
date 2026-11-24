@@ -20,7 +20,7 @@ MASKING (Masuki): You don't need to thank me for somethin' like that.
 LAYER (Rei): Just a cup. The excitement from the concert hasn't died down yet... so I could use someone to talk to.
 MASKING (Masuki): ... Fine.
 LAYER (Rei): Thanks.
-(Black cut)
+(Black transition)
 LAYER (Rei): Here's your coffee. The sugar and milk are over here.
 MASKING (Masuki): Thanks. How much you want?
 LAYER (Rei): It's alright. I drink it straight, remember?

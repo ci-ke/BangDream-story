@@ -16,7 +16,7 @@ Himari: Huh? What are you two up to?
 MASKING (Masuki): Sounds like Maya-san's about to start the campfire.
 Himari: Oh, then we’ve gotta call Aya-san and Rimi too! Aya san~, Rimi~!
 Maya: Ah... S-Sorry for the trouble...!
-(Black cut)
+(Black transition)
 MASKING (Masuki): Oh, looks like the fire’s catching nicely. Maya-san, is this good?
 Maya: Yes, I think it’s perfect! Sorry I ended up getting you all involved...!
 MASKING (Masuki): Don’t worry about it! So, now that the fire’s ready, is it time for dinner prep?
@@ -36,7 +36,7 @@ Maya: Yep, I’ve got a mini grinder with me.
 Rimi: S-So cool...! I wanna try it too!
 Aya & Himari: Me too~!
 Maya: Fufu, then how about everyone grinds their own portion?
-(Black cut)
+(Black transition)
 Rimi: Wah, it’s delicious...!
 Himari: Yeah, yeah! The aroma feels totally different somehow!
 Maya: Ahaha, I’m glad you like it.

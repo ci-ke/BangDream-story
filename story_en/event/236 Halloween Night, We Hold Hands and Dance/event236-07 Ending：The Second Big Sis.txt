@@ -16,7 +16,7 @@ MASKING (Masuki): Yeah, all the kids are happy! How about you?
 Saya: We have pumpkin croquettes and pumpkin bread, they've been a big hit and are sold out!
 Himari: Wow, we did it! More children and adults have come than we expected.
 Saya: Yeah... Oh, it's about time to go, let's move to the stage so we can see the Haneoka Dance Club in action!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Halloween Event Dance Stage]
@@ -30,7 +30,7 @@ Ako: Mika-chan, smile, smile! If you do what you've practiced on stage, you'll d
 Mika: ...! Yes!
 Ako: Okay, get ready for the real thing! Let's all have the most fun dancing ever!
 Dance Club Member: Yes!
-(Black cut)
+(Black transition)
 Ako: We are the Haneoka Girls' Academy Dance Club! Nice to meet you!
 Saya: Wow, they're so cool!
 MASKING (Masuki): It's much more professional than I thought. No wonder Ako seemed to have a hard time practicing.
@@ -74,14 +74,14 @@ Kid: Yeah...
 Ako: I see, then you'll be okay! Let's go to them and try to dance, shall we?
 Kid: C-can I do it...?
 Ako: Of course! "Let's go hand-in-hand, together!"
-(White cut)
+(White transition)
 (Background change)
 Himari: "One, two, one, two... Spin around and then~, poof!"
 Ako: Spin around and then... poof!
 Himari: "You're really good at it! You've practiced a lot!"
 Ako: E-he-he...It's all thanks to Hii-chan's help!
 Ako: Thank you, Hii-chan. Ako loves you!
-(White cut)
+(White transition)
 (Background change)
 Ako: Your dance was really good! Especially your final pose was super cool!
 Kid: E-he-he. Thank you, big sis!
@@ -93,7 +93,7 @@ Ako: She's like a second Big Sis to me!
 Himari: What's up? Are you talking about me?
 Ako: No, it's nothing! Hii-chan, "Let's go hand-in-hand, together!"
 Himari: ! Fufufu... Yeah!
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)

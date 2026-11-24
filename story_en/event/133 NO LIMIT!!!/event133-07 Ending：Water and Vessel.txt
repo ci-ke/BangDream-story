@@ -17,7 +17,7 @@ LOCK (Rokka): Eek~! P-part of me is glad, but how many times has it been now?
 PAREO (Reona): Th-these are, without a doubt, cries of joy♪
 CHU² (Chiyu): Alright, let's give them one last encore!
 All (Rei): Okay! Yeah! Understood!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Living Room]
@@ -44,7 +44,7 @@ PAREO (Reona): As you wish, Master~♪
 LOCK (Rokka): Ah, where are you going, CHU²-san?
 CHU² (Chiyu): To get some air!
 MASKING (Masuki): Okay. We'll call you when everythin' is set up.
-(Black cut)
+(Black transition)
 (Background change)
 LAYER (Rei): May I sit next to you?
 CHU² (Chiyu): Sure.
@@ -72,4 +72,4 @@ LAYER & CHU²: Fufu... Hahaha.
 PAREO (Reona): CHU²-sama~! LAYER-san! We're ready~!
 CHU² (Chiyu): I hear you. Let's go, LAYER.
 LAYER (Rei): Yeah, let's get started.
-(Black cut)
+(Black transition)

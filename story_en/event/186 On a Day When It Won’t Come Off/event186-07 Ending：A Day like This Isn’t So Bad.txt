@@ -7,7 +7,7 @@ Kokoro wants to show Michelle something. What does she tell Michelle there?
 Michelle: Kokoro-chan, where are we going~?
 Kokoro: Fufu, you'll find out soon enough! It's just up these stairs!
 Michelle: Up these stairs? But this leads to...
-(White cut)
+(White transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Roof]
@@ -31,9 +31,9 @@ Kokoro: Remember the sunset we could see from the classroom? Looking at it made 
 Michelle (Misaki): The sunset...?
 Kokoro: I've actually seen one in that classroom before. It was when I went there looking for Misaki, and we got to talk.
 Kokoro: Back then, she was right beside me, and...
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: The sunset that day was really pretty. I'm sure it was because she was there with me.
 Michelle (Misaki): Kokoro...

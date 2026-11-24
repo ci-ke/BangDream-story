@@ -17,7 +17,7 @@ Himari: Well, there's this band I've been hooked on lately, you see~.
 Himari: I heard about them from a friend in class, so I checked them out, and they're actually really good!
 Tomoe: Huh. I'd like to give 'em a listen, too.
 Himari: I think the listening corner should have their newest album now. Let's go!
-(Black cut)
+(Black transition)
 Himari: So? They're good, right?
 Tomoe: Yeah, they are. I like the J-rock vibes.
 Tomoe: I've listened to a bunch of their songs, but this last one is amazing! It's super fun, and the chorus just gets you like, "oomph".
@@ -50,7 +50,7 @@ Tomoe: Huh? All of it?
 Himari: Yeah! Just looking around at album covers isn't always going to tell us what genres the bands are, anyway.
 Tomoe: I guess there's probably some new discoveries hiding here, huh?
 Himari: Right! Now then, let's start with this one here. Alright, I'm hitting play...!
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -84,5 +84,5 @@ Marina: Uh, hold on a sec... Here it is. Looks like it'll be in two weeks.
 Himari: Alrighty, I'll let everyone know!
 Himari: I'm sure they'll all be down to play, so save a spot for us, please!
 Marina: Fufu, you've got it!
-(Black cut)
+(Black transition)
 (Background change)

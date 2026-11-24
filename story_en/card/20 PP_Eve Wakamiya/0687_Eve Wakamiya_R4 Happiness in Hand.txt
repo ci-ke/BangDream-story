@@ -21,7 +21,7 @@ Eve: For me? What is it?
 Hina: Aha, you'll see! Now just hold this smartphone~.
 Hina: I've already set it up, so you just have to press play!
 Eve: Uhm, like this?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency]
@@ -52,7 +52,7 @@ Chisato: You are never alone. Your fellow Pastel＊Palettes members are always b
 Chisato: You're an experienced model, so I'm certain this shoot will go well. Have a little faith in yourself.
 Hina: ... Well? Did that help calm you down? At least now you know that we're all cheering for you!
 All: Good luck~!
-(White cut)
+(White transition)
 (Background change)
 Eve: Thank you so much, everyone! I'm so happy!
 Eve: Was this video letter your idea, Hina-san?

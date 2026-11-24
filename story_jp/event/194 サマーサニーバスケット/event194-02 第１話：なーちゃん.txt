@@ -69,5 +69,5 @@ event194-02 第１話: なーちゃん
 七深: とーこちゃんは、私の憧れだからね～
 瑠唯: 行きましょう。みんなを待たせることになるわ
 七深: うん
-(Black cut)
+(Black transition)
 (Background change)

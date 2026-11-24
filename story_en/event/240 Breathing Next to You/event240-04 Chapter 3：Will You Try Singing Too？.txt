@@ -42,7 +42,7 @@ Soyo: ... Nothing. It's just something I thought while watching you.
 Soyo: I don't know why you're so worked up about it, but...
 Soyo: If we could've done it properly, we wouldn't be lost.
 Taki: … Shut up.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Train]
@@ -80,5 +80,5 @@ Tomori: Huh? Rana-chan...?
 Taki: Right now, outside the window...!
 Taki: Sorry, Tomori. I'm getting off at the next station.
 Taki: And then... I'll try talking with Rana one more time.
-(Black cut)
+(Black transition)
 (Background change)

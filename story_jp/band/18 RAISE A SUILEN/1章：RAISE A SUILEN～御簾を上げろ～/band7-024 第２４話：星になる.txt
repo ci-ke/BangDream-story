@@ -27,19 +27,19 @@ band7-024 第２４話: 星になる
 レイヤ (レイ): ……うん。 それじゃあ……
 レイヤ (レイ): 私達らしく、いくよ！ We are――
 一同: RAISE A SUILEN！！！！！
-(Black cut)
+(Black transition)
 (Background change)
 
 [武道館 ステージ]
 
 レイヤ (レイ): （この歓声は私達に向けられている…… 自分のバンドで、最高のメンバーと一緒に、この場所にいる）
 レイヤ (レイ): 聴いてください―― 『Beautiful Birthday』
-(White cut)
+(White transition)
 (Background change)
 バンドメンバー: バックバンドとして、武道館で演奏してみない？
 レイ: 武道館……？
 バンドメンバー: サポートメンバーが必要で、 レイさんがサポートに入ってくれたら、すごい安心だから――
-(Black cut)
+(Black transition)
 (Background change)
 レイ: ……ふぅ
 レイ: お先に失礼します
@@ -53,11 +53,11 @@ band7-024 第２４話: 星になる
 レイ: ごめん。 バンドはやらないよ。サポートならいいけど
 チュチュ (ちゆ): 待って！　アナタしかいないの！
 チュチュ (ちゆ): アナタは、表舞台に立つべき、ワタシのボーカル！ 一緒に世界を変えましょう
-(White cut)
-(CG insert: card_normal_1024)
+(White transition)
+(Illustration: card_normal_1024)
 レイヤ (レイ): （今この瞬間、この歓声は全部私達に向けられたもの）
 レイヤ (レイ): （チュチュ……ありがとうね…… ここまでみんなを連れてきてくれて……）
 レイヤ (レイ): （だけど……ここからは、私が――）
 レイヤ (レイ): （みんなの…… ……RAISE A SUILENの――）
 レイヤ (レイ): （星になる！！！！！）
-(White cut)
+(White transition)

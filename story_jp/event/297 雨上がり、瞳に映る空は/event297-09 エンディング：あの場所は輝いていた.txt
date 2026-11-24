@@ -62,7 +62,7 @@ event297-09 エンディング: あの場所は輝いていた
 (Background change)
 　: 『ねぇお願い　どうかこのまま』
 　: 『離さないでいて』
-(White cut)
+(White transition)
 (Background change)
 　: 
 燈: はあ、はあっ……！

@@ -6,7 +6,7 @@ CHU² retreats to her closet. What do LAYER and the others decide to do...?
 
 LAYER (Rei): This song...
 LAYER (Rei): It's not a RAS song.
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): (I didn't need you to tell me...)
 CHU² (Chiyu): (I know better than anyone that all I did was copy my own style out of desperation...)
@@ -18,7 +18,7 @@ CHU² (Chiyu): (But...)
 (Background change)
 CHU² (Chiyu): What am I supposed to do...?!
 CHU² (Chiyu): I just don't know... what to do...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Restaurant]

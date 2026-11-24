@@ -13,7 +13,7 @@ event271-07 エンディング: Good morning
 たえ: そっか。 私と同じだ
 ましろ: え？
 たえ: 私も、ポピパのみんなに会いたい
-(White cut)
+(White transition)
 (Background change)
 
 [公園]
@@ -71,5 +71,5 @@ event271-07 エンディング: Good morning
 ましろ: あ……っ！ もうすぐ引き換え時間終わっちゃう！
 たえ: それならましろ、 うさぎ、捕まえに行こっか
 ましろ: ……はい！
-(White cut)
+(White transition)
 (Background change)

@@ -27,7 +27,7 @@ CRYCHICメンバーによる『春日影』の 演奏から一夜。楽奈はど
 楽奈: 休み
 凛々子: ほんとに〜？
 楽奈: ほんと
-(Black cut)
+(Black transition)
 (Background change)
 
 [花咲川女子学園 中庭]
@@ -38,19 +38,15 @@ CRYCHICメンバーによる『春日影』の 演奏から一夜。楽奈はど
 立希: ……あ
 海鈴: …………
 立希: …………
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 海鈴: 若葉さんがああなった以上、 バンドを継続するのは不可能だと判断し、解散になりました
 海鈴: それから一ヶ月くらい経ちましたかね。 まだ若葉さんがあのままだとは
 立希: ……何それ
 海鈴: え
 立希: 海鈴、本当にムジカやってたの？
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 立希: （……あの時は、睦のことでイラっときたけど）
 立希: （CRYCHICだって、言えたもんじゃなかった）
 立希: …………
@@ -82,7 +78,7 @@ CRYCHICメンバーによる『春日影』の 演奏から一夜。楽奈はど
 海鈴: ……何ですか？
 立希: そりゃフラれるでしょ。 海鈴、信用できないし
 海鈴: ……！？
-(Black cut)
+(Black transition)
 (Background change)
 
 [月ノ森女子学園 1-A]

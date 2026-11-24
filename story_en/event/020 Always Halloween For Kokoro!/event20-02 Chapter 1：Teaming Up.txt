@@ -25,7 +25,7 @@ Kokoro: People who will have fun with us! Come on, let's go look for them, Misak
 Misaki: Whaaat?! ... She's gone, argh!
 Misaki: Yamabuki-san, Ushigome-san. It looks like we're going now. I'll contact you later with the details about the time and place...
 Misaki: Wait up, Kokoro...!
-(Black cut)
+(Black transition)
 
 [Downtown - Searching For Halloween Participants]
 
@@ -41,7 +41,7 @@ Kokoro: You two! Take part in our Halloween Competition!
 Himari: Halloween Competition?
 Misaki: *sigh*... You skipped the explanation again... They won't know what's going on unless you start from the beginning...
 Misaki: Umm, Udagawa-san, Uehara-san. What Kokoro is trying to say is...
-(Black cut)
+(Black transition)
 Himari: I see, I see! So we just have to collect candy? That sounds fun~!
 Kokoro: That's right, Himari! I'm sure it'll be a really fun Halloween!
 Himari: We have to do it in teams of two, right? Tomoe, let's pair up!

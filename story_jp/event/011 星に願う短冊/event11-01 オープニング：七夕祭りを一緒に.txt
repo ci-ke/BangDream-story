@@ -21,7 +21,7 @@ event11-01 オープニング: 七夕祭りを一緒に
 日菜: ホント！？　リサちー、ありがとう……！
 リサ: うん、期待してて♪ 一緒に行けるようになるといーね！
 日菜: うんっ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE スタジオ]

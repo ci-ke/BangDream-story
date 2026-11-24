@@ -18,7 +18,7 @@ event02-04 第３話: 未熟なままでも
 あこ: 覚悟……
 あこ: 『あこ達に、何かできることはないのかな？』
 燐子: 『……今は、見守ることしかできない。 友希那さんを信じて、待ってみよう』
-(Black cut)
+(Black transition)
 (Background change)
 
 [氷川家 紗夜の部屋]
@@ -28,23 +28,19 @@ event02-04 第３話: 未熟なままでも
 紗夜: ……湊さんが聴かせてくれたあの曲が演奏できるなら……
 紗夜: 演奏技術が見合わないのであれば、そのレベルに 達するまで努力するまでのこと……
 紗夜: 湊さんは、一体何を気にしているの……？
-(Black cut)
+(Black transition)
 (Background change)
 
 [湊家 友希那の部屋]
 
 友希那: ……
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 燐子: きっと、友希那さんの歌声にあう、素敵な曲だと 思いました……！
 燐子: わたし、友希那さんの歌声が好きです……！ 繊細で、力強くて……ときには音楽を求めすぎるあまり、 まるで恋い焦がれているかのような焦燥感を感じる……
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 友希那: ……あの曲……もう一度、聴いてみよう
 友希那: ……お父さん……お父さんは一体、どんな思いを こめて、この曲を歌ったの……？
@@ -62,16 +58,12 @@ event02-04 第３話: 未熟なままでも
 友希那の父: 完成されていなきゃ演奏できない音楽なんて 存在しないさ。ただ……お前がそれほどまでに技術や 精神的な未完成さを思い悩んでいるとしても……
 友希那の父: その思いはとっても純粋で、素晴らしいものだと思うぞ
 友希那: ……！
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 リサ: 友希那が真剣に悩んで向き合おうとしている気持ち。 それは誰よりも音楽に対して純粋だからだってこと 忘れないで
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 友希那の父: ……長く喋ってしまったな。それじゃあ行くよ
 友希那: ……

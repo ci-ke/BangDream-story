@@ -10,7 +10,7 @@ Yukina: ...
 Yukina: (Why did I come here?)
 Yukina: (It's possible that the answer I've been looking for lies within that "something" that I felt when I heard Toyama-san and the others play...)
 Yukina: (Maybe, without realizing it, I came here looking for that answer.)
-(White cut)
+(White transition)
 (Background change)
 Yukina: That must have been hard to look at. Sorry you had to witness such a thing.
 Kasumi: N-no, it's okay! Are you alright, Yukina-senpai?
@@ -21,14 +21,14 @@ Kasumi: I wanna help her out, but there's no way I'd be able to give her good ad
 Kasumi: We... may not be as good as Roselia, but I'm sure if you come watch us, you'll feel a lot better!
 Yukina: Toyama-san...
 Arisa: S-sorry... I know she's asking for a lot... If you can't come, that's okay too...!
-(White cut)
+(White transition)
 (Background change)
 Kasumi: Hello, everyone~!! We're Poppin'Party!
 Kasumi: Time to get this thing started! Let's go~!
 Yukina: ...
 Yukina: (They're much better musicians than the last time I watched them. And their playing comes together fairly well.)
 Kasumi: ...~♪
-(Black cut)
+(Black transition)
 (Background change)
 
 [After The Show]
@@ -54,7 +54,7 @@ Kasumi: Yukina-senpai?
 Yukina: Oh, don't mind me. You showed me something very important today. Thank you, Toyama-san.
 Kasumi: Y-you're welcome! By the way, we'd love to go to another one of Roselia's concerts!
 Yukina: Yeah... That'd be nice.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]

@@ -11,7 +11,7 @@ Studio Staff: Hello~? Roselia~? Your time's up already~. ... Lisa-chan?!  Where 
 Lisa: Ah... Is it that time already...? I'm sorry.
 Studio Staff: You had your part-time job today too, right Lisa-chan? That's a lot of hard work for one day...
 Lisa: Ah... Haha, yeah. I-I just have to do what I can for the band, you know? For Roselia~...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Convenience Store]
@@ -28,14 +28,14 @@ Lisa: (We've been together forever... and yet...)
 Lisa: K-kinda like you and Ran, right?
 Moca: Mmm, I guess so... Yeah...
 Lisa: (... She doesn't look too pleased... I wonder if she's worried about her friend, too...)
-(Black cut)
+(Black transition)
 Lisa: Wow... I see... Ran's got her problems too, huh...
 Lisa: (Just like with Roselia... Or rather, it's me and Moca who are alike. Just being there for our friends... nothing more...)
 Lisa: ... I guess it isn't enough to be there for someone you care about... You have to steer them away from bad decisions, too... That's what makes a true friend.
 Moca: Not enough just to be there...
 Lisa: I've always just let Yukina do whatever makes her happy, always standing by her side... even when I think what she's doing isn't right... But that was wrong of me.
 Lisa: (Moca and Ran will be fine, I'm sure. But me... I have to go and make things right.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Minato Residence - Yukina's Room]
@@ -46,7 +46,7 @@ Yukina: (What...?)
 Yukina: No. I'm busy.
 Lisa: "Busy lying around on your bed, huh~? Your curtains are open, silly☆"
 Yukina: (......! She can see everything from her balcony...)
-(Black cut)
+(Black transition)
 (Background change)
 Lisa: Hey~. Wow, I haven't been to your room in ages~! You do know we're neighbors, right? You should come over more.
 Yukina: ... We see each other every day anyway. Did you want something?
@@ -69,12 +69,12 @@ Lisa: I mean, I thought you looked happy, too. I know you're still unsure, but I
 Yukina: ... Feelings alone won't get you anywhere.
 Lisa: Mmm. I guess you're right. Thanks for the chat! I feel better getting it all off my chest. I'm gonna go get some dinner. See ya☆
 Yukina: ......
-(Black cut)
+(Black transition)
 (Background change)
 Yukina: ... Feelings alone won't get you anywhere...
 Yukina: (I want to join the festival, for my father. Those sound like feelings to me...)
 Yukina: How could I of all people say something like "feelings won't get you anywhere"...?
-(Black cut)
+(Black transition)
 (Background change)
 Lisa's Mom: Lisa~, dinner's ready~. Time to come downstairs~!
 Lisa: ... Sigh. Coming~.

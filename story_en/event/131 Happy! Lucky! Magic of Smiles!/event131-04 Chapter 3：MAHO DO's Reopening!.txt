@@ -17,7 +17,7 @@ Hagumi: ... Huh? That's the store over there, right?
 Kanon: Yeah, but- Huh? There's a crowd in front of the store...
 Kokoro: Are they customers?!
 Misaki: L-let's go and see!
-(Black cut)
+(Black transition)
 (Background change)
 
 [MAHO DO - Interior]
@@ -38,7 +38,7 @@ Kokoro: Yeah, I bet the owner's really happy being surrounded by all these custo
 Hagumi: Hmm... She's over there, but she doesn't look too happy.
 Misaki: Ah, there's a huge line at the counter...! She can't handle this many customers alone.
 Kanon: W-we should help her...!
-(Black cut)
+(Black transition)
 Kanon: P-please line up over here if you're waiting to pay~.
 Misaki: Good job, Kanon-san. I think the line should be fine like this.
 Kanon: Sigh, thank goodness... Oh? Where did Kokoro-chan and the others go?
@@ -75,7 +75,7 @@ Lika & Luka: Best friends forever...?
 Luka: Hey, Lika-chan, let's get these! We can put them on together!
 Lika: Yeah, if you like them too, let's get them! We'll take these two straps, please!
 Hagumi: Wow, I'm so glad you like them~! Thanks! Take good care of 'em!
-(Black cut)
+(Black transition)
 
 [After Hours]
 

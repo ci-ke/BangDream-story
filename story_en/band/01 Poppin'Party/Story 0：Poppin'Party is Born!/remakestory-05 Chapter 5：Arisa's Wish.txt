@@ -24,7 +24,7 @@ Kasumi: ...!
 Arisa: Let's go.
 Kasumi: What? Where are we going?
 Arisa: The music store!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Several Hours Later]
@@ -46,7 +46,7 @@ Kasumi: Okay! Thank you!
 Kasumi: Where's my wallet...? Oh! After the guitar repairs, I only have 300 yen left...
 Arisa: Never mind, I'll sell it.
 Kasumi: Nooo~!!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ichigaya Residence - Basement]
@@ -57,7 +57,7 @@ Arisa's Grandma: As promised, it's now your room. Here's the key. Make sure you 
 Kasumi: That's the key? But there are two...
 Arisa: One goes downstairs.
 Kasumi: Downstairs?
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Whoa! What is this room?! It's amazing! Look at all these records! And these giant speakers!
 Arisa: This one isn't a speaker. It's an amp.

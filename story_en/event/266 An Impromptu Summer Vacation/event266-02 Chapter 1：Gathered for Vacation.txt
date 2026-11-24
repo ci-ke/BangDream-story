@@ -15,23 +15,19 @@ Kokoro: This is Happy Happy Island!
 Moca & Sayo: Happy Happy Island?
 Kokoro: That's right! It's my favorite island! Here, you can enjoy the kind of vacation you both wished for as much as you want!
 Moca: Wished for... Wait a sec...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Moca: A vacation, huh~... That could be nice~...
 Sayo: Yeah... Somewhere quiet, to unwind...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Sayo: So she actually took what we said seriously...
 Moca: Even if we were sleepy, maybe saying that in front of Kokoro-chan wasn't the smartest move~.
 Kokoro: Ah! You two, look!
 Sayo: What is it this time!?
-(White cut)
+(White transition)
 (Background change)
 Moca: Is that... a cruiser...?
 Kokoro: It's coming this way!
@@ -45,7 +41,7 @@ Moca: Huh...? The girl behind Toko-chan is...
 Mashiro: Uuu, I’m scared...
 Moca: That is Shiro-chan...
 Sayo: What in the world is going on...?
-(Black cut)
+(Black transition)
 (Background change)
 Toko: Wow, I never imagined we'd run into you guys on our trip!
 Sayo: R-Right...
@@ -64,7 +60,7 @@ Toko: I saw the message and jumped on the cruiser right away! No way I was missi
 Kokoro: Exactly! Moca and Sayo, you should come have fun with us too!
 Sayo: You want us to join as well...?
 Moca: Seems like we don't really get a choice here~...
-(Black cut)
+(Black transition)
 Sayo: She even went out of her way to prepare swimsuits for us... That's just like Tsurumaki-san...
 Moca: Yeah. Everything just kind of happened all at once.
 Sayo: Right. It's hard to believe we were just at a convenience store together early this morning.

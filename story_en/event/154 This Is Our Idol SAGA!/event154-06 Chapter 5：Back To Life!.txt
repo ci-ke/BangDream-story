@@ -13,7 +13,7 @@ Chisato: All of you...
 Chisato: (Thinking about things rationally... The right choice here would be to conserve energy and simply wait for the staff to get our equipment set up.)
 Chisato: (But Aya-chan has thrown that logic away to inspire us all to action. She's willing to overcome any obstacle for the sake of our audience's happiness. That is our leader... Right.)
 Chisato: Goodness... I'm counting on you until we get back, Aya-chan...!
-(Black cut)
+(Black transition)
 
 [Outdoor Stage]
 
@@ -31,7 +31,7 @@ Aya: (Right here, right now! I'll show you this is where the fun is at...! So ev
 Audience Member A: Look at that smile... How can she sing like that in this kind of atmosphere...?
 Audience Member B: Yeah. Even though she's alone, she's still... shining... I can't take my eyes off of her...!
 Tatsumi: ... Looks like you weren't "dead," after all.
-(Black cut)
+(Black transition)
 Hina: Everyone! Aya-chan! Sorry for the wait! Maya-chan got everything set up super fast for us~! Like, lightning fast! She was super cool!
 Maya: Huhehe, I surprised even myself! I think I'm even ready to give myself a pat on the back today!
 Eve: Yes! Maya-san was incredible! But Aya-san fighting alone here by yourself was also very impressive!
@@ -39,18 +39,16 @@ Chisato: We kept you waiting, didn't we, Aya-chan?
 Aya: You guys...! Okay, everyone! Starting now, we're going to give you the full Pastel＊Palettes experience! Our next song is... H-huh? Is it raining?
 Chisato: Yes, and it's not just a light sprinkle...! Our makeup is going to be ruined...!
 Aya: Ah...!
-(White cut)
+(White transition)
 Chisato, Hina, Maya & Eve: ...!
 Audience Member C: Whoa. What is going on with their faces...? ... They're kinda scary...
 Audience Member D: Eek~! They look like zombies!
 Maya: C-calm down, everyone! There's a reason for this...
 Eve: Th-that is right! Please listen to Maya-san~...! Everyone is panicking. They will not listen to us...!
 Aya: (We've got to do something...! Anything...!)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Audience Member: Hey, the music stopped!
 Audience Member: Must be technical difficulties, I guess.
 Aya: (I... I have to do something...!)
@@ -60,11 +58,9 @@ Audience Member: I don't think they were playing their instruments, either!
 Audience Member: What happened to the music?
 Aya: (Oh no... I know I have to do something, but... I can't make a sound...!)
 Aya: Ah... Ah...!
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Aya: (No... This isn't like that time. We may fail, we may fall, and we may look like zombies right now...)
 Aya: (But as long as we don't give in, it's not over yet! I'll come back from the dead as many times as I have to! Never get discouraged, never give up! That's what being an idol means!)
 Aya: Hello~, Saga~! How are you all doing today~? We may look like zombies, but we're full of life and ready to rock, so stick with us until the very end, okay~?!
@@ -88,7 +84,7 @@ Tatsumi: ... Hmph. You can do it, after all.
 Aya: ... Everyone, thanks for all the cheers~! I can't believe we're already at our last song. I'll never forget being able to spend today with all of you here in Saga...!
 Chisato: Oh, Aya-chan... At least wait until after our concert to start crying... Hm? It stopped raining.
 Aya: Ah, you're right! Okay, time for our last song! Let's get even more excited than ever, everyone!
-(White cut)
+(White transition)
 (Background change)
 Aya: Wow... Fireworks...!
 Hina: Whoa~, cool! They're so bop-bop-boppin'♪
@@ -96,5 +92,5 @@ Maya: Whoa, this is incredible!
 Chisato: Indeed... The fireworks are beautiful.
 Eve: They're real incredible! What do Japanese people say during firework shows? Ah! Tamaya~!
 Aya: Saga~! Are you real excited right now~?!
-(White cut)
+(White transition)
 (Background change)

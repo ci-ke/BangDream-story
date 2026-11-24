@@ -38,23 +38,19 @@ Chairwoman: Kurata-san, you should become a Tsukinomori student quickly. I will 
 Mashiro: ...
 Mashiro: ... That's... not...
 Chairwoman: ...? Kurata-san, I cannot hear you clearly. Please speak a little louder.
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Mashiro: What makes us special... In my case, that would be the feelings that helped me decide to believe in myself... I guess.
 Toko: Also, the fact that you learned to love yourself, right? Shiro, that's what you said during the Concourse of Words!
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 Mashiro: Th-that's... not true...
 Mashiro: That's not...
 Mashiro: (That's not true... It's just not... Even I was able to change...)
 Mashiro: (Even I... became a Tsukinomori student...)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsukinomori Girls' Academy - Outside Chairwoman's Office]
@@ -74,7 +70,7 @@ Nanami & Tsukushi: Shiro-chan! Mashiro-chan!
 Tsukushi: Are you okay?! What was the meeting about?
 Mashiro: Tsukushi-chan, Nanami-chan... W-waaah~...
 Nanami: Shiro-chan... What happened?
-(Black cut)
+(Black transition)
 Tsukushi: What is that?! That's so mean! You are a Tsukinomori student...!
 Tsukushi: Mashiro-chan, don't pay any attention to what she said.
 Mashiro: ... Right...
@@ -84,5 +80,5 @@ Nanami: (What can I do to cheer her up...? Ah.)
 Nanami: Having fun is unbeatable. It's seriously awesome...
 Tsukushi: Nanami-chan? Did you say something?
 Nanami: ... Hey, you two. Are you free this weekend?
-(Black cut)
+(Black transition)
 (Background change)

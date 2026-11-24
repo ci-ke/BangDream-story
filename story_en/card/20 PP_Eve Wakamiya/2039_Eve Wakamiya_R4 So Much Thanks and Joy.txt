@@ -34,7 +34,7 @@ Tae: Then how about we bring back a little more of that memory?
 Eve: Huh?
 Tae: Come with me, Eve.
 Eve: T-Tae-san, where are we going?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Inside the Station]
@@ -49,7 +49,7 @@ Tae: Eve, why don’t you give it a try?
 Eve: Eh!? But I’ve only been playing keyboard lately... I haven’t touched a piano in a while...
 Tae: If you go all out on a piano that big, I bet it’ll feel just as great as TIS did.
 Eve: Well... you’re right... Okay, just a little bit!
-(White cut)
+(White transition)
 Eve: Phew...
 Tae: So? Was it fun?
 Eve: Yes! It was so much fun I completely lost track of time!
@@ -62,7 +62,7 @@ Eve: Absolutely! Let’s do a session together!
 Eve: Are you ready, Tae-san?
 Tae: Yes, anytime.
 Eve: Everyone watching, feel free to clap along! Here we go~!
-(White cut)
+(White transition)
 Eve: ―Thank you all for the amazing applause!
 Audience Member A: Thank you too~.
 Audience Member B: That was a lot of fun~.
@@ -73,7 +73,7 @@ Tae: Everyone was getting energy from you, and you were getting energy from them
 Tae: Playing together with you made me feel energized too. Thanks, Eve.
 Eve: Tae-san...
 Eve: Thanks to you, I’ve realized something all over again. I really love making people feel happy through music!
-(Black cut)
+(Black transition)
 (Background change)
 
 

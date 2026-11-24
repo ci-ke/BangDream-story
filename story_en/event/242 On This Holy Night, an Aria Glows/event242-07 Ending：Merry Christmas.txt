@@ -6,7 +6,7 @@ In the room lit by candlelight, Mashiro expresses her feelings to Tsukushi...
 
 [Futaba Residence - Living Room]
 
-(White cut)
+(White transition)
 (Background change): Still
 Tsukushi: Oh wow, it's so beautiful...
 Mashiro: It really is... I like how the candlelight flickers...
@@ -19,7 +19,7 @@ Tsukushi: This is such a wonderful gift. Thank you for coming all the way here j
 Tsukushi: I didn't think I'd be doing anything special for Christmas, but then I got to have a Christmas party with you and the others...
 Tsukushi: Now this glass candle holder really will be a reminder of the fun Christmas I spent with my friends.
 Tsukushi: Thanks to this, I'll always remember this Christmas.
-(White cut)
+(White transition)
 (Background change)
 Mashiro: Tsukushi-chan... No, all I did was bring you a glass candle holder.
 Mashiro: You remember what Nanami-chan said before, right? She said Christmas can bring you absolutely wonderful presents.
@@ -65,28 +65,24 @@ Tsukushi: Where did you get that?
 Rui: The cake shop gave it to us. Apparently, it is a gift they give to customers on Christmas Day.
 Toko: ... All right, my candle is ready. Nanami, Rui, hurry up.
 Nanami: Hold on~, I'm getting mine ready now.
-(Black cut)
+(Black transition)
 Nanami: This snow globe is so cute. Santa Claus and the reindeer inside are smiling.
 Mashiro: Maybe they're on their way to deliver presents to children. The way they're lit up by the candlelight... makes them look kind of magical.
 Toko: Oh, we've just gotta get a picture of this! Hold up, I'll just put my phone's camera in night mode...
 Rui: Kirigaya-san, you are leaning forward too much. Be careful not to let the candlelight singe your clothes.
 Tsukushi: ...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
  (Mashiro): That's why... I want to give back to Tsukinomori.
  (Mashiro): For the Tsukinomori Music Festival, I want to put on a concert that can cheer up the depressed Tsukinomori...!
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Tsukushi: (I had thought the old Mashiro-chan was gone, but maybe a little of her will always be there...)
 Tsukushi: ... I received such a wonderful present from you all today.
 Tsukushi: Little snow globe Santa and reindeer, please fly as fast as you can. Children all over the world are waiting for you to deliver wonderful presents...
-(White cut)
+(White transition)
 (Background change)
 Tsukushi: Merry Christmas...
-(White cut)
+(White transition)

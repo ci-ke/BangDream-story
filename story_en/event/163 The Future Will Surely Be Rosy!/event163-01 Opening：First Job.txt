@@ -9,7 +9,7 @@ Roselia is now part of a music agency and experiences their first photo shoot.
 Lisa: Umm... Was that alright?
 Photographer: That was perfect! Can I have you look at the camera this time?
 Lisa: S-sure!
-(White cut)
+(White transition)
 Lisa: Phew~...
 Ako: You were awesome, Lisa-nee~! That last pose was so cool!
 Lisa: Thanks~. Sigh, I was so nervous...
@@ -36,7 +36,7 @@ Ako: Rin-rin, Yukina-san! Great work out there~!
 Yukina: The first part of our photo shoot took quite a long time.
 Staff: We'll take a break here! Roselia, please change into your next outfits!
 Lisa: O-okay, on it!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Music Agency - Meeting Room]
@@ -70,4 +70,4 @@ Yukina: You have nothing to apologize for. To be honest, I'm grateful for everyt
 Lisa: (We're gonna be busy bees starting next week... Thank goodness I've still got time to hand in my shift for my part-time job~.)
 Lisa: (But the way things are lining up, I might not even have time to work next week...)
 Lisa: (Well, what can you do?)
-(Black cut)
+(Black transition)

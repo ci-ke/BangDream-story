@@ -24,7 +24,7 @@ event318-04 第３話: 見えない答え
 つくし: うぅっ……完全に見抜かれてる……
 七深: ほらほら～、これ以上隠すなら 広町必殺くすぐりの刑だよ～？
 つくし: は、話す！　話すから！ 実はね――
-(Black cut)
+(Black transition)
 七深: なるほどね～。 るいるいがそんなことを……
 つくし: うん……それで 私の演奏を認めてもらわなきゃって思ったんだけど……
 七深: それでアレンジに挑戦したんだね～
@@ -46,26 +46,22 @@ event318-04 第３話: 見えない答え
 つくし: ……ううん、大丈夫
 つくし: ななみちゃんが言ってくれたこと、もう少し自分で考えてみる
 七深: ……うん
-(Black cut)
+(Black transition)
 (Background change)
 つくし: …………
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 つくし: うん、でも結果はあんな感じで…… はぁ、やっぱり私の実力が足りてないから……
 七深: う～ん、それはないんじゃないかな～
 つくし: （ななみちゃんは…… るいさんの考えがわかってるみたいだったな……）
-(White cut)
+(White transition)
 七深: るいるいがまだ伝えてないなら、 きっとそこには意味があるはずだから
 七深: それに、これはつーちゃん自身が考えて、 答えを見つけなきゃいけないことだと思う
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 つくし: （私が自分で答えを見つけなきゃいけないこと……）
 つくし: （……それっていったい何なんだろう？）
-(Black cut)
+(Black transition)
 (Background change)

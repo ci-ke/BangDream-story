@@ -18,7 +18,7 @@ event250-06 第５話: 雨は嫌い
 楽奈: 当然
 立希: （……この雨）
 立希: （２人も、同じこと思い出してたりするのかな）
-(Black cut)
+(Black transition)
 (Background change)
 
 [長崎家 リビング]
@@ -36,11 +36,11 @@ event250-06 第５話: 雨は嫌い
 燈: ……
 そよ: （雨の音、うるさいな）
 そよ: （……いやだな。どうしてもあの日のこと、 思い出しちゃう）
-(White cut)
+(White transition)
 (Background change)
 祥子: 今日は言うことがあって来ましたの
 祥子: ……CRYCHICを、やめさせていただきますわ
-(White cut)
+(White transition)
 (Background change)
 そよ: （あの日も、ひどい雨だった。 突然のことにショックで、みんなの声がだんだん遠く なって……）
 そよ: （雨の音だけが、やけにうるさく感じた……）
@@ -77,5 +77,5 @@ event250-06 第５話: 雨は嫌い
 燈: そっか
 そよ: 何笑ってるの？
 燈: ううん……ふふっ
-(Black cut)
+(Black transition)
 (Background change)

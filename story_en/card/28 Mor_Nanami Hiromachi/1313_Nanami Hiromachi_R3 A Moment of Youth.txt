@@ -22,7 +22,7 @@ Nanami: Huh?
 Moca: Moca-chan's tummy is so grumbly, she's gonna collapse~. So wanna go grab a bite to eat~?
 Lisa: Good idea, Moca. I might give that bun a try, too~☆ So? Wanna tag along with us? If you decide to tell us about your troubles while we're eating, we're all ears.
 Nanami: You guys... Thank you.
-(Black cut)
+(Black transition)
 Lisa: I see. So that's what's going on with Morfonica right now.
 Nanami: Yeah. I never thought Rui-rui would quit...
 Nanami: It's not just me either... We're all completely shell-shocked.
@@ -64,13 +64,13 @@ Moca: You got me~. That's Lisa-san for you, you always see right through me~.
 Nanami: Fufu. Really, though, thank you guys so much! I'm going to get going! Bye!
 Lisa: Take care.
 Moca: Bye-bye~. See you later~.
-(White cut)
+(White transition)
 (Background change)
 Lisa: Well... Hopefully everything turns out okay.
 Moca: Right~? But Nanami-chin looked a lot happier when she left. It'll probably all work out.
 Lisa: Yup. Let's just believe that's what'll happen.
 Moca: Still~, she's going through all that for her friend. Now that's what being a teenager is all about~.
-(Black cut)
+(Black transition)
 (Background change)
 
 

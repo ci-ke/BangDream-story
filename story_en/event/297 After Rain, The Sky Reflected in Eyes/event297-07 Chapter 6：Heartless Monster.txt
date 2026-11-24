@@ -25,14 +25,14 @@ Soyo: I went to your apartment, Saki-chan.
 Sakiko: !!!
 Soyo: I know what happened to Saki-chan now. But that doesn't mean you can just act like none of it ever happened.
 Sakiko: ...
-(Black cut)
+(Black transition)
 (Background change)
 Classmate A: Look outside, someone’s arguing.
 Classmate B: Togawa-san and... a girl from Tsukinomori?
 Anon: Eh— wait, seriously!?
 Anon: Tomorin, this is bad! We have to go after them!
 Tomori: ...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Wakaba Residence - Mutsumi's Room]
@@ -46,7 +46,7 @@ Mortis: “You heartless monster!”
 Mortis: “After ignoring her all this time, you suddenly show up— do you even have human blood in you?”
 Anon: Eh...
 Mortis: “Go home! I don’t even want to see your face! Go home!!”
-(Black cut)
+(Black transition)
 (Background change)
 Soyo & Sakiko: ...
 Anon: ...Hey. That ‘heartless monster’ line— isn’t that from a drama?
@@ -61,7 +61,7 @@ Sakiko: So this is what it means to want to become human...
 Sakiko: Just like she said... I really am... a monster...!
 Tomori: !
 Tomori: Sa...ki-chan...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -86,5 +86,5 @@ Tomori: ...
 Taki: We’re MyGO!!!!!, remember.
 Rana: Let’s play.
 Taki: Right. We decided we were going to do it properly.
-(Black cut)
+(Black transition)
 (Background change)

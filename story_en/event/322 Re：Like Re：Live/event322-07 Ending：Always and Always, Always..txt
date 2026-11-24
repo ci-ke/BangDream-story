@@ -15,7 +15,7 @@ Lisa: (Oh, my nails have grown out a little. I think they're still fine, but I'l
 Lisa: (Where'd I put the file...? Oh, here it is.)
 Lisa: ~♪
 Lisa: And... there. Now, where was I...
-(Black cut)
+(Black transition)
 (Background change)
 Ako: Lisa-nee? You good right now?
 Lisa: Yeah, I'm good. What's up?
@@ -34,33 +34,27 @@ Lisa: No, it’s nothing. Just talking to myself.
 Ako: Ughh, I still can’t calm down~! I’m gonna go play my drums for a bit!
 Ako: Lisa-nee, thanks for listening!
 Lisa: Fufu, no problem. See you later~
-(Black cut)
+(Black transition)
 (Background change)
 Lisa: Phew...
 Lisa: (Ako was really nervous~. I hope she can calm down after drumming... )
 Lisa: But it’ll be fine. Because...
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Yukina: We’re Roselia. Thank you for having us.
 Judge: All right, then... Please begin your performance.
 Yukina: Yes.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Lisa: Because I had fun.
 Lisa: All right, guess I'll play too.
 Lisa: Sorry to keep you waiting.
 Lisa: Yup, my tuning's perfect. Okay, let's get started.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Lisa: Ugh~~~! I can't play it well at all~~!!!
 Yukina: You said this part was hard with small hands...
 Yukina: But you can do it, Lisa-chan...!
@@ -71,14 +65,12 @@ Lisa: I did it just now, right?!
 Yukina: Yeah, you did! Lisa-chan, you're amazing!
 Lisa: Ehehe... I'm doing it one more time! Yukina-chan, sing for me!
 Yukina: Okay!
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Lisa: (Back then, I thought what made playing fun was seeing someone smile... and feeling connected to them through my music.)
 Lisa: (But maybe that's not it. From way back then, I've always...)
-(White cut)
+(White transition)
 (Background change)
 : So, do you like bass?
 Lisa: Yeah. I've loved it ever since.

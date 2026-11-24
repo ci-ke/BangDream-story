@@ -32,7 +32,7 @@ Toko: Aw, don’t be such a cold fish, Rui~! Hey! What if we read it aloud to yo
 Rui: ... Do whatever you like.
 Nanami: Alright then... Let’s open to the first page...
 Nanami: The title of the first poem is—‘Painful... and Fleeting’
-(Black cut)
+(Black transition)
 All: ............
 Tsukushi: U-uhh... I read it, but... I’m not sure I really understood it...
 Nanami: No, no. I think I got it. Kaoru-senpai’s message hidden in this poem.
@@ -56,7 +56,7 @@ Nanami: The next poem is... ‘The Clouds... are Fleeting’ ...Now that is anot
 Tsukushi: R-really...?
 Nanami: Maybe... I feel like this cloud isn’t just a cloud. It must be some kind of metaphor... That’s how Hiromachi sees it—
 Rui: Haaah...
-(Black cut)
+(Black transition)
 (Background change)
 
 [At the Station]
@@ -70,13 +70,13 @@ Rui: So, about the poem ‘Painful... and Fleeting’. What is the meaning behin
 Kaoru: Ah... That’s the very first poem from my collection ‘Fleetingly Forever – Director’s Cut’.
 Kaoru: As for the meaning of ‘Painful... and Fleeting’... Well— It is but that... Painful... and fleeting.
 Rui: ......I see. Thank you very much for explaining.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hiromachi Residence – Atelier]
 
 Nanami: ......Ah! I get it now. So that’s what the poem meant... Man— It’s deep. Really deep...
-(White cut)
+(White transition)
 (Background change)
 
 

@@ -25,7 +25,7 @@ Toko: Hmm... Fusuke said she’ll be late too, so come hang out with me, Shiro!
 Mashiro: S-sure, but... where are we going?
 Toko: That is~... something you’ll have to look forward to after we get there♪
 Mashiro: W-wait up, Toko-chan~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall - Clothing Shop]
@@ -59,7 +59,7 @@ Mashiro: Ah, wait up, Toko-chan...!
 Mashiro: ...
 Toko: Shiro~~? I’m gonna leave you behind, you know~~?
 Mashiro: Ah, wait, Toko-chan~~~.
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -78,7 +78,7 @@ Toko: For real? Thank goodness~~!
 Mashiro: ? What’s going on?
 Toko: Exactly! I’m in a total pinch—so could you, like, help me out?
 Mashiro: Huh? Help...!?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -88,7 +88,7 @@ Toko: Thanks for waiting~, Shiro! Thanks so much for coming!
 Mashiro: Oh, hey Toko-chan. So, um... what happened? You said you needed help...
 Toko: Ah, right, that... I’ll explain on the way—come with me!
 Mashiro: Eh, Toko-chan!? Where are we going~?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Photo Studio - Dressing Room]
@@ -111,7 +111,7 @@ Toko: Ahh! Shiro~~!! Thank you~~~!! Okay then—let’s get you changed and star
 Mashiro: Eh!? We’re starting now!? I’m not mentally prepared yet...
 Toko: Okay, here’s the outfit!
 Mashiro: Th-this is...!
-(White cut)
+(White transition)
 (Background change)
 Toko: All right, I’m gonna start shooting~.
 Mashiro: ......
@@ -123,7 +123,7 @@ Toko: Alright, one more! This time, hold the soda can toward me and look this wa
 Mashiro: L-like this...?
 Toko: Wow, looking good~!
 Mashiro: R-really...? Ehehe...
-(White cut)
+(White transition)
 (Background change)
 
 [After The Photo Shoot]

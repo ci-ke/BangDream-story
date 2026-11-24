@@ -11,7 +11,7 @@ LOCK (Rokka): Masuki-san, didn't you hear me?! I don't think we're going to find
 LOCK (Rokka): If we ask the students in the area, we might find her that way.
 MASKING (Masuki): Ah, good point... You're pretty smart. Alright, then we'll start with this school.
 LOCK (Rokka): M-Masuki-san... Please smile a bit more...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Nyubara Residence]
@@ -36,7 +36,7 @@ MASKING (Masuki): Those clothes...
 Reona: D-don't look at me...!
 MASKING (Masuki): Hey, wait!
 LOCK (Rokka): We have to follow her!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Pier]

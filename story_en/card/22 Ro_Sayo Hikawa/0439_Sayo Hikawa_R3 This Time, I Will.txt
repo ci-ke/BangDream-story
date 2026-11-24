@@ -63,7 +63,7 @@ Sayo: Looks like someone's still borrowing that book... Makes sense, it is fairl
 Sayo: Good afternoon, {{userName}}-san. Didn't think I'd run into you here.
 Sayo: Yes, I just finished returning a book. What am I doing after this? I was planning to go straight home.
 Sayo: You wanna walk together to the station? Sure, I've no problem with that. Shall we go?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Riverside]

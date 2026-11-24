@@ -26,7 +26,7 @@ event75-01 オープニング: ２年生のはじまり
 つぐみ: あ……！　ま、間違えちゃった……！
 蘭: お互い、まだ２年生に馴染めてないね
 つぐみ: あはは……
-(Black cut)
+(Black transition)
 (Background change)
 
 [羽丘女子学園 2-A教室]

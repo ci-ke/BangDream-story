@@ -25,7 +25,7 @@ Kaoru: It's only natural, really. This is for an event I will be appearing in, a
 Aya: Oh, yeah. Not too many though.
 Kaoru: Understood. Then let us divide and conquer. I suppose I can be responsible for this side.
 Aya: Thank you so much! Okay, then I'll hang them up over here!
-(Black cut)
+(Black transition)
 Aya: Kaoru-san, thank you for help. Really. It made such a big difference having you here.
 Kaoru: Please, no. It was a trivial matter.
 Hagumi: Hm? Kaoru-kun, Aya-senpai. What're you guys doing?
@@ -45,7 +45,7 @@ Hagumi: Uh huh! Cleaning up CiRCLE!
 Kaoru: Oh, I see.
 Maya: So you're saying we should clean the stage we're going to use for the event?
 Aya: Ah, that could be a good idea! Let's ask Marina-san!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE Lobby]
@@ -112,7 +112,7 @@ Maya: N-no no no, not at all. That was awesome, Aya-san!
 Hagumi: Yeah! It's so cool that we can make it nice and clean like that!
 Aya: Th-thank goodness. Okay, you guys, let's keep things going just like this and clean this whole place!
 Hagumi, Maya & Kaoru: Yeah~!
-(Black cut)
+(Black transition)
 
 [Evening]
 

@@ -13,7 +13,7 @@ Saya: I remember now. Not only did my parents come, but my siblings Jun and Sana
 Arisa: My grandma came.
 Kasumi: Ah, I think the show's starting! Hey, let's shout our name at the same time as in the video! Ready?
 All: We are Poppin'Party!!
-(Black cut)
+(Black transition)
 Kasumi: Sigh, that was the coolest thing ever...
 Rimi: Yeah...! I never would have thought there was a video of that show!
 Saya: Arisa, O-Tae... Thank you so much. We planned a surprise for you two, but I feel like we were the ones who got surprised...
@@ -45,13 +45,13 @@ Rimi: Now that you mention it, I think I remember that... I must have forgotten.
 Arisa: Hey, there's Kasumi! Do you remember what you said?!
 Kasumi: Not a bit! I don't even remember being filmed!
 Tae: Look closely, you guys. Here's Kasumi from a year ago!
-(White cut)
+(White transition)
 (Background change)
 Kasumi: Huh? How do I feel about the show?! It was freaking amazing!
 Kasumi: I just had the best show ever with my best friends ever at the best live house ever! I just want to thank the owner. Thank you so much~!
 Kasumi: I'll never forget today! It's always gonna hold a special place in my heart!
 Kasumi: We five are Poppin'Party! And I couldn't be happier!
-(White cut)
+(White transition)
 (Background change)
 Kasumi: Did I really say that?! I can't remember it at all~.
 Arisa: Yesterday, O-Tae and I were saying the exact same thing... We really are always thinking the same thing, aren't we...?
@@ -70,4 +70,4 @@ Arisa: H-hey, O-Tae!!
 Saya: R-really...? Now that's the real surprise...
 Arisa: You had to have been there. It just kind of happened...
 Kasumi: What?! No fair~! Arisa~, O-Tae~, I thought we weren't gonna celebrate that~!!
-(White cut)
+(White transition)

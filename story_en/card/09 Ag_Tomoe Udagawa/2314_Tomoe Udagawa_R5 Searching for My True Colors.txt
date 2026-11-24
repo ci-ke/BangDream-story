@@ -30,7 +30,7 @@ Tomoe: Huh? Ramen for breakfast seems kinda heavy, doesn't it?
 Ako: Nope! If you're the one making it, sis, then I'm totally fine with it, even in the morning!
 Tomoe: Haha, got it! Then I guess I'll really put my all into it and try making... the ultimate breakfast ramen!!
 Ako: Yay! Then, for toppings, Ako wants...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall]
@@ -56,7 +56,7 @@ Ako: Huh? Oh, you're right. Looks like Mika-chan sent next month's schedule.
 Ako: ...Oh, that's right! There's a CD I've been looking for! Mind if I go take a quick look?
 Tomoe: Sure. I wanna check out the new releases too, so let's stop by the record shop.
 Ako: Okay!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Record Shop]
@@ -98,7 +98,7 @@ Tomoe: Wanna head over to the Vintage Street up ahead?
 Ako: Of course! I’ll find something that looks best on you, sis!
 Tomoe: Haha, it’s been a while since we’ve done that. Alright, let’s go check it out!
 Ako: Yeah! Let’s go!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Vintage Street]
@@ -133,7 +133,7 @@ Tomoe: Okay, I'm gonna go pay, so wait here a sec.
 Ako: Okay! I'll wait outside!
 Tomoe: ...All right, I shouldn't keep her waiting too long. Better head to the register...
 Tomoe: ...Huh? Is this maybe...
-(Black cut)
+(Black transition)
 Tomoe: Sorry to keep you waiting, Ako!
 Ako: Sis! Welcome back!
 Ako: Huh? What's with that little bag... Did you buy something besides clothes?
@@ -154,5 +154,5 @@ Ako: I looove you, sis!
 Tomoe: Wh-whoa...! Hey, it’s dangerous if you suddenly hug me like that~?
 Ako: Fufu, sorry~!
 Tomoe: Jeez... You're so helpless, Ako.
-(White cut)
+(White transition)
 (Background change)

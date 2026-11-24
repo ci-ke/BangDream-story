@@ -25,7 +25,7 @@ Rana: ...? Hands off.
 Taki: As for the band.
 Taki: Songwriting and scheduling. I'm in charge of most of what we need to do a live show.
 Taki: So... about how it goes from now on. If you listen to what I have to say properly--
-(White cut)
+(White transition)
 (Background change)
 Taki: I'll make you breathe better air than you do now.
 Rana: ...?
@@ -34,7 +34,7 @@ Taki: If you cooperate with me, I can make it a better live show than ever... No
 Taki: How about that?
 Rana: ... Hmmm.
 Rana: That's good.
-(White cut)
+(White transition)
 (Background change)
 Anon: Ah! There they are! Tomorin, Soyorin, come over here!
 Taki: ...!
@@ -56,7 +56,7 @@ Soyo: ... Really.
 Anon: Rikki, what did you and Rana-chan talk about...?
 Taki: ... Nothing. We just made a deal.
 Taki: She said she wanted to have a pleasant live performance.
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -87,5 +87,5 @@ Tomori: ...
 Soyo: Well, it was never going to be that easy.
 Taki: Hah~... I really don't understand...!
 Rana: Good air, thanks in advance.
-(Black cut)
+(Black transition)
 (Background change)

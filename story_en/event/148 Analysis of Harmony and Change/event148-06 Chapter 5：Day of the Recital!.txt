@@ -30,7 +30,7 @@ Toko: But you can't see sound.
 Mashiro: W-well, that's the impression it gave me...
 Tsukushi: Fufu, you say some really interesting things, Mashiro-chan. But I think I kind of get it!
 Toko: Ah, someone's coming out on stage! I think it's about to start.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Concert - Dressing Room]
@@ -45,7 +45,7 @@ Tachibana-senpai: Why do you think I chose you, Yashio-san?
 Rui: Because we are acquainted?
 Tachibana-senpai: I don't choose my partners like that. I'll answer your questions after our performance, okay? Let's go.
 Rui: ... Fine.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsukinomori Girls' Academy - Auditorium]
@@ -59,7 +59,7 @@ Tachibana-senpai: Fufu, what nice friends you have.
 Rui: Let us begin. Are you ready?
 Tachibana-senpai: Of course. Anytime you are.
 Rui: ...
-(Black cut)
+(Black transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)

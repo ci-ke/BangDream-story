@@ -33,7 +33,7 @@ event259-02 第１話: その道を阻むのは
 ましろ: （……みんな、月ノ森音楽祭を開催したいんだと思ってた。 でも……）
 ましろ: （誰も望んでないことをする意味って、あるのかな……？）
 つくし: （ましろちゃん……）
-(Black cut)
+(Black transition)
 (Background change)
 
 [放課後]
@@ -71,21 +71,17 @@ event259-02 第１話: その道を阻むのは
 理事長: 月ノ森を元気にしたい――立派な心がけです。 ですが、それでは未来に何も影響を与えません
 理事長: あなたたちが今すべきことは 厳粛な規律を守り、月ノ森の精神という誇りを宿すこと
 理事長: そこから生まれる輝きこそが、 あなたたちを進むべき未来に導くのですから
-(White cut)
+(White transition)
 (Background change)
 ましろ: （月ノ森のみんなにも望まれてなかった…… 理事長先生には、意味のないことって言われた……）
 ましろ: （それなのに、 月ノ森音楽祭を開催する必要って、あるのかな……？）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 ましろ: だから―― 月ノ森に恩返しがしたい
 ましろ: 月ノ森音楽祭で元気がない月ノ森を 盛り上げられるようなライブがしたい……！
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 ましろ: （なんで、私…… あのとき、あんなこと思っちゃったんだろう……）
-(Black cut)
+(Black transition)

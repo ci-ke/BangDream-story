@@ -10,7 +10,7 @@ Mirror Dreams recalls the passion they used to have...
 
 Maki: Thank you. We are Mirror Dreams!
 LOCK (Rokka): Thank you!
-(Black cut)
+(Black transition)
 (Background change)
 LOCK (Rokka): We~... did it~! Our sounds harmonized beautifully... The second we finished our set, the audience erupted in cheers!
 Maki: Give me five!
@@ -41,7 +41,7 @@ LOCK (Rokka): You shouldn't say that...
 Maki: If I had kept playing with all my heart like you do, maybe our guitarist wouldn't have quit the band...
 LOCK (Rokka): ...
 Maki: Sorry for ending things on such a sour note. Be sure to take good care of the band you're with now.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Concert Hall]
@@ -81,5 +81,5 @@ Maki: Good. I know you can do that.
 LOCK (Rokka): Maki-san...
 LOCK (Rokka): Mirror Dreams... you taught me so much... I'm truly...
 LOCK (Rokka): Truly grateful!
-(White cut)
+(White transition)
 (Background change)

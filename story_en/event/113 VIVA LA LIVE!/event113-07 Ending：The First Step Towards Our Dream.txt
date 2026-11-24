@@ -47,7 +47,7 @@ Yukina: As usual, you're being quite melodramatic. But... I'm glad I started one
 Aya: Kasumi-chan! Yukina-chan! We're leaving~!
 Kasumi: Alright~! C'mon, Yukina-senpai!
 Yukina: Right.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Sparkle Dome]
@@ -76,4 +76,4 @@ Kasumi: First a show, and then dinner. I can't wait...! Isn't this exciting, Yuk
 Yukina: Goodness gracious... I understand that you're excited, but try to calm down a little. Fufufu...
 Yukina: Look. The show's starting.
 Kasumi: Ah! It is!
-(White cut)
+(White transition)

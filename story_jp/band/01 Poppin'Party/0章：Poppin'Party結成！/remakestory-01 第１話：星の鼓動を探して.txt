@@ -37,7 +37,7 @@ remakestory-01 第１話: 星の鼓動を探して
 香澄: え！　早すぎた！？
 沙綾: あはは、そんなことないよ よろしく、戸山さん
 香澄: 香澄でいいよ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [花咲川女子学園 1-A教室]
@@ -57,7 +57,7 @@ remakestory-01 第１話: 星の鼓動を探して
 クラスメイト: 星の鼓動って？
 香澄: えっと、星がキラキラって〜
 クラスメイト: ふふ、かわいい。戸山さんって面白いね
-(Black cut)
+(Black transition)
 (Background change)
 
 [花咲川女子学園 廊下]
@@ -70,7 +70,7 @@ remakestory-01 第１話: 星の鼓動を探して
 香澄: ほんと！？ じゃあ明日から部活見学一緒に行ってくれる？
 沙綾: あー、ごめん。部活は…… 放課後はうちの手伝いがあるから
 香澄: そっかぁ……
-(Black cut)
+(Black transition)
 (Background change)
 
 [数日後]
@@ -93,7 +93,7 @@ remakestory-01 第１話: 星の鼓動を探して
 明日香: はあ…… 私、もう寝るね
 香澄: うん！ おやすみ、あっちゃん！
 香澄: キラキラドキドキすること、見つかるといいな……
-(Black cut)
+(Black transition)
 (Background change)
 
 [後日]

@@ -67,7 +67,7 @@ Gacha phrase: さあ、どうぞ乗っておくれ、 子猫ちゃん。
 彩: うう、だって～……
 薫: フフ、私のあふれ出る儚さが、 みんなを惑わせてしまったようだね
 花音: え～っと、そういうことではないような……
-(Black cut)
+(Black transition)
 (Background change)
 
 

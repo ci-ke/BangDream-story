@@ -13,7 +13,7 @@ MASKING (Masuki): Man, here I was hopin' to show off the new arrangement I came 
 MASKING (Masuki): Strange. CHU² would normally at least show herself and explain the situation... She must be so busy she can't even video chat.
 MASKING (Masuki): ...
 MASKING (Masuki): Hm...? Looks like Rei wants to group video chat.
-(Black cut)
+(Black transition)
 (Background change)
 LAYER (Rei): Hey, Masuki. Didn't expect you to respond so fast.
 MASKING (Masuki): I happened to be lookin' at my phone, that's all...
@@ -40,11 +40,11 @@ MASKING (Masuki): Looks like it's settled then! Me and LOCK'll figure out a time
 LAYER (Rei): Thanks. I'll end the call then, okay?
 PAREO: See all of you tomorrow.
 MASKING (Masuki): Yeah, bye.
-(Black cut)
+(Black transition)
 (Background change)
 MASKING (Masuki): ... CHU² should've gotten a notification, but she was still a no-show.
 MASKING (Masuki): Try not to overdo it, CHU².
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -59,7 +59,7 @@ LAYER (Rei): But isn't there a show going on...?
 MASKING (Masuki): It's pretty much just for close friends. They've said we can let anyone in who's interested.
 LAYER (Rei): I see... I guess I will in that case.
 MASKING (Masuki): Great. Over here.
-(Black cut)
+(Black transition)
 (Background change)
 LAYER (Rei): Oh, LOCK... I didn't know she also did sound technician work.
 MASKING (Masuki): We don't got much staff, so everyone has to be able to do just about everythin'.
@@ -85,5 +85,5 @@ MASKING (Masuki): Yeah... I like it too. It's got a real soothin' melody.
 LAYER (Rei): Yeah.
 LAYER (Rei): What a warm song.
 Singer: ...♪
-(White cut)
+(White transition)
 (Background change)

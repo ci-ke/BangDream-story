@@ -53,7 +53,7 @@ Rimi: Okay, I've made up my mind! I'm also getting all the letter sets we've fou
 Himari: As long as we have this many perfect letter sets, it won't matter if we make a ton of mistakes!
 Rimi: Let's make sure we show Kaoru-san how we feel...!
 Himari: Yeah! We're writing the best letters ever...! Hey, hey, hoh~!
-(Black cut)
+(Black transition)
 
 
 <Special Gift>
@@ -92,4 +92,4 @@ Himari: ... Ah! I can't believe so much time has passed already! I have to run!
 Himari: {{userName}}-san, do you think we could chat again?
 Himari: Yay! Thanks! I'm going to hold you to that~.
 Himari: I know it was all so sudden, and I really appreciate all the listening you did! Anyway, bye~!
-(Black cut)
+(Black transition)

@@ -38,7 +38,7 @@ event332-06 第５話: それはまるで、奇跡のような
 沙綾: ほらほら、みんな前向いて
 香澄: それじゃあ撮りまーす！ はーい、笑って笑って～！
 香澄: はい、チーズ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [市ヶ谷家 蔵]
@@ -66,5 +66,5 @@ event332-06 第５話: それはまるで、奇跡のような
 香澄: 心を込めて歌います！　聴いてください！
 沙綾: （父さん、母さん。見ててね）
 沙綾: （これが私の『今』だよ）
-(White cut)
+(White transition)
 (Background change)

@@ -19,7 +19,7 @@ Tae: That's true... Let's make the most of it!
 Ako: Yay~! I want to ride that roller coaster over there~!
 Tae: The food stalls all look pretty good, too.
 Kokoro: Alright, let's go! I'll show you around!
-(Black cut)
+(Black transition)
 Ako: From what I've heard, this place didn't have many customers until recently.
 Tsugumi: Yeah, that was my impression as well. It's hard to believe how lively it is now.
 Chisato: Supposedly, there was a change in the management style, and people are very happy with the new events that were introduced.
@@ -27,7 +27,7 @@ Tae: Come to think of it, I heard that Hello, Happy World! performed here. Would
 Kokoro: Maybe~? All I know is that there have been more and more smiling faces ever since we held our parade concert!
 Ako: A lot of the attractions are classic favorites but with a shiny new coat of paint! Come on, you guys! Hurry, I wanna ride the roller coaster~!
 Tsugumi: I-I hope it doesn't go too fast...
-(Black cut)
+(Black transition)
 (Background change)
 Ako: Man, that was amazing~!
 Chisato: It did pack quite the punch but was also slow enough for children to enjoy.
@@ -40,7 +40,7 @@ Kokoro: Ah, it's almost time to begin! Oh, good, you're already sitting down. An
 Tae: Oh, how exciting.
 Ako: I wonder what it'll be~.
 Kokoro: Get ready, everyone! Three! Two! One!
-(White cut)
+(White transition)
 (Background change)
 Kokoro: Ta-da~! Let the White-Day Parade begin!
 Ako & Tsugumi: Wow~!

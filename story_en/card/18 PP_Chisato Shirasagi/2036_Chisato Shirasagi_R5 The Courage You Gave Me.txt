@@ -13,7 +13,7 @@ Tsukushi & Tsugumi: Welcome~!
 Chisato: Hello. Are there any seats available?
 Tsugumi: Chisato-san! There aren’t any other customers right now, so sit wherever you like.
 Chisato: Thank you. Then I’ll take a seat by the window.
-(Black cut)
+(Black transition)
 Tsukushi: Have you decided on your order?
 Chisato: I’ll have some tea... and the chiffon cake, please.
 Tsukushi: Got it! I’ll bring it right out, so please wait just a moment.
@@ -62,7 +62,7 @@ Chisato: Thank you... That really means a lot to me.
 Tsukushi: Chisato-senpai, could you tell us more about TIS? You always looked like you were having fun on stage, but weren’t you nervous?
 Chisato: I can’t go into too much behind-the-scenes detail... but sure, within reason, I can share a little.
 Chisato: Now then, where should I start... During the first round of TIS, Aya-chan―
-(Black cut)
+(Black transition)
 (Background change)
 
 

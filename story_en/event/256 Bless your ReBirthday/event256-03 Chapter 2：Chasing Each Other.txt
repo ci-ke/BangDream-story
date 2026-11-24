@@ -30,7 +30,7 @@ LOCK (Rokka): Thank you so much!
 MASKING (Masuki): What’s with PAREO... She’s gotten way too good at being a manager.
 LAYER (Rei): Seriously, she’s amazing. Honestly, PAREO could probably do just fine going down this path too...
 CHU² (Chiyu): ............
-(Black cut)
+(Black transition)
 (Background change)
 
 [A few hours later]
@@ -50,17 +50,13 @@ CHU² (Chiyu): Well, something like that.
 PAREO (Reona): I’m really looking forward to the new song! Please let me listen to it once it’s done.
 CHU² (Chiyu): ...You’re saying that like it’s someone else’s problem.
 PAREO (Reona): Huh!? S-Sorry, I didn’t mean it that way...
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 MASKING (Masuki): What’s with PAREO... She’s gotten way too good at being a manager.
 LAYER (Rei): Seriously, she’s amazing. Honestly, PAREO could probably do just fine going down this path too...
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 CHU² (Chiyu): ............
 CHU² (Chiyu): PAREO
@@ -71,7 +67,7 @@ CHU² (Chiyu): I’m not telling you to play an RAS song. Just something simple,
 CHU² (Chiyu): Besides, if you don’t touch it every now and then, your sense for composing will get rusty, won’t it?
 PAREO (Reona): Hehe, is that so. If you’re okay with PAREO, I’d be happy to join you.
 CHU² (Chiyu): OK... Let’s head to the studio.
-(Black cut)
+(Black transition)
 (Background change)
 PAREO (Reona): So, how about this phrase next?
 CHU² (Chiyu): Hmm, not bad. Then let’s pair it with this sound...

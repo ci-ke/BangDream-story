@@ -20,7 +20,7 @@ event51-06 第５話: カッコイイおねーちゃん
 あこ: えっ！？
 巴: 久しぶりに一緒に演奏したくってさ。どうだ……？
 あこ: う、うんっ！　行きたい！
-(Black cut)
+(Black transition)
 (Background change)
 
 [スタジオ]

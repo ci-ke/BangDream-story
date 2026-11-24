@@ -7,32 +7,24 @@ band4-026 第６話: 夢を見るということ
 [羽沢珈琲店]
 
 千聖: ……
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 日菜: あたしは別に、解散しちゃってもいーや
 彩: な、何言ってるの！？
 日菜: だって、最近のみんな、つまんないもん。 彩ちゃん、このままだとパスパレ終わっちゃうよ？　いいの？
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 千聖: つまらない、か……
 千聖: （映画の仕事を受ければ、私自身のキャリアは 輝かしいものになるはず。それなのに……）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 イヴ: そんな……いやです！！　おやすみなんて、いやです！
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 千聖: （すぐに返事ができなかったのは、きっと……）
 千聖: 割り切れない感情なんて、この業界で持っていても 仕方ないのに。……はあ
 薫: やあ千聖！　遅れてすまないね
@@ -59,7 +51,7 @@ band4-026 第６話: 夢を見るということ
 千聖: 夢……
 薫: 君がどんな夢を見るのか楽しみだよ。 『千聖』
 千聖: ……本当に、あなたって余計なことしか言わないわね、薫
-(Black cut)
+(Black transition)
 (Background change)
 
 [駅前]

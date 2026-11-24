@@ -37,13 +37,13 @@ Yukina: Oh, my. You don't have to worry about that. Roselia isn't a a band whose
 Yukina: I'll take what you just said as advice. I just hope you don't end up regretting those words later, though.
 CHU² (Chiyu): As if! In your dreams!
 CHU² (Chiyu): Hmph! ... No, I don't have time for this right now. I've got to go check those new arrivals!
-(Black cut)
+(Black transition)
 CHU² (Chiyu): This shelf... I'll probably need a step stool.
 CHU² (Chiyu): It's a little unstable, but whatever. There... we go!
 CHU² (Chiyu): Nice, this is more than I thought there'd be.
 CHU² (Chiyu): But I can't see all the way to the back...! Nggh~...!
 CHU² (Chiyu): Whoa?!
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): ...!
 CHU² (Chiyu): (Huh? I... didn't fall? Someone's holding me up?)
@@ -54,7 +54,7 @@ Yukina: Phew... Judging from that reaction, you're not hurt.
 CHU² (Chiyu): Of course I'm not! This much is nothing to me!
 Yukina: ... Be more careful in the future.
 CHU² (Chiyu): ... Thank you.
-(White cut)
+(White transition)
 (Background change)
 Yukina: ... Huh?
 CHU² (Chiyu): What?! I can say thanks when I need to!
@@ -79,5 +79,5 @@ CHU² (Chiyu): Wha-... I-I don't need you to tell me that!
 Yukina: Really?
 CHU² (Chiyu): Ugh! Shut up, shut up, shut uuup!
 Yukina: Fufu...
-(Black cut)
+(Black transition)
 (Background change)

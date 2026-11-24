@@ -31,9 +31,9 @@ Hagumi: It's because... we want to cheer on our seniors studying for their colle
 Eve: That is right. Tae-san should have the same intention as us... If so, would it be okay for us to give up now...?
 Eve: Would it really be okay for us to ignore her sentiments?!
 Hagumi: ...!
-(White cut)
+(White transition)
 Tae: Hagumi... Deliver the charms... to our seniors...
-(White cut)
+(White transition)
 Hagumi: That's right... O-Tae left everything to me... Saya's sentiment-filled bread and her own sentiments...!
 Hagumi: Eve-chin...! I'll make sure to deliver the charms! O-Tae was swallowed up by the procession, so I have to do it for her sake too!
 Eve: Right...! That is so commendable of you, Hagumi-san...!
@@ -68,7 +68,7 @@ Eve: Our persistence will most definitely connect to the joyous power. Let us be
 Ako: Ah, wait! ... There they go.
 LOCK (Rokka): They're trying again even when they went through such a hard time... We have to learn from their strength.
 Ako: Right! Hey~, you guys! Wait up~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shirokane Residence - Rinko's Room]

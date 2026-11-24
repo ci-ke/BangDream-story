@@ -39,7 +39,7 @@ Gacha phrase: あなたは ジブンのきっかけだから……
 千聖: そうね。 ちゃんと考えておいたほうがいいかもしれないわよ
 麻弥: そ、そうですね……
 麻弥: その時は、きっと――
-(Black cut)
+(Black transition)
 (Background change)
 
 [リリースイベント本番]
@@ -56,17 +56,17 @@ Gacha phrase: あなたは ジブンのきっかけだから……
 女の子: この前のライブ、観に行きました！ そ、それで、その……
 女の子: 麻弥ちゃんの演奏を観て、ドラムを始めました！ すごくカッコよかったです！
 女の子: いつか、麻弥ちゃんみたいにドラムを叩けるようになりたいです！
-(White cut)
+(White transition)
 (Background change)
 麻弥: あ、あの……カナさんの演奏を観て、ドラムを始めました！ すごくカッコよかったです！
 麻弥: いつか、あなたみたいに、 ドラムを叩けるようになりたいです！
 カナ: ありがとう。楽しみに待ってるね
-(White cut)
+(White transition)
 (Background change)
 麻弥: …………
 麻弥: フヘヘ……そうですか
 麻弥: ありがとうございます。楽しみに待ってますね
-(Black cut)
+(Black transition)
 (Background change)
 
 

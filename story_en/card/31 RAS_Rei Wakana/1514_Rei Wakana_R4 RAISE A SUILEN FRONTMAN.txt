@@ -21,7 +21,7 @@ LAYER (Rei): Ah, maybe CHU² would like some too.
 PAREO (Reona): CHU²-sama said she would be napping until it is time to start our rehearsal. It may be best not to wake her.
 LAYER (Rei): Oh, okay. It'll be just us, then.
 PAREO (Reona): Thank you. I would love to share it with you♪ I will go and boil some water.
-(Black cut)
+(Black transition)
 LAYER (Rei): ... That was good.
 PAREO (Reona): Sigh~, it was delicious~. Now I think I will have the energy to play until nighttime♪
 LAYER (Rei): You look so happy. I didn't think you would like stuff like yakisoba and fried rice.
@@ -65,7 +65,7 @@ LAYER (Rei): Huh? You think so?
 PAREO (Reona): And now I am getting excited too♪
 PAREO (Reona): Let's use our yakisoba power to play fantastic music that will amaze CHU²-sama♪
 LAYER (Rei): Yakisoba power, huh...? Fufu. Yeah, let's do that.
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -110,5 +110,5 @@ Marina: Oh, right. You're meeting with Tae-chan.
 Marina: You two going somewhere fun? Have a great time!
 LAYER (Rei): Thanks. See you.
 LAYER (Rei): Marina-san, {{userName}}-san, please try to come to RAS's next show if you can.
-(Black cut)
+(Black transition)
 (Background change)

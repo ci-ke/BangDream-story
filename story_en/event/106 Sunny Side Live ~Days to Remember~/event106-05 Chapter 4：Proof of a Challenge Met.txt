@@ -15,11 +15,11 @@ Kanon: I'd like to go over some things, like the transitions between songs and w
 Arisa: Right, it would be best to start doing that... As for today, I've got a few simple tasks for the student council, but I should be otherwise available.
 Kanon: Thanks! Could you text me when you're done?
 Arisa: Understood.
-(Black cut)
+(Black transition)
 Kasumi: Hey, Arisa! What were you and Kanon-senpai talking about?
 Tae: The two of you have been hanging out a lot lately, haven't you?
 Arisa: Ah, well, here's the deal. With how our conversations tend to go, I never had a good time to bring it up before now, but...
-(Black cut)
+(Black transition)
 Tae & Saya & Rimi: A street performance?
 Kasumi: Wow~! Awww, you're so lucky~. I want to play too~.
 Kasumi: Hey, hey! Is there anything we can do to help?
@@ -39,7 +39,7 @@ Tae: That sentiment right there is what matters. Just make sure you have a good 
 Arisa: Yeah... You're right. Thanks, O-Tae.
 Kasumi: Mmm~! I'm still so jealous~! Good luck, Arisa~!
 Arisa: A-alright already! I get it! Stop squeezing me!
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]

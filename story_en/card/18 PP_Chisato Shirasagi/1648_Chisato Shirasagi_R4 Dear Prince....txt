@@ -65,7 +65,7 @@ Chisato: I would like to order another cake. May I?
 Eve: ...Of course! I recommend the strawberry cake!
 Chisato: That does sound appealing. I believe I'll have one then.
 Kanon: Actually, could you make that two strawberry cakes? Fufu, I can't wait.
-(Black cut)
+(Black transition)
 
 
 <Chisato Shirasagi's Goal>
@@ -113,4 +113,4 @@ Chisato: Thank you. It's something I've been seriously thinking about, so just h
 Chisato: I know I'm still lacking in a lot of ways, but if I can have your continued support, it would really set my mind at ease!
 Marina: Fufu, you'll always have it! Thanks for sharing something so important to you with us!
 Chisato: And thank you very much for listening. See you.
-(Black cut)
+(Black transition)

@@ -15,7 +15,7 @@ Sayo: ...
 Lisa: Sayo, is everything okay? Should we take a break?
 Sayo: No, I'm fine. Again please.
 Lisa: Sayo...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]
@@ -27,7 +27,7 @@ Sayo: ... What does 'like me' even mean?
 Yukina: Huh?
 Sayo: Nothing, forget it. Sorry about today. I'll be sure to make up for it.
 Yukina: Sayo...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Sayo's Room]
@@ -40,7 +40,7 @@ Hina: Si-
 Sayo: I'm not going to play!! I don't want to!!
 Sayo: ...! Sorry, I don't feel like talking to you at the moment... Leave me alone.
 Hina: Sis... What's wrong...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -53,7 +53,7 @@ Ako: Sayo-san...
 Yukina: Sayo, things are a lot more difficult when you're practicing in that state... If you're not up to it, then maybe...
 Sayo: Sorry, I'm... sorry...
 Lisa: Ah... Why don't we take a break?! Okay?! Alright, we'll have a 30-minute break starting now~! Resting is important too~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [During The Break]
@@ -72,7 +72,7 @@ Ako: Ah... S-sorry... Did I say something weird again...?
 Ako: ... Wait, what's wrong? Why'd you ask that...?
 Sayo: Nothing, I'm fine... Rehearsal is about to start. Let's head back in.
 Ako: Sayo-san...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Udagawa Residence]

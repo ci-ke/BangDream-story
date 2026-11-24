@@ -13,16 +13,12 @@ Taki: (The thing Anon said yesterday.)
 Taki: (That Sakiko wants to do CRYCHIC again... for Mutsumi's sake...)
 Taki: (What does that mean...? )
 Taki: ..........
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Umiri: I'm planning to start Ave Mujica over.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Taki: (...Guess I have to ask her.)
 Taki: Umiri.
@@ -30,7 +26,7 @@ Umiri: ?
 Taki: Come with me for a second.
 Umiri: ...I don't mind.
 Uika: ..........
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Courtyard]
@@ -48,7 +44,7 @@ Uika: That's all.
 Taki: ?
 Umiri: ...Did you do something?
 Taki: Huh?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -60,14 +56,14 @@ Tomori: CRYCHIC...
 Tomori: ...? Ah!
 (Background change)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 Tomori: Mutsumi-chan...!
 Tomori: Huff, huff...
 Mutsumi: ...
 Tomori: ...
 Tomori: Wanna... watch the stars together?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Grand Staircase]

@@ -24,7 +24,7 @@ Gacha phrase: カーーーーーーット！！！
 りみ: うん、行こうっ。私も七深ちゃんと ゆっくり『町』シリーズの話がしたいと思ってたんだ
 りみ: それとね……『町』シリーズの他に、 もう１つ話したいことがあって……
 七深: 話したいこと……？
-(Black cut)
+(Black transition)
 (Background change)
 
 [数日後]
@@ -33,7 +33,7 @@ Gacha phrase: カーーーーーーット！！！
 
 七深: …………
 りみ: ……これで終わりだよ
-(Black cut)
+(Black transition)
 (Background change)
 りみ: どうだった……？　私が撮ったホラームービー
 七深: す、すごかったです～！

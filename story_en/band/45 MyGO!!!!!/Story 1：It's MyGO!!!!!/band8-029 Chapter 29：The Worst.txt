@@ -34,7 +34,7 @@ Taki: ... You being in a band is definitely not a mistake.
 Tomori: But we're all falling apart again... If it goes on like this, the band...
 Taki: ... Okay. I'll take care of it. Tomori, you don't have to worry about that.
 Tomori: ... Taki-chan...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Civic Hall]
@@ -45,7 +45,7 @@ Soyo: The performance starts at 2:00PM, right? We need to eat lunch while we sti
 Soyo: ...
 Concert Band Student A: ? What's wrong, Soyo-chan?
 Soyo: I'm sorry. I think I forgot something, so could you please go ahead without me?
-(Black cut)
+(Black transition)
 Soyo: You went out of your way to ask your sis about today's regular performance?
 Taki: ...
 Soyo: So, what?
@@ -70,5 +70,5 @@ Soyo: But you can't speak ill of others either, can you, Taki-chan?
 Soyo: Taki-chan, it's all right for you as long as Tomori-chan is there, right?
 Taki: ...!
 Taki: ...
-(Black cut)
+(Black transition)
 (Background change)

@@ -88,31 +88,27 @@ Gacha phrase: 花と向き合ってる時間って すごく特別なんだ
 蘭: うん、大丈夫。 ちゃんと準備してきたから
 蘭: じゃ、行ってきます
 蘭の父: ああ、いってらっしゃい
-(Black cut)
+(Black transition)
 (Background change)
 
 [撮影現場]
 
 カメラマン: 美竹さん撮影始めまーす！
 蘭: よろしくお願いします……！
-(White cut)
+(White transition)
 (Background change)
 蘭: （……さすがにちょっと緊張する。 けど、集中しないと花に失礼だ）
 蘭: （今から撮ってもらうのは、華道家としてのあたし。 いつもの美竹蘭じゃなくて……）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 つぐみ: だったら、蘭ちゃんが師範代として、 何を見せたいかが大事なんじゃないかな？
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 蘭: （……この写真で、何を見せたいか 見てくれる人に、どう感じてもらいたいか……）
 蘭: （あたしは……）
-(White cut)
+(White transition)
 (Background change)
 
 [数週間後]

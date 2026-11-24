@@ -21,7 +21,7 @@ Toko: Oh, did I?
 Lisa: Alright alright. Stop there, both of you.
 Moca: Now that our stomachs are settling down, let's go visit the shrine~
 Lisa: Okay, let's go, shall we?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shrine]
@@ -61,5 +61,5 @@ Lisa: …Moca, you know--
 Rimi: whaaaaaat~~~~~~~~~!!?
 Lisa: !? Did you hear that? That was Rimi, right?
 Moca: Maybe something happened again with Toko-chan and CHU²~ Let's hurry over and help them~
-(Black cut)
+(Black transition)
 (Background change)

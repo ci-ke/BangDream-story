@@ -22,7 +22,7 @@ Owner: I’d like to lend her a hand, but... that’s not really possible right 
 Anon: Ah... I think I get it... maybe?
 Owner: This is something she has to figure out on her own.
 Anon & Tomori: .........
-(Black cut)
+(Black transition)
 (Background change)
 
 [Parking Lot]
@@ -32,7 +32,7 @@ Rana: ...What?
 Rana: I see.
 Rana: .........
 Rana: If they were cats, they'd get what I mean.
-(White cut)
+(White transition)
 (Background change)
 
 [Three Years Ago]

@@ -29,13 +29,13 @@ LOCK (Rokka): It's frustrating when we don't get the prize, so we watch videos a
 PAREO (Reona): I see. So if I follow LOCK-san, I can find out which machines are the easiest to pick up, right, Massu-san?
 MASKING (Masuki): Yeah, that sounds like a good idea.
 LOCK (Rokka): Ah right, this was supposed to be a competition~...! Please forget what I just said~!
-(Black cut)
+(Black transition)
 CHU² (Chiyu): Come on... I wonder why they can go on and on about this childish game.
 CHU² (Chiyu): I'll just grab one or two at random and then take a break--.
 CHU² (Chiyu): Is that the same stuffed animal in this machine that PAREO was squealing over earlier...?
-(White cut)
+(White transition)
 PAREO (Reona): Wow~! This stuffed unicorn is so round and cute~♪.
-(White cut)
+(White transition)
 CHU² (Chiyu): …
 CHU² (Chiyu): W-well, I was going to grab one or two anyway. Hmm, how should I start?
 LAYER (Rei): First you have to insert the coins. You see it next to the lever, right?
@@ -86,5 +86,5 @@ LOCK (Rokka): I want to have fun jamming with you all. Let's have a session!
 MASKING (Masuki): I'm in! We had a day off from practice today, and CHU²'s penthouse is free, right?
 CHU² (Chiyu): Sigh... You guys are really energetic. But, well, I'd rather have a session at the studio than stay here.
 LAYER (Rei): Then it's decided. Let's go wild to our hearts' content.
-(White cut)
+(White transition)
 (Background change)

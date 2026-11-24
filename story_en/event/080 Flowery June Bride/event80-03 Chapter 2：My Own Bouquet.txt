@@ -13,7 +13,7 @@ Arisa: This sure is a lot of flowers though. Are these for the flower-arranging 
 Eve: No, these flowers are for the bouquet I'll be using in the wedding commercial.
 Arisa: Huh? Isn't the bouquet just a prop? Why would you be the one to make that?
 Eve: Well, you see...
-(White cut)
+(White transition)
 (Background change)
 
 [Several Days Ago]
@@ -40,7 +40,7 @@ Eve: It seems like there are a lot of different traditions.
 Chisato: That's true, and there are probably more that we don't know about. Perhaps it would be better to ask someone with a bit more experience with weddings.
 Hina: Someone with wedding experience... Who could that be? Ah, do you mean Maya-chan? Or maybe Aya-chan?!
 Chisato: What are you talking about? What I mean is...
-(White cut)
+(White transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Tea Room]

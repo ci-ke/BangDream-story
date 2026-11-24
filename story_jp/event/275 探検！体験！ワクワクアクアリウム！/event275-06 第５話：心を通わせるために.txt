@@ -20,7 +20,7 @@ event275-06 第５話: 心を通わせるために
 薫: それに、私たちは知っているはずだよ。 彼女の強さを
 美咲 (ミッシェル): ですね…… 花音さんて、なんだかんだほんと根性あるし
 はぐみ: 薫くん、みーくん……うん、そうだよね！ かのちゃん先輩なら、きっと大丈夫だよね！
-(Black cut)
+(Black transition)
 (Background change)
 
 [水族館 イルカショー会場]
@@ -49,37 +49,29 @@ event275-06 第５話: 心を通わせるために
 こころ: 見て花音、ペンちゃんが手を振ってくれてるわ！ なんだか花音を応援してくれてるみたい！
 イルカトレーナー: 珍しい…… あの子、いつもは群れの中でおとなしくしてることが多いのに
 花音: ペンちゃん……！
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 花音: （ど、どうしよう、このままだとこの子…… 私がなんとかしてあげないと……っ！）
 花音: ……ちょ、ちょっとごめんねっ！
 花音: （懐かしいな……あの時は、無我夢中で……）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 飼育員: きっとあなたの優しさが、ペンちゃんにも伝わったんだね。 飼育員の私がこんなこというのもヘンだけど…… 本当にありがとうね！
 花音: （怖かったけど……勇気を出して一歩踏み出したから、 ペンちゃんを笑顔にすることができた……）
 花音: （あの時みたいに、私がもっとしっかりしてたら、 ショーもうまくいくのかな……）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 水族館スタッフ: ここの生き物たちも、皆さんと同じように いろんな個性の子がいますから
-(White cut)
+(White transition)
 (Background change)
 イルカトレーナー: イルカは頭がいいので、 人間を相手にするつもりで接してあげてくださいね
-(White cut)
+(White transition)
 こころ: 花音は、ショーのためにあの子と仲良くなりたいの？
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 花音: ……あっ……！
 花音: そっか……私、ショーのことばかり考えて、 あなたとちゃんとお話しできてなかったんだね……
 キュー: キュ……？

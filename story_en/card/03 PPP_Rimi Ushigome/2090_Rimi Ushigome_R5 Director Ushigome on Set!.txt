@@ -24,7 +24,7 @@ Nanami: Ah, I feel bad keeping you standing. If you’ve got time, want to head 
 Rimi: Yeah, let’s go. I’ve actually been wanting to take my time and talk with you about the “Town” series.
 Rimi: And also... there’s something else I want to talk about, besides the “Town” series...
 Nanami: Something else...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -33,7 +33,7 @@ Nanami: Something else...?
 
 Nanami: ......
 Rimi: ... And that's the end.
-(Black cut)
+(Black transition)
 (Background change)
 Rimi: So... what did you think of the horror movie I made?
 Nanami: I-it was amazing~!

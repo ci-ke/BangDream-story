@@ -16,7 +16,7 @@ Moca: Wanna get some practice at the studio done, just the two of us~? This is m
 Ran: A date...? You could've just asked like a normal person, but whatever, sure.
 Moca: Yay~. Let me book us a studio then~. Ahaha, it's gonna be just you and me in the whole wide world~.
 Ran: ... Sigh~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Gymnasium]
@@ -32,7 +32,7 @@ Tomoe: Hahaha, sure thing. How about we do some morning practice tomorrow? It's 
 Ako: That sounds great~! You really are so cool, Sis...!
 Ako: I'm gonna become an upperclassman like you! And when some first-years join after our club intro, I'm gonna teach them lots of stuff the same way you do~!
 Tomoe: Nice, I'm sure they'll appreciate it!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -50,7 +50,7 @@ Himari: Fufu, there are so many things I wanna do~.
 Himari: I wanna take all kinds of classes, and I wanna try joining a club too! Oh, and I wanna try out every dessert at the cafeteria! Also, I wanna work on my fashion, and~...
 Rimi: Fufufu, it sounds like you really do have a lot of things you want to do. Maybe thinking about them will help you work on your cram school assignments.
 Himari: True! Let's do our best!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Mitake Residence - Ran's Room]
@@ -70,5 +70,5 @@ Moca: "Meanwhile, I went on a date with Ran today~"
 Ran: ...?! What a load of nonsense...
 Ran: "Moca... shut up."
 Ran: ... We're already third-years, huh...
-(Black cut)
+(Black transition)
 (Background change)

@@ -10,7 +10,7 @@ MASKING (Masuki): Ugh, geez! Why is Rui such a punk...?!
 Tomoe: Oh, are you on break too, Masuki?
 MASKING (Masuki): Tomoe...
 Tomoe: ... You look kinda riled up. I'm all ears if you wanna talk.
-(Black cut)
+(Black transition)
 Tomoe: ... I see. All of that went down while I wasn't there, huh?
 MASKING (Masuki): All Rui does is judge whether stuff has a purpose or not. There's more to life than that!
 Tomoe: Yeah... If I were in your shoes, I probably woulda felt the same.
@@ -54,7 +54,7 @@ MASKING (Masuki): Right... Yeah, makes sense.
 MASKING (Masuki): Alright, I'm gonna go find Rui and give her a piece of my mind!
 Tomoe: You're declaring war, huh? Go for it, Masuki!
 MASKING (Masuki): Thanks!
-(Black cut)
+(Black transition)
 (Background change)
 LAYER (Rei): Rui-chan, how's it going? It's a tad early, but things are under control here, so you can take your break if you'd like.
 Rui: Understood, thank you...

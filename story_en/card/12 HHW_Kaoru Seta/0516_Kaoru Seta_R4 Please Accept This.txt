@@ -39,7 +39,7 @@ Kaoru: An outstanding display! Your timing is impeccable, Arisa-chan!
 Arisa: Sigh... thank you. Uhm, I still have a considerable amount left over. You're more than welcome to help yoursel-
 Kaoru: Now! The little kittens, they yearn for my presence! They await my... nay, our advent with bated breath!
 Arisa: Wait, not yet! Please take some of the flyers... Ugh! I said to please hold on a minute~!
-(Black cut)
+(Black transition)
 Kaoru: Yes, a concert! Guaranteed to please! The details of which are inscribed upon our flyers, though I, unfortunately, have none... to offer you...
 Arisa: I said I still have plenty! Er, I mean... Ohoho. The details of our performance are listed here. Please take one~.
 Kaoru: What was that? You also desire a flyer? Fufu, your prayers have been answered, little kitten. For that is why I have traversed to this very locale.
@@ -54,7 +54,7 @@ Arisa: We will be holding a concert called Girls Band Party. The same one shown 
 Arisa: Ah, and here's one for you. It's not much, but help yourself to a flyer!
 Kaoru: Well, well... Fufu. How quickly the blossom has reached full bloom.
 Arisa: Please come see Girls Band Party...!
-(Black cut)
+(Black transition)
 Arisa: I-I did it~...!
 Kaoru: Admirable performance! You have succeeded in issuing every last one from your bloated reserves!
 Kaoru: Truly remarkable, in hindsight. A fleeting display of advertisement distribution, Arisa-chan.
@@ -88,7 +88,7 @@ Arisa: Huh?! S-sure, I suppose...
 Marina: Hm. In that case, it may be better if you both went to the cafeteria. You probably won't get any rest with all the commotion going on here.
 Kaoru: You have a point. Let us be off, then.
 Arisa: A-alright...
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Cafeteria]
@@ -129,7 +129,7 @@ Kaoru: I will make my way there after a few more minutes of relaxation. Please v
 Rimi: U-uhm... Okay! I-in that case... Goodbye...!
 Arisa: Wait for me, Rimi! Okay, I'll be off, too! ... Hey, Rimi! Slow down~!
 Kaoru: Goodness gracious. Fufu, what a pair of lively little kittens.
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Lobby]

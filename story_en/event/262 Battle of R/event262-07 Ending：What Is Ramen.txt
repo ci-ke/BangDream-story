@@ -37,7 +37,7 @@ Tomori: Me too...
 Tomoe: Alright, let’s go all out! You ready, Masuki!?
 MASKING (Masuki): Of course! We’re carrying the name of Galaxy Ramen now.
 MASKING (Masuki): We’re gonna serve you the strongest, ultimate bowl of ramen worthy of that name, so get ready!
-(Black cut)
+(Black transition)
 Yukina: ...Four bowls of our limited ramen. Enjoy every bite.
 Himari: Wow, it looks so good~! Thank you so much!!
 Moca: Mmm, that beautiful soup color and those chewy noodles you can tell just by looking... This is some high-level craftsmanship~.
@@ -47,7 +47,7 @@ Taki: ...Ah, sorry Tomori. I got caught up taking pictures.
 Himari: I'm hungry too~! Okay, let's eat. One, two—
 Himari, Moca, Taki & Tomori: Let's eat!
 Himari, Moca, Taki & Tomori: !
-(Black cut)
+(Black transition)
 Hagumi: Tomo-chin, Masukin! More customers are showing up and the line's getting longer!
 Arisa: You're right. At this rate, things might get tough...!
 Tomoe: Got it. Let’s go, Masuki!
@@ -56,7 +56,7 @@ Hagumi: Wow! They're making ramen even faster now!
 Arisa: They're incredible... and this feels like...
 Yukina: Fufu... It's like they're having a jam session.
 Tomoe & MASKING: Thanks for waiting! Here's your ramen!
-(Black cut)
+(Black transition)
 Arisa: So exhausted...
 Hagumi: Me too! The customers just kept coming non-stop!
 Yukina: Yes, very much so.
@@ -77,6 +77,6 @@ Yukina: Yeah, that's right.
 Arisa: Yukina-senpai?
 Yukina: Coming together with different ideas and styles, combining our strengths for one goal...
 Yukina: It’s just like a jam session.
-(White cut)
+(White transition)
 (Background change)
 Yukina: So in other words... ramen is... Just like a band.

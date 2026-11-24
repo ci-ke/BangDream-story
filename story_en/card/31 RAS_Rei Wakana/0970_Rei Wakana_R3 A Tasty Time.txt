@@ -24,7 +24,7 @@ LAYER (Rei): I don't know about that... You practice hard enough that your guita
 LOCK (Rokka): Ah, I forgot! I was going to buy some new guitar strings...!
 LAYER (Rei): In that case, why don't we go shopping together? There's something I want to check out anyway.
 LOCK (Rokka): O-okay! Let's go.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]

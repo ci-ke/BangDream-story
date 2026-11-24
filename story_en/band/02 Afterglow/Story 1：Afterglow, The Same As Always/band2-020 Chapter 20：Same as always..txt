@@ -20,7 +20,7 @@ Ran: ... Maybe so.
 Moca: Hehehe.
 Himari: You two~! Come on~!
 Moca: Okay~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walk Home]
@@ -28,7 +28,7 @@ Moca: Okay~.
 Tsugumi: Wow... I haven't been to this park in so long.
 Himari: So long~! We used to come here all the time as kids, right? Should we take a look?
 Tomoe: Good idea. It might be nice to take a little break.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]

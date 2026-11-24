@@ -27,7 +27,7 @@ Ran: Okay, great.
 Hagumi: I wanna hang out with you all again sometime~!
 Sayo: Yes, we should do that. Anyhow, I must go now. See you.
 Rimi: Okay, see you next time!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ushigome Residence - Rimi's Room]
@@ -44,4 +44,4 @@ Rimi: I hope I can keep being inspired by not just you and Poppin'Party but also
 Rimi: ...
 Rimi: It does feel a little lonely without you here, but I'll send you lots of videos, so I hope you'll watch them and feel like you're back home.
 Rimi: Anyway, this is what today's trip looked like. Enjoy...
-(White cut)
+(White transition)

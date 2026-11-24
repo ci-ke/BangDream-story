@@ -14,7 +14,7 @@ Tsugumi: ... Yeah! Interacting with customers seems like fun! Ehehe, I'm getting
 Tsugumi: Alright! First, I'll go hang the posters up downtown!
 Tsugumi: There's a lot, but if I do my best, it'll be over in no time!
 Tsugumi: Mom~! I'm going downtown~, okay~?!
-(Black cut)
+(Black transition)
 
 [Two Days Before The Cooking Class]
 
@@ -24,7 +24,7 @@ Tsugumi: Ah, here they are...! ... Wait... Don't tell me... Are all of these app
 Tsugumi: There are so many... I can't believe all these people registered!
 Tsugumi: At this rate, we might even end up going over the capacity limit...!
 Tsugumi: When the day comes, I'm gonna have to give it my all!!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]
@@ -49,7 +49,7 @@ Rinko: Uhm... Hikawa-san...? I-is something wrong...?
 Sayo: Ah... No, nothing at all.
 Sayo: More importantly, it's getting dark. Let's get home.
 Rinko: O-okay...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Day Before The Cooking Class]

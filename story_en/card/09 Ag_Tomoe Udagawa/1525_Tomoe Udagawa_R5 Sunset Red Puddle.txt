@@ -33,7 +33,7 @@ Saya & Tsugumi: What?
 Saya: W-wait, hold on. This is our job, Tomoe.
 Tsugumi: Saya-chan's right. We can't make you do this. It's supposed to be your day off.
 Tomoe: And we're supposed to be friends, remember? We better get it over with quick. Apparently, it's going to start raining soon.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hazawa Coffee]
@@ -58,7 +58,7 @@ Tsugumi: It's raining pretty hard. I hope she has an umbrella...
 Saya: Hmm, she probably does. The weather forecast did mention rain.
 Tsugumi: I hope you're right... but she had some trouble when she forgot hers the other day.
 Tomoe: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -89,12 +89,12 @@ Himari: So I wanted to amaze you too. That's where the cake comes in. To share w
 Tomoe: Whoa, whoa, you sure you should be raising my expectations that high~?
 Himari: Trust me~! Fufu, you'll love it!
 Tomoe: Alright! Consider my expectations raised then!
-(White cut)
+(White transition)
 (Background change): Still
 Tomoe: ... Ah, looks like the rain's finally stopped. Look up.
 Himari: Wow... That's one amazing sunset~!
 Tomoe: Quite a sight for sure...!
 Himari: Sunsets seem even more beautiful right after it stops raining, don't you think?
 Tomoe: Guess the rain isn't so bad if it means getting to see a sunset like this.
-(Black cut)
+(Black transition)
 (Background change)

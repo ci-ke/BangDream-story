@@ -13,8 +13,8 @@ Tsugumi: Himari-chan...! I'm sorry you had to come look for me...
 Himari: Not that again! No more sorries! We're having a band problem, so you shouldn't feel you need to shoulder all the blame by yourself.
 Tsugumi: ... But all my mistakes made everyone else play poorly too...
 Tsugumi: If we lose today and drop out of the GBT, I'll...
-(White cut)
-(CG insert: card_normal_1774)
+(White transition)
+(Illustration: card_normal_1774)
 Himari: Tsugu, look at me! C'mon, turn your head this way.
 Tsugumi: ... ?! H-Himari-chan?!
 Himari: Tsugu, nothing's ending.
@@ -24,7 +24,7 @@ Tsugumi: ... Himari-chan...
 Himari: That's what so many of our songs are about. The special place just for the five of us where our beloved same as always is.
 Himari: As long as we stay the same as always, that's the best there is. We can go anywhere, do anything as long as we have that!
 Himari: That's the kind of band Afterglow is, right?
-(White cut)
+(White transition)
 (Background change)
 Tsugumi: Sob... Sob~...
 Tsugumi: Himari-chan... I don't want things to end...! I want to play more shows with everyone...! I want us to be together forever...!
@@ -44,11 +44,11 @@ Ran: ... Good. Because I'm not going to stop.
 Moca: ...
 Himari: Ah, I think they're about to announce the results! Let's go!
 Tsugumi: Okay!
-(Black cut)
+(Black transition)
 (Background change)
 Host: And now we'll announce the Girls Band Battle Tournament's top sixteen!
 Host: Entry no. 38, "HONEY ALMONDMILK," entry no. 50, "Yoimadoi.,"...
-(White cut)
+(White transition)
 (Background change)
 
 [Walking Home]
@@ -75,14 +75,14 @@ Moca: According to my deduction, this is the time when the new seasonal deserts 
 Tsugumi: You have a great memory, Moca. That's right.
 Ran: That's the only stuff you remember, isn't it?
 Moca: Ehehe~, it's a blessing and a curse~.
-(White cut)
+(White transition)
 (Background change)
 Tsugumi: Fufufu... Ah, look at that. It's sunny over there.
 Himari: You're right. It's so beautiful! Lately, it's been raining all the time. I hope this rainy weather will go away soon~.
 Tsugumi: Me too... I'd like to see another pretty sunset with you all.
 Himari: Then, you guys want to make some teru teru bozu dolls? We can wish for good weather~.
 Tsugumi: That might be a good idea. I'm sure the weather will be better with some teru teru bozu dolls.
-(White cut)
+(White transition)
 (Background change)
 Tsugumi: I hope they'll bring us nice weather... and the five of us can see the sunset together.
-(Black cut)
+(Black transition)

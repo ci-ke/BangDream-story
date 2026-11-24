@@ -7,18 +7,18 @@ Aya watches the most recent All Fun and Games. The members look happy on-screen,
 [Maruyama Residence - Aya's Room]
 
 Aya: Sigh...
-(White cut)
+(White transition)
 (Background change)
 Mio: Huh? I have no idea what that's supposed to be! Is that a bon dance? It looks just like the gesture you did during our last show...
 Aya: No, no! Look carefully! Like this and... This!
 Serina: It still looks the same to me~! Aya-san, please give us a proper clue!
 Aya: I-I am~. Can't you tell what it is? Like this... and that!
 Shino: I-I'm sorry. I still don't get it! Your gestures are too confusing!
-(Black cut)
+(Black transition)
 (Background change)
 Aya: (The editing staff did a really amazing job... Even though everyone was struggling to be cheerful that time, it doesn't look that way at all...)
 Aya: Sigh~...
-(White cut)
+(White transition)
 (Background change)
 Aya: (All I wanted to do was be idols together with ViVidCanvas...)
 Aya: Maybe that way of thinking was naive...
@@ -28,28 +28,24 @@ Aya: Is competing against them the only way I can continue being an idol...?
 Aya: What am I supposed to do...? I can't think of anything...
 Aya: Oh, I know...
 Aya: I'll do a search on us...
-(White cut)
+(White transition)
 (Background change)
 Aya: ... Hm? These posts...
 Aya: "ViVidCanvas is so adorable! I'm gonna switch over to them from Pastel＊Palettes", "I hope ViVidCanvas shows up at Pastel＊Palettes' concert~", "Pastel＊Palettes is so yesterday".
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Chisato: I felt like we would lose the place where we belong...
-(White cut)
+(White transition)
 Hina: I guess it just means there's no telling when we'll also become former famous idols.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Aya: I'm scared... I'm so scared...
 Aya: (I wonder how our fans see us now...)
 Aya: (What am I supposed to do...?)
 Aya: Somebody... please tell me...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hikawa Residence - Living Room]
@@ -88,5 +84,5 @@ Hina: ...! Oh, yeah! You're right! Not knowing is what makes things fun!
 Hina: You're amazing! You know me so well~!
 Sayo: S-stop hugging me, Hina. You're choking me.
 Hina: Thanks so much~! I love you so, so, so, so much~!
-(Black cut)
+(Black transition)
 (Background change)

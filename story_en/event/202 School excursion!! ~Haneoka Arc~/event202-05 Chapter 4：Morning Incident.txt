@@ -43,7 +43,7 @@ Lisa: Yay☆
 Lisa: ... Wait, this isn't the time to be doing this! How much time is there until breakfast?
 Hina: About thirty minutes.
 Lisa: Ngh, there's no time...! I've gotta hurry~!
-(Black cut)
+(Black transition)
 Hina: Does everybody have their luggage~?
 Maya, Kaoru & Yukina: Yep. Indeed. Yes.
 Hina: What about you, Lisa-chi...?
@@ -62,7 +62,7 @@ Lisa: Huh... You were right. Things can be boppin' even if I mess up.
 Lisa: ... There was no need for me to have been so tensed up.
 Maya: Lisa-san?
 Lisa: Hey, Maya. Would you take over for me as the leader today?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Sydney - Shopping Mall]
@@ -85,5 +85,5 @@ Lisa: Next up is~... that cosmetics shop over there! Let's go,  you guys!
 Yukina: Fine. Now calm down a little.
 Hina: Ahaha, Lisa-chi's totally boppidy bop boppin'♪
 Lisa: C'mon, c'mon. If you don't hurry, I'll leave you behind~!
-(White cut)
+(White transition)
 (Background change)

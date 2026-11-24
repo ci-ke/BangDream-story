@@ -35,7 +35,7 @@ LOCK (Rokka): There seem to be a lot of shops holding Valentine's Day fairs, so 
 MASKING (Masuki): I see. I think we're going to get nowhere if we just sit here and moan about it.
 MASKING (Masuki): I'm just getting hungry, Let's go there now.
 LOCK (Rokka): Yes! Let's go investigate right away!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yamabuki Bakery]
@@ -51,7 +51,7 @@ LOCK (Rokka): Wow, that looks good! Let's see, I'll go with .......
 LOCK (Rokka): Oh, I'll have this chocolate croissant! It's crispy and fluffy, and it looks very delicious!
 MASKING (Masuki): Okay, it's decided. Excuse me, I'll have this one and this one, please.
 LOCK (Rokka): Oh, Masuki-san, let's buy something to drink too!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]
@@ -75,7 +75,7 @@ LOCK (Rokka): You were into it too, right, Masuki-san?
 MASKING (Masuki): Haha, my bad, my bad.
 MASKING (Masuki): Okay, let's go then. We'll find a good idea this time~
 LOCK (Rokka): Oooh!
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -109,7 +109,7 @@ LOCK (Rokka): So I feel I can choose the chocolate I want to give to Masuki-san.
 MASKING (Masuki): Got it! That's a good idea!
 MASKING (Masuki): Well, when you've made your selections, let's meet here again. Let's show them to each other!
 LOCK (Rokka): Yes!
-(Black cut)
+(Black transition)
 LOCK (Rokka): Masuki-san~! Sorry for the wait!
 MASKING (Masuki): Oh, don't worry about it. I just finished choosing mine.
 MASKING (Masuki): So, did you choose the one you are satisfied with?
@@ -130,7 +130,7 @@ MASKING (Masuki): Oh yeah. And these animals look just like us from PAREO's pict
 MASKING (Masuki): ...... Hmm?　Chocolates like us? I see, then ......
 LOCK (Rokka): What's up, Masuki-san?
 MASKING (Masuki): Good news LOCK, I've come up with the best chocolates!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]
@@ -151,5 +151,5 @@ LOCK (Rokka): …. A, atishoo!
 MASKING (Masuki): Hey, hey, are you okay? Maybe you got a little cold from all the walking around.
 MASKING (Masuki): We've already decided on the chocolate idea, why don't we take a quick bath at Asahi Bathhouse?
 LOCK (Rokka): Yes! Let's warm up tight and make the best chocolates ......!
-(Black cut)
+(Black transition)
 (Background change)

@@ -45,7 +45,7 @@ CHU² (Chiyu): At least tell us the reason that things ended up like this!
 CHU² (Chiyu): It may not disrupt our performances, but I'm starting to get sick of it!
 MASKING & PAREO: ...
 PAREO (Reona): ... The truth is, prior to everyone gathering for our previous practice...
-(White cut)
+(White transition)
 PAREO (Reona): I'll draw some flowers here... Hum, hum, hum~...♪
 MASKING (Masuki): Yo, PAREO. You're early again today.
 MASKING (Masuki): ... Hm? What're ya doin' with your sketchbook laid out like that?
@@ -62,5 +62,5 @@ PAREO (Reona): Fufu. Please keep reading♪
 MASKING (Masuki): Uh~, let's see...
 MASKING (Masuki): "One day, a big and rowdy dog visited the house where the three animals lived peacefully."
 MASKING (Masuki): ... Hey. Is this-
-(Black cut)
+(Black transition)
 (Background change)

@@ -38,7 +38,7 @@ Misaki: Hmm, well, if we want to put on a show, I suppose we could use this area
 Misaki: Alright. I'll ask Grandma.
 Kaoru: In that case, tomorrow we must labor over our new song.
 Kanon: Yes! Let's make it a special one!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residence of Misaki's Grandma - Indoors]
@@ -76,4 +76,4 @@ Hagumi: Sounds great! Let's make a jam-packed song, just like the curry!
 Misaki: Wow, I'm surprised. Who would've thought Kokoro would remember the purpose of this training camp?
 Kaoru: If we unveil our new song at the concert, it will, without a doubt, broaden the smiles on people's faces.
 Kanon: Yes, I think so, too. We'll need to make sure it's a lovely song.
-(White cut)
+(White transition)

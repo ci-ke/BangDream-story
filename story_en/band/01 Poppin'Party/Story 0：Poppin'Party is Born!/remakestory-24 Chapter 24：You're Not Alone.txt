@@ -19,7 +19,7 @@ Saya: Alright then, let's get to it.
 Kasumi: ...
 Saya: Wait, maybe we should put this off until next time... Besides, you don't look so good...
 Kasumi: No, I'm fine! Let's start already!
-(Black cut)
+(Black transition)
 Saya: From the top then.
 Saya: One, two, three, four.
 Kasumi: No... mat... ter...
@@ -31,7 +31,7 @@ Kasumi: Ehehe, you guys can go ahead and practice.
 Arisa: What...? Where are you going?
 Tae: Kasumi, wait.
 Rimi: Kasumi-chan...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]
@@ -88,7 +88,7 @@ Tae: I have a memo of the lyrics. We can decide which parts we'll sing. I'll... 
 Arisa: What is this, first come, first serve?! Wait, are you planning on singing now?!
 Saya: Alright, I'll take the part after you, O-Tae.
 Rimi: H-hold on~.
-(Black cut)
+(Black transition)
 Tae: Okay, you start, Rimi.
 Rimi: It is an overwhelming love that I feel. I want to open that door right now, right here. But for some reason I can't seem to move forward...
 Tae: Yet from the power of three chords, you and I would finally be one. Now we all share one dream. How I wish to feel that trembling in my soul.

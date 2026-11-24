@@ -29,7 +29,7 @@ Ran: Work in harmony? With her?
 Toko: Never gonna happen. It's not even necessary in the first place.
 Rui: Devils have been sighted. You two, ready your instruments.
 Toko: I already have~!
-(Black cut)
+(Black transition)
 Toko: Alright~! Score one for Toko! What do you think of that, Ran? I bet you're mad, aren't you~?
 Ran: You never check everything that's going on. Look around us.
 Toko: What?! There are still this many left?
@@ -58,7 +58,7 @@ Ran: Just the thought of it makes me want to puke... The things we like. The way
 Rui: I am not asking you to get along. I only wish for you to do the bare minimum so our job will function smoothly.
 Rui: I will be giving status reports about this to Sayo-san, so you should keep that in mind.
 Toko & Ran: Seriously~...?
-(Black cut)
+(Black transition)
 
 
 <A United Front Pt. 2>
@@ -78,7 +78,7 @@ Ran: It's better than being forgetful.
 Toko: Being forgetful is way better than getting hung up on tiny details! Life is all about being bo- Hrm?
 Toko: I think some devils are over there! I just felt a shock zip through me!
 Ran: Those hunches of yours are surprisingly accurate. Come on!
-(Black cut)
+(Black transition)
 (Background change)
 Toko: Hey, there they are! I'm so darn talented~!
 Ran: Whatever, just get your guitar ready! I don't care if I leave you behind.
@@ -121,4 +121,4 @@ Rui: I will have... zenzai soup with mochi.
 Rui: Zenzai soup sits at the top of Japanese sweets. It has a charming quality about it that only the best of the best have.
 Toko: Say what? Who decided that? I don't believe that even in the slightest!
 Ran: ... I guess it's not going to be so easy for the three of us to get along after all...
-(Black cut)
+(Black transition)

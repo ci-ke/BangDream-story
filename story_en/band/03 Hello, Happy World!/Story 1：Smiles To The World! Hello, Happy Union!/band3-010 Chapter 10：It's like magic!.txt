@@ -20,7 +20,7 @@ Kokoro: I suppose so. I'm sorry, who were you again...?
 Misaki: The costume girl. Standing in for Michelle.
 Kokoro: Oh, I see. I didn't know we had one of those! Okay everyone, let's head in!
 Misaki: Now I'm down to just "one of those", huh...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]
@@ -41,7 +41,7 @@ Kaoru: Ritual indeed. First, open your nostrils out wide. Then bow your legs, ar
 Misaki: Stop stop stop stop sto~p! Definitely do not ever do that in public! You've got to be more careful than that, Kaoru-san!
 Misaki: ... I know why you're all nervous! It's because Michelle isn't here, right? I was gonna wait until closer to the show, but I guess I'll go and get changed. Excuse me!
 The Suits: ... Yes, Okusawa-sama. This way.
-(Black cut)
+(Black transition)
 Michelle: H-hey everyone~. Sorry to keep you waiting~. Michelle is here~. Ch-cheer up now, Hagumi-chan~♪
 Hagumi: M-Michelle...!
 Kokoro: You're here! We're all here! Hello, Happy World!
@@ -54,7 +54,7 @@ Performers: What is that? Some kind of comedy skit?
 Michelle: (Everyone's laughing at me, but... I think I feel less nervous inside here, too. All thanks to this costume.)
 Kokoro: Okay everyone, let's go! Hello, Happy World! First live show! Are you ready...?!
 All (Kokoro): Happy! Lucky! Smile! Hooray!!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Onstage]
@@ -73,7 +73,7 @@ Hagumi: Dedication, dedication~!
 Kanon: Ahh...!
 Audience Member: Haha. You know, I think I like these guys. Something about them just makes me smile.
 Michelle: (... What...? It's just like Kokoro said... Everyone really is smiling...)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]

@@ -13,7 +13,7 @@ Tsukushi: (Something I have to find the answer to myself...)
 Tsukushi: (Maybe there's an answer I'm not even trying to look for...)
 ???: Mmm~...
 Tsukushi: ...Mashiro-chan?
-(Black cut)
+(Black transition)
 (Background change)
 Mashiro: ...No, this still isn't the word. There has to be something more fitting...
 Tsukushi: Mashiro-chan, are you okay?
@@ -25,7 +25,7 @@ Mashiro: I'm sorry... Everyone's working so hard on practice, but since I can't 
 Tsukushi: Come on! You can't bottle it up all by yourself!
 Tsukushi: If you stay this late, it'll cause trouble for Rui-san and the student council, so... Wanna head home together?
 Mashiro: Y-yeah...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]
@@ -52,20 +52,16 @@ Mashiro: ...Besides, I've already been found.
 Tsukushi: Huh...?
 Mashiro: When I thought there was nothing ahead... that I'd been wrong... You told me that wasn't true...
 Mashiro: Whenever I felt like giving up, there was always someone there to support me.
-(White cut)
-
-(Memory cut-in)
-
-(CG insert: card_normal_1314)
+(White transition)
+(Flashback in)
+(Illustration: card_normal_1314)
 Tsukushi: It's okay! We're moving forward, for real! Mashiro-chan, me, everyone!
-(White cut)
+(White transition)
 (Background change)
 Tsukushi: It wasn't a mistake... What you were feeling back then wasn't wrong!
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Tsukushi: Ah...
 Mashiro: So I can trust those words you told me... And trust the me who got to hear them, and keep going.
 Tsukushi: ..........
@@ -73,41 +69,33 @@ Mashiro: T-Tsukushi-chan...?
 Tsukushi: No, it's just... you really are dazzling, Mashiro-chan.
 Mashiro: ...?
 Tsukushi: Fufu, never mind!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Futaba Residence - Tsukushi's Room]
 
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Mashiro: ...But that’s not really how it works, so in the end, all I can do is what I’m capable of right now.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Tsukushi: (...It’s not like I can write lyrics like Mashiro-chan does.)
 Tsukushi: (...Or compose music like Rui-san.)
 Tsukushi: (...Or casually play tricky parts like Nanami-chan can.)
 Tsukushi: (...Or put on a performance that draws everyone’s eyes, like Toko-chan.)
 Tsukushi: (So then, what can I do...?)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Mashiro: And... if everyone says my lyrics are good, then I want to believe that and keep moving forward.
-(White cut)
+(White transition)
 (Background change)
 Nanami: Hey, you know, Rui-rui and me... And Toko-chan, and Shiro-chan too...
 Nanami: We all really trust you, Tsu-chan... and your drumming.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Tsukushi: (...Facing the words and trust everyone’s given me.)
 Tsukushi: (Believing in the me everyone believes in...)

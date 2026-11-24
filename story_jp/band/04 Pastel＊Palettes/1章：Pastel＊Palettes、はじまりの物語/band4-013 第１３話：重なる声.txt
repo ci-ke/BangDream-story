@@ -13,7 +13,7 @@ band4-013 第１３話: 重なる声
 イヴ: えっと……５日くらいですね
 日菜: ５日でこの枚数かあ……
 彩: おねがいしまーす！
-(Black cut)
+(Black transition)
 (Background change)
 日菜: ん……雨……？
 麻弥: すごい雨ですね！ 急いで撤収しましょう！
@@ -34,7 +34,7 @@ band4-013 第１３話: 重なる声
 彩: チケット、販売中です！ Pastel＊Palettesを……どうかお願いします！
 彩: （雨に声がかきけされて、全然届かない）
 彩: ……お願い、します！
-(Black cut)
+(Black transition)
 (Background change)
 
 [芸能事務所 会議室]
@@ -54,10 +54,10 @@ band4-013 第１３話: 重なる声
 千聖: ……こういうときはスタッフさんにお任せしたほうがいいわ。 この話は私からスタッフさんに伝えておくから
 イヴ: チサトさん、どこへ！？
 千聖: ごめんなさい。私は次の仕事があるので失礼するわね
-(Black cut)
+(Black transition)
 (Background change)
 千聖: （どうして……どうしてそこまで、あなたは……）
-(Black cut)
+(Black transition)
 (Background change)
 
 [駅前]

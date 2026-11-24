@@ -20,7 +20,7 @@ Yukina: More importantly, our music sounds different from that day. Yes, it shou
 Sayo: That's a good point. We probably can make things sound more like us.
 Yukina: Yes. We're not yet ready for tonight's concert. Let's go back a song and try again. Rinko, pay more attention to the momentum when transitioning to the introduction.
 Rinko: Okay...
-(Black cut)
+(Black transition)
 Staff: Alright, that's all the time we have for rehearsals. Let's work together to make this concert a success!
 All: Thank you! Thanks~!
 Lisa: Phew~. All we did was rehearse, but I've already worked up a sweat~.
@@ -43,7 +43,7 @@ Yukina: We still have some time until the concert. I would like to eliminate any
 Rinko: Ah, no... It's okay... I think... we've done everything we can already...
 Yukina: Alright. Let's get dressed then. All that remains is for us to get up on stage.
 Rinko: Okay...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Offstage]
@@ -54,7 +54,7 @@ Sayo: We're completely prepared. Now...
 Yukina: We give everything we have. No matter where we are, we play our music.
 Yukina: Let's go, everyone.
 All: Okay! Alright!
-(Black cut)
+(Black transition)
 (Background change)
 Audience Member: Roselia~!
 Audience Member: I've been waiting for this moment forever~!

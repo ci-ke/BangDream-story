@@ -15,7 +15,7 @@ Sayo: You have an easier time playing when you incorporate her movements...
 Sayo: I see...! I have finally solved the mystery!
 Misaki: Huh? What mystery?
 Sayo: Well, you see...
-(Black cut)
+(Black transition)
 Misaki: Gotcha, so she suddenly fixed her bad habits and played the part that was giving her trouble.
 Sayo: Correct. However, I was troubled by how her playing style had shifted towards one tailored for concerts.
 Misaki: Yeah... That's Kaoru-san's influence for sure...
@@ -51,7 +51,7 @@ Kaoru: Fufu, I would be honored to do so. Nothing brings me greater joy than to 
 Sayo: Yes, thank you!
 Misaki: The situation seems to be rapidly going off the rails...
 Misaki: This did happen at the festival too... Sayo-senpai doesn't seem like it, but she's pretty easily swayed by people like Kaoru-san...
-(Black cut)
+(Black transition)
 Kaoru: That was a most fleeting performance, everyone.
 Sayo: W-was it...? I do not think I was able to play like you, Seta-san.
 Kaoru: Fufu, there are as many flavors of fleetingness as there are stars in the sky. There is meaning to simply feeling fleetingness.

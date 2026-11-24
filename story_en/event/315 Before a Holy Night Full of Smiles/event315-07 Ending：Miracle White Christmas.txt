@@ -23,7 +23,7 @@ Rimi: Fufu. Karin-chan's still waving at us.
 Misaki: You gotta watch where you're going, or you'll trip~
 Toko: Kids are, like, super easy to read. It's like all their excitement just shows right on their faces.
 Lisa: Yeah, you can totally tell.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping District - Station Entrance]
@@ -56,5 +56,5 @@ Misaki: Still, it's a pretty nice Christmas present.
 Toko: All right, my turn! Santa~~! Seriously, thaaanks~~!!
 Lisa: Fufu, thank you, Santa~!
 Lisa: Merry Christmas♪
-(White cut)
+(White transition)
 (Background change)

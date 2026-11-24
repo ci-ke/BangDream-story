@@ -13,7 +13,7 @@ Kasumi: Of course! What can I do for you?
 Eve: Could you please... come to my wedding?!
 Kasumi: Sure! ... Hm...? Wait, did you just say... wedding?!
 Kasumi: Whaaat~?!
-(Black cut)
+(Black transition)
 Kasumi: Phew~! That really scared me~! For a second, I thought you were actually getting married!
 Eve: I'm sorry, I should have been more clear... You see, I recently got a modeling job involving the nearby wedding hall.
 Kasumi: Oh, I heard about this! It's the one they recently built downtown, right?
@@ -38,7 +38,7 @@ Eve: I sent Tsugumi-san a message, but I'm still waiting for a response.
 Eve: If you have any friends you think would like to come, by all means, please invite them!
 Kasumi: Okay! I'll ask everyone in Poppin'Party!
 Eve: Then I'll send you more details in a message later! Thank you again!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - School Gates]
@@ -47,7 +47,7 @@ Kasumi: Fufu, I'm going to be in a wedding commercial! I can't wait~!
 Kasumi: Ah, a message from Eve-chan! Let's see...
 Kasumi: "Please come wearing a dress or something formal on the day of filming!" ... A dress?
 Kasumi: What should I do?! I don't own a dress~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Wakamiya Residence - Eve's Room]

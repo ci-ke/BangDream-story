@@ -22,7 +22,7 @@ Nanami: Speak nothing of it~. But where in the world are they...?
 Great Nanny: Attention, I have detected the rabbit monsters' home fifty meters southwest of here.
 Mashiro: Southwest... Guys, this way!
 Tsukushi: Huh? Mashiro-chan, wait~.
-(Black cut)
+(Black transition)
 Great Nanny: Attention, you have arrived at your destination.
 Mashiro: Oh wow, look! There are so many rabbits over here and over there!
 Mashiro: They're all huddled together like that sleeping... Fufu, how cute.
@@ -46,7 +46,7 @@ Tsukushi: What? It was that easy...?! You're amazing, Mashiro-chan.
 Nanami: The rabbit doesn't seem hurt either.
 Nanami: Fufu, it's a black rabbit. It's so feisty~. Hey, you have to name it.
 Mashiro: O-okay... Umm, I'll name it "Kuro." Is that all I have to do?
-(White cut)
+(White transition)
 Great Nanny: Attention, the contract was successful. The one named Kuro has been placed under your control.
 Kuro: ...!
 Nanami: Ah! It's really taken a liking to you! This means you have a contract with it, right?
@@ -57,7 +57,7 @@ Mashiro: Y-yes... Since there are so many, I thought Kuro wouldn't be lonely if 
 Nanami: You say that, but I think you just want to have a bunch more rabbits with you, don't you~?
 Mashiro: Ehehe... That might be a part of it too...
 Mashiro: Alright, since I'm here, I'm going to make all these rabbits my friends...!
-(Black cut)
+(Black transition)
 Nanami: That's a lot~. Aren't there about twenty rabbits?
 Mashiro: Kuro won't get lonely with this many friends. Now I'll name each one-
 Great Nanny: Attention, further contracts are not recommended.

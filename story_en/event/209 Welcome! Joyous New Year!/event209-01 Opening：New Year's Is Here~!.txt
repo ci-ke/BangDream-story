@@ -54,7 +54,7 @@ Eve: Is there really, Tae-san?!
 Tae: Yup. After all, you can find lots of joyous things at a shrine.
 Tae: Let's gather all the joy at the shrine and use that to level up the charms.
 Hagumi & Eve: ...?
-(Black cut)
+(Black transition)
 (Background change)
 Ako: Look, Rokka! It's the first sunrise of the year~!
 LOCK (Rokka): Wow, how pretty... Seeing it at a shrine feels somewhat solemn.
@@ -62,14 +62,14 @@ Ako: I think I felt a blast of joy just now!
 LOCK (Rokka): Fufu. It is New Year's Day, after all... Huh? Is that Tae-senpai in that group over there?
 Ako: It is. She's with Eve and Hagumi! ... But what are the three of them doing?
 LOCK (Rokka): Hmm~, they have charms raised above their heads... It looks like they're praying or performing a ritual...
-(White cut)
-(CG insert: card_normal_1664)
+(White transition)
+(Illustration: card_normal_1664)
 Tae, Hagumi & Eve: ...!
 LOCK (Rokka): Th-their expressions are so serious! They look so intense...!
 Ako: For now, let's go talk to them. Hey~, Hagumi~!
 Hagumi: Hnghhh~... Hm? Ah~, it's Ako-chin! And Rokka too! Yoohoo~!
 Eve: Happy New Year to both of you!
-(White cut)
+(White transition)
 (Background change)
 LOCK (Rokka): Happy New Year to you too... Um, what were you doing just now? You all had complicated looks on your faces...
 Tae: We were gathering joyous power from the sunrise to level up the joy of our charms.

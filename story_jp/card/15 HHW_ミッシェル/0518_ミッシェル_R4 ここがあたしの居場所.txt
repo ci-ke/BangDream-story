@@ -18,16 +18,12 @@ Gacha phrase: なんたって、世界を笑顔に するのがハロハピで�
 美咲 (ミッシェル): 寝てるよ〜って言い訳できるように、 頭乗せておくしかないか。よい……しょっと
 美咲 (ミッシェル): これでよし、と。あんたもよく頑張ったよね。 おつかれ、ミッシェル
 ミッシェル: ……
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 黒服: どうかお受け取りください。『ミッシェル』です。 これから、こころさまが『ミッシェル』と呼ばれた際は、 私たちが着替えるお手伝いをさせて頂きます
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 美咲 (ミッシェル): ――なんか、遠い昔のことみたい
 美咲 (ミッシェル): しっかし、思えばあんたとも 長い付き合いになったよね

@@ -12,19 +12,19 @@ Rui's Mother: Here, Rui. I think you should have this.
 Rui: ... A photograph? This is from that music competition I was in...
 Rui's Mother: I found it while tidying up the closet. See, it's you and Rinko-chan together.
 Rui: ...
-(White cut)
+(White transition)
 (Background change)
 Rui: Ready, Rin-chan?
 Rinko: Mm-hmm... Rui-chan... Um...
 Rui: What is it?
 Rinko: ... Thank you.
-(White cut)
+(White transition)
 (Background change)
 Rui's Mother: ... Rui? Are you okay?
 Rui: It is nothing. Is there anything else?
 Rui's Mother: No, but try not to stay up too late, okay? You do have school tomorrow.
 Rui: ... I understand.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Edogawa Music]
@@ -80,5 +80,5 @@ Rui: No one in particular.
 Nanami: Wait, not even one person?
 Rui: Correct. Anyhow, we should go now.
 Nanami: Ah, wait~.
-(Black cut)
+(Black transition)
 (Background change)

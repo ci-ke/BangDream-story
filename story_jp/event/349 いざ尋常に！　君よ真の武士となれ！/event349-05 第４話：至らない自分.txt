@@ -15,11 +15,11 @@ event349-05 第４話: 至らない自分
 イヴ: （直接お返事を書くことはできなくても、 今胸にあふれているこの想いは、形にして残したい）
 イヴ: そうだ、まだ使っていないノートが……
 イヴ: （この感謝が、決意が、決して揺るがないように…… 一文字一文字、丁寧に――）
-(Black cut)
+(Black transition)
 イヴ: あっ、もうこんな時間……
 イヴ: （そろそろ寝ないと…… でも、中途半端なことをするわけには……）
 イヴ: せめて、このページだけでも書き切ってから――
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌日]
@@ -49,7 +49,7 @@ event349-05 第４話: 至らない自分
 イヴ: アヤさん……
 日菜: もうこんな時間かあ。 とりあえず、レッスンの準備しよっか
 イヴ: ……はい
-(Black cut)
+(Black transition)
 Pastel＊Palettes: ～～♪
 イヴ: …………
 千聖: ……一通りさらったし、少し休憩しましょうか
@@ -61,20 +61,16 @@ Pastel＊Palettes: ～～♪
 彩: そうそう。それに、この曲はまだレッスン始めたばっかりだし
 千聖: ええ。まずは地道に、回数を重ねていきましょう
 イヴ: でも……
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 日菜: 無理して、このあとの練習に響いたらダメでしょ？
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 イヴ: （せっかく、ヒナさんが気づいてくれていたのに……）
 イヴ: （私は、またみなさんにご迷惑を……！）
 日菜: 息抜きにコンビニ行く？ 最近ハマってるジュースがあって――
 イヴ: すみませんでしたっ！！
 彩: イヴちゃんっ！？
-(Black cut)
+(Black transition)
 (Background change)

@@ -58,7 +58,7 @@ LAYER (Rei): Ahaha, you're right.
 MASKING (Masuki): Whatever. It's fine if we go off-topic once in a while!
 CHU² (Chiyu): No, it's not!
 LOCK (Rokka): Fufufu.
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Weekend]
@@ -96,7 +96,7 @@ LOCK (Rokka): Oh, Masuki-san, LAYER-san...
 MASKING (Masuki): What're you doin' here?
 LAYER (Rei): Weren't you supposed to be on a trip today?
 LOCK (Rokka): U-uhm, actually, some things happened, and~...
-(Black cut)
+(Black transition)
 Hagumi: What~?! Your family vacation was supposed to be today?!
 Saya: You should have told us that...!
 LOCK (Rokka): No, no! It's completely fine!
@@ -129,7 +129,7 @@ MASKING (Masuki): We'll leave the rest to you guys!
 Saya: Sure. I'll tell the event organizers.
 Hagumi: Have fun on your family trip~!
 LAYER (Rei): Safe travels.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hot Spring District]
@@ -154,7 +154,7 @@ MASKING (Masuki): Huh? But you're havin' a special family gatherin'.
 LOCK (Rokka): Please don't worry about that. Besides, I want to thank you for bringing me all the way here.
 LOCK (Rokka): Plus... It'd be nice to introduce you to my family as a member of the band I'm a part of in Tokyo.
 MASKING (Masuki): Huh? Wait, but... Y-yo, quit draggin' me...!
-(White cut)
+(White transition)
 (Background change)
 LOCK (Rokka): Come on, let's go in! We'll catch a cold if we stay out here!
 MASKING (Masuki): ... Darn it. Guess I don't have a choice.

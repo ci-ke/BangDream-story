@@ -19,7 +19,7 @@ All: Yeah! Yeah. Yeah!
 LAYER (Rei): Nice. Then-
 LAYER (Rei): Let's do this our way! We are...
 RAISE A SUILEN: RAISE A SUILEN!!!
-(Black cut)
+(Black transition)
 (Background change)
 LAYER (Rei): Hello, we're RAISE A SUILEN. It's an honor to be performing as the opening act today.
 LAYER (Rei): (They're still not really focused on us... It's like they couldn't care less.)
@@ -42,11 +42,11 @@ CHU² (Chiyu): (If you can't keep up, I'll leave you behind... Is that what this
 PAREO (Reona): (So this is LAYER-san's playing...! Like the North Star, showing us where we belong... LAYER-san's...!)
 MASKING (Masuki): (You really are something else...!)
 LAYER (Rei): ----♪
-(White cut)
+(White transition)
 LAYER (Rei): Huff, huff, huff...
 MASKING (Masuki): Rei...
 CHU² (Chiyu): You... What in the world are you trying to become...?
 LAYER (Rei): Everyone, on to the next song.
 LAYER (Rei): "RUNAWAY STAR"
-(White cut)
+(White transition)
 (Background change)

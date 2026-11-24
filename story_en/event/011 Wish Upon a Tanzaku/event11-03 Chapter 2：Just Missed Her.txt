@@ -7,11 +7,11 @@ Hina heads downtown on her own. When it begins to rain, she takes cover in a nea
 [Downtown]
 
 Hina: Wow~, it's so crowded! But it looks like a lot of fun! Where should I start...? I gotta go to the most boppin' place first...
-(Black cut)
+(Black transition)
 (Background change)
 Hina: ... No no, not rain! Aw man~! And I don't even have an umbrella~!
 Hina: Alright, gotta find a place where I can wait for it to stop!!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Fast Food Store]
@@ -30,10 +30,10 @@ Aya: Got it~! One large fries and a soda!
 Kanon: O-okay~! Coming right up!
 Hina: Huh, is that Kanon-chan? She works here too, huh?
 Aya: Yep, that's right! We'll have your fries done in no time, so please wait at your table and we'll bring it to you.
-(Black cut)
+(Black transition)
 Hina: ... Sigh, the rain stopped, but I can't get into the festival mood...
 Hina: I guess I'll go home now...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]
@@ -44,7 +44,7 @@ Sayo: (I knew this crowd would stress me out.)
 Sayo: Sigh...
 Sayo: Huh? That's Hina over there...
 Sayo: Hina...! She can't hear me over all of these people...!
-(Black cut)
+(Black transition)
 Sayo: Sigh... Where did she run off to?
 Aya: Oh, Sayo-chan!
 Sayo: Maruyama-san. Matsubara-san.

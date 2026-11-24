@@ -14,7 +14,7 @@ Staff: Ah, Sayo-chan. Good afternoon. You're quite early again. Here for some so
 Sayo: Yes. Is it okay if I use the studio reserved for Roselia starting now?
 Staff: No problem. No one has it booked at the moment, so you're free to use it. Please, whenever you're ready.
 Sayo: Thank you.
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE Studio]
@@ -28,7 +28,7 @@ Sayo: That's fine. Playing with a partner does make things a little easier. I do
 Lisa: Alright~! I thought I might be getting in your way, jumping in like that, but I'm glad I can help♪
 Lisa: Okay, why don't we set up the instruments then?
 Sayo: Yeah, alright.
-(Black cut)
+(Black transition)
 Lisa: Hmhmm~♪ Sayo~, help me out with some tuning. Can I get an E, please~?
 Sayo: No problem. E coming up... You know, you're in an awfully good mood today. Did something happen recently?
 Lisa: Yep♪ Actually, Yukina and I went to the Star Festival together~.

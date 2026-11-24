@@ -18,7 +18,7 @@ Maya: We did get a lot of practice done yesterday, and we're using all the same 
 Sayo: If the Pastel＊Palettes are sure they'll be able to perform without issue, then all is well.
 Maya: We're sure! I just need to make adjustments to the timetable...
 Marina: I guess it was too much to hope our luck continues, huh. We'll just have to do what we can to support them all!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]
@@ -27,7 +27,7 @@ Kanon: Chisato-chan had to go to an urgent appointment... I-I hope she's okay...
 Kaoru: Chisato's a professional. She would never do anything to endanger a performance.
 Kanon: I suppose you're right...
 Misaki: We should all have a meeting about this. Let's gather up in the hall.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Music Venue]
@@ -37,12 +37,12 @@ Tae: Basically, Afterglow and Pastel＊Palettes have had their times switched. T
 Ran: Right.
 Sayo: Okay. That's great. We'll just go over a few of the details, then we can split back up for band rehearsals.
 All: Okay!
-(Black cut)
+(Black transition)
 Tomoe: You're good at this organizing stuff, huh Hikawa-senpai. I could learn a thing or two.
 Sayo: Maybe it's because I'm on the student body. I'm just glad I can be of help.
 Tomoe: Huh... Well, I think it's great.
 Sayo: Come on, we're running out of time. Let's both get to our rehearsals.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Before The Show]
@@ -55,15 +55,15 @@ Tae: You'll be fine. All we need to do is share our feelings with everyone and s
 Rimi: Y-yeah!
 Sayo: It's about to start.
 All: Okay!
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Hello, everyone! We are Poppin'Party!
-(Black cut)
+(Black transition)
 Kasumi: Our performance was just perfect! We kicked off the show and set the stage...
 Ran: ... For the audience to be taken even higher with our music!
-(Black cut)
+(Black transition)
 Kasumi: Afterglow's performance was amazing, too! ... Ahh, but...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]
@@ -75,17 +75,17 @@ Chisato: I'm so sorry I'm late! When are we on?
 Hina: She's here! We're up next! I'm so glad you made it in time...
 Maya: We have about fifteen minutes! Are you ready, Chisato-san?
 Chisato: I'm Chisato Shirasagi, of Pastel＊Palettes. I'm ready. I'd never do anything to put a show in danger.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Onstage]
 
 Aya: Hello everyone~!! We are...
 All: Pastel＊Palettes!
-(Black cut)
+(Black transition)
 Kasumi: From Pastel＊Palettes' professional performance, to the fun and laughter of Hello, Happy World! and Roselia's emotional and impressive skills...
 Kasumi: Every set had its own personality, and all of them just...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]

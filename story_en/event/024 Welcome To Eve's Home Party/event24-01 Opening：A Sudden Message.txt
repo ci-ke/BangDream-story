@@ -19,7 +19,7 @@ Eve: Lots of new friends...
 Eve: ... A-anyway, I should reply to her!
 Eve: There's so many things I want to tell her, but I don't know where to start...
 Eve: Next Saturday... I'm excited about it already.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Class 1A]
@@ -55,7 +55,7 @@ Rimi: Ah, Eve-chan!
 Arisa: Hm? Eve...? Did I miss something?
 Saya: I'm not sure, she suddenly seemed a bit down...
 Rimi: I wonder what's wrong...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Eve's Room]

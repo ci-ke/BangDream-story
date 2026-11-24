@@ -45,15 +45,15 @@ Moca: ... Fufu, I guess calling it "just a feeling" really is the only way to ex
 Tomoe: See? It's just a feeling you get!
 Tomoe & Moca: Pfft... Ahaha!
 Tomoe: Oh wow! Moca, look! The sunset is so beautiful.
-(White cut)
+(White transition)
 (Background change)
 Moca: Whoa~...! It's amazing~.
 Tomoe: Seeing the sunset from the top of a Ferris wheel is on a whole 'nother level.
 Moca: It sure is~. I guess we should apologize to the others when we get off~.
 Tomoe: Yeah. And then let's all ride the Ferris wheel and see the sunset together.
-(White cut)
+(White transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Amusement Park - Coffee Cups Ride]
@@ -72,4 +72,4 @@ Ran: It might be alright to play pranks on Halloween, but then you have to take 
 Tsugumi: Ahaha... Maybe you're right about that.
 Tomoe: Get ready~! 'Cause here we go~! Soi-soi-soi-soi-soi-soi-ya~!
 Moca: Ahh~! I'll never play another prank again~!
-(Black cut)
+(Black transition)

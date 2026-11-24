@@ -8,13 +8,13 @@ event276-07 エンディング: 完成！　ホラームービー！
 
 香澄: いや～～～～～～～～～っ！！ 来ないで～～～～～～～～っ！！！
 沙綾: 行っちゃダメ、そっちはギターの音が……！ ダメーッ！！
-(Black cut)
+(Black transition)
 (Background change)
 
 [市ヶ谷家 蔵]
 
 一同: …………
-(Black cut)
+(Black transition)
 (Background change)
 りみ: ……これで終わりだよ。 どうかな……？
 香澄: す…………
@@ -73,13 +73,13 @@ event276-07 エンディング: 完成！　ホラームービー！
 りみ: 主役をまた香澄ちゃんにお願いしたいと思ってたんだ。 次回作もよろしくねっ
 香澄: え…………
 香澄: え……………………？？
-(Black cut)
+(Black transition)
 (Background change)
 香澄: えぇええぇえ～～～～～～～っ！？？？？？
-(Black cut)
+(Black transition)
 (Background change)
 りみ: 主役は香澄ちゃん以外もう考えられないの！ 次は学園ものホラーをやろうと思ってるんだ。 遊びのつもりで降霊術に手を出しちゃった女の子の話でね――
 香澄: ひ～ん、もうホラーはこりごりだよぉ～～～～～っ！！
-(Black cut)
-(Black cut)
+(Black transition)
+(Black transition)
 (Background change)

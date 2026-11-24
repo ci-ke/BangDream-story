@@ -26,7 +26,7 @@ Tsugumi: But I thought coming to a standstill would be more of a waste.
 Tsugumi: Plus, I believe even if you still carry the problem with you... if you do your absolute best in the moment, you're sure to find a solution.
 Tsugumi: That's why I want to treasure the moment.
 Mashiro: ...
-(Black cut)
+(Black transition)
 (Background change)
 Nanami: Shiro-chan, Tsugu-senpai's cake was really good, wasn't it? I think I might become a repeat customer~.
 Mashiro: ...
@@ -52,7 +52,7 @@ Mashiro: You might be right... It also might be thanks to our having fun. That h
 Mashiro: And... so did your words of "That's not true."
 Mashiro: They were so strong and helped push me forward.
 Nanami: Fufu. I see~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Kurata Residence - Mashiro's Room]
@@ -66,18 +66,14 @@ Mashiro: Ah, it's a message from Toko-chan. "Making a presentation is super hard
 Mashiro: Oh yeah, the one she's showing to the chairwoman... She was working on it all day today.
 Mashiro: (Toko-chan is so amazing. She's actually doing what she can now.)
 Mashiro: (I also want Tsukinomori to return to being lively like before, but...)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Mashiro: Will the school not go back to how it used to be? Every day was so free and fun... I wish it would go back to being that way...
 Toko: There's no point in just thinking that, is there? If you wanna change it, you've gotta take action yourself!
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Mashiro: ... I get it now. I already had something I wanted to do.
-(Black cut)
+(Black transition)
 (Background change)

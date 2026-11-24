@@ -19,7 +19,7 @@ Himari: Anyway~! Today, I'm going to eat a yummy piece of cake~!
 Moca: Wow~! I'm going to treat myself today too~. Tsugu, what do you recommend?
 Tsugumi: How about the fig tart? It's one of the new seasonal tarts we've started making recently!
 Himari: Oh boy, that sounds delicious! I'm going to have a slice~♪
-(Black cut)
+(Black transition)
 Himari: This tart is so good~! It's not too sweet, so I could keep eating more and more~!
 Moca: Yes, indeedy~. And it goes great with iced coffee~.
 Tsugumi: Fufu, I'm glad you two like it.
@@ -66,7 +66,7 @@ Ran: Now, you can enjoy eating your second piece of cake guilt-free, can't you?
 Himari: Argh~, why'd you have to ruin it~?!
 Tsugumi: Himari-chan, thank you... Ah, I think your shortcake is on its way!
 Himari: Hooray~! I'm so excited~. Your family's shortcakes are the best♪
-(Black cut)
+(Black transition)
 
 
 <Always a Goal to Chase>
@@ -104,4 +104,4 @@ Marina: I'm sure your positive attitude is steering Afterglow in the right direc
 Himari: Thank you!
 Himari: We'll be facing off against Morfonica next. But no matter who we compete with, we'll always give our very best!
 Himari: Please continue to support us!
-(Black cut)
+(Black transition)

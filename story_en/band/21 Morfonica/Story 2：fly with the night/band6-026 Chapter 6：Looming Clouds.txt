@@ -12,7 +12,7 @@ Mashiro: "This band has changed my life. If the five of us could see the world s
 Mashiro: ... Yup. This should work.
 Mashiro: Sigh... That took a lot longer than I thought... Ah! Practice!
 Mashiro: Oh, no! Urgh, I'm late...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hiromachi Residence - Atelier]
@@ -64,5 +64,5 @@ Tsukushi & Nanami & Toko: ...?!
 Mashiro: ...!
 Tsukushi: Mashiro-chan...!
 Mashiro: What do you mean... you're quitting?
-(Black cut)
+(Black transition)
 (Background change)

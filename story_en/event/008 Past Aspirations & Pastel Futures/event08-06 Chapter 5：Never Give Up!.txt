@@ -9,7 +9,7 @@ It's the day of Marmalade's last concert. What does this show have in store for 
 Aya: ...
 Aya: (Marmalade's last concert... It's finally happening...)
 Aya: (The things Ayumi-san gave me... I have to be sure of what they are.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Stage]
@@ -22,7 +22,7 @@ Ayumi: Sing along, everyone~!! Ready~!
 Aya: (I couldn't take my eyes off her or the way she looked so happy when she sang. She also performed with such a big smile on her face...)
 Aya: ...!
 Aya: (I can't cry yet! I promised myself I would watch Ayumi-san until the very end!)
-(Black cut)
+(Black transition)
 Ayumi: Is everyone having a good time~?
 Ayumi: Thanks, guys~!! ... The next song will be the last one we ever do.
 Ayumi: ... But before we begin, I'd like to talk for a little while.
@@ -40,7 +40,7 @@ Aya: ...!
 Audience Member: Ayumi~!!!
 Audience Member: We'll never forget you~!!!
 Ayumi: ... Wahhh, thank you, everyone~!! This is it! Please enjoy our last song~!!
-(Black cut)
+(Black transition)
 (Background change)
 Aya: ... It's over.
 Aya: Marmalade have broken up, but...

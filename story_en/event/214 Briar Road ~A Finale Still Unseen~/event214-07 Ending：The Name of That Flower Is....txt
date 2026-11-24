@@ -13,7 +13,7 @@ Rinko: (Everyone looks like... they're enjoying themselves today...! I'm so deli
 Rinko: (And I'm... having so much fun too...!)
 Lisa: (The wave of glow sticks is surging back and forth... It's like the emotions in this venue are colliding and mixing together... It's so pretty!)
 Lisa: (Hey, Yukina. You said you didn't want to let things end prettily, but... right now, we're seeing such a pretty sight!)
-(Black cut)
+(Black transition)
 Yukina: Pant... Pant...
 Yukina: ...
 Yukina: ... Next will be our final song.
@@ -31,27 +31,23 @@ Audience Member: Roselia~!!
 Audience Member: You're the greatest~!!
 Ako: (Whoa...!! I can hear them. Their voices are reaching me!)
 Ako: (That seed we found as we were carving out our path... Its bud is swelling so much it could blossom any moment...!)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Ako: (I found so many things since I started playing music in Roselia.)
-(White cut)
+(White transition)
 (Background change)
 Ako: (My own style of cool, concerts we create with lots of people, frustrations, regrets, and joy...)
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Ako: (Music introduced me to all of it! I'm sure each person in the venue has a story just like that, right?)
 Ako: (Everyone's precious stories and feelings are blossoming...! They're growing bigger and bigger!)
-(Black cut)
+(Black transition)
 (Background change)
 Harumi: Roselia's concerts really are amazing...! To think they would show me a sight as wonderful as this...
 Harumi: They have no limits...!
-(Black cut)
+(Black transition)
 (Background change)
 Yukina: (... Ahh, this is so fun. Today's concert is truly fun.)
 Yukina: (The entire venue is becoming filled with our sound. But it doesn't just come from the five of us, this sound comes from every "us" here.)
@@ -78,4 +74,4 @@ Kasumi: That's why we're in bands!
 Kasumi: That's why I...
 Yukina: (I... )
 Yukina: (Love music!)
-(White cut)
+(White transition)

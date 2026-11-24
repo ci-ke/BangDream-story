@@ -19,8 +19,8 @@ Ran: Those conversations were all over the place though.
 Moca: That's fine~. It was fun, right?
 Himari: You guys, wanna go outside? The morning sun might be a nice way to freshen up our minds.
 Tsugumi: Yeah, I think that could be good for me... Yawn.
-(White cut)
-(CG insert: card_normal_495)
+(White transition)
+(Illustration: card_normal_495)
 Tsugumi: Wow~...!!
 Himari: The colors are beautiful!!
 Moca: Deep~. Very deeply moving.
@@ -33,7 +33,7 @@ Moca: Once that passes, the sun will rise again, and it'll become morning~.
 Tomoe: Everything's connected.
 Ran: You might say our "same as always" is the same as the sky.
 Himari: It is...? How so?
-(White cut)
+(White transition)
 (Background change)
 Ran: We were just giving examples of our new "same as always," right? And there were way more things than we expected...
 Ran: Without us realizing it, our "same as always" changed. I think it's like how the sky transforms little by little as time passes.
@@ -63,7 +63,7 @@ Himari: Should we head back in? I think I might sleep for a bit.
 Ran: I'll probably start fixing up the lyrics... I know I was the one who said we should write them together, but yeah...
 Tomoe: Now that we've made it up to this point, we'll leave the rest to you.
 Ran: Thanks. Just wait. They'll be great.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Mitake Residence - Ran's Room]
@@ -74,8 +74,8 @@ Ran: You could say that. Guess I should thank the sun.
 Moca: Aren't you glad we all worked on them together?
 Ran: ... Seriously, you guys always come through for me.
 Moca: Ran~, what's gotten into you~?
-(White cut)
-(CG insert: card_normal_496)
+(White transition)
+(Illustration: card_normal_496)
 Ran: Nothing. I just said what was on my mind.
 Moca: (I know that the five of us will be able to stay together for a long time.)
 Moca: (But... we won't be walking by your side. We'll be doing our best to catch up...)

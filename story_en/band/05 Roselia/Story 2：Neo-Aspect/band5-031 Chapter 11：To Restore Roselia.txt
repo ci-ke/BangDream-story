@@ -32,7 +32,7 @@ Ako: Rin-rin...! Whatever you need, I'm there! Just let me know how I can help!
 Rinko: ... Okay, thanks.
 Ako: Ah, but I'm no good with a sewing machine, just so you know. The last time I used one at school, the teacher got mad at me and said the thing I made looked all twisty and turn-y like the Nile River!
 Rinko: O-oh...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]
@@ -47,7 +47,7 @@ Lisa: You can't stop...?
 Lisa: Sayo...! I think I figured it out!
 Sayo: Figured what out?
 Lisa: How to bring Roselia back!!
-(Black cut)
+(Black transition)
 Sayo: I see... In other words, we were all working together as Roselia, but we all had our own personal goals in mind.
 Lisa: I think so. As a band, we were supposed to be trying to reach Future World Fes, but...
 Lisa: Were we all actually striving for that? I feel like we were only trying to fulfill our own goals while also being a part of Roselia.

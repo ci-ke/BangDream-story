@@ -43,7 +43,7 @@ Nanami: Then we have to make sure to witness what comes next from this view, don
 Rui: Yes, that’s right. And with more people on board now, let’s reorganize the schedule.
 Rui: Hiromachi-san, please give me a hand. We need to make sure the signature campaign runs smoothly starting tomorrow.
 Nanami: Of course.
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -53,10 +53,10 @@ Tsukinomori Students: Thank you so much! Please drop your signed sheets into the
 Nanami: This has turned into such a big group now~.
 Mashiro: Yeah, more and more people are helping out each day... It feels like Tsukinomori and everyone here are coming together as one.
 Tsukushi: It’s not just a feeling—it’s really happening! Alright, let’s keep calling out to everyone!
-(White cut)
+(White transition)
 (Background change)
 Mashiro, Tsukushi, Nanami & Toko: Please help us with the signature campaign to reverse the cancellation of the Tsukinomori Music Festival!!!
-(Black cut)
+(Black transition)
 (Background change)
 Chairwoman: ...It’s so lively. I can hear it all the way over here.
 Chairwoman: (Students have been joining the signature campaign every day. People inspired by Kurata-san’s words...)
@@ -68,7 +68,7 @@ Chairwoman: (She should have had no choice but to live through strict discipline
 Chairwoman: ............
 Chairwoman: ......Everyone seems so alive. They’re all acting with pride and conviction...
 Chairwoman: (Perhaps... showing them the radiance I myself found, might not be the way to lead them to a better future...)
-(Black cut)
+(Black transition)
 (Background change)
 Rui: Thank you for your cooperation with the signature campaign. Here’s the signature sheet.
 Toko: You there too~... Here’s a signature sheet! Let’s keep the signatures coming――
@@ -86,5 +86,5 @@ Nanami & Toko: The Tsukinomori Music Festival is happeningーーーーー！！�
 Mashiro: Really? Can we really hold the Tsukinomori Music Festival...?
 Rui: That seems to be the case. Things are going to get busy from here. Let’s make sure we properly prepare for the Tsukinomori Music Festival.
 Mashiro: ............Yeah!
-(Black cut)
+(Black transition)
 (Background change)

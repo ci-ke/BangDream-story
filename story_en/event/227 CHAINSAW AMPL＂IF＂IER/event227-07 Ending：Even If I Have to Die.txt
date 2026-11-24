@@ -52,12 +52,12 @@ Ran: Rimi, don't go that way...!
 Ran: Huff, huff, huff...
 Toko: Ran! Run! Get away n-
 Ran: Huff... Huff... Huff...
-(Black cut)
+(Black transition)
 (Background change)
 Ran: (Again... that devil has stolen everything from me.)
 Ran: (And again, I couldn't protect anyone. No matter how much I polish my sound... it doesn't reach that devil.)
 Ran: (I... I am completely helpless...)
-(Black cut)
+(Black transition)
 (Background change)
 Toko: ... R-Ran...?
 Ran: (... And a complete idiot.)
@@ -82,9 +82,9 @@ Sayo: Unbelievable... These sounds are different from anything she has played be
 Sayo: She is producing even more notes per minute, forcing them to cut through the air. These sounds are so violent... They are like...
 Sayo: ... A chainsaw.
 Ran: Ahhh~!
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 Ran: ... It's so bright...
 Sayo: You are finally awake... Thank goodness.
@@ -101,4 +101,4 @@ Moca: You shouldn't do that, Tsugu. If you ask so directly, Ran will get shy and
 Ran: ... Being the same as always is always the best because you all are with me.
 Moca, Himari, Tomoe & Tsugumi: Ran...! Ran-chan...!
 Ran: Let's start our band again, right here, on this rooftop.
-(White cut)
+(White transition)

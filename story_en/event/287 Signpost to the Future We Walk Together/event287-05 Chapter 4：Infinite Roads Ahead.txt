@@ -38,14 +38,14 @@ Arisa: Wait, really!?
 Arisa: So you're gonna keep working here and be a studio musician too!?
 Tae: Yup, that’s the plan.
 Arisa: ...
-(Black cut)
+(Black transition)
 (Background change)
 Staff: Oh, Hanazono-san, Ichigaya-san! Let’s have a good one today~.
 Tae: Good work today! Let’s do our best again! ...Huh? Arisa? What’s wrong, you’re spacing out.
 Arisa: Huh? Ah, no... it’s nothing...
 Tae: Really? You’d better get changed quick or you’ll be late~.
 Arisa: Yeah... right...
-(Black cut)
+(Black transition)
 Tae: Sorry to keep you waiting. I’ll take that for you.
 Arisa: ...
 Arisa: (Didn’t expect her to say she’s doing both...)
@@ -56,7 +56,7 @@ Arisa: Ah, yes!
 Arisa: (I’m on shift right now—I need to focus, not overthink.)
 Arisa: Sorry to keep you waiting. I’ll take that for you.
 Arisa: (Still...)
-(Black cut)
+(Black transition)
 Tae: Nice work today, Arisa~. Let’s head home.
 Arisa: Y-yeah...
 Tae: Huh? You okay? You look kinda tired...
@@ -65,5 +65,5 @@ Tae: I see. If anything’s on your mind, you can always tell me.
 Arisa: Thanks. ...I’m just trying to sort some things out in my head right now, so... once I’ve got it together, would you listen?
 Tae: Yeah, of course. For now, let’s get changed and head home.
 Arisa: ......
-(Black cut)
+(Black transition)
 (Background change)

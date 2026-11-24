@@ -20,7 +20,7 @@ Rana: ...
 Tomori: "I ended up lost." "I took a detour." "Even so, some people moved forward."
 Tomori: Yet, I let go of their hands.
 Rana: ... What an interesting girl~
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG Cafeteria]
@@ -36,7 +36,7 @@ Rana: Tomori's live performance has already started. Hurry up!
 Taki: What? I'm the middle of work here.
 Ririko: Oh, it's totally fine! Have a good one~
 Taki: Hey! Don't pull me, Stray Cat! I'm...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG Stage]
@@ -51,7 +51,7 @@ Tomori: But I have to sing a poem.
 Tomori: “I didn't want to hurt you." "I didn't want to let go of your hand."
 Tomori: “I'm sorry, my dear." “The feelings I want to convey are always stuck in my throat."
 Tomori: At the very least, I want to leave behind this song.
-(White cut)
+(White transition)
 (Background change)
 
 [After the live show]
@@ -74,5 +74,5 @@ Taki: What?
 Taki: What? Ah, hey!
 Taki: ... What's with her? She just says what she wants to say and leaves, she hasn't changed at all.
 Tomori: I see... Everyone, is just lost...
-(Black cut)
+(Black transition)
 (Background change)

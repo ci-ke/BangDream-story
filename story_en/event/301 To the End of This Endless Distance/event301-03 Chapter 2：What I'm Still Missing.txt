@@ -11,19 +11,15 @@ Sayo: (Since yesterday, no matter what I do, I keep thinking about it. That list
 Sayo: (It’s a fact—I’ve reached the same level as Hina. And yet... what I felt wasn’t joy. It was doubt.)
 Sayo: (Doubt about whether I’m truly ready to stand beside Hina.)
 Sayo: (“One day, I’ll stand on the same stage as Hina.” That’s the reason I’ve come this far.)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Yukina: ? Isn’t that the flyer for the band that made their major debut?
 Sayo: Ah, no, I just remembered that Hina said she was going to play at this event too.
 Sayo: They had some backing from their agency, and it seems they will be performing in the same newcomer’s category as that band.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Sayo: (Hina and I, Pastel＊Palettes and Roselia. I thought if I closed the gap between amateur and professional, we could finally stand on the same stage.)
 Sayo: (But just becoming a professional wasn’t enough...)
 Sayo: (I tried to stop using Hina as a benchmark.)
@@ -33,7 +29,7 @@ Sayo: (So can a guitarist like that really stand on the same stage as Hina? Can 
 Sayo: (Just being a guitarist capable of performing at a venue the same size as Pastel＊Palettes’... that alone isn’t a good enough reason to stand beside her.)
 Sayo: (I must still be missing something.)
 Sayo: ...In that case, I’ll just have to find it.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Later That Evening]

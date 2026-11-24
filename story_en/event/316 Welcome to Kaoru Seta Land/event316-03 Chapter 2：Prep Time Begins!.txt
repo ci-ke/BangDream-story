@@ -17,7 +17,7 @@ Hagumi: All right, let's make this a fun dreamland together~!
 Kaoru, Kokoro & Hagumi: Yeah!
 Kanon: This is turning into something pretty huge...
 Misaki: Yeah... But now that we've come this far, we've just gotta do it...
-(Black cut)
+(Black transition)
 Kaoru: ...That's right. If I'm to detail my history, it seems I'd best make the timeline even more massive. Yes, like the murals in a grand cathedral...
 Setup Staff A: Understood. We'll arrange it at once. By the way, regarding souvenirs for the visitors...
 Kaoru: Let's hand out the latest volume of "Eternally Fleeting." It's already prepared.
@@ -50,7 +50,7 @@ Kokoro: Good luck, Kaoru!
 Misaki: Kaoru-san sure looks busy~
 Kokoro: But she looks like she's having so~ much fun!
 Misaki: Yeah... I guess so.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Kaoru Seta Land - Office]

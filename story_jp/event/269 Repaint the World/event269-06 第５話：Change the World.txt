@@ -12,7 +12,7 @@ event269-06 第５話: Change the World
 七深: ……あれ？ RASのライブ配信、今観れてますか？
 リサ: えっ……？　な、なにこれ？ 画面真っ暗になって音も出てないじゃん！
 リサ: 大変だ……！　早くチュチュたちに伝えなきゃ！
-(Black cut)
+(Black transition)
 (Background change)
 チュチュ (ちゆ): （はぁ、はぁ……おかしいわね。 想定していたより観客の集まりが悪いわ……！）
 リサ: チュチュ！
@@ -23,17 +23,13 @@ event269-06 第５話: Change the World
 チュチュ (ちゆ): 客席のそばのブースに……！
 チュチュ (ちゆ): なっ……早宮！！
 マスキング (ますき): 早宮社長の仕業だってのか？ RASを勧誘したいって話だったのにおかしいだろ！ とことんRASに演奏させたくないみたいじゃねえか！
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 早宮: 『事前の調べであなたがRASに 入れあげているのはわかっていたので、 せっかくならバンドごと事務所にどうかと思ったのですが……』
 早宮: 『それは叶わないようなので、やり方を変えることにしたんです』
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 チュチュ (ちゆ): あの女……っ！
 リサ: 今からライブ配信をしてくれる会社を探すのは？
@@ -57,7 +53,7 @@ event269-06 第５話: Change the World
 レイヤ (レイ): 何か作戦を思いついたんだね、チュチュ
 チュチュ (ちゆ): ええ。 トーコ、他のみんなも……協力してもらうわよ！
 透子・リサ・七深: ？
-(Black cut)
+(Black transition)
 (Background change)
 チュチュ (ちゆ): Hey, Listen！
 チュチュ (ちゆ): Sorry. さみしい想いをさせてしまったわね。 ここからはさらにさらにテンションを上げていくわよ！
@@ -75,41 +71,41 @@ event269-06 第５話: Change the World
 七深: 歌い出しまでの動画だけど、早速投稿しちゃお～
 たえ: うん。それだけでもじゅうぶん伝わるよ
 透子: あたしもあたしも！　『＃RAS』『＃スポーツ公園』…… よし、世界中に届けっ！
-(Black cut)
+(Black transition)
 (Background change)
 ひまり: あれ、透子ちゃんがSNS更新してる。 ……わあ、この動画……！
 蘭: なに？　……RASじゃん。 ライブ配信、さっき覗いたら観られなかったけど……
 つぐみ: これ今やってるライブかな？ みんなすごい熱量……！
 ひまり: かっこいいな～…… 透子ちゃんの投稿、私も共有しちゃおっと！
-(Black cut)
+(Black transition)
 (Background change)
 麻弥: これはRASのライブ動画……！ 良かった、ライブ自体は続行してたんですね
 麻弥: やっぱり客席から観たキングの演奏、 惚れ惚れしてしまいます……！
-(Black cut)
+(Black transition)
 (Background change)
 友希那: ！　この動画は……
-(Black cut)
+(Black transition)
 (Background change)
 こころ: まあ、すごいわ！
-(Black cut)
+(Black transition)
 (Background change)
 沙綾: 香澄、そろそろ休憩終わるよ。 ……香澄？
 香澄: すごい……すごいすごい！ さーや、RASのライブ、すっごくかっこいい！
 沙綾: わあ、すごく拡散されてる！ 私も観てみようっと
 香澄: はぁ～……RASの演奏とペンライトの光を観てると 胸がドキドキする……！ RASも観客席も思いっきり暴れまわってて気持ち良さそう！
 香澄: この熱さ、みんなに届け！
-(Black cut)
+(Black transition)
 (Background change)
 チュチュ (ちゆ): はぁ、はぁ…… まだまだ、手を止めずにいくわよ！
 レイヤ (レイ): うん！
 観客: ワァアア……！
-(White cut)
+(White transition)
 (Background change)
 チュチュ (ちゆ): （時間が経つごとに観客が増えてる……！ 動画が拡散されてワタシたちのライブが届いたんだわ！）
 チュチュ (ちゆ): （でもまだまだこんなもんじゃない。 ワタシたちのこのライブがJRFの観客を 根こそぎ奪うくらいの演奏をしてやるわ！）
 チュチュ (ちゆ): （全員ワタシたちの音を聴いて帰りなさい。 全員JRFよりワタシたちのライブを観て良かったと 言って帰りなさい！）
 チュチュ (ちゆ): （ワタシたちの音楽は世界に憑依する…… ワタシたちが日本の音楽ファンを、 いいえ――世界を変えてやる！！）
-(White cut)
+(White transition)
 (Background change)
 ロック (六花): （楽しい、楽しい……っ！ こんな最強のライブ、最高やっ！）
 ロック (六花): （やっぱり私にはRASしかない……！ 私の居場所はここしかないから、絶対に、絶対に みんなの手を……離さんっ！）
@@ -124,5 +120,5 @@ event269-06 第５話: Change the World
 たえ: すごい……
 たえ: 『レイヤ』って、こんなに眩しいんだ――
 レイヤ: ――――♪
-(White cut)
+(White transition)
 (Background change)

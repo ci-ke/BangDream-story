@@ -4,8 +4,7 @@ event348-01 オープニング: 夜空に浮かぶは
 
 (Character: 戸山香澄, 花園たえ, 牛込りみ, 和奏レイ, 朝日六花, 佐藤ますき, 鳰原令王那, 珠手ちゆ)
 
-(Memory cut-in)
-
+(Flashback in)
 香澄: みなさん、こんばんは～～！ 私達～～～
 ポピパ一同: Poppin'Partyです！
 香澄: 私達ポピパも 『ガールズバンドチャレンジ』にエントリーしました！ みなさん応援してくださーい！
@@ -14,14 +13,12 @@ event348-01 オープニング: 夜空に浮かぶは
 りみ: その子が心から笑って、やりたいことを思いっきりやろうって、 そう思ってくれたらいいなって
 香澄: 聴いてください――
 ポピパ一同: Step×Step！
-(White cut)
+(White transition)
 (Background change)
 ロック: ――あのとき見た輝きは、まだ胸の中できらめいてる
 ロック: あのキラキラは、いつも私に 一歩踏み出すための力をくれる――
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 
 [チュチュのマンション スタジオ]
@@ -61,7 +58,7 @@ event348-01 オープニング: 夜空に浮かぶは
 パレオ (令王那): いってらっしゃいませ～！
 マスキング (ますき): ……ロックって、ほんと変わらないよな
 チュチュ (ちゆ): そうね…… ロックはずっとまっすぐ。たまに呆れてしまうくらい――
-(Black cut)
+(Black transition)
 (Background change)
 ロック (六花): ん～～～～っ！ さすがに疲れましたね～……！
 レイヤ (レイ): そう言うわりに、ずっと楽しそうだったけど
@@ -71,23 +68,19 @@ event348-01 オープニング: 夜空に浮かぶは
 ロック (六花): だからお礼はいいですってば～っ！
 レイヤ (レイ): ふふふっ
 レイヤ (レイ): …………
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 マスキング (ますき): ただ、なんか…… 悔しいんだよ。レイがずっと前にいるみたいで
-(Black cut)
+(Black transition)
 (Background change)
 レイヤ (レイ): みんな、次の曲いくよ
 レイヤ (レイ): 『RUNAWAY STAR』
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 ロック (六花): …………
-(White cut)
+(White transition)
 (Background change)
 レイヤ (レイ): あ、見て。一番星
 ロック (六花): わあ……ほんとですね。 綺麗～……

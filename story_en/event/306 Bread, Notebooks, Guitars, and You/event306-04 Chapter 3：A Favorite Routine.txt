@@ -9,7 +9,7 @@ Ran: We're good, thank you.
 Himari: Looking forward to the show!
 Staff: Yes, looking forward to it!
 Moca: (The tense atmosphere during rehearsal, everyone's focused faces.)
-(Black cut)
+(Black transition)
 (Background change)
 Tomoe: ...Mmm-hmm♪
 Tsugumi: Fufu, Tomoe-chan, you're drumming on the table again.
@@ -40,10 +40,10 @@ Himari: Alright. Everyone, let's make this the best show like always! Hey, hey, 
 All: ...
 Himari: What~, we're not doing it even though it's been a while since our last live!?
 Ran: Okay okay, let's go, leader.
-(Black cut)
+(Black transition)
 (Background change)
 Ran: -Good evening, we're Afterglow. Here's our first song.
-(Black cut)
+(Black transition)
 Ran: Thank you. ...Himari.
 Himari: Yes! You just heard two songs back to back! Everyone having fun~?
 Himari: That's great! I think there's a lot of people seeing Afterglow for the first time today, so let me introduce us real quick!
@@ -63,5 +63,5 @@ Moca: (I see... So that's what it was.)
 Moca: (Just doing a live with everyone. No. Probably just being Afterglow.)
 Moca: (The feeling that right now is fun, that's all.)
 Moca: (That became so many phrases.)
-(White cut)
+(White transition)
 (Background change)

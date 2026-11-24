@@ -27,7 +27,7 @@ Ririko: Rana-chan, what about school?
 Rana: Day off.
 Ririko: Really~?
 Rana: Really.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Courtyard]
@@ -38,19 +38,15 @@ Taki: Lately, haven’t I basically become the point of contact...?
 Taki: ...Oh.
 Umiri: ..........
 Taki: ..........
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 Umiri: With Wakaba-san in that state, I judged it would be impossible to continue the band, so we disbanded.
 Umiri: It’s been about a month since then, I suppose. And Wakaba-san is still like that...
 Taki: ...What is that supposed to mean?
 Umiri: Huh?
 Taki: Umiri, did you really play as Mujica?
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 Taki: (...Back then, I got pissed about Mutsumi, but...)
 Taki: (CRYCHIC has never been better.)
 Taki: ...
@@ -82,7 +78,7 @@ Taki: That right there.
 Umiri: ...What is it?
 Taki: Of course you got turned down. Umiri, you're not exactly someone people can trust.
 Umiri: ...?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsukinomori Girls' Academy - Class 1A]

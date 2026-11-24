@@ -10,13 +10,13 @@ Thanks to everyone's help, Misaki's workload has decreased. She knows she should
 
 Kokoro: Another fun day of handing out flyers!
 Kokoro: And now to make the park shine as much as we can! Does everyone have their paint?
-(White cut)
-(CG insert: card_normal_520)
+(White transition)
+(Illustration: card_normal_520)
 Hagumi: We're ready to go~! Michelle, over here! We're gonna draw pictures on this wall!
 Michelle (Misaki): Ah, right, the mural... So what exactly should we put on it?
 Hagumi: Anything is fine as long as it makes you smile!
 Michelle (Misaki): Thinking from Michelle's perspective... I guess I should draw honey?
-(White cut)
+(White transition)
 (Background change)
 Kanon: Fufu, I think I'll draw a jellyfish then.
 Michelle (Misaki): Ah, Kanon-san...
@@ -49,7 +49,7 @@ Michelle (Misaki): Oh, no no, you're right... It's definitely a good thing...
 Michelle (Misaki): Ahaha, yep, there's no problem here. Don't worry about it.
 Kanon: A-are you sure? Okay, I hope so...
 Michelle (Misaki): ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Smile Land Staff Room]

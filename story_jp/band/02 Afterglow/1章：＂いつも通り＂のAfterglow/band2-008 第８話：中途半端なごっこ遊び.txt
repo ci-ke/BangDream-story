@@ -16,7 +16,7 @@ band2-008 第８話: 中途半端なごっこ遊び
 蘭: ……
 モカ: 帰ろ
 蘭: ……うん
-(Black cut)
+(Black transition)
 (Background change)
 
 [病院]
@@ -38,7 +38,7 @@ band2-008 第８話: 中途半端なごっこ遊び
 ひまり: 怒った顔はいいわけ～！？
 巴: 怒った顔はまあ、面白いしいいかなって……
 ひまり: も～！　巴のばかー！
-(Black cut)
+(Black transition)
 (Background change)
 
 [帰り道]
@@ -53,7 +53,7 @@ band2-008 第８話: 中途半端なごっこ遊び
 蘭: じゃあ家、ついたから。ここで
 モカ: ……うん、じゃーねー
 モカ: ……はあ
-(Black cut)
+(Black transition)
 (Background change)
 
 [美竹家 リビング]
@@ -68,18 +68,14 @@ band2-008 第８話: 中途半端なごっこ遊び
 蘭の父: 今のお前は反抗したいだけだろう。 バンドを続けてどうなる？　華道のことはどうするつもりだ？ 反抗の言葉を並べたところで、現実は変わらないぞ
 蘭: ……もう、父さんと話すことなんかない
 蘭の父: ……まったく
-(Black cut)
+(Black transition)
 (Background change)
 蘭: ……
 蘭: （バンドはごっこ遊びなんかじゃない。でも……）
-(Black cut)
-
-(Memory cut-in)
-
+(Black transition)
+(Flashback in)
 蘭の父: 反抗の言葉を並べたところで、現実は変わらないぞ
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 蘭: （反抗、か……確かに今のあたしは……）
 蘭: ……

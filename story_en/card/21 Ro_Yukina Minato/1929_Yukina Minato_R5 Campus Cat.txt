@@ -25,7 +25,7 @@ Lisa: I see. I was wondering if you'd like to have tea with me...
 Yukina: ... I guess so. I'm hitting a wall with the composing, so a change of pace might be perfect.
 Lisa: Awesome~☆ C'mon then, let's go!
 Lisa: Recently, this nearby cafe is having a winter fair...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Café]
@@ -73,7 +73,7 @@ Lisa: Yukina, you have exams just like us all...
 Yukina: I'm fine. I see you're still a worrywart same as ever.
 Lisa: Haha, sorry, sorry. Well, I'll see you tomorrow, Yukina!
 Yukina: Yes. See you tomorrow.
-(White cut)
+(White transition)
 (Background change)
 
 
@@ -92,7 +92,7 @@ Lisa: I mean, I suppose~
 Lisa: Anyway, Yukina, did you finish today's assignment?
 Yukina: Lisa, you worry too much. I did it yesterday.
 Lisa: I'm sorry, I'm sorry.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yotsuba Women's University]
@@ -104,7 +104,7 @@ Lisa: What, a cat? From where?
 Cat: Meow~
 Yukina: ......! Kitty......!
 Lisa: Wow, a black cat! So cute!
-(White cut)
+(White transition)
 (Background change)
 Yukina: There, there, good girl…..
 Lisa: Can I pet her, too?
@@ -112,7 +112,7 @@ Yukina: Of course you can. She's so fluffy.
 Lisa: Wow... You're right. And she's so warm.
 Lisa: Is this the cat that lives on campus that you were telling me about yesterday?
 Yukina: Yes, she is. I heard that some club is taking care of her...
-(White cut)
+(White transition)
 (Background change)
 Lisa: Uh-huh. But doesn't she seem to be quite attached to you?
 Yukina: Maybe it's because I give her treats sometimes.
@@ -155,5 +155,5 @@ Lisa: ...... Thanks, Yukina.
 Yukina: Fufu...... I should be the one thanking you. Without your reminder, I would've completely forgotten about my assignment.
 Lisa: Oh, I knew it~! You forgot about it until yesterday.
 Yukina: I have no idea what you're talking about.
-(White cut)
+(White transition)
 (Background change)

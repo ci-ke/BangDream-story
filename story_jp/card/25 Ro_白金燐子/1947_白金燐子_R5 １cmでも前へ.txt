@@ -27,7 +27,7 @@ Gacha phrase: きっとこれから、 立ち上がるしかないんです…�
 あこ: ……うん。 飲む……
 あこ: ……りんりん、ありがと
 燐子: ううん……それじゃあ、行こう
-(Black cut)
+(Black transition)
 (Background change)
 
 [カフェ]

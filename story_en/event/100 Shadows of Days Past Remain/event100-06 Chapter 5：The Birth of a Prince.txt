@@ -10,17 +10,13 @@ Kaoru: (I'm a middle-school student now, I need to get a hold of myself.)
 Kaoru: (I'm not at the same school as Chii-chan anymore...)
 Kaoru: ...
 Kaoru: (I haven't seen her at all since school began. Although I have been watching her TV appearances.)
-(Black cut)
-
-(Memory cut-in)
-
+(Black transition)
+(Flashback in)
 (Background change)
 Chisato: I was starting to wonder what I should do if I stopped feeling sad, and it scared me...
 Chisato: But I can use this feeling, and every other emotion I've ever felt, in my acting. That way, I have nothing to be afraid of.
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 Kaoru: I wonder if she's doing okay...
 Theater Student: We're Theater Club! Sign up for new members starts today!
@@ -28,7 +24,7 @@ Theater Student: Won't you come and put on a little play with us~?
 Kaoru: Theater Club...
 Kaoru: ... Okay.
 Kaoru: E-excuse me! I would like to know more...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Theater Club]
@@ -45,13 +41,13 @@ Kaoru: "I can tell just from looking into your enchanting eyes. You have strengt
 Kaoru: "I recognize your beauty; you stand dauntlessly against misconceptions."
 Theater Student B: "What kind words... Who are you, exactly?"
 Kaoru: "I am a lover of pure hearts and justice... I am the prince of these lands."
-(Black cut)
+(Black transition)
 Theater Student A: Great acting, guys! Seta-san, you really suit the role of the prince! How was it for you?
 Kaoru: ...
 Kaoru: Through acting, you can become whoever you want to be...
 Kaoru: (For a coward like me to change... I have to become a strong person, like Chii-chan...)
 Kaoru: I'll do it! I'll join Theater Club!
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Months Later]

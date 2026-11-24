@@ -8,14 +8,14 @@ Following the trail of star stickers, Kasumi finds herself at the pawn shop, Ryu
 
 Kasumi: Where's the next sticker...? Hm?
 Kasumi: A store... It's a pawn shop. "Ryuseido"... Ah, now there's a bunch of them... They go around to the back.
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Wow! Awesome! A storage area!
 Kasumi: Anyone home~...? Guess not... Uhh, hello~?
-(Black cut)
+(Black transition)
 Arisa: Hmhmm~♪ Tonegawa, you're cute as always~♪
 Arisa: Well, I think that's enough bonsai care for the da-... Hm? Wh-what's that? Someone's in the basement?! What if it's a thief?!
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Ah, what's that case? It's got a big star sticker on it...
 Arisa: Hands up!
@@ -39,7 +39,7 @@ Kasumi: Can I look? Can I touch it?
 Arisa: Excuse me? Listen, you!
 Kasumi: Just for a sec'! I won't take long, I swear~!
 Arisa: My arm, my arm! Stop pulling me!
-(Black cut)
+(Black transition)
 Arisa: ... Sigh, you better leave after you get to touch it.
 Kasumi: Okay. Time to open the case...
 Kasumi: ...! A star-shaped guitar... Whoa, it's really the shape of a star!
@@ -52,7 +52,7 @@ Kasumi: ...! A live house?! Where?!
 Arisa: How should I know?!
 Kasumi: Okay then, I'll go look!
 Arisa: Huh? Wait, thief!!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -65,7 +65,7 @@ Arisa: And who is this 'Aa-chan' supposed to be?
 Kasumi: My little sister! The way she talks makes her sound really cold, but when it comes down to it, she's super sweet~!
 Arisa: Before you get ahead of yourself, this isn't me being nice. I just happened to get dragged into this... Ah, here we go.
 Kasumi: Here? "SPACE Live House"...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [SPACE Lobby]
@@ -87,7 +87,7 @@ Owner: 1200 yen.
 Kasumi: Uhm, are high school students allowed?
 Owner: 600 yen.
 Arisa: What~?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [SPACE - Stage]

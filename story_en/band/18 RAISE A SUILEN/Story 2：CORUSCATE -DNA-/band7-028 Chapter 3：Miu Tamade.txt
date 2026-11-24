@@ -15,7 +15,7 @@ Ako: I'll invite Asuka and Rin-rin and come see you guys, okay? Ah! I should als
 LOCK (Rokka): Okay, thanks!
 LOCK (Rokka): Oh, I didn't realize the time! I need to go to work now!
 Ako: Alright, take care~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -26,7 +26,7 @@ LOCK (Rokka): "Can't believe you're gonna be in the Advanced Rock Festival~! Goo
 LOCK (Rokka): ...
 LOCK (Rokka): (Even my old friends are wishing me the best...)
 LOCK (Rokka): I really have to give it my all now!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Galaxy]
@@ -46,21 +46,21 @@ MASKING (Masuki): They asked me if I'd be interested in goin' with them, but I d
 LOCK (Rokka): Uh~, I'm not too familiar either... Why don't we ask CHU²-san and the others later?
 MASKING (Masuki): Sounds good. Let's get to work then!
 LOCK (Rokka): Okay!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Living Room]
 
 PAREO (Reona): This flyer...
 MASKING (Masuki): Hmm? What's up, PAREO...? Somethin' wrong?
-(White cut)
-(CG insert: card_normal_1375)
+(White transition)
+(Illustration: card_normal_1375)
 PAREO (Reona): It says Miu Tamade... Tamade... CHU²-sama, is the individual in this photo your...
 CHU² (Chiyu): Yes... That's my mom.
 All: ...!
 CHU² (Chiyu): I spoke with her briefly on the phone yesterday. She's a violin soloist who plays all over the world, and she's making a guest appearance at a concert next month.
 PAREO (Reona): I see! Given the date, she might even be able to come to see you at the music festival during our opening act!
-(White cut)
+(White transition)
 (Background change)
 LOCK (Rokka): According to the flyer, the concert takes place one day after the festival!
 PAREO (Reona): Perhaps you could invite her. I would love to be allowed to greet your mother~♪

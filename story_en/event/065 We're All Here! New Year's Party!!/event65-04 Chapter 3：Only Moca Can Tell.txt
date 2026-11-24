@@ -24,7 +24,7 @@ Ran: What the heck...? It just looks like she's eating bread... You can't call t
 Himari: B-but we should still show our support, right?
 Ran: Uhm... And how are we supposed to do that?
 Himari: I'm not really sure... But still! Come on, Moca! You can do it~!
-(Black cut)
+(Black transition)
 Kasumi: And with that, Moca-chan has correctly guessed nine bakeries! That brings us to our final bun. Take it away, Moca-chan!
 Moca: The last bun is... a cream bun from none other than everyone's favorite, Yamabuki Bakery~.
 Aya: And the answer is... Yamabuki Bakery's cream bun! A perfect score for Moca-chan~!
@@ -40,7 +40,7 @@ Saya: No kidding! That last part gave me goosebumps!
 Rimi: My favorite part was when you were on the fifth and sixth buns! Those bakeries are so similar. I can't believe you got them both right! My hands were shaking the whole time!
 Saya: Right?! That was really something! What a great talent~. Thanks for sharing, Moca!
 Moca: Oho~, it seems I've found my people~. Thank you, fellow bun-lovers~.
-(Black cut)
+(Black transition)
 Kasumi: And for our next act, we have... Hina-san of Pastel＊Palettes!
 Hina: Coming~! Are you ready, Sis?
 Sayo: Huh? I'm performing too?!
@@ -64,4 +64,4 @@ Sayo: Concentrate, Hina. If we're going to do this, I want to do it right.
 Hina: ... Okay~! Let's do this!
 Sayo: Ready?
 Sayo & Hina: One... Two... Three!
-(Black cut)
+(Black transition)

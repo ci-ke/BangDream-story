@@ -6,13 +6,13 @@ The group solves the mystery of the challenge. What does the phantom thief do?
 
 [Castle Vollmond - Large Room]
 
-(Black cut)
+(Black transition)
 (Background change)
 Kanon: ... The Happy Thief must mean this painting.
 Hagumi: Yeah! This has to be it! There's nothing else painted here that's bigger than the full moon!
 Misaki: And this is Castle Vollmond, the castle of the full moon... So I guess stealing this painting sort of could count as stealing the castle.
 Misaki: In that case... Yeah, this painting probably is the precious whatever.
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: Alright, Miss Thief~! We're ready for you!
 Misaki: (But I wonder what Kaoru-san's plan is now... There's no way she'd actually steal it.)
@@ -23,7 +23,7 @@ Kokoro: Miss Thief~! You're here!
 Happy Phantom Thief (Kaoru): To think you would solve the riddle so quickly. I have clearly underestimated you.
 Happy Phantom Thief (Kaoru): This calls for a retreat. Temporarily, of course.
 Kokoro: Ah! Hold it!
-(Black cut)
+(Black transition)
 (Background change)
 Kanon: Wh-where did she go...?!
 Hagumi: Over there! Around that corner! I saw part of her cape!
@@ -60,7 +60,7 @@ Misaki: Anyway, I should go join everyone. I'm sure they can't wait for the Happ
 Kaoru: Yes. And I shall go prepare to become the Happy Phantom Thief.
 Misaki: ... Hey, suit people? Are any of you around?
 Misaki: ... I have a bit of a request...
-(Black cut)
+(Black transition)
 (Background change)
 Happy Phantom Thief (Kaoru): Fufu, it seems I am the only one here.
 Happy Phantom Thief (Kaoru): ... This beautiful full moon shall now be mine for the taking, Happy Detectives.

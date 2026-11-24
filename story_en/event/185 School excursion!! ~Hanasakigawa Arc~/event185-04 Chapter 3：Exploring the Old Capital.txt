@@ -44,7 +44,7 @@ Aya: Yeah, yeah! Apparently, you can even try your hand at making a simple cup o
 Chisato: I wonder if those more spacious tables are used for that purpose. Since we're here, why don't we all give it a try?
 Aya: Agreed! Besides, we have Kanon-chan with us, who is a part of the tea ceremony club. Master, please teach us how to do it!
 Kanon: Fueee~, don't call me that~.
-(Black cut)
+(Black transition)
 Chisato: So, I should use about this much strength... Phew. Is this how it's done?
 Kanon: Amazing! That was perfect, Chisato-chan!
 Chisato: That's because you were so good at teaching, Kanon. Thanks to you, I was able to make this cup of tea.
@@ -69,5 +69,5 @@ Chisato: I would love to read it once you're done.
 Rinko: I'm also... looking forward to reading it...
 Aya: Okay! I'll try my best!
 Sayo: The effort to change... and the effort to stay the same... I think that is a very profound topic.
-(Black cut)
+(Black transition)
 (Background change)

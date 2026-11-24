@@ -38,10 +38,10 @@ Misaki & Kanon: Today?!
 Kokoro: Yeah! It's on my mind now!
 Kokoro: Let's go already, guys! Misaki, tell Michelle to come too!
 Misaki: Huh?! Already...? Seriously~?!
-(Black cut)
+(Black transition)
 (Background change)
 Misaki: I'm telling you, this is too sudden!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Happy Happy Island]
@@ -90,7 +90,7 @@ Misaki: Those two have unbelievable stamina...
 Kokoro: Hey, Hagumi. Do you think Michelle would like this seashell?
 Hagumi: I bet she would! I mean, it's so pretty. She might even break into a happy dance.
 Kokoro: Well, it is a super nice shell! I'd dance along with her!
-(White cut)
+(White transition)
 Kokoro: ... Huh? There's something shiny over there. What is it?
 Hagumi: What's wrong, Kokoron? Is there something in the sea?
 Kokoro: Hmm... Ah!
@@ -133,4 +133,4 @@ Hagumi: And we can still make many, many more, Kano-chan-senpai! After all, summ
 Misaki: Ah, you're right about that. We only just had our end-of-term ceremony today.
 Kokoro: Starting tomorrow, let's have loads of fun, play lots of shows, and have a summer full of smiles!
 Kanon, Hagumi, Misaki & Kaoru: Okay! Yeah!
-(White cut)
+(White transition)

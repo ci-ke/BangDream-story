@@ -16,7 +16,7 @@ Saya: Your tie's crooked, by the way.
 Saya's Dad: Th-thanks.
 Homeroom Teacher: Thank you for waiting, Yamabuki-san. Please come in now.
 Saya: Okay. Let's go.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Class 2B]
@@ -34,7 +34,7 @@ Homeroom Teacher: Fufu.
 Saya: ...? Did I say something strange?
 Homeroom Teacher: No, it's just that you took the longest to submit your future plans sheet... But at the same time, your reply sounded the most confident... It just seemed very like you.
 Saya: It did? Fufu, well, thank you very much.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]
@@ -52,8 +52,8 @@ Saya: Not for me. It's been a really long five years on my end because so much h
 Saya: ... We went down this very same path on the way home all those years ago, though, huh?
 Saya's Dad: ... You remember the bars at that park?
 Saya: Hm?
-(White cut)
-(CG insert: card_normal_1673)
+(White transition)
+(Illustration: card_normal_1673)
 Saya's Dad: Back when you were in second grade, you asked me for help because you were so frustrated you couldn't do kickovers. That park is where we went to practice.
 Saya: Seriously? I don't remember at all.
 Saya's Dad: Yup. You practiced so hard that your hands became all calloused... I told you to stop, but you refused to listen. You said you weren't going home until you could.
@@ -61,7 +61,7 @@ Saya: Ahaha... Something like that happened? Sounds like I was one stubborn kid 
 Saya's Dad: That wasn't all either... You were stubborn and always had to have your way...
 Saya: Oh...
 Saya's Dad: We kept going to the park day after day... I still clearly remember the smile you had on your face when you finally managed to do it.
-(White cut)
+(White transition)
 (Background change)
 Saya: ... I guess that means we've walked down this path together quite a bit.
 Saya's Dad: Uh-huh... Wonder how many more times we'll get to do this side by side.
@@ -79,9 +79,9 @@ Saya's Dad: From Kasumi-chan and the rest of the gang? Go ahead and join them.
 Saya: Alright, thanks. I might be a bit late though. Is that okay?
 Saya's Dad: Yeah. Make sure you have a good time.
 Saya: I will. Alright, see ya, Dad!
-(White cut)
+(White transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 Saya: Pant... Pant...! Ah, Kasumi? Yeah, I'm running... Should be there soon.
 Saya: The lyrics? Yeah, I have them. Don't worry, I'd never lose them. I actually had them in my pocket the whole time I was talking with my dad...
@@ -89,4 +89,4 @@ Saya: Ah...! Hold on...
 Saya: (A part-time job magazine...)
 Saya: (My own path and very first step... Alright, I'll grab a copy.)
 Saya: Ah, sorry... I'm fine. I'll tell you all about it once I'm there. Okay, see you soon!
-(White cut)
+(White transition)

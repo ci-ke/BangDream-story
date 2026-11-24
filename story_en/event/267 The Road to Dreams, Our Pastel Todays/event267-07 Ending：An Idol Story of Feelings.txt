@@ -34,7 +34,7 @@ Aya: Right. That story isn’t something idols weave on their own.
 Aya: Fans and idols support each other like this, sharing energy and happiness back and forth, and that goes on and on...
 Aya: That’s what makes the story sparkle and shine...!
 Aya: It’s amazing... This view is so beautiful, I don’t think I’ll ever forget it...
-(White cut)
+(White transition)
 (Background change)
 Nao: Congrats on making it to the finals, everyone.
 Eve: Nao-san...! Thank you so much!
@@ -51,7 +51,7 @@ Audience Member: Pastel＊Palettes! Pastel＊Palettes!
 Aya: Huh!? From the audience...?
 Nao: Getting an encore after the results? That’s unheard of. But it just means the fans want more. ...Go on, everyone.
 Aya: Right!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Several Weeks Later]
@@ -75,16 +75,12 @@ Chisato: Who knows. When we parted ways, all she said was “Call me again if yo
 Hina: But she did look kind of sad, didn’t she? Nao-san’s gotten way easier to read these days.
 Maya: Totally. When she said she’d finally figured out what she wanted to do, she had such a confident look on her face.
 Aya: What she said to us at the very end was really lovely, too.
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Nao: Reaching Budokan takes extraordinary effort~. The road is harsh and steep... But I’m placing my hopes on Pastel＊Palettes’ future.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Aya: —Right!?
 Eve: Those words from Nao-san really encouraged me, too. TIS isn’t the only road that leads to Budokan, after all!
@@ -108,5 +104,5 @@ Chisato: Aya-chan, we still have plenty of time, so no need to run!
 Maya: Fufu, she’s totally fired up, huh.
 Eve: Chisato-san, let’s go!
 Chisato: Geez, now everyone’s getting into it... I guess I’ve got no choice. Fufufu.
-(White cut)
+(White transition)
 (Background change)

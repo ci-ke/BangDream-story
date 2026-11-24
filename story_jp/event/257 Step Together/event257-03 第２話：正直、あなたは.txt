@@ -36,7 +36,7 @@ event257-03 第２話: 正直、あなたは
 ナオ: ……うん、そうだね
 ナオ: よっし、それじゃ急ぐぞ〜〜っ！ しっかり掴まってろ〜〜
 千聖: あ、あの、安全運転でおね―― きゃあああっ！？
-(Black cut)
+(Black transition)
 (Background change)
 
 [数日後]
@@ -73,5 +73,5 @@ event257-03 第２話: 正直、あなたは
 麻弥: どうしました彩さん？
 彩: いいこと思いついた！　こういうのどうかな？
 彩: あのね――
-(Black cut)
+(Black transition)
 (Background change)

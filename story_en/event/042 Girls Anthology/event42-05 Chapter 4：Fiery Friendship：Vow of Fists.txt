@@ -15,13 +15,13 @@ Tomoe: Things like "bonds," "comradery" and "friendship" all come to mind, but..
 Tsugumi: Sure! If you're okay with something like the last one, I can help!
 Tomoe: Yeah. Thank you, Tsugu. I'm counting on you!
 Moca: Hm~... Friendship, bonds, passionate fights, and overcoming obstacles, huh~?... Alright, let's just give it a shot.
-(White cut)
+(White transition)
 (Background change)
 Ran: ... This feud with Hanasakigawa's been going on for a while, right? Why are we even fighting, anyway?
 Tsugumi: I heard it's a super old feud. No one seems to know what started it, but it just keeps going... It's weird.
 Moca: Well, the top fighters from each school are gonna be duking it out to put an end to things, right~? Maybe peace is closer than we think~.
 Ran: ... Let's hope so.
-(White cut)
+(White transition)
 
 [A Few Days Later]
 
@@ -45,7 +45,7 @@ Tsugumi: Wait... Even if you have gotten stronger, it's going to be really dange
 Tomoe: I'll be fine~. Just leave it to me. Besides, you're all the reason I wanted to get stronger in the first place. So... let me protect you!
 Ran: Tomoe... I'll never forgive you if you lose.
 Tomoe: Haha, okay, okay~. I promise, with these fists of mine, I will protect everyone.
-(White cut)
+(White transition)
 (Background change)
 Sayo: ... I heard your top fighter turned tail and ran. Are you their replacement? Oh well, not that it matters. It may be out of the ordinary, but I shall allow it.
 Tomoe: Thanks, 'ppreciate it. Hope you don't take this the wrong way, but I'm winning this fight.
@@ -54,12 +54,12 @@ Sayo: Once I win, Haneoka will be under Hanasakigawa's control, and there will b
 Tomoe: Hey, I like your idea, but... what do you say about having me be the winner instead?
 Sayo: Hmph... Looks like there's no reasoning with you. Alright, shall we begin? Come at me with everything you've got.
 Tomoe: That's exactly what I wanted to hear!
-(White cut)
+(White transition)
 (Background change)
 Ran: ... So far this is the best story yet.
 Himari & Tsugumi: Tomoe... Be careful...! Tomoe-chan... Be careful..!
 Ran: Whoa, you guys are really getting into it... Wait, Tsugumi, aren't you supposed to be helping tell the story?
-(White cut)
+(White transition)
 (Background change)
 Himari: Such power...! Tomoe, you've got this!!
 Sayo: Huff, puff... You've done well. However... I'm putting an end to this! Hiyah!
@@ -67,7 +67,7 @@ Tomoe: Urgh...! What a fast punch! But you won't get me that easily!
 Sayo: ...! She dodged?! I put too much force into it...! I can't stop...!
 Tomoe: ...! No! At this rate, Himari is-!
 Himari: Huh? Kyaaa!
-(White cut)
+(White transition)
 Himari: ... Hm? There's... no pain...?
 Tomoe: Ngh...
 Himari: T-Tomoe! You took the hit... For me...?!
@@ -76,7 +76,7 @@ Ran: ...! Tomoe... You're wounded...
 Moca: Yeah... You can't keep fighting like this... Forget the fight. With a wound that bad, if we don't do something, Tomoe might...
 Himari: S-stop it...! I don't want to hear it! C'mon, Tomoe... Please! Don't go, Tomoe!
 Himari: Don't leave me, Tomoe... Tomoe~!!
-(White cut)
+(White transition)
 (Background change)
 Himari: Tomoe~! Don't go! Stay here with me, please~!
 Tsugumi: H-Himari-chan! It's just a story! Tomoe-chan's fine, see?

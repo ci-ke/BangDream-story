@@ -57,7 +57,7 @@ Tomoe: Now, the shows about to start! C'mon, everyone! Let's roll!
 Himari: I think she just weaseled her way out of that one...
 Tsugumi: Fufu. Well, it's no big deal, right?
 Ran: Alright, guys. You know what to do. Same as always.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Stage]
@@ -65,4 +65,4 @@ Ran: Alright, guys. You know what to do. Same as always.
 Ran: ...
 Ran: ... Okay.
 Ran: Here's the first song we prepared for you all.
-(White cut)
+(White transition)

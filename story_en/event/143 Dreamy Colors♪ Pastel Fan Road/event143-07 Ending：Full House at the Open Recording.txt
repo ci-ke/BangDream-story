@@ -33,7 +33,7 @@ Eve: Now, I would like to introduce today's guest. It's Pastel＊Palettes~!
 Chisato, Aya, Maya & Hina: Hello!
 Aya: Let's have fun today, Eve-chan.
 Eve: Of course! Now, please listen to our new song.
-(Black cut)
+(Black transition)
 Eve: Thank you very much! What did everyone think of that?
 Fans: It was the best!
 MASKING (Masuki): Maya-saaan! You rock!
@@ -44,7 +44,7 @@ LAYER (Rei): I've done backup for idols before, but Pastel＊Palettes are amazin
 LOCK (Rokka): Yes~! My heart is pounding~!
 Eve: We will now begin broadcasting. And we'll start with your favorite segment~!
 Eve, Aya, Chisato, Hina & Maya: Pastel＊Palettes Heart, Soul, and Spirit! Bang!
-(Black cut)
+(Black transition)
 Eve: Thank you for all of your letters! Special All Day＊Bushido stickers will be sent out to all listeners whose letters were read on air today♪
 Chisato: Eve-chan, you've gotten very good at hosting. All your hard work must have paid off.
 Eve: Ehehe, thank you!
@@ -70,5 +70,5 @@ CHU² (Chiyu): Hey, PAREO! You're being too loud!
 PAREO (Reona): Sorry, CHU²-sama! Ufufu. Ah~, I'm blushing!
 Eve: Please keep supporting us!
 PAREO (Reona): Of course! I will support you for the rest of my life! My love for Pastel＊Palettes is eternal~!
-(White cut)
+(White transition)
 (Background change)

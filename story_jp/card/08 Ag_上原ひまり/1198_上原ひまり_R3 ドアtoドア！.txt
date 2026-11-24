@@ -25,15 +25,11 @@ Gacha phrase: 女の子は欲張りなものなんだよー
 蘭: だって実際住みづらそうだし……
 モカ: 蘭は現実的だからね～。 ではでは次のページは……おお、雪山だー
 ひまり: （あれ……？　この雪山……）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 モカ: 『アルプス山脈の山々』だって。 雪山登山かー、やってみたら面白いのかね～
 蘭: あたしはあんま興味ないけど、 ひまりや巴なんか、行ってみたいとか言いそう……
@@ -59,16 +55,12 @@ Gacha phrase: 女の子は欲張りなものなんだよー
 モカ: いいねー、 オアシス目指してのんびりラクダ乗ってみたいな～
 蘭: え……こんなところに行ったら干からびそうなんだけど……
 ひまり: （干からびる……ハッ！？）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 ひまり: （砂漠……水……そしてパン……！！）
 ひまり: 砂漠で大量のパンなんて食べられないよぉ……！！
 蘭: ひまり……？ 砂漠に大量のパンって……え、なに？
@@ -80,7 +72,7 @@ Gacha phrase: 女の子は欲張りなものなんだよー
 蘭: まったく…… ほら、ひまりも行こう
 ひまり: あ、うん……！
 ひまり: （……さっき浮かんだ景色、なんだったんだろう？）
-(Black cut)
+(Black transition)
 
 
 <フォーチュン・ドリーム>

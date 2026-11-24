@@ -19,7 +19,7 @@ event218-01 オープニング: 新学期を迎えて
 モカ: モカちゃんはたんていさんになる～
 モカ: らんちゃんは～？
 らん: あ、あたしは……
-(Black cut)
+(Black transition)
 (Background change)
 
 [羽丘女子学園 3-A教室]

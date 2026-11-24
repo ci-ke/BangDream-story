@@ -29,7 +29,7 @@ Nanami: Fu, fu, fu. That's because my wild side keeps getting stronger and stron
 Toko: My wild side is totally getting up there too! In fact, why don't we have a competition to see who can start a fire first?
 Tsukushi: There's nothing to start a fire with anyway. We've finished preparing the food, so help us carry it.
 Nanami: Yay~, food~. I'm starving~.
-(Black cut)
+(Black transition)
 (Background change)
 All: Thank you for the food~!
 Nanami's Dad: Sure, dig in.
@@ -66,5 +66,5 @@ Nanami's Dad: Now now. To tell you the truth, whenever Naa-chan's been painting 
 Nanami: I told you~, that's enough~.
 Mashiro: Fufu. That's kinda cute of you, Nanami-chan.
 Nanami: Shiro-chan~... Ugh~.
-(Black cut)
+(Black transition)
 (Background change)

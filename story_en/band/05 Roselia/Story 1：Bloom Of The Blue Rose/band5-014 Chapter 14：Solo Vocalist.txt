@@ -16,7 +16,7 @@ Ako: What? Really?! Yay~! We have to get to the studio! I want everyone to see i
 Rinko: Okay... I... I really hope you like it...
 Ako: An outfit you made, Rin-rin? Of course I'm gonna like it! I can't believe we're finally getting our band costumes together! I'm getting all fired up!
 Ako: ... Hmm? Is that...?
-(Black cut)
+(Black transition)
 (Background change)
 Yukina: ......
 Rinko: A-Ako-chan... We should stop this...
@@ -29,7 +29,7 @@ Ako: Maybe she's being threatened or something. Maybe she's confronting a stalke
 Rinko: Ako-chan...! She's... going to hear you...
 Ako: Ack. They went into that fancy hotel. We've gotta go in after them!
 Rinko: I... I don't think we... can...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hotel Lounge]
@@ -59,7 +59,7 @@ Ako & Rinko: ......
 Ako: We... shouldn't tell them about what we saw... should we...?
 Rinko: If Yukina-san is... headed there now... maybe she will tell us all... herself...
 Ako: Y-yeah... Maybe... I'm sure we just misheard or something anyway. Come on, let's get to the studio!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]

@@ -36,15 +36,15 @@ event286-02 第１話: 捕獲作戦開始！
 そよ: 『楽奈ちゃん見つけた！　からの尾行中！』
 そよ: ……だって。当分ここには来なさそう
 立希: はぁ……
-(Black cut)
+(Black transition)
 (Background change)
 燈: 楽奈ちゃん……速い……！
 愛音: 何で……？ 何であんな細い道通れるの……？
-(Black cut)
+(Black transition)
 (Background change)
 燈: …………
 愛音: あれー？　絶対この公園に入っていったのにー……
-(Black cut)
+(Black transition)
 (Background change)
 燈: はぁ、はぁ……
 愛音: ちょっ、ともりん？　大丈夫？

@@ -7,7 +7,7 @@ The start goes smoothly, but unlucky twists gradually put Pastel＊Palettes on t
 Host: Next up is the segment “Link It☆Five Star!” Each of the five members will be responsible for one character, and together you’ll take on quizzes where the answers are five letters long!
 Host: Pastel＊Palettes did amazing in the fast-answer round—how confident are you all when it comes to teamwork?
 Aya: Of course! Our hearts are always one!
-(Black cut)
+(Black transition)
 Host: Too bad, the answer was “Hyacinth”! That’s three wrong answers in a row~!
 Aya: What~!?
 Host: Looks like the guest team’s hearts are united... but their answers sure aren’t~.
@@ -35,7 +35,7 @@ Aya: I totally knew it, but all I could think of was “something spicy”...
 Host: The guest team had a great start, but the gap between them and second place has really closed in now~.
 Aya: Ugh, sorry everyone!
 Chisato: It’s fine. We can make up for it in the next round.
-(Black cut)
+(Black transition)
 Host: We’re entering the second half of the show! In the “Draw It☆Illustration Star!” segment, you’ll convey quiz answers through your drawings!
 Eve: So that means even if we know the answer, we’ll have to be able to draw it too!
 Host: Exactly! Now then, I’ll draw a slip to decide who will be in charge of the illustrations for the guest team!
@@ -62,7 +62,7 @@ Chisato: Come on, everyone, it’s not something you need to agonize over this m
 Host: Oops, no hints allowed~. But it looks like you’re having a bit of trouble, so... this time, we’ll count it as correct if even one of the four of you gets it right!
 Chisato: I’m counting on you all...!
 Aya: Hmm...
-(Black cut)
+(Black transition)
 (Background change)
 Host: Okay, time’s up! Reveal your answers all at once!
 Aya: “Cat!”

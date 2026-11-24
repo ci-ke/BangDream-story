@@ -35,7 +35,7 @@ Nanami: Or maybe Toko-chan's wild side awakened again!
 Tsukushi: Fufu, that sounds possible. She's probably exploring.
 Nanami: Exactly. Rui-rui is there too, so there's nothing to worry about. All we have to do is wait~.
 Tsukushi: Let's do that then!
-(Black cut)
+(Black transition)
 Nanami: Whoa, a bush warbler chirped~! It really feels like spring now~.
 Tsukushi: You're right! I wonder where it is.
 Nanami: It's funny. We don't realize how the signs of spring are all around us.
@@ -52,7 +52,7 @@ Nanami: Ahaha, you have signs of spring all over you~.
 Tsukushi: Hey~, you gave me a fright. It's not good to blow stuff towards people.
 Nanami: Okay. I'm sorry~...
 Tsukushi: Fufufu. Thank you, though. I got to enjoy the beauty of spring. In return, here...
-(White cut)
+(White transition)
 (Background change)
 Nanami: Huh...? Wow, a flower crown~! It's so cute~!
 Nanami: Fufu, thank you, Tsu-chan!
@@ -60,7 +60,7 @@ Tsukushi: I wanted you to enjoy the beauty of spring, too.
 Nanami: Oh~! Fufufu. I wanna wear this flower crown all day~!
 Tsukushi: I-I didn't think you'd like it that much. It's easy to make. Do you want me to show you how?
 Nanami: Yes, please~! I've gotta gather lots of white clovers.
-(White cut)
+(White transition)
 (Background change)
 Toko: We're back~!
 Tsukushi: Oh, welcome back, guys! What took you all so long...? Wait, Mashiro-chan, are you okay...?
@@ -86,5 +86,5 @@ Toko: Alrighty~. Let's gather as many flowers as we can! C'mon, Shiro!
 Mashiro: W-wait, Toko-chan!
 Nanami: (Having fun with everyone like this is making my heart spring to life~.)
 Nanami: (Oh, I found another sign of spring♪)
-(Black cut)
+(Black transition)
 (Background change)

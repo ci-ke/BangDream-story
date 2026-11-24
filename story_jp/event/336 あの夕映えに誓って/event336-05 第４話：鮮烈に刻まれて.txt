@@ -39,7 +39,7 @@ event336-05 第４話: 鮮烈に刻まれて
 ひまり: 買いに！？　楽器屋さんに！？　今から！？
 蘭: 今すぐ！
 巴: お……おおーっ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [文化祭ライブ 舞台袖]
@@ -68,7 +68,7 @@ event336-05 第４話: 鮮烈に刻まれて
 文化祭実行委員: Afterglowさーん、出番だよー！
 蘭: よし……行こう！
 巴: ああ……！
-(Black cut)
+(Black transition)
 (Background change)
 蘭: …………っ！
 蘭: （思ったより、人いる。 み、みんな……）
@@ -94,5 +94,5 @@ Afterglow: ――……♪
 蘭: （今が……一番楽しい！！）
 観客: わああああーっ！！
 蘭: ――……ありがとうございましたっ！ Afterglowでした！
-(White cut)
+(White transition)
 (Background change)

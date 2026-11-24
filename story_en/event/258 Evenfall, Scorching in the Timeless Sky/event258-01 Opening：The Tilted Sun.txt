@@ -11,7 +11,7 @@ Himari: Yeah, thanks for your hard work!
 Moca: Good work--.
 Himari: Then, let's get together in 10 minutes and practice again.
 Ran: Okay.
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Lobby]
@@ -19,11 +19,9 @@ Ran: Okay.
 Tsugumi: ... Haa.
 Tsugumi: (G.B.T. finals are less than a week away.)
 Tsugumi: (We've been practicing together as much as possible, and the quality of the performance itself may be improving, but...)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Ran: Maybe, in order to reach the best live performance, we need more than just a cool performance, don't we?
 Tomoe: Yes, yes, that's what I mean! We've been running without knowing what the best live performance is!
 Tsugumi: I see... If we're cool, we believed we'd get there someday, and we didn't have a concrete idea of what kind of live show it would be.
@@ -31,10 +29,8 @@ Tomoe: So, why don't we seriously think about that first? What is the "best" per
 Moca: Just like the weather changes the next day depending on the color of the sunset, we might be able to change the future if we can figure it out~.
 Tomoe: Yeah. If we can find the true "best", we may be able to find our own answer.
 Tomoe: I mean, we've got to find it! I don't want to think about breaking up before we find the best.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Tsugumi: (We've been searching for it ever since then, but we haven't found what the best performance is.)
 Tsugumi: (We might end up breaking up just like that, but...)
@@ -54,7 +50,7 @@ Tsugumi: I agree. We have to make it a good final, right?
 Himari: Right, Tsugu. I won't let Afterglow end. Let's do our best together!
 Tsugumi: Yeah...!
 Moca: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]

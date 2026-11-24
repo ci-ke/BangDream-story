@@ -46,7 +46,7 @@ Nanami: (... I never wanted her to find out... And now she knows...)
 (Background change)
 : Normal people wouldn't be able to do that... You really are different.
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 Nanami: (It's the same as before... I'm going to end up alone again...)
 Toko: S-seriously...?
@@ -68,5 +68,5 @@ Toko: Actually, why do you wanna keep it a secret in the first place?
 Nanami: It's because... I don't want to become alone again...
 Toko: Alone?
 Nanami: ... You see...
-(Black cut)
+(Black transition)
 (Background change)

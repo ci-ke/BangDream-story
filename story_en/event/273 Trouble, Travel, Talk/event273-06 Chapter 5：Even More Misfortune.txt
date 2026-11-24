@@ -21,11 +21,11 @@ Rinko: I messaged Ako-chan and the others to say we’re having lunch... but it 
 Lisa: What!?
 Sayo: That’s odd. They’ve been responding right away until now...
 Lisa: Don’t tell me...!
-(Black cut)
+(Black transition)
 (Background change)
 Ako: I’ve got a power bank with me.
 Lisa: Really? Lifesaver~.
-(Black cut)
+(Black transition)
 (Background change)
 Lisa: Ah! I still had the power bank! That means... Ako’s phone must’ve died!
 Rinko: That seems highly likely...
@@ -34,7 +34,7 @@ Rinko & Sayo: Imai-san!
 Lisa: We can’t check their route like this, and we can’t even contact them if something happens!
 Sayo: Calm down! If we can’t reach them, all we can do is wait.
 Lisa: But...! Ako...! Yukina...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Local Eatery]
@@ -51,7 +51,7 @@ Ako: My phone’s dead...
 Yukina: The clock in the shop says... oh no.
 Ako: We’re past the time I set the alarm for!
 Yukina: Let’s hurry to the station!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Countryside Road]

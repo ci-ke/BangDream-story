@@ -7,7 +7,7 @@ After a successful concert, Toko suggests Morfonica performs at CiRCLE next...
 [Live House - Stage]
 
 Mashiro: Pant, pant... Thank you very much! We are Morfonica!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Live House - Dressing Room]
@@ -51,13 +51,13 @@ Toko: That's the same thing!
 Tsukushi: Ugh...
 Toko: Actually, why are you even scared? Wouldn't it be awesome to hear the same cheers we got today, but at CiRCLE? Don't you get excited just imagining it?
 Mashiro: Being cheered on like today at CiRCLE...
-(White cut)
+(White transition)
 (Background change)
 Mashiro: ... Ah...
 Toko: Right? Doesn't that get you fired up?
 Mashiro: Yeah. The room is all shiny and sparkly...
 Nanami: Oh~, I see it too... Everyone's waving their glow sticks for us~.
-(White cut)
+(White transition)
 (Background change)
 Toko: Then all we can do is go see that scenery for real, right? It'd be such a shame to give up just because you're scared!
 Tsukushi: I guess you do have a point...

@@ -17,7 +17,7 @@ Aya: Yep, you look lost in thought walking around like that... Is something trou
 Arisa: Ah, umm...
 Arisa: (Oh, maybe Aya-senpai would know... a trick to emceeing...)
 Arisa: E-excuse me! Aya-senpai, can I have a bit of your time?
-(Black cut)
+(Black transition)
 Aya: Ohh, you're taking turns emceeing! That sounds really fun!
 Arisa: Yes, Rimi is going to emcee next time, and she's trying her best to prepare for the show.
 Arisa: I wanted to show my support so I gave her a little advice, but I'm worried it wasn't useful...
@@ -31,10 +31,10 @@ Aya: Second, I try to speak with sincerity. You can't touch people's hearts if y
 Arisa: Interesting... Don't stutter... Be sincere...
 Aya: Ah! Another thing I do is use a catchphrase! They make you feel more approachable and grab the audience's attention!
 Arisa: Right, a catchph— A catchphrase?! For Rimi...?
-(White cut)
+(White transition)
 (Background change)
 Rimi: My love is sweeter than a chocolate cornet♪ I'm Rimi Ushigome, the bassist of Poppin'Party♪
-(White cut)
+(White transition)
 (Background change)
 Arisa: ... N-no, no, no! A catchphrase is a bit much...!
 Aya: Really~? I think they're neat.
@@ -45,11 +45,11 @@ Aya: What could it be~? You're known for your cool basement... and you play the 
 Arisa: Y-you really don't need to put that much thought into it!
 Aya: I've got it! I'm the basement princess and keyboardist, Arisa Ichigaya♪ What do you think?!
 Arisa: U-umm...
-(White cut)
+(White transition)
 (Background change)
 Arisa: I'm the basement princess and keyboardist of Poppin'Party, Arisa Ichigaya♪
 Arisa: I'll stash your heart away♪
-(White cut)
+(White transition)
 (Background change)
 Arisa: ... N-no, no, no, no! Not a chance! What even is a basement princess anyway?!
 Arisa: Rimi and I aren't idols, so I don't think we need catchphrases...!
@@ -57,7 +57,7 @@ Aya: Aww~. You think so~? You're both cute, so I think you could pull it off~.
 Arisa: Well, whether we can pull it off or not isn't really the issue...
 Aya: Ah! Then how about this one...?!
 Arisa: Th-there's more?!
-(Black cut)
+(Black transition)
 (Background change)
 
 

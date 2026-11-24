@@ -44,7 +44,7 @@ event321-02 第１話: ぎくしゃく！？
 沙綾: ど、どうだろう……？　悪いことじゃない気はするけど……
 有咲: …………
 香澄: …………
-(Black cut)
+(Black transition)
 (Background change)
 
 [１週間後]
@@ -55,7 +55,7 @@ event321-02 第１話: ぎくしゃく！？
 有咲: わりぃ、ちょっと購買寄ってくから
 香澄: あっ……うん…… ……
 沙綾: ……う～ん。これは、ちょっと心配だなぁ
-(Black cut)
+(Black transition)
 (Background change)
 
 [花咲川女子学園 校舎裏]
@@ -82,5 +82,5 @@ event321-02 第１話: ぎくしゃく！？
 りみ: そうだ、それなら……
 たえ: りみ、何か思いついたの？
 りみ: えっとね、例えば、こういうのはどうかな……？
-(Black cut)
+(Black transition)
 (Background change)

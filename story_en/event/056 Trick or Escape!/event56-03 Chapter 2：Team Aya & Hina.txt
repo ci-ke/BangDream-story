@@ -18,7 +18,7 @@ Chisato: I'm with Hina-chan on this one. I think they're splitting us into teams
 Eve: As they say, "Nothing ventured, nothing gained"! Even though we've been separated, we have to do what we can to get the golden jack-o'-lanterns and join back up!
 Aya: Y-yeah! Absolutely! I have Hina-chan with me, so we'll be fine over here! ... O-of course, I'll try to help, too!
 Eve: Aya-san and Hina-san,  may the fortunes of war be with you!
-(Black cut)
+(Black transition)
 Aya: A-anyway, we should get down to cracking this case and join back with the others as soon as possible!
 Hina: Yeah, but... there's a certain vibe to this room. Feels to me like it's a study?
 Aya: Wow, there are a lot of portraits on the wall!
@@ -27,7 +27,7 @@ Aya: What? You know who all of them are?
 Hina: Huh? Of course! There are even pictures of them in the school's music room!
 Aya: Well, I only really know Beethoven and Bach... The others are a mystery to me... Huh?! Hey, Hina-chan, look over there! There's one that's completely blank!
 Hina: Oh, you're right. That's probably the puzzle we have to solve.  Let's go check it out!
-(Black cut)
+(Black transition)
 Aya: Oh, look! There's a message card stuck in the picture frame!
 Hina: Whoa, awesome! Well done, Aya-chan! You're really fast at finding these message cards! I can't really comment on anything else, though...
 Aya: Ngh... But neither can I... Anyway, let's see what it says.
@@ -42,7 +42,7 @@ Aya: S-Sayo-chan?!  I-I really don't think think that's a possibility...
 Hina: Ahaha, I'm just kidding! There's probably a hint somewhere in the room.
 Hina: Which means... Aya-chan, you're up! If there's one thing you're good at, it's finding stuff.
 Aya: Hina-chan... Why do you have to put it that way...?
-(Black cut)
+(Black transition)
 
 [5 Minutes Later]
 
@@ -58,7 +58,7 @@ Hina: See, I knew it would be an important clue! We're in Jack O. Lantern's stud
 Aya: A  jack-o'-lantern...?!
 Hina: Yup, that must be it! Alright then, I'll get to drawing!
 Aya: Yes, please!
-(Black cut)
+(Black transition)
 
 [5 Minutes Later]
 

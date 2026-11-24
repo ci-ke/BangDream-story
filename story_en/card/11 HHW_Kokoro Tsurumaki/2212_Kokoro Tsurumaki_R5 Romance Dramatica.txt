@@ -29,7 +29,7 @@ Kokoro: That sounds like such a wonderful story! Now I want to read it too!
 Kaoru: I thought you might say that. I was actually hoping to do a bit of reading practice for rehearsal.
 Kaoru: I’ll play the writer’s role—would you read the princess’s lines for me?
 Kokoro: Of course! Let’s get started right away!
-(Black cut)
+(Black transition)
 Kaoru: ...“My lady. I must bid you farewell.”
 Kokoro: “Why would you say something like that?”
 Kokoro: “I don’t want to say goodbye to you!”
@@ -100,7 +100,7 @@ Kaoru: ...I see, so that’s it.
 Kaoru: Fufu, I never imagined you’d think so deeply about acting, Kokoro...
 Kaoru: Thank you, Kokoro. With this, I’m sure we’ll have a wonderful rehearsal.
 Kokoro: No need to thank me! Now, let’s begin!
-(Black cut)
+(Black transition)
 Kokoro: Kaoru~! Is this spot okay~!?
 Kaoru: Yes, that looks perfect.
 Kaoru: The princess stands near the top of the stairs... and the freelance writer gazes up from below...
@@ -136,5 +136,5 @@ Kokoro: Hmm? Did I say something strange?
 Kokoro: But look—you’re finally smiling again, Mr. Writer!
 Kaoru: Yes... thanks to you, my princess.
 Kaoru: You truly are a princess who can turn even tragedy into a happy ending.
-(White cut)
+(White transition)
 (Background change)

@@ -14,7 +14,7 @@ Hagumi: It's our chance to gather up more power!
 Eve: Here we go, everyone!
 Tae, Hagumi & Eve: Hnghhh~...!
 LOCK (Rokka): P-please finish it quickly~!
-(Black cut)
+(Black transition)
 LOCK (Rokka): Pant, pant... The doves kept closing in on me one after another... This'll probably show up in my nightmares...
 Ako: They're gone now, so you're okay, Rokka!
 Hagumi: Rokka, you were really popular among the doves! Thanks to you, we were able to gather a lot of power!
@@ -23,7 +23,7 @@ Tae: LOCK, you're so cool. I had no idea you're a dove whisperer.
 LOCK (Rokka): N-no! I'm not a dove whisperer!
 Tae: Huh? It's really lively across the way. I can even hear festival music.
 Hagumi: Ah! The lion dance procession has started! Let's go, you guys!
-(Black cut)
+(Black transition)
 Ako: Wow~. There's a portable shrine and even people drumming taiko and playing flutes!
 Eve: There are two lions, so this is a splendid procession!
 LOCK (Rokka): But there are way too many spectators. There's a wall of people surrounding the lions.
@@ -36,7 +36,7 @@ Eve: Michelle-san does indeed make people smile, so we may be able to receive a 
 Tae: Michelle is amazing. I want her to bite my head right now.
 Hagumi: Okay~. Follow me, everyone! Michelle's helping out downtown today!
 LOCK (Rokka): P-please wait a minute! Michelle-san will be startled if we all just show up~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]
@@ -65,7 +65,7 @@ Hagumi, Tae & Eve: Hnghhh~.
 Michelle (Misaki): Ummm~... What is this?
 LOCK (Rokka): Pant, pant, pant... Ahh, I was a step too late~...!
 Saya: LOCK? What exactly is going on...?
-(Black cut)
+(Black transition)
 Saya: Ahahahaha! I see. You're on a journey to charge the charms with joyous power, huh~?
 Michelle (Misaki): So I was a substitute for the lion dance...
 Tae: No, you're not. You're Michelle.

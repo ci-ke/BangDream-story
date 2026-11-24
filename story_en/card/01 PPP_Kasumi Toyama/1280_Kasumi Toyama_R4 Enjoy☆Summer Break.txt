@@ -33,7 +33,7 @@ Saya: Yeah. Me too... I want to go to that beach again. One last time.
 Arisa: ... Ugh, fine then.
 Arisa: Okay, let's go there before we head home.
 Kasumi: Okay! Let's go to the beach, everybody!
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Beach]
@@ -55,7 +55,7 @@ Tae: Then we both went to sleep after that- Ah, that reminds me. You were talkin
 Arisa: Huh?!
 Kasumi: What?! What kind of things did she say? Tell me, tell me~!
 Tae: Yeah, well, she was talking about CiRCLE-
-(Black cut)
+(Black transition)
 Arisa: ... It's almost time to go.
 Rimi: Yes. We sure did have our fill of fun.
 Saya: Yeah... This was a really enjoyable vacation.
@@ -76,7 +76,7 @@ Kasumi: Come on, you too, Arisa! Let's all do it!
 Arisa: ... Ugh, fine then.
 Kasumi: Okay, here we go! Ready, go!
 Kasumi, Arisa, Rimi, Tae & Saya: Yodel-lay-hee-hoo!
-(White cut)
+(White transition)
 
 
 <Music That Brings Back Memories>

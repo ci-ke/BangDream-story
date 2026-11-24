@@ -97,7 +97,7 @@ Gacha phrase: Don't come here！
 まりな: ふふ、そっか
 まりな: ……あ、もうこんな時間。 私たち、そろそろ受付に戻るね。 チュチュちゃん、ごゆっくり
 チュチュ (ちゆ): 言われなくても。Bye
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE ロビー]

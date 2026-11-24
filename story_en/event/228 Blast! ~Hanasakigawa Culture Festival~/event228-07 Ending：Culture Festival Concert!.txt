@@ -31,7 +31,7 @@ Saya: Yeah! Watch the way I play the drums now.
 Natsuki: Mhm, I will.
 Kasumi: Alright~! Let's show everyone in the gym what the current Poppin'Party is all about! Here we go~...!
 Poppin'Party: Popipa! Pipopa! Popipapa! Pipopa~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Stage]
@@ -41,7 +41,7 @@ Poppin'Party: Poppin'Party!
 Kasumi: Are you enjoying the culture festival~?!
 Kasumi: And now, please listen to our song. The song where it all began.
 Poppin'Party: Star Beat!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Roof]
@@ -71,7 +71,7 @@ Kasumi: Yup! Sorry, I'll go now~!
 Arisa: ... Jeez~, she's rowdy until the end...
 Saya: But the culture festival turned out great because of that.
 Arisa: ... I guess.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Courtyard]
@@ -95,5 +95,5 @@ Kasumi: Wait, really?! Yay~! Let's eat them~!
 Eve: Fufufu, having snacks all to ourselves like this is making me feel somewhat like a rebel.
 Kasumi: Don't worry~. It's just a perk of being a committee member! A repayment for our hard work! It's a reward from the culture festival god!
 Eve: Indeed! Well then, let's go!
-(White cut)
+(White transition)
 (Background change)

@@ -18,7 +18,7 @@ Owner: I didn't come to hear you wag your tongue. Now, start playing.
 Owner: I'll have you know I have no intention of subjecting the audience to some half-hearted performance while I'm the adviser.
 Kasumi: Okay! We understand!
 Owner: Fufu... This takes me back to the stage at SPACE... Alright, let me hear your music.
-(Black cut)
+(Black transition)
 Kasumi: What did you think...?
 Owner: ...
 Owner: Let me ask you one thing. What did you do differently from your usual performances?
@@ -54,7 +54,7 @@ Owner: You expected me not to notice after heavily modifying the sound with a PA
 Owner: ... Try increasing the acoustic pressure tomorrow.
 Marina: Th-the acoustic pressure...?! Okay!
 Owner: That's all I have to say.
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE Café]

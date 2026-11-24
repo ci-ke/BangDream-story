@@ -49,7 +49,7 @@ MASKING (Masuki): Ohhh, you sure you don't want some black coffee?
 LAYER (Rei): Yeah. I at least want to drink what I like when I'm with everyone here.
 PAREO (Reona): Understood~♪ I shall add some honey to your warm milk, LAYER-san.
 PAREO (Reona): Everyone, please wait a moment while I prepare your beverages♪
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -67,4 +67,4 @@ LAYER (Rei): Oh, I think you're right. They do look familiar.
 MASKING (Masuki): ... So. What drink would RAS' LAYER like?
 LAYER (Rei): ... I think she would pick this one.
 LAYER (Rei): ... Ngh. It's so bitter~...
-(Black cut)
+(Black transition)

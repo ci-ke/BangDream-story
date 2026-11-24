@@ -32,7 +32,7 @@ Gacha phrase: そうなんだ。 ありがとう、楽しみ
 蘭: ……そんなに飲みたいなら、一度家帰って お茶のパック持ってこようか？
 つぐみ: あ、それなら、みんなで蘭ちゃん家寄ってから うちに行こうよ！
 モカ: 蘭最高～。ありがと～～
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -75,5 +75,5 @@ Gacha phrase: そうなんだ。 ありがとう、楽しみ
 蘭: はい。えっとレジは――
 リサ: あ、待って！ クッキーに使う材料も買わないといけないんだった
 蘭: ふふ、付き合いますよ
-(Black cut)
+(Black transition)
 (Background change)

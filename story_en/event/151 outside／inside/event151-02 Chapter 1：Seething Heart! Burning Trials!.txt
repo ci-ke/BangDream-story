@@ -16,7 +16,7 @@ MASKING (Masuki): You ain't wrong about that. If people weren't this tense, I wo
 LAYER (Rei): Agreed.
 Staff: Since everyone is present, I would like to begin the meeting.
 LAYER & MASKING: Okay.
-(Black cut)
+(Black transition)
 Staff: That covers the schedule. I'll be handing out everyone's scores, so please review them.
 LAYER (Rei): Thank you very much. Let's see what the bass part is like... Hm? This score...
 MASKING (Masuki): Whoa?! That's one hell of a difficult bass and chorus part you've been given right there!
@@ -26,7 +26,7 @@ MASKING (Masuki): What's it gonna be?
 LAYER (Rei): ... I'll do it. Please let me do it.
 Staff: Great! I saw RAS perform, so I had a feeling you've gotten good enough to handle it. Thank you.
 LAYER (Rei): Thank you very much. I'll do my best.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -61,7 +61,7 @@ MASKING (Masuki): What?! For real?! You should've said somethin'! That means I'v
 LAYER (Rei): Sorry. I didn't want to ruin your image of me... and I never really found the right moment to bring it up.
 MASKING (Masuki): That's a load of crap, and you know it...! I'm never gettin' you any drinks anymore!
 LAYER (Rei): I said I'm sorry, didn't I...? Fufu.
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Studio]

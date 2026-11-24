@@ -9,7 +9,7 @@ Saya is unsure what to do about Natsuki's request, but Tae has an idea.
 [Walking Home]
 
 Saya: Hmm~... What to do~...
-(White cut)
+(White transition)
 (Background change)
 Saya: Huh? You want us to write a song for you guys?
 Natsuki: Yeah.
@@ -19,7 +19,7 @@ Saya: I see... Well, having the same people doing the writing would do that, but
 Natsuki: That's why the idea came up that it'd be cool to maybe get you guys to write the song, but it looks like you're all busy, so no pressure or anything...
 Saya: All right... I'll see what everyone thinks.
 Natsuki: You will?! Thanks a bunch!
-(White cut)
+(White transition)
 (Background change)
 Saya: I know what I said, but... everyone is a little busy now... Hmm~...
 Tae: Ah, Saya.
@@ -28,7 +28,7 @@ Tae: I'm on my way to the station. I've got the urge to play the guitar. What ab
 Saya: Yeah...
 Tae: ...? Are you okay? It looks like something's on your mind.
 Saya: Well~, you see...
-(Black cut)
+(Black transition)
 Tae: Oh~! CHiSPA's song! That sounds so fun! Let's do it!
 Saya: I want to as well, but...
 Saya: I don't know about saying yes... Everyone's pretty busy...
@@ -43,7 +43,7 @@ Tae: It'll be fine. You know CHiSPA the best, and I wanna try writing a melody t
 Tae: Plus, it's not like we get the chance every day to do a song for another band. Let's give it a shot!
 Saya: True... All right, you've convinced me. Let's bring it up with everyone tomorrow.
 Tae: Yay~! Now you're talking!
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]

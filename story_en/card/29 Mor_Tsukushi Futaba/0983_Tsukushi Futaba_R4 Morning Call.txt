@@ -22,7 +22,7 @@ Tsukushi: Ugh, you're a hard nut to crack... By the way, I'd like to go to the b
 Rui: ... I do have plans to visit the bookstore.
 Tsukushi: See, even our destinations are the same! It's like a sign that we should go together, isn't it?
 Rui: ... Sigh. Do as you wish.
-(Black cut)
+(Black transition)
 Tsukushi: Ah, they have it! I'm so glad they still have copies of "Life With Plants!"
 Rui: Is that your reason for wanting to come to the bookstore?
 Tsukushi: Yes. It's a really interesting magazine! It goes over things like raising houseplants and decorating your room!
@@ -39,7 +39,7 @@ Rui: ... If you get a failing grade, you will be required to take remedial class
 Tsukushi: D-don't worry! As long as I put my mind to it, that's not going to happen!
 Rui: Good. Please pass on my warning to Kirigaya-san.
 Tsukushi: Ahaha... Good idea... A-alright! Let's go to the next store!
-(Black cut)
+(Black transition)
 Tsukushi: Wow~! Just look at all the pretty outfits! I've been wanting something new!
 Rui: ... Do you mind if I wait outside since I have nothing to purchase?
 Tsukushi: Huh?! Wait, wait! There might be something you'll need, Rui-san!
@@ -56,7 +56,7 @@ Rui: This store should carry similar outfits.
 Tsukushi: Y-you're probably right. But I'm not sure I'll be able to find a good-looking combination...
 Rui: Asking one of the clerks to decide will save you time.
 Tsukushi: I see! I-I think I'm going to give it a try... P-pardon me, I'm trying to...
-(Black cut)
+(Black transition)
 Tsukushi: ... This isn't what I expected...
 Rui: Is something the matter? They were able to provide you with what you requested.
 Tsukushi: Well, yes... It's just that they recommended a really frilly dress...

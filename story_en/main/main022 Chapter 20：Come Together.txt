@@ -27,7 +27,7 @@ Lisa: They are! I brought them with me today, since we're all gathered together.
 Hagumi: Wow~, they're so cool! So cute!
 Hina: I like it~♪ Can I try it on?
 Lisa: Of course!
-(Black cut)
+(Black transition)
 Hina: Tada! Well? How do I look? I asked Lisa-chi to lend me some hot pants, too♪
 Sayo: Hina... Just calm down.
 Hina: Says Sayo, already wearing the t-shirt herself.
@@ -42,7 +42,7 @@ Chisato: Good idea. But I'm sure we all have our own band practices to get to, t
 Marina: Good work today, everyone~! How's it going? All getting along?
 Sayo: Oh, Tsukishima-san, {{userName}}-san. Hello. We were just about to go over our schedule for the show. Do you think you two could help us out?
 Marina: O-of course~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [School Path]
@@ -54,7 +54,7 @@ Eve: Wow...! They look like they're having lots of fun~! Look at them all smilin
 Lisa: Yukina's even joined the photo, too... That's really moved me just now...
 Rinko: I'm so glad...
 Himari: Ran's right there too! I'm glad to see it's all worked out~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hazawa Coffee]
@@ -71,7 +71,7 @@ Moca: Us too~. I haven't been this long apart from Ran for the other since maybe
 Kanon: It's a new experience for us all, then. It makes me feel glad I joined a band.
 Moca: It's too early to be pensive yet, Kanon-senpai~. Let's look back on it all once it's over, yeah~?
 Kanon: Y-you're right! We still have the event to come... This is no time to be losing focus...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Studio]

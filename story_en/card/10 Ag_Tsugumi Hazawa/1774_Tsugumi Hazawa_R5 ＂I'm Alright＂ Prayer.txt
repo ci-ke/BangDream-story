@@ -26,11 +26,11 @@ Tsugumi: We finished the most urgent work already, so I sent her home early. Lat
 Ran: ... I see.
 Ran & Tsugumi: ...
 Tsugumi: (... I think the last time it was just the two of us was when we had that talk.)
-(White cut)
+(White transition)
 (Background change)
 Ran: I want to achieve all our dreams as a band by the time we graduate high school: win the GBT, finally play the ultimate show... create our legend. All of it.
 Ran: I want to play as hard as we can, as fast as we can... and then graduate.
-(White cut)
+(White transition)
 (Background change)
 Tsugumi: (... Oh no, what should I talk about? We decided not to bring up the thing we talked about last time until after the GBT.)
 Tsugumi: Um...
@@ -73,7 +73,7 @@ Tsugumi: (Whenever we get together, our same as always takes over instantly.)
 Tsugumi: (I love... being with everyone in Afterglow so much.)
 Ran: Tsugumi, let's hurry up and get things sorted so we can go see Moca.
 Tsugumi: Alright!
-(Black cut)
+(Black transition)
 
 
 <Words under the Warm Sun>
@@ -111,4 +111,4 @@ Marina: You're playing off against Morfonica next, right?
 Tsugumi: Yes. I think they are going to be more challenging than any of the other bands we've competed against so far.
 Tsugumi: But that doesn't mean we're planning to lose. We're going to work hard to win the GBT and then play the greatest show ever!
 Marina: Fufu, you sound pretty fired up. Good luck. We'll be rooting for you!
-(Black cut)
+(Black transition)

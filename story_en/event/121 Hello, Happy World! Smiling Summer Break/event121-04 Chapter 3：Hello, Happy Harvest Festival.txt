@@ -15,7 +15,7 @@ Hagumi: This isn't a training camp unless we run laps, right? Come on, everyone,
 Kaoru: Ah... My blanket...
 Kokoro: Mmm~! Good morning, everyone! It's great weather again today!
 Misaki: Ugh~... How do Hagumi and Kokoro have so much energy...?
-(Black cut)
+(Black transition)
 (Background change)
 Hagumi: Okay, guys, swing those arms around and around~! One, two, three, four~!
 Kanon: Five, six, seven, eight...
@@ -28,7 +28,7 @@ Misaki: Ahaha...
 Misaki: (Well, the weather is sunny, and the morning air is fresh. I guess I'm wide awake and ready to go thanks to Hagumi.)
 Hagumi: Mii-kun, you gotta stretch all the way to your fingertips~!
 Misaki: O-okay!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Fields]
@@ -45,7 +45,7 @@ Hagumi: Me too! If we help out, I bet we'll put smiles on everyone's faces!
 Misaki: You've got a good point there. Okay, I'll let my grandma know.
 Kaoru: Now then, allow me to announce the commencement of the Hello, Happy World! Harvest Festival!
 Hagumi, Kanon & Misaki: Yeah!
-(Black cut)
+(Black transition)
 Kokoro: Check this out, Misaki! I found a super-duper glossy and shiny tomato!
 Misaki: Oh, looks good. Do you see how the leaves at the top of the tomato are curling? That's a sign that it's ready to be picked.
 Hagumi: Oh~, that's cool! Okay, let's get down to business~!
@@ -58,7 +58,7 @@ Kokoro: Grandma, I want to know more about what Misaki was like in the past!
 Hagumi: Me too! What was Mii-kun like as a kid?
 Misaki's Grandma: Fufu, which story should I tell~?
 Misaki: Quit it, you three! We've got harvesting to do! The sun will set soon!
-(Black cut)
+(Black transition)
 (Background change)
 Kaoru: Good afternoon, madam. What dazzling weather we're having. I am in search of the eggplant field. Would you care to show me where it is?
 Neighbor Lady A: The eggplants are one field over~. Heave-ho... Ah...

@@ -48,7 +48,7 @@ Ave Mujicaのライブを観に行った 愛音とそよ。そこにいたのは
 ドロリス: …………
 愛音: うわ……sumimiの初華……！
 そよ: …………
-(Black cut)
+(Black transition)
 (Background change)
 
 [終演後]
@@ -57,15 +57,11 @@ Ave Mujicaのライブを観に行った 愛音とそよ。そこにいたのは
 愛音: ちょ……待ってよそよりん！
 愛音: ……ダメだ、見失っちゃった……
 愛音: （さっきの、Ave Mujicaのメンバーって……）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 愛音: やっぱそうだよね〜……あーもー、どうしよ〜！
 愛音: そうだ、とりあえずりっきーに連絡……！
@@ -78,7 +74,7 @@ Ave Mujicaのライブを観に行った 愛音とそよ。そこにいたのは
 立希: ……燈には言わないで
 愛音: え？
 愛音: ……切った！？
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌日]
@@ -95,11 +91,9 @@ Ave Mujicaのライブを観に行った 愛音とそよ。そこにいたのは
 燈: うん……祥ちゃんに、伝えたくて
 愛音: そ、そっか〜
 愛音: （……何で付箋なんだろ……あっ）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 燈: さ……祥ちゃん――
 祥子: …………
 燈: このノート……読んで
@@ -107,10 +101,8 @@ Ave Mujicaのライブを観に行った 愛音とそよ。そこにいたのは
 燈: だから、これ……
 祥子: いいえ、結構ですわ
 祥子: ――お幸せに
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 愛音: （あー……この前、伝えられなかったから……）
 クラスメイトA: あっ、２人ともおはよー！

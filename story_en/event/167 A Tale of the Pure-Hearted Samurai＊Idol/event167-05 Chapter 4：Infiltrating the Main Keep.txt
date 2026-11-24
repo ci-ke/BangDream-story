@@ -15,7 +15,7 @@ Hina: What~? I wasn't doing that~.
 Eve: ...! I can sense someone's presence from the room at the back!
 Hina: Ah, you're right. If you listen really carefully, you can hear voices.
 Eve: Aya-san should be in there as well. Let us approach carefully so we are not discovered. Tiptoe silently...!
-(Black cut)
+(Black transition)
 (Background change)
 Aya: M-me...?!
 Eve: Did you hear that, everyone?! I hear Aya-san's voice on the other side of this door!
@@ -52,7 +52,7 @@ Hina: I've seen something like this on TV! It's that one trick where even if you
 Chisato: Right. Could this be...
 Aya: Yeah. It's a magic class.
 Eve: I-it is...?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Back Alley]
@@ -79,5 +79,5 @@ Maya: Right, that does sound like it would be perfect for you, Aya-san...
 Aya: Wh-what does that mean~?!
 Eve: ...
 Chisato: ... Eve-chan...
-(Black cut)
+(Black transition)
 (Background change)

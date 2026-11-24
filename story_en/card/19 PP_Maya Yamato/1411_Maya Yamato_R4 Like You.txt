@@ -39,7 +39,7 @@ Maya: Huh...?
 Chisato: She brings up a good point. You may want to give that some thought.
 Maya: R-right...
 Maya: When the time comes, I'm sure I'll tell them-
-(Black cut)
+(Black transition)
 (Background change)
 
 [Release Event]
@@ -56,17 +56,17 @@ Maya: You do?
 Little Girl: I went to see your last concert! A-and, uh...
 Little Girl: I started playing the drums after seeing you perform! You were so very cool!
 Little Girl: I want to be able to play drums like you someday!
-(White cut)
+(White transition)
 (Background change)
 Maya: U-um... Kana-san, I started playing the drums after seeing you perform! You were so very cool!
 Maya: I want to be able to play like you someday!
 Kana: Thanks. I'll be looking forward to it.
-(White cut)
+(White transition)
 (Background change)
 Maya: ...
 Maya: Huhehe... Is that so?
 Maya: Thank you very much. I'll be looking forward to it.
-(Black cut)
+(Black transition)
 (Background change)
 
 

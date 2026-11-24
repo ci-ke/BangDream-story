@@ -16,7 +16,7 @@ Ran: A-Ako! Hold on!
 Ako: Excuse me~! I have a favor to ask.
 Ako: Um, that right there! Please let us borrow those decorations! Y-you see, we're putting on a taiko show over there, and my Sis...
 Ran: Calm down. Let me handle this.
-(Black cut)
+(Black transition)
 Ran: Wow, I didn't expect that to go as well as it did.
 Ako: Every stand we stopped by said the same things. "Now there's a good idea" or "that will bring good luck for sure~."
 Ran: But how exactly are we supposed to decorate with stuff like kagami mochi and daruma...?
@@ -31,7 +31,7 @@ Ran: Huh?
 Ako: Your monkey is a really good dancer, so I think it would be great at getting the audience hyped up!
 Monkey Trainer: Say, that does sound interesting. And it would be a good way to try something new. Sure, why not!
 Ako: Yay~! Awesome~! Thank you so much!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shrine - Pavilion]
@@ -58,7 +58,7 @@ Tomoe: Ako!
 Ako: D-don't worry, I'm okay~. That was close... Hahaha...
 Tomoe: Haha, don't overdo it. We've got plenty of time, so take it slow, okay?
 Ako: Hehehe, alright.
-(Black cut)
+(Black transition)
 Ran: That went better than expected, wouldn't you say?
 Ako: For sure! And this spot can be for the monkey dance, so yeah, that should do it!
 Ran: I couldn't believe it when you asked them to come perform, but you know, I feel like you made a good call.

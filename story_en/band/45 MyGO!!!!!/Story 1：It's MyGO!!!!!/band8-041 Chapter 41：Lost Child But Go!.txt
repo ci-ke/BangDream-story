@@ -14,7 +14,7 @@ Owner: I figured I'd get in the way of your live show. Besides, I'm not the owne
 Owner: Thank you for taking care of my granddaughter.
 Ririko: Oh, you're exaggerating. Did you come to see Rana-chan's band today?
 Owner: Yeah, she said she found a place where she belonged.
-(Black cut)
+(Black transition)
 Tomori: ...
 Anon: Tomorin, aren't you going to say something?
 Tomori: Oh...... Uhm......
@@ -44,19 +44,19 @@ Anon & Rana: ...
 Tomori: Please listen to “MyGO”'s song...!
 Tomori: ... It's alright to be lost.
 Tomori: Keep moving forward even if you're lost!!
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 
 [RiNG - Offstage]
@@ -88,8 +88,8 @@ Tomori: ......?
 Soyo: Thank you, for not letting me go.
 Tomori: ... Soyo-chan...
 Tomori: I'll never let you go again...
-(White cut)
+(White transition)
 (Background change)
 Tomori: Let's be in the band for life.
-(White cut)
+(White transition)
 (Background change)

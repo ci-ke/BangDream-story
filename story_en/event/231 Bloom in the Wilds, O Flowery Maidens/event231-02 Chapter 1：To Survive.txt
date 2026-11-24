@@ -19,7 +19,7 @@ Maya: Yes, it was a surprise for me too. I knew we would need something more to 
 ???: ... Two, three, four...!
 Hina: ... Hm? The studio's occupied. Did someone book the time slot before us?
 Maya: Not as far as I know... Wait a minute, I think it might be...
-(Black cut)
+(Black transition)
 (Background change)
 Aya: Spin... and pose...! Yay~! I managed to do it and all perfectly too!
 Maya: Aya-san, I had no idea you were already here.
@@ -36,7 +36,7 @@ Aya: Huh? Wh-what's that supposed to mean, Maya-chan?
 Maya: Fufu, I just meant that you always manage to be you, no matter what.
 Hina: So true♪ Hey, since we're all here, why don't we try performing together~?
 Aya: Oh, that'd be great! Thanks!
-(Black cut)
+(Black transition)
 
 [During Rehearsals]
 
@@ -80,5 +80,5 @@ Nao: ... Alright, you've all made your feelings clear. One week, but that's it.
 Nao: Show me you can stick to your current roles and still be an exciting band.
 Nao: If you can't do that, I'll have you do as I say as your producer.
 Aya: Okay... Thank you very much! I'll change for sure!
-(Black cut)
+(Black transition)
 (Background change)

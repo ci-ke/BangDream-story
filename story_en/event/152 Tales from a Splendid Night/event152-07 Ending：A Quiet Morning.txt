@@ -60,7 +60,7 @@ Tomoe: Then I'll work toward achieving it again after I wake up. No matter how m
 Ran: Fufu, yeah. That's just like you, Tomoe.
 Ran: We better get going, or we'll be late for school.
 Tomoe: Okay!
-(White cut)
+(White transition)
 (Background change)
 Himari: Ah, Ran! Tomoe!
 Tsugumi: Good morning, you two.
@@ -68,4 +68,4 @@ Tomoe: Oh, morning.
 Ran: Morning, guys... Fufu.
 Moca: Ran, what's up?
 Ran: Well, Tomoe was telling me about her weird dream...
-(Black cut)
+(Black transition)

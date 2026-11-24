@@ -21,7 +21,7 @@ Tae: Next time, I'll bring Oddie and the gang with me when I visit you at your c
 Saya: Aya-senpai, congratulations on your graduation.
 Saya: I asked you for advice a lot, and you were always taking care of me. You also taught me how to take good photo booth pictures.
 Saya: I've gotten a lot better at it, so let's take some pictures together next time!
-(Black cut)
+(Black transition)
 (Background change)
 Ran: Aya-san, congratulations on graduating.
 Ran: I still remember the time we were asked to write a song for Pastel＊Palettes, and Y.O.L.O!!!!! was born. I respect how you're gentle and strong-willed at the same time.
@@ -37,7 +37,7 @@ Tomoe: Oh, yeah! There's a really good ramen shop near your college. Let's check
 Himari: Aya-san, congratulations on your graduation!
 Himari: We swam in the ocean together, and you taught me how to take good selfies...! I've had so, so many fun memories with you...!
 Himari: Oh, one last thing...! "I'm Aya Maruyama, the fluffy, pink member of Pastel＊Palettes~!" ... So?! Did I do a good impression?!
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: Aya! Congrats on graduating!
 Kokoro: Making songs together and singing on stage a lot was super duper fun!
@@ -48,11 +48,11 @@ Hagumi: Even after becoming a college student, feel free to drop by anytime and 
 Misaki: Aya-senpai, congratulations on your graduation.
 Misaki: I can't forget the zombie prank you did when I went to watch that zombie movie together with Rimi and everyone... That was scary...
 Misaki: Please be my wonderful senior from now on, too, even after you start going to college.
-(Black cut)
+(Black transition)
 (Background change)
 Ako: Aya-senpai~! Congratulations on graduating~!
 Ako: I had so much fun playing with you at the beach! Let's go swimming again~!
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): ... Do I really have to do this? ... Sigh, whatever.
 CHU² (Chiyu): Aya, congrats on graduating. Although Pastel＊Palettes's music is different from RAS's, you have a singing voice that captivates people.
@@ -69,7 +69,7 @@ MASKING (Masuki): I'm sure we'll have another chance to meet up for festivals or
 PAREO (Reona): Aya-chan...! I-I would like to offer my congratulations to you on your g-graduation...!
 PAREO (Reona): I feel unworthy of having been given this opportunity, but I also find myself experiencing an overload of happiness...! Umm... I... I...!
 PAREO (Reona): Aya-chan! From now on and forever, I shall continue to support your light! Thank you so much for granting us so many dreams and so much courage!
-(Black cut)
+(Black transition)
 (Background change)
 Mashiro: A-Aya-san, congratulations on graduating.
 Mashiro: When you're singing on stage, it's like this soft and gentle feeling spreads everywhere...
@@ -86,12 +86,12 @@ Toko: Please teach me how to shine on stage like you! Oh, and we should totally 
 Rui: Maruyama-san, I congratulate you on graduating.
 Rui: Thank you for your help during the CiRCLE THANKS PARTY!
 Rui: Please continue to look after Morfonica.
-(Black cut)
+(Black transition)
 (Background change)
 Eve: Aya-san, congratulations on graduating!
 Eve: Whether it is for Pastel＊Palettes or school, you have always taken care of me... so much... Sniff...
 Eve: Sob... Aya-saaan~! I love you~!
-(White cut)
+(White transition)
 (Background change)
 
 
@@ -135,4 +135,4 @@ Aya: Oh, yeah! While we're here, can I take a photo of you? These sakura buds ca
 Aya: You're one of the people who brought color into my high school life, after all!
 Aya: Thank you so much!
 Aya: I'll take the photo now~... Say cheese!
-(White cut)
+(White transition)

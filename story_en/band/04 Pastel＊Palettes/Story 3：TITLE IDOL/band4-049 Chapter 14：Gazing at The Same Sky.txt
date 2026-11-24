@@ -61,7 +61,7 @@ Chisato: Very well put... Fufufu. I hope you do not mind if I say fantastic fumb
 Serina: I-I'd be honored! Please do!
 Chisato: Fufufu, let's start from "Hanamaru◎Andante" again then, shall we?
 All: Okay!
-(Black cut)
+(Black transition)
 Eve: Everything from "Hanamaru◎Andante" until Aya-san's MCing looks like it will go smoothly!
 Aya: Err, I should probably have the MC part down by the day of our concert! Don't worry. I'll practice it!
 Chisato: I am not worried at all. Anyhow, should we finally start practicing our new song, then?
@@ -76,9 +76,9 @@ Chisato: Hmm... You will have to talk to the staff... And you should also contac
 Mio: Okay! So will you let us join if we get permission?
 Aya: Y-yeah... Of course. It'd be a big help to have the three of you here.
 Aya: Alright... Let's go with them to ask the staff.
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Morning]
@@ -88,8 +88,8 @@ Hina: But it was so worth it, wasn't it? Our new song feels so boppidy-bop-boppi
 Eve: We discovered so many things I have never felt before!
 Maya: We were able to get a really good sense of the essence of the song! At a certain point, I wasn't even sleepy anymore!
 Chisato: Oh, it looks like the sun has started to rise.
-(White cut)
-(CG insert: card_normal_1082)
+(White transition)
+(Illustration: card_normal_1082)
 Aya: You're right! Wow! Look, guys! It's such a beautiful sunrise! It's so bright~.
 Mio: I had no idea sunrises could be so beautiful... It's my first time seeing one.
 Chisato: Look at the gradation of colors in the sky...
@@ -97,5 +97,5 @@ Maya: I'm so glad I'm sharing this view, not just with you guys, but also with V
 Aya: Hey, about our concert... Let's make it the absolute best concert we can, okay?!
 Aya: We'll do our best... Together!
 All: Yeah~!
-(White cut)
+(White transition)
 (Background change)

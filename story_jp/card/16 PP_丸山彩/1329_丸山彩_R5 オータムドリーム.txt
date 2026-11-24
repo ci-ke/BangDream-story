@@ -26,14 +26,14 @@ Anime story
 彩: あ、千聖ちゃん、階段のところにいる
 彩: 千聖ちゃん、お疲れ様。 景色、すっごくきれいだね
 千聖: 彩ちゃん……
-(White cut)
+(White transition)
 (Background change)
 彩: わ、わあ！
 千聖: 葉っぱ。髪に付いているわよ
 彩: な、なぁんだ！　あははっ！
 千聖: ふふ、頭を撫でられるとでも思った？
 彩: えっ？　ええと〜……
-(White cut)
+(White transition)
 (Background change)
 彩: そ、そんなことより、千聖ちゃんは何してたの？
 千聖: 景色を見ていたのよ。もうすっかり秋なのね
@@ -69,5 +69,5 @@ Anime story
 千聖・彩: …………
 千聖: お仕事に戻りましょうか
 彩: うん！　いいお仕事ができるようにがんばろうねっ！
-(Black cut)
+(Black transition)
 (Background change)

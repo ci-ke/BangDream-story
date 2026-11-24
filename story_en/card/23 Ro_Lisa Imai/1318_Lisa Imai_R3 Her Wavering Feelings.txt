@@ -11,7 +11,7 @@ Skill name: Kindness and Empathy
 Lisa: Hmm~... Maybe I shouldn't since it's late. No, but~...
 Lisa: ... Ah, whatever. I'm just gonna do it! "Awake, Yukina? Think we can talk now out on the balcony?" ... And sent.
 Yukina: "Okay."
-(Black cut)
+(Black transition)
 (Background change)
 Yukina: Is there something you need to talk about?
 Lisa: It's not so much a need... It's more like a want.
@@ -19,7 +19,7 @@ Yukina: I see.
 Lisa: I met LAYER and Tae today. They're apparently forming a band.
 Yukina: A band...?
 Lisa: Yeah. The name's going to be The Pink Bun Bun Empire and...
-(Black cut)
+(Black transition)
 Yukina: I had no idea those two had made that kind of a promise...
 Lisa: And LAYER talked about the future that could've been... Those words really stuck to me.
 Yukina: The future that could've been...?

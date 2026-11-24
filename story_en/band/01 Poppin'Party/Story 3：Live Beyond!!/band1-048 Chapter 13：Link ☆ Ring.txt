@@ -25,7 +25,7 @@ Marina: Ah, why don't you go around and visit the other booths? I'm sure there a
 Kasumi: Aw~, you're making me blush~.
 Tae: Let's go, Kasumi. I've been itching to see what the venue is like.
 Saya: Fufufu, thank you, Marina-san!
-(Black cut)
+(Black transition)
 
 [30 Minutes Later]
 
@@ -41,7 +41,7 @@ Kasumi: I noticed that too! You could literally feel it in the air!
 Tae: Say, why don't we go and check out the center stage? I wonder how it's looking.
 Arisa: Now that you mention it, I kinda wanna see too... Let's go...
 Kasumi: Okay!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Rocking Star Festival - Center Stage]
@@ -101,4 +101,4 @@ Owner: Ahem...
 Owner: Everyone... let's give this event everything we've got!
 Kasumi: We'll make this a sparkling, heart-pounding festival!
 All: Popipa! Pipopa! Popipapa! Pipopa!
-(White cut)
+(White transition)

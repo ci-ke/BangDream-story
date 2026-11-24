@@ -29,7 +29,7 @@ Ran: (My sound... Our music... I know I have it all... in the palm of my hand.)
 Ran: (I haven't forgotten... any of it.)
 Ran: As long as I remember our music, it won't ever die.
 Ran: I'll carve it into my soul... again and again, no matter how much it hurts!
-(White cut)
+(White transition)
 (Background change)
 Ran: Huff... Huff... Huff...
 Toko: ...! Ran~! I'm so glad you came back!
@@ -51,7 +51,7 @@ Sayo: A moment ago, you were struggling desperately. What will you do if you get
 Ran: ...
 Sayo: ... If you follow my orders, then I will help you...
 Sayo: Never lose your sound, no matter what situation you find yourself in.
-(Black cut)
+(Black transition)
 (Background change)
 Rimi: Eeek! I already got rid of so many devils, but now more are popping up~...!
 Rui: I am sorry for taking so long. I have finished evacuating the students and faculty.
@@ -60,7 +60,7 @@ Rui: I will confirm with Sayo-san if I can submit a receipt for that.
 Rimi: That right, Sayo-san! Isn't she a little late? Maybe she hasn't found Ran-san and Toko-san yet...
 Rui: Knowing those two, I am sure they are making things difficult for her. We should focus on the devils in front of us.
 Rimi: Wow... The devils are falling back a little! Let's try to push forward now.
-(Black cut)
+(Black transition)
 (Background change)
 Ran: Everyone, out of the way!
 Rimi: Ran-san! Sayo-san!
@@ -74,7 +74,7 @@ Rui: I see. Special personal training with Sayo-san...How lucky.
 Rimi: But those two look so angry... They might be scarier than the devils...
 Sayo: You three have no time to be standing around doing nothing! Hurry and move forward!
 Rui, Rimi & Toko: Yes, ma'am! Okay~.
-(Black cut)
+(Black transition)
 Ran: Ahhh~!
 Sayo: Ran! Remember, the Perfect Strike. Stand correctly, play correctly.
 Ran: Ugh~, jeez... There's no devil you can beat by just doing things by the book.
@@ -90,4 +90,4 @@ Ran: Inhale... Exhale...
 Sayo: The sound that you create is your sound. It is a sound that you are proud of. It is a sound that is yours and yours alone.
 Sayo: If you believe that, then your sound... will become a blade that will never break.
 Ran: ...!
-(White cut)
+(White transition)

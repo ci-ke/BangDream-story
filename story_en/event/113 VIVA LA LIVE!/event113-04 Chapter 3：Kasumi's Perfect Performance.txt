@@ -9,7 +9,7 @@ Kasumi enthusiastically shares her Poppin'Party dome concert fantasy.
 Kasumi: Poppin'Party...
 Tae & Rimi & Arisa & Saya: Is on stage!
 Kasumi: We hope you all have a great time here today! Get ready for our first song~!
-(Black cut)
+(Black transition)
 Kasumi: Yay~! That was awesome!
 Saya: We just played multiple songs with almost no breaks. Do you think you can handle a few more?
 Rimi: Hehe. It sounds like they can.
@@ -41,7 +41,7 @@ Tae: Let's continue the show. I want to go all out with the audience until the v
 Kasumi: O-Tae... Yeah! Me too!
 Kasumi: Alright, everybody, here we go.
 All: Popipa! Pipopa! Popipapa! Pipopa~!
-(Black cut)
+(Black transition)
 (Background change)
 Audience Member: Encore! Encore!
 Saya: Huff, puff... Ahh~. That was fun! Those calls for an encore just keep coming.
@@ -49,7 +49,7 @@ Tae: Kasumi, what do you want to do?
 Kasumi: If they want more, we're gonna give them more!
 Kasumi: Everyone's waiting for more sparkling, heart-pounding excitement! And I... I wanna more too!
 Kasumi: C'mon! We're going up on that stage... one more time!
-(White cut)
+(White transition)
 (Background change)
 
 [Café]

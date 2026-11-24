@@ -71,5 +71,5 @@ event211-07 エンディング: 競い咲くように
 蘭: あたしたちも、Roseliaに恥じないバンドであり続けます。 それが……Afterglowの、新しい道ですから！
 友希那: これからもお互いの道をまっすぐ進んでいきましょう
 蘭: はい……っ。これからも……よろしくお願いします
-(White cut)
+(White transition)
 (Background change)

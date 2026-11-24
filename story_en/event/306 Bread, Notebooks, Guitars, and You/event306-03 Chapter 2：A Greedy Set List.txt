@@ -38,7 +38,7 @@ Ran: Hey Moca, you're blocking.
 Tsugumi: Tomoe-chan, maybe move in a bit closer.
 Tomoe: Uh... This much?
 Himari: Okay, I'm taking it~. Three, two, one...
-(Black cut)
+(Black transition)
 (Background change)
 
 [That Night]
@@ -49,7 +49,7 @@ Moca: (After that, Tsugu said we should upload live videos too, and Tomo-chin go
 Moca: ...Oh, I got a feeling a good phrase is coming to me~.
 Moca: Yeah, nice feel~. Should I write it down somewhere~?
 Moca: ...Fwahh... I'll do it later~...
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Day of the Show]
@@ -73,5 +73,5 @@ Ran: Moca, you're loud.
 Himari: But you guys are right! We just came to do a regular live!
 Tomoe: Exactly. So leader, should we go say hi to Marina-san and the others first?
 Himari: Yeah! Everyone, let's go!
-(Black cut)
+(Black transition)
 (Background change)

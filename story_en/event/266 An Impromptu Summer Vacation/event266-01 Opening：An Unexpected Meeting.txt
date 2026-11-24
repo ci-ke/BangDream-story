@@ -7,7 +7,7 @@ Sayo and Moca run into each other at a convenience store in the early morning. J
 Sayo: (Blue skies... white clouds... a sea that stretches out as far as one can see...)
 Sayo: (And now we’re surrounded by a feast, being treated like honored guests...)
 Sayo: (Why... is this happening...)
-(White cut)
+(White transition)
 (Background change)
 
 [Convenience Store]
@@ -23,7 +23,7 @@ Sayo: Not really, I pulled an all-nighter... What about you, Aoba-san?
 Moca: Man~, I started reading a manga and couldn't stop. Thought I'd take a walk to clear my head~.
 Sayo: I see. Life is full of strange coincidences...
 Moca: For sure. Oh, I think I’ll grab some coffee too.
-(Black cut)
+(Black transition)
 Moca: Still working, Sayo-san~?
 Sayo: No, I’ve finished everything urgent, so nothing pressing for now.
 Moca: Oh~, then you’re officially on summer break~.
@@ -42,7 +42,7 @@ Kokoro: I see! In that case, let me give you a ride home!
 Sayo: That’s kind of you, but... weren’t you on your way somewhere too...?
 Kokoro: I was! But a little detour won't hurt!
 Moca: If you’re offering, Kokoro-chan, then I’ll happily take you up on that~...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsurumaki Vehicle]

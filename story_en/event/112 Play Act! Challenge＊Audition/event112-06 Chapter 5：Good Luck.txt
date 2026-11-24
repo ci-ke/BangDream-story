@@ -20,7 +20,7 @@ Chisato: Of course! Even though we're not auditioning for the lawyer, fufu!
 Aya: Awww, Chisato-chan...!
 Chisato: ... Aya-chan, let's focus on having fun!
 Aya: You got it!
-(Black cut)
+(Black transition)
 Chisato: (Aya-chan is third in line, and I am last... Her audition should be ending relatively soon.)
 Chisato: (The fact that I'm worrying about someone else when my turn is coming up must be a sign that she's rubbing off on me, fufu.)
 Chisato: (In any case, I cannot think of any reason to worry, so I'm feeling fairly confident.)
@@ -36,7 +36,7 @@ Chisato: (Fufu... "Of course I will!")
 Aya: ...!
 Judge: Next up, Chisato Shirasagi.
 Chisato: Present! Thank you for having me.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Audition Venue - Main Room]
@@ -49,20 +49,16 @@ Chisato: Understood.
 Chisato: (This is the part where Aya-chan and I discussed our interpretations of the role...)
 Chisato: (She said that a farewell at the front door was the character's way of wishing her sister luck and reminding her that she will always be there for her.)
 Chisato: (... Ah.)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Chisato: (Aya-chan...?)
 Aya: ...!
 Chisato: (Is she telling me to do my best...?)
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Chisato: (There she is again, even at a time like this... Fufu.)
 Chisato: (In that case...!)
 Chisato: Okay, I am ready. Allow me to begin!
-(Black cut)
+(Black transition)

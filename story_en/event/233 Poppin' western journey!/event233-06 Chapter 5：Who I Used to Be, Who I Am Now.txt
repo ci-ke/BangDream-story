@@ -75,11 +75,11 @@ Saya: Rimi-rin...
 Saya: ... Alright, I'm in.
 Saya: Gotta pay attention to the answer that lies up ahead when you're unsure and thinking "but." Right, Rimi-rin?
 Rimi: ... Ah.
-(White cut)
+(White transition)
 (Background change)
 Rimi: Saya-chan, I think that "but" is something you should pay more attention to.
 Rimi: It's probably where your true answer lies...
-(White cut)
+(White transition)
 (Background change)
 Rimi: (Saya-chan remembers what I said to her back then...)
 Arisa: Well, in that case... guess I'm in too!
@@ -90,4 +90,4 @@ Rimi: ...
 Rimi: (...The true answer lies beyond the "but...")
 Rimi: (Then the reason why I have this feeling that I can't shake off is because of how I actually feel about studying abroad ...)
 Rimi: (Why am I so drawn to the idea though...?)
-(Black cut)
+(Black transition)

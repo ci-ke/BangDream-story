@@ -59,7 +59,7 @@ Moca: It's just like I thought. Having either just flowers or food would be bori
 Moca: I'll have pretty flowers~. And I'll have tasty buns~...
 Moca: And~...
 Moca: (I'll have everyone with me.)
-(Black cut)
+(Black transition)
 
 
 <Memories in a Petal, Pt. 2>
@@ -78,11 +78,11 @@ Moca: I'm sure she'll be out of breath, so I'll get some water ready for her~.
 Moca: Or should I give her some biscuits to make her mouth even drier~?
 Moca: (She was so motivated when we made our plans. It's so like Hii-chan to end up oversleeping~.)
 Moca: But she can't help it~. After all, it's spring~.
-(White cut)
+(White transition)
 (Background change)
 Moca: (If this was back when we were little, I bet we all would've gone to the park to play on a day like this~.)
 Moca: (That or we'd meet up at one of our houses... For example, in this room, we'd...)
-(White cut)
+(White transition)
 (Background change)
 Himari: If I get a six on this dice, I'll be in the lead...! Yah!
 Tomoe: ... It's a three!
@@ -96,15 +96,15 @@ Himari: Wow, she's right...!
 Tsugumi: Yeah, they are pretty...!
 Tomoe: I know. Let's all have a sakura party!
 Moca: Aww~. We were in the middle of playing a game~.
-(White cut)
+(White transition)
 Moca: (Even though we were all playing together, everyone did their favorite thing. We sure did as we liked~.)
 Moca: (... If we started our band back then, we might've performed together every day from morning to night.)
 Moca: (We'd all perform and sing together...)
 Moca: (I bet every day would've been fun just doing that.)
 Moca: (But...)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 Moca: (Our beginning was at that spot.)
 Moca: (That's why we're who we are now.)
@@ -119,4 +119,4 @@ Moca: ... Ah.
 Moca: Sakura petals... They must've come in without me noticing...
 Moca: ... Hmmm, it sure is spring.
 Moca: Way to hustle, Hii-chan~. Do you want some water~? Or would you rather have some cookies~?
-(Black cut)
+(Black transition)

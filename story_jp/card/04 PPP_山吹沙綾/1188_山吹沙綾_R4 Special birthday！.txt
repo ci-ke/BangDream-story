@@ -24,9 +24,9 @@ Gacha phrase: あ、うん！ みんな、本当にありがとう！
 沙綾: みんなでお揃い、かぁ…… ふふふ
 りみ: ？　沙綾ちゃん、写真撮るよー？
 沙綾: あ、うん！　みんな、本当にありがとう！
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 
 

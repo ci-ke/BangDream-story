@@ -36,7 +36,7 @@ Kasumi: Aw~, but I finished my assignment, and you and Rimi-rin are done with yo
 Tae: Same here! Playing the guitar's become even more fun after working on the song.
 Arisa: You too, O-Tae?! Uh~, how about we use my basement...? Oh, but I dunno if Marina-san'll let us borrow equipment again...
 Natsuki: Hey... This isn't quite our way of saying thank you for the song or anything, but if you'd all like...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Live House]
@@ -55,5 +55,5 @@ Saya: ... Actually, never mind.
 Tae: ...? If you say so~.
 Saya: (I hope my music reaches all of you...)
 Saya: Ready...? One, two, three, four!
-(White cut)
+(White transition)
 (Background change)

@@ -9,8 +9,8 @@ event177-01 オープニング: 春待つチョコをさがしに
 つぐみ: 小説のあの二人も、 この景色を見てたんでしょうか？
 紗夜: ええ、きっと
 紗夜: あの街まで、もうすぐですよ
-(White cut)
-(Black cut)
+(White transition)
+(Black transition)
 (Background change)
 
 [数日前]

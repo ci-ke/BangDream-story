@@ -50,7 +50,7 @@ band8-016 第１６話: RiNGの野良猫
 立希: うま……
 そよ: 今のアレンジされてたよね……？
 愛音: （この子のギター、すごい……）
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG カフェテリア]
@@ -87,5 +87,5 @@ band8-016 第１６話: RiNGの野良猫
 燈: え……？
 立希: ……っ、 ……じゃ、私も帰るから……！
 燈: …………？
-(Black cut)
+(Black transition)
 (Background change)

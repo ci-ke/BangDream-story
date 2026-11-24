@@ -14,9 +14,9 @@ event271-04 第３話: change,change,strange
 つぐみ: うさぎ……？
 ましろ: あの、それはワードラリーのことで……！
 つぐみ: ふふ、立ち話もなんだし、中においでよ
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 ましろ: ――あれ？
 たえ: ましろ、どうしたの？
@@ -24,7 +24,7 @@ event271-04 第３話: change,change,strange
 たえ: 違和感？ うーん、なんだろう
 つぐみ: それより２人は、お店の前で何してたの？
 ましろ: あ、それはですね……
-(Black cut)
+(Black transition)
 つぐみ: ――なるほど、それでお店の外にいたんだね
 ましろ: はい…… でも、マシュラビを見つけられなくて……
 たえ: ここに来たら、 何かヒントがあると思ったんだけどね
@@ -67,5 +67,5 @@ event271-04 第３話: change,change,strange
 つぐみ: うん、私もわかっちゃった。 ２人なら、きっと大丈夫だよ
 つぐみ: コーヒーを飲んだら、お店を出てみて。 きっとまた、ヒントが見つかるから
 ましろ: あ、ありがとう…… ございます……
-(Black cut)
+(Black transition)
 (Background change)

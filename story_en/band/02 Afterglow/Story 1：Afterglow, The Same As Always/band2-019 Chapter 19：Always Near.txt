@@ -19,19 +19,19 @@ Himari: That mean's we're up!
 Tomoe: It's finally here.
 Ran: ... Okay, everyone. The same as always. Our absolute best.
 All: Okay~! Yeah! Yes!
-(Black cut)
+(Black transition)
 (Background change)
 
 [On Stage]
 
 Ran: (The atmosphere up here... It's so different to anything we've done before.)
 Ran: ... This event, this stage, this crowd. We're here to make it ours. Open your eyes, open your hearts, and try to keep up. Here we go!
-(White cut)
-(CG insert: card_normal_23)
+(White transition)
+(Illustration: card_normal_23)
 Tsugumi: (Ran-chan... She's singing with so much more power today...!)
 Tomoe: (It's like she never even lost it for a moment... She's feeding off the crowd's energy, and it's fueling a fire inside of her.)
 Himari: (And it's up to us to match her! Follow her voice...!)
-(White cut)
+(White transition)
 (Background change)
 
 [A Few Songs Later]
@@ -48,7 +48,7 @@ Ran: ... I promise you all. I won't lose my way again. I won't run away again.
 Himari: Ran...!
 Tsugumi: Ran-chan...!
 Ran: ... And I hope this next song will show my feelings are true!
-(Black cut)
+(Black transition)
 (Background change)
 Tomoe: That was incredible! We had the whole crowd in the palm of our hands!
 Himari: Ahh~! I'm just so glad it went well~! I can finally relax...

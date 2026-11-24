@@ -15,14 +15,14 @@ Tae: (A powerful intro that pierces the air...)
 Tae: (The bass surges up as the guitar races ahead like lightning...)
 Tae: (And then the singing begins...)
 Tae: Rei...?
-(Black cut)
+(Black transition)
 Tae: It really is Rei!
-(White cut)
+(White transition)
 (Background change)
 Tae: Rei~!
 LAYER (Rei): Hana-chan...
 Tae: Wow. I didn't think we'd bump into each other here. This must be fate 'cause...
-(White cut)
+(White transition)
 (Background change)
 Tae: ...? Is something wrong?
 LAYER (Rei): Hm? No. Why...?
@@ -39,7 +39,7 @@ Tae: And I see you've got your bass. On your way to practice?
 LAYER (Rei): Yeah. At CHU²'s penthouse.
 Tae: Then let's walk together partway. You see, I've got lots of stuff I want to talk to you about.
 LAYER (Rei): Sure. Can't wait to hear it all.
-(Black cut)
+(Black transition)
 Tae: ... So, there's going to be a Marie event.
 Tae: This is super big news. She's never done a solo event before.
 Tae: I'm really happy because I've always rooted for her. No matter what, I'm watching from the front row.

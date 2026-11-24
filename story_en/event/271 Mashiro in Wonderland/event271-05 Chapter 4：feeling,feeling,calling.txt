@@ -5,7 +5,7 @@ People appear before the two as they leave Hazawa Coffee. Familiar faces—but s
 (Character: Kasumi Toyama, Tae Hanazono, Mashiro Kurata, Rui Yashio, Soyo Nagasaki)
 
 Tsukushi: Thank you very much!
-(White cut)
+(White transition)
 (Background change)
 Mashiro: ...Um, Tae-san, what were you doing while I was in Hazawa Coffee?
 Tae: Me? Tsukushi called out to me when I got to the front of the shop. We were chatting for a bit.
@@ -79,5 +79,5 @@ Mashiro: Poppin'Party’s live...! Tae-san, don’t worry about me—please go a
 Kasumi: Come on, why would you say that!? We can’t start without you, Mashiro-chan!
 Mashiro: K-Kasumi-san, what do you mean...?
 Kasumi: —Because you’re singing with us, too!
-(Black cut)
+(Black transition)
 (Background change)

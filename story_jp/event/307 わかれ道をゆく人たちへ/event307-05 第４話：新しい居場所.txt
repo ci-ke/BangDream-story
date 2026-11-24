@@ -49,7 +49,7 @@ event307-05 第４話: 新しい居場所
 燈: ……伝えなきゃ
 燈: ２人もきっと、迷ってる……
 燈: だから、ちゃんと……！
-(Black cut)
+(Black transition)
 (Background change)
 
 [高松家 燈の部屋]
@@ -58,15 +58,15 @@ event307-05 第４話: 新しい居場所
 燈: 道はもう、わかれてて
 燈: 戻ることは、できなくて
 燈: 落ち葉だけが積もってく
-(White cut)
+(White transition)
 (Background change)
 燈: 届いてほしい
 燈: 笑っててほしい
 燈: この先も、どこかで
-(White cut)
+(White transition)
 (Background change)
 燈: …………
-(Black cut)
+(Black transition)
 (Background change)
 
 [数日後]

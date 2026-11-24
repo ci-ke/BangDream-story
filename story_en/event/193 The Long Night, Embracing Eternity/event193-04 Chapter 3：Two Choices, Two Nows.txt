@@ -54,7 +54,7 @@ Sayo: To think that I would hear similar words from you again... I really haven'
 Yukina: No, it's because you have changed. I believe we'll always struggle so long as we continue to pursue music.
 Yukina: And it will be a lifelong struggle like you said earlier.
 Sayo: ... I suppose it will be.
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Studio]
@@ -73,5 +73,5 @@ Ako: Uh, Sayo-san...! Do you want to come with us?
 Ako: I won't ask what you were talking about, and I understand if you have plans... But going might help clear your mind, and, uh, it's important to have fun, so...!
 Ako: Let's go together!
 Sayo: Udagawa-san...?
-(Black cut)
+(Black transition)
 (Background change)

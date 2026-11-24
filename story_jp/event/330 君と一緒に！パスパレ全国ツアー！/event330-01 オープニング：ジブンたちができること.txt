@@ -29,7 +29,7 @@ event330-01 オープニング: ジブンたちができること
 麻弥: （……実際、活動の幅が広がるにつれて、 遠くから応援してくれる人が増えている実感はある）
 麻弥: （でも地方のファンには地方ならではの大変さもあって……）
 麻弥: （そこに、ジブンたちが何か できることがあればいいけど……）
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌日]
@@ -72,5 +72,5 @@ Pastel＊Palettes: お疲れさまです！
 スタッフ: パスパレの全国４７都道府県ツアーが決定しました！
 イヴ: えっ……
 Pastel＊Palettes: ええ～～～～～っ！？
-(Black cut)
+(Black transition)
 (Background change)

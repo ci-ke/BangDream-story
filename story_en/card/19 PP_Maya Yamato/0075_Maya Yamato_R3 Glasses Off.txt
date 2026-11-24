@@ -67,7 +67,7 @@ Maya: (... I'm glad Chisato approached me that day. I'm a member of Pastel＊Pal
 
 Maya: Thank you, everyone! Come see us perform again some time!
 Maya: Thank you so much...!
-(Black cut)
+(Black transition)
 (Background change)
 Maya: Phew... I'm glad everyone enjoyed our show.
 Maya: ... Oh, {{userName}}-san. Thanks for helping out today!

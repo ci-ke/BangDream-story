@@ -54,7 +54,7 @@ Marina: ... Everything okay there?
 Himari: Ah, Marina-san...
 Marina: Sorry for intruding. I couldn't help it because it seems like you girls are in trouble.
 Tomoe: Well, the reason for that is...
-(Black cut)
+(Black transition)
 Marina: ... I see. So you need to travel for this concert, but you're out of money, huh?
 Moca: Sigh~. If only I had resisted the sweet temptation yesterday to splurge on manga~.
 Himari: Ugh, I can't believe I didn't check the location first~!
@@ -71,4 +71,4 @@ Marina: Easy there with the gratitude. It's not that big of a deal~.
 Marina: Anyway, mind if I tell you the specifics later?
 Tomoe: Yeah, no problem at all!
 Himari: Thank you so much, Marina-san~...!
-(White cut)
+(White transition)

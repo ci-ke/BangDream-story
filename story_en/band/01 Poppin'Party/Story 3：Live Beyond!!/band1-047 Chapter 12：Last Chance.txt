@@ -21,7 +21,7 @@ Kasumi: It doesn't matter where we are! It doesn't matter if we've met or not! M
 Kasumi: ... Music really is amazing...
 Kasumi: This is the power of music!
 Kasumi: Hey... I have an idea for when we play tomorrow...
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -33,7 +33,7 @@ Kasumi: ...!
 Kasumi: (There's no distance our feelings won't reach because our music will carry them for us!)
 Kasumi: (That's why... all we have to do is enjoy the music!)
 Kasumi: (And believe in its power!)
-(White cut)
+(White transition)
 Kasumi: Owner...
 Owner: ...
 Arisa: How was our... performance?
@@ -73,7 +73,7 @@ Rimi: I'm so happy, Kasumi-chan... All our hard work paid off...
 Saya: We did it! I can't believe it, but we did it!
 Kasumi: We did it~!!
 Kasumi: Guys~. Ngh~!
-(Black cut)
+(Black transition)
 (Background change)
 Owner: You girls made me realize something important...
 Owner: You may have given everything you've got... but I haven't yet!
@@ -81,8 +81,8 @@ Owner: With only two weeks left, we don't have any time for tears. I'm calling i
 Owner: Tsukishima! I want you to contact all the live houses!
 Marina: Yes, ma'am!
 Owner: Let's make this festival a success!
-(Black cut)
+(Black transition)
 (Background change)
 Poppin'Party: Yes!
 Arisa: I-is it just me... or is the owner acting like Kasumi now...?
-(White cut)
+(White transition)

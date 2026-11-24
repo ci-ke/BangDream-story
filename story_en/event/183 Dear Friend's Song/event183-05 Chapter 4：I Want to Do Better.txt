@@ -43,7 +43,7 @@ Saya: Kasumi, Arisa...
 Arisa: Well, uh, try not to overdo it, and let me know too if you need a hand, all right?
 Tae: Thanks! Now that we've got these star charms, the song's going to be a masterpiece for sure!
 Saya: Yeah! We'll do our best to make it good and worth the wait!
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Hours Later]
@@ -58,7 +58,7 @@ Saya: Jun, don't call her that! Be more respectful!
 Sana: Oh~, a guitar~! Show me how to play~!
 Saya: Hey, that's enough, you two. We're busy right now. Just wait until the next-
 Tae: Sure, come on over! Here. Hold the guitar.
-(White cut)
+(White transition)
 Sana: How do you do the... D...? The thing you showed me last time.
 Tae: Use your pointer and middle finger to hold these strings down... Then strum with your right hand.
 Sana: Um~, like this...? Ah, it made a sound~!
@@ -68,7 +68,7 @@ Jun: No fair, my turn next~!
 Saya: That's enough, you two. If you don't go to bed now, you're not going to be able to wake up tomorrow morning. Now off you go.
 Jun: Okay~.
 Sana: Let's play together again, okay~?
-(White cut)
+(White transition)
 Saya: Fufu... Looks like they were a bit excited to see you because it's been a while since your last visit. Sorry about the interruption.
 Tae: I don't mind at all. It makes me really happy to see them so interested in the guitar.
 Saya: That's good. You know, I had no idea you could handle little kids so well.

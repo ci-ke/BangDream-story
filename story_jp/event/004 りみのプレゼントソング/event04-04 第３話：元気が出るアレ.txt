@@ -18,7 +18,7 @@ event04-04 第３話: 元気が出るアレ
 たえ: ……何が？
 有咲: なっ！？ その手に持ってるのは割烹着……！
 香澄: それでは、今日のバンド活動を開始しま～す！
-(Black cut)
+(Black transition)
 (Background change)
 
 [スタジオ]

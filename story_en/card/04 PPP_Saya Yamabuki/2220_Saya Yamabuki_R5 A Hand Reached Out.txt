@@ -27,7 +27,7 @@ Kasumi: Nice idea, O-Tae!
 Rimi: If we're walking around while taking photos, it's easier to snack than to stop at a café or something.
 Tae: Exactly.
 Saya: Alright, let’s grab some bread downstairs first. There should be lots of options this time of day.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yamabuki Bakery]
@@ -65,7 +65,7 @@ Arisa: Hey, don’t forget the whole reason we’re going out is to take photos,
 Kasumi: I-I didn’t forget!
 Saya: Fufu, alright then—let’s check out and head out!
 Kasumi, Arisa, Tae & Rimi: Yeah! Right.
-(Black cut)
+(Black transition)
 (Background change)
 
 

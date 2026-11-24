@@ -46,8 +46,8 @@ Tsugumi & Moca: ...
 Tomoe & Himari: ...
 Ran: ... Aren't you gonna do your thing, Himari?
 Himari: Huh?
-(White cut)
-(CG insert: card_normal_1052)
+(White transition)
+(Illustration: card_normal_1052)
 Tomoe: In times like these, you're always dying to do that thing. What's the holdup?
 Himari: Huh? Wait. Are you talking about... my chant?
 Himari: What~? You guys have never wanted to do it before. Why now?
@@ -58,4 +58,4 @@ Tsugumi: Fufu, then could you start it for us, Himari-chan?
 Himari: O-okay...! Here we go...!
 Himari: Hey, hey...
 Afterglow: Hoh~!
-(White cut)
+(White transition)

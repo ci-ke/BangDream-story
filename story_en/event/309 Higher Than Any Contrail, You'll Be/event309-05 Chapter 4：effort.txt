@@ -9,15 +9,15 @@ After school, they follow Rimi to see where she's gone. What Tae finds there is�
 Tae: Wow... Haven't been here in a while.
 Tae: Still, I wonder what Rimi's here for...
 Tae: Oh, there she is. Heeey, Rimi...
-(White cut)
-(CG insert: card_normal_2299)
+(White transition)
+(Illustration: card_normal_2299)
 Rimi: .................... ............................................
 Tae: ....................
 Tae: (I don't think I've ever seen Rimi look that serious...)
 Tae: (She's really working hard because she genuinely wants to change...)
 Tae: (...She's beautiful.)
 Rimi: ...All right, my self-grading looks pretty good. Next up...
-(White cut)
+(White transition)
 (Background change)
 Rimi: ...Huh? O-O-Tae-chan? How long have you been there...?
 Tae: Since a little while ago. You were so focused I missed my chance to call out. What were you studying?
@@ -41,7 +41,7 @@ Rimi: So, O-Tae-chan? Didn’t you have something you needed...?
 Tae: Nope. I’m good. I get it now. I’ve got what I came for.
 Rimi: Huh?
 Tae: All right, Rimi. Do your best.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -53,7 +53,7 @@ Kasumi: Oh, O-Tae? It's about the surprise party, and Arisa and Saya said we sho
 Tae: Kasumi.
 Kasumi: ...? What's wrong, O-Tae?
 Tae: I want to write a song.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ichigaya Residence - Basement]
@@ -90,5 +90,5 @@ Saya: Yeah. If you get stuck, lean on us anytime.
 Tae: Thanks.
 Kasumi: All right~! Then let's all work together and make the most amazing present song ever~!
 Arisa, Saya & Tae: Yeah~!
-(Black cut)
+(Black transition)
 (Background change)

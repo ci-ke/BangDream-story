@@ -13,7 +13,7 @@ Himari: That just means it's packed with love from everyone downtown!
 Misaki: Love, huh...? Well, I guess that's what it is.
 Misaki: Alright, I guess we should get started. I'm looking forward to working with you today, Uehara-san.
 Himari: Same here! Let's do our best, Misaki-chan!
-(Black cut)
+(Black transition)
 Marie: Shopper Appreciation Day starts today! Please do some shopping here in the downtown area!
 Marie: Ah, have this flyer if you'd like! It has discount coupons! Here's one for you too, Miss!
 Marie: Huh? You want to take a picture together? Of course that's okay! In that case... What do you think of this pose?
@@ -32,7 +32,7 @@ Marie: Hey~, Misaki-chan! Mii-kun!
 Marie: Where are the additional flyers~...? Ah, here they are! Jeez, she should tell me if they're this close by.
 Marie: Okay! I'll keep doing my best! Hoh!
 Marie: We're having our Shopper Appreciation Day! Please take a flyer with special coupons~!
-(Black cut)
+(Black transition)
 Michelle (Misaki): Here you go~... There are quite a bit more people now~. It seems things will get even busier.
 Marie: You're right~. We have to psych ourselves up and keep going!
 Marie: Ah, there's some girls from my class over there! I'll go hand them some flyers!
@@ -40,7 +40,7 @@ Michelle (Misaki): Huh? Ah, wai-
 Marie: Hey~, everyone! Yoo-hoo! It's me, your classmate Himari Ueha- Whoa!
 Michelle (Misaki): We're going on break~. Come on, Marie! Come this way!
 Marie: H-huh?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown - Office]

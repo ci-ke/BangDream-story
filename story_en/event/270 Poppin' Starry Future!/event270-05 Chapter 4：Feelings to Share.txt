@@ -17,7 +17,7 @@ Arisa: Too early for that!
 Saya: Fufu... Oh, by the way, isn't it almost Afterglow and Roselia's turn?
 Rimi: Ran-chan messaged me earlier. She said they're already in the waiting room.
 Kasumi: Alright, let’s go say hi!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Flower Bloom Rock Festival - Dressing Room]
@@ -47,19 +47,15 @@ Ran: I feel like Poppin’Party has this ability to move people’s hearts.
 Yukina: Yes. Being with you all gives this feeling that something new is about to start. Just imagining that stirs something inside...
 Yukina: ...Right. In Toyama-san’s words, it’s what you’d call “sparkling, heart-pounding,” isn’t it?
 Kasumi: ...!
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 LOCK (Rokka): That feeling when your dreams and excitement burst out from within...
 LOCK (Rokka): It feels like something’s about to begin!
-(White cut)
+(White transition)
 Mashiro: That’s why I think today’s fest could be someone’s first step into a whole new world...
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Kasumi: Ah... Um!
 Ran & Yukina: ?
@@ -68,7 +64,7 @@ Kasumi: I’m sure the audience is waiting for that kind of performance too!
 Ran & Yukina: ...Fufu.
 Ran: Of course. We’ll pay back the invitation with a powerful show.
 Yukina: Yes, you can count on us.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Flower Bloom Rock Festival - Venue]

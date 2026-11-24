@@ -25,7 +25,7 @@ Tsugumi: Ahaha...
 Himari: Alright, here we go~! Now, look at me~. Hey, hey...
 Ran: Ah, we're finally up. Let's go, everyone.
 Himari: Hoh~...! Hey, wait~!
-(Black cut)
+(Black transition)
 (Background change)
 Ran: Hello, we're Afterglow! We'll only be on stage for a while, but we hope you enjoy it!
 Audience: ...
@@ -51,4 +51,4 @@ Tomoe: Huh? But everyone's still talking...!
 Tsugumi: Even so, we need to change the atmosphere! We can't just let it end like this...!
 Tomoe: ...! G-got it! Hey, we've got to pull ourselves together, Ran!
 Ran: ...!
-(Black cut)
+(Black transition)

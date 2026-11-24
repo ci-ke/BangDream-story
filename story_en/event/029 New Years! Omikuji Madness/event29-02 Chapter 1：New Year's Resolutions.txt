@@ -37,7 +37,7 @@ Kokoro: Nice idea, Ako! I was just thinking the same thing!
 Eve: Wow, that sounds fun! We would love to go with you!
 Maya: Eve-san, let's go tell the staff about what we're planning to do first. We're technically still working, after all.
 Eve: Yes, you're right! We'll be back soon, everyone!
-(Black cut)
+(Black transition)
 
 [Ten Minutes Later]
 
@@ -46,7 +46,7 @@ Kokoro: You're ready! That means everyone is here!
 Misaki: We were just talking about getting some fortune slips before heading into the shrine itself.
 Ako: My sister is at the place that sells the fortune slips right now~!
 Maya: Oh, she is? In that case, let's go there first!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shrine - Fortune Slip Shop]

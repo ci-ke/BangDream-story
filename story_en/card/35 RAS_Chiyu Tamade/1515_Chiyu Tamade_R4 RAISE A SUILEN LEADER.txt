@@ -16,7 +16,7 @@ CHU² (Chiyu): (For now, I guess I'll try plug it in and see how it sounds.)
 CHU² (Chiyu): PAREO, bring me my tablet! ... PAREO?
 CHU² (Chiyu): Oh, right. She went home today. Yawn~...
 CHU² (Chiyu): Is that the time...? But this is no time for sleeping. If I don't try this new arrangement now, I won't be ready for tomorrow's rehearsal. Umm, where's my tablet...
-(Black cut)
+(Black transition)
 (Background change)
 PAREO (Reona): Good morning, CHU²-sama~♪ Today, your keyboardist maid, PAREO, is here at your service once again~.
 LAYER (Rei): Hm? I don't hear anyone.
@@ -76,7 +76,7 @@ MASKING (Masuki): Lemme see, lemme see. Is this... supposed to be a triangle?
 LOCK (Rokka): Sh-she wrapped the seaweed around it nicely, didn't she?!
 LAYER (Rei): Yeah, it looks really good!
 CHU² (Chiyu): Hmph! I told you, didn't I? Even I can make a rice ball!
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -121,5 +121,5 @@ Marina: But... don't you think "crush" sounds a little too aggressive?
 CHU² (Chiyu): That's fine. That's how RAS is.
 CHU² (Chiyu): I'm heading back to my studio now. There are a million things I need to do to prepare for our next show.
 CHU² (Chiyu): Bye, Marina, {{userName}}. When you feel like losing yourself in RAS's music, let me know. I'll send you tickets any time!
-(Black cut)
+(Black transition)
 (Background change)

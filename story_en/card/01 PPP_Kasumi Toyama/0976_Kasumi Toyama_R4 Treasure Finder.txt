@@ -27,7 +27,7 @@ Tae: Rimi, they're selling chocolate cookies over there.
 Rimi: Then I'm coming too~!
 Arisa: Alright, let's walk around, then.
 Kasumi: Yay~! Then let's hurry!
-(Black cut)
+(Black transition)
 Kasumi: Ahhh, I'm stuffed~. I couldn't eat another bite~.
 Rimi: Fufu, same here~. I think I had a little too much.
 Tae: I've got room for more. Enough for ten more helpings of yakisoba.
@@ -62,11 +62,11 @@ Arisa: Hey, don't pull me~!
 Tae: Right behind you! Rimi, Saya? Are you coming?
 Rimi: You bet!
 Saya: Okay~. I'll handle the photos~.
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Here we go, Arisa~. Hm? Do we start on the right foot? Or was it the left?
 Arisa: Whoa, don't just stop like that...! S-Saya! Don't point that camera at me~!
-(Black cut)
+(Black transition)
 
 
 <Our Supernatural Power>

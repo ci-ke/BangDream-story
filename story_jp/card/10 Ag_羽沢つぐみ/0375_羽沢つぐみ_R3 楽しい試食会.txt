@@ -43,19 +43,15 @@ Skill name: 美味しくできたかな？
 つぐみ: ……あ、そっか！
 花音: どうしたの、つぐみちゃん？
 つぐみ: みんなが好きな物の形にするって、すごくいいですね！
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 つぐみ: （前に、紗夜さんと一緒にクッキー作りをした時、 相手に喜んでもらえるような形にしてたよね……？）
-(White cut)
+(White transition)
 (Background change)
 つぐみ: （あの時、確か紗夜さん…… すごく喜んでもらったって言ってたし……）
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 つぐみ: わ、私も、花音さんみたいに、みんなが好きなものを チョコで作ってみようかな……っ！
 花音: うん！ いいと思うよ！

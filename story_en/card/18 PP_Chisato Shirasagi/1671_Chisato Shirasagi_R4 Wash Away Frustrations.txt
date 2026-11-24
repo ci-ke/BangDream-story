@@ -50,7 +50,7 @@ Chisato: Aya-chan, don't practice too much. You don't want to be late.
 Aya: I'll be careful! Good luck with work, everyone!
 Chisato: Alright, let's all do our best today.
 Aya, Hina, Maya & Eve: Got it~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Day Before The Recording Session]
@@ -80,7 +80,7 @@ Aya: Okay~... I'll do that, then.
 Chisato: Alright. Let's do our best tomorrow. You should get plenty of rest tonight.
 Aya: Thank you! You too, Chisato-chan!
 Chisato: ... Aya-chan is doing her best. I need to put in even more effort.
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -151,5 +151,5 @@ Chisato: Yes, Aya-chan?
 Aya: You played really well today during the recording session. You must've practiced a lot...!
 Aya: That's why you should get lots of rest tonight!
 Chisato: Fufu... You too, Aya-chan. We can finally relax today.
-(Black cut)
+(Black transition)
 (Background change)

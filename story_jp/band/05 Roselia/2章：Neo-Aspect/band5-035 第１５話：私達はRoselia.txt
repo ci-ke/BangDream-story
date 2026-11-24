@@ -11,7 +11,7 @@ band5-035 第１５話: 私達はRoselia
 香澄: けどさ〜！　この間の友希那先輩、なんだか つらそうだったし……ちょっと心配でさ
 有咲: まあ、確かに……
 香澄: 友希那先輩、Roseliaのみんな……がんばれ〜……っ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [楽屋]
@@ -20,7 +20,7 @@ band5-035 第１５話: 私達はRoselia
 燐子: はい。こちらを……
 紗夜: いつも、本当に素敵な仕上がりね
 リサ: うん！　じゃ、早速着替えよー！
-(Black cut)
+(Black transition)
 あこ: おおおーーっ！！！　すごいっ、みんなすごいよっ！ 超、超、超〜〜似合ってるよ〜〜！！
 燐子: うん……ギリギリまで……頑張ってよかったね……
 リサ: 燐子、急にアクセサリーパーツのお店に行ってきますっ！　って 走って行っちゃった時はビックリしたよ〜
@@ -32,46 +32,46 @@ band5-035 第１５話: 私達はRoselia
 あこ: 早くこの衣装を着て、 超カッコイイRoselia、お客さんに見せたいよ〜！！
 紗夜: そう焦らずとも、もう間もなく本番よ
 リサ: よーっし、本番、がんばろうっ！！
-(Black cut)
+(Black transition)
 (Background change)
 
 [ステージ]
 
 友希那: ……Roseliaです
 友希那: ――まずは１曲
-(Black cut)
+(Black transition)
 香澄: んーーーー！　やっぱり、Roseliaの人達って 本当にかっこいい！　有咲、すごいねっ！
 有咲: 友希那先輩も、絶好調って感じだな
 香澄: うんっ！！　
-(Black cut)
+(Black transition)
 友希那: 次は新曲です。『私達』で作った新しい曲、 どうか、聞いてください
 友希那: 『Neo-Aspect』――
-(White cut)
-(CG insert: card_after_training_439)
+(White transition)
+(Illustration: card_after_training_439)
 紗夜: （リズムを刻むギターの音が……思わず走りそうになる……）
 紗夜: （……でも、今はただ、思いに任せて演奏したい……！）
-(White cut)
-(CG insert: card_after_training_438)
+(White transition)
+(Illustration: card_after_training_438)
 リサ: （友希那の横顔、すごく凛々しい。アタシは、これからも ５人のステージでこの横顔を見ていたい）
 リサ: （他のどこでもない、アタシ達のステージで……！）
-(White cut)
-(CG insert: card_after_training_441)
+(White transition)
+(Illustration: card_after_training_441)
 あこ: （あこ、カッコイイドラマーを目指してたけど、 これからは、そうじゃない！）
 あこ: （あこは、カッコイイRoseliaのドラマーになりたいっ！！ この、超超超カッコイイ音楽を、 これからもみんなと一緒にやりたいっ！）
-(White cut)
-(CG insert: card_after_training_440)
+(White transition)
+(Illustration: card_after_training_440)
 燐子: （時計の針が、進んでいくのがわかる…… わたし達の歯車が、噛み合って、音にのって……）
 燐子: （これが、『わたし達』の音……！）
-(White cut)
-(CG insert: card_after_training_437)
+(White transition)
+(Illustration: card_after_training_437)
 友希那: （歌う事に罪悪感を感じた日…… 未熟でも歌っていいと赦された日……）
 友希那: （それでも私はまだ、自分のことを好きになれなかった！ いつか好きになれたら……そう思って歌い続けていた）
 友希那: （でも、道は見えなかった。ずっと、心の片隅に ひっかかったままだった、歌への気持ち……）
 友希那: （今なら、少しだけ好きといえるかもしれない）
-(White cut)
+(White transition)
 (Background change): Still
 友希那: （この５人で奏でる音にのる、私の歌を――！！！）
-(White cut)
+(White transition)
 (Background change)
 
 [楽屋]

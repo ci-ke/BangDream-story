@@ -8,20 +8,16 @@ Taki feels down after a mistake at Hazawa Coffee. That’s when Kasumi and Saya 
 
 Taki: ...In the end, all I did was show how useless I am.
 Taki: (I said I’d help, so I want to be useful, but...)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 RiNG customer C: Did I upset her...?
 RiNG customer D: Maybe it bothered her since she’s at work...
-(White cut)
+(White transition)
 (Background change)
 Taki: ...Ah... um...
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Taki: Sigh...
 ???: Huh? Taki-chan!
@@ -35,24 +31,20 @@ Kasumi: I see! But Taki-chan, you’re always helping us out at RiNG, so I bet y
 Saya: Totally. Though it can be tough adjusting to a different shop. If you ever need help, don’t hesitate to ask.
 Taki: ...Thank you.
 Taki: ...They’re both so full of energy.
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Kasumi: Let’s see, the next live is~...
 Saya: I’m glad you liked our tea.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Taki: ...I guess being like them is ideal.
 Taki: (I know. I’m just being stubborn and putting on a front.)
 Taki: (I couldn’t say it... that I just can’t do it, that I’m bad at it... just that one simple thing.)
 Taki: (Admitting it... feels awful...)
 Taki: Seriously, I’m pathetic.
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Weekend]
@@ -68,5 +60,5 @@ Taki: (We’re short on help in the kitchen anyway... not having to go out front
 Tsugumi: Having you here really makes a difference, Taki-chan. ...Ah, I’ll go handle the bill.
 Taki: .........
 Taki: (I wonder... if I’ve managed to be a little helpful.)
-(Black cut)
+(Black transition)
 (Background change)

@@ -27,7 +27,7 @@ Lisa: By the way, are you free right now? I was on my way to go shopping and was
 Lisa: Ah...! Wait, are you on your way to work? I'm sorry, I should have asked...!
 Chisato: No, today's my day off. Thank you very much for the invitation. I'd love to.
 Lisa: Really?! That's great~! Shopping mall, here we come♪
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall]
@@ -65,12 +65,12 @@ Lisa: Hold on~, aren't you and Kaoru childhood friends? You've called her "Kao-c
 Chisato: I-I don't see any problem with it! It's just Kaoru.
 Chisato: ... I'm going to buy this! I'll be right back.
 Lisa: Huh?! W-wait, Chisato~! And~... she's gone.
-(Black cut)
+(Black transition)
 Chisato: Thank you again for inviting me along today. We should do this again sometime. I had a lot of fun.
 Lisa: Me too! It was great talking to you!
 Chisato: I suppose I should get going now. I'll see you later.
 Lisa: Yup! Next time we see each other, it'll be at the studio! I can't wait. Later~!
-(Black cut)
+(Black transition)
 Lisa: ... That was fun~. I wonder if I can get her and Yukina to hang out sometime~.
 Lisa: ... Wait a minute!  That's not what I wanted!
 Lisa: I was trying to learn more about Chisato, but all I did was talk about myself...!!

@@ -25,7 +25,7 @@ Ako: Oh, I know! Let's take some photos with the makeup kirapuri~!
 Mashiro: Um, I'm not so sure... It's a bit embarrassing...
 LOCK (Rokka): Don't worry. I'm sure you'll look cute!
 Mashiro: I-I hope it turns out okay~...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -57,4 +57,4 @@ Mashiro: Y-yes... I had so much fun today, so I was hoping we could maybe spend 
 Ako: Aww, what a nice thing to say~!
 LOCK (Rokka): Let's decide when to go, then! When are you two free?
 Ako: Let's see, I'm free~...
-(White cut)
+(White transition)

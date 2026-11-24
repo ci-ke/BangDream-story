@@ -11,7 +11,7 @@ After getting permission from the student council, Morfonica begins making a boo
 Tsukushi: Sorry about the wait, everyone! I've gotten us permission!
 Rui: I do not think we will have any issues with borrowing equipment, either.
 Toko: Okay! Then let's get this party started!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Entrance]
@@ -39,7 +39,7 @@ Toko: That was my idea! It'd be boring to have them just lying on the table, rig
 Tsukushi: You even made the case too...?
 Mashiro: I-I'm amazed, but at the same time, I feel like I'm getting used to being surprised like this...
 Toko: Okay, we'll have Shiro's notebook here~, and then Nanami's stuff can go~... here!
-(White cut)
+(White transition)
 (Background change)
 Nanami: Oooh. Just like that, it's already beginning to look like an actual exhibit.
 Toko: Except that it's still super boring~... I mean, there's not even anything band-related yet.
@@ -56,7 +56,7 @@ Tsukushi: I-in any case! With this, it should be clear to everyone that this is 
 Toko: Nope, we're not done yet! Rui! Bring that out!
 Rui: That...? Ah, you mean the poster. I assume you want it on the blackboard?
 Toko: No, no! We're gonna use that later, so stick it to the side!
-(White cut)
+(White transition)
 (Background change)
 Mashiro: Wow, this poster looks really cool. It's even got photos of us playing on it...!
 Nanami: They're from our concert at CiRCLE. Shiro-chan, you look pretty cool up there~.
@@ -70,7 +70,7 @@ Rui & Toko: That is not true at all. That's not true!
 Nanami: Oh~, you say that, but you're perfectly synced~.
 Toko: Okay, I'm next! Feast your eyes on this!
 Toko: Don't get too surprised, alright~? ... Ta-dah!
-(White cut)
+(White transition)
 (Background change)
 Tsukushi: Wow! Are these Morfonica T-shirts?!
 Mashiro: Wh-when did you make these...?
@@ -85,7 +85,7 @@ Nanami: Hm... I think I can~.
 Toko: Ah, and remember to put our hashtag next to it!
 Nanami: Leave it to me~. I guess I'll start with our band name here then~...
 Nanami: I'll write "Band Introduction Corner" here... Then I'll put #MorfonicaLive here. How's that~?
-(White cut)
+(White transition)
 (Background change)
 Toko: Oh~, it looks just like I pictured it!
 Tsukushi: Wow! It's blackboard art!
@@ -97,5 +97,5 @@ Tsukushi: You've just got to push through that nervousness, Mashiro-chan! Alrigh
 Toko: We'll make sure we blow everyone off their feet and leave 'em speechless!
 Nanami, Mashiro & Tsukushi: Yeah!
 Tsukushi: ... Wait, that was supposed to be my line~!
-(Black cut)
+(Black transition)
 (Background change)

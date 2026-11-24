@@ -60,8 +60,8 @@ event157-01 オープニング: ある日の課題
 瑠唯: 才能を持つ者は否応なく注目を浴びる。 それが普通のことだと思うけど？
 七深: …………
 瑠唯: ……詮索がすぎたわね。 先に失礼するわ
-(Black cut)
+(Black transition)
 (Background change)
 七深: ……だって、一人ぼっちになっちゃうもん
 七深: ……私も、戻ろ……
-(Black cut)
+(Black transition)

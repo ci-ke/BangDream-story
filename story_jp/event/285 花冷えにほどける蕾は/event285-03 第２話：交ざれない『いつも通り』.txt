@@ -6,22 +6,18 @@ event285-03 第２話: 交ざれない『いつも通り』
 
 つぐみ: はぁ……
 つぐみ: （一晩寝れば大丈夫だと思ってたけど……）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 つぐみ: （えっと、何か言わないと。 ……『試験頑張ってね』とか、何か応援の言葉……）
 つぐみ: …………っ
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 つぐみ: …………
 つぐみの母: つぐみー？ もう学校行かないと、間に合わないわよー！
 つぐみ: ……はーい……！
-(Black cut)
+(Black transition)
 (Background change)
 
 [昼休み]
@@ -73,5 +69,5 @@ event285-03 第２話: 交ざれない『いつも通り』
 つぐみ: （『蘭ちゃん頑張れ』って 私もあんなふうに、笑って言えたらいいのに）
 つぐみ: （自分の気持ちがモヤモヤしているせいで 大切な友達を応援できないなんて……）
 つぐみ: （なんか……嫌だな……）
-(Black cut)
+(Black transition)
 (Background change)

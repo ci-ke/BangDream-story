@@ -11,7 +11,7 @@ Rinko: When we all wear something like this... it really feels like a fireworks 
 Kaoru: Fufu... All thanks to LAYER-chan inviting us to target shooting.
 Hina: Right~! And she shot it down at the end too, LAYER-chan's the MVP!
 LAYER (Rei): I-it's not that big a deal... Oh, more importantly, it looks like the fireworks are about to start!
-(Black cut)
+(Black transition)
 (Background change)
 Aya: Wow...!
 Hina: They're starting! Tamaya~!
@@ -52,7 +52,7 @@ Rinko: Understood... Um, excuse me...
 Kaoru: LAYER-chan, are your feet sore from the unfamiliar outfit? If you get tired, I can always carry you, so don't worry.
 LAYER (Rei): I-I'm definitely fine on that front!
 Rinko, Hina & Aya: Fufufu...  Ahahaha!
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -77,5 +77,5 @@ Rinko: ...! Yes... I'd love to...
 Rinko: Should I play that song...? The sheet music we looked at together at my house on the day of the fireworks festival...
 LAYER (Rei): Yes!
 Rinko: Fufu... Then, shall we begin...?
-(White cut)
+(White transition)
 (Background change)

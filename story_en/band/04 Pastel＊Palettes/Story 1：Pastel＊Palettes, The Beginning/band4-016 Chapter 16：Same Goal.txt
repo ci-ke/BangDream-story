@@ -25,15 +25,15 @@ Maya: ... But I know I'm only here thanks to Aya-san giving me the courage I nee
 Maya: Thank you, Chisato-san. I'm glad we had this talk.
 Chisato: Me too. I'll see you tomorrow.
 Maya: Okay!
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
 
 [Talent Agency - Rehearsal Studio]
 
-(White cut)
-(CG insert: card_normal_71)
+(White transition)
+(Illustration: card_normal_71)
 Chisato: ... I keep saying it, but we really don't have much time left before the show. We should be focusing on what's most important.
 Aya: I know, but... I still think we should be finding time to work on our own weak areas, you know...
 Chisato: We are a band. Our success is based on the music when it all comes together. We should be doing more practice together...
@@ -42,7 +42,7 @@ Eve: Aya-san and Chisato-san sure do fight a lot... Are they going to be okay?
 Maya: Hahaha. Eve-san, they're not fighting.
 Eve: They're not? Are they just facing off against each other?
 Maya: F-facing off... Sure, that's one way to put it...
-(White cut)
+(White transition)
 (Background change)
 Aya: ... Okay. Starting tomorrow, we can try focusing on practicing all together.
 Chisato: Thank you, Aya-chan. We'll lose a lot of personal practice time, though. Are you sure?

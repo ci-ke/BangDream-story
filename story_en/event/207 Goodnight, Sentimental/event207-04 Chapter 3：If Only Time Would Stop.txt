@@ -24,7 +24,7 @@ Hina: Hrm?
 Eve: I... um... Ah, I want to go there!
 Maya: There...? Do you mean the arcade?
 Hina: Oh boy~, that would be great! We have time if it's just a quick stop. C'mon, c'mon!
-(Black cut)
+(Black transition)
 
 [15 Minutes Later]
 
@@ -60,7 +60,7 @@ Hina: Why are you sad? After we graduate, Pastel＊Palettes will still be the sa
 Aya: Th-that's right. We'll always be together.
 Eve: Yes, I know that is true... I am only being selfish...
 Eve: ... But...
-(White cut)
+(White transition)
 (Background change)
 Eve: Ever since I entered high school, my days with everyone have always been fun and sparkling.
 (Background change)
@@ -69,7 +69,7 @@ Eve: I have enjoyed each day so very...
 Eve: Very...
 (Background change)
 Eve: Very...
-(White cut)
+(White transition)
 (Background change)
 Eve: Very, very... much... That is why I do not want them to end... Not... ever.
 Eve: ... Sob... Sob~! I am so sad~!
@@ -83,5 +83,5 @@ Chisato: Hina-chan...
 Hina: There's no school tomorrow, so everyone can sleep at my place tonight and get wild!
 Hina: Prepping for exams and working is a big deal, but right now, it's more important for us to enjoy this time in our lives with Eve-chan. Right?
 Eve: ... Hina-san...
-(Black cut)
+(Black transition)
 (Background change)

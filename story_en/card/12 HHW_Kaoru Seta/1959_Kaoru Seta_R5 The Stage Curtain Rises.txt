@@ -110,12 +110,12 @@ Kaoru: Haha... That’s right... Theater is filled with each person’s life...
 Kaoru: Somehow, I let myself get too caught up in Shakespeare and lost sight of myself.
 Kaoru: I’ll portray Shakespeare in my own way... I shall play my very own "Kaoru Seta" version of Shakespeare...!
 Maya: Yes! Please do your best!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Before the performance of 'Shakespeare']
 
-(Black cut)
+(Black transition)
 (Background change)
 Kaoru: The moment you are troubled, that character is already alive within you'... huh.
 Kaoru: Haha, I must thank Maya for helping me...
@@ -124,5 +124,5 @@ Kaoru: But... today, I’ll show the Shakespeare who lives within me, in my own 
 Student: Seta-san, the performance is about to start!
 Kaoru: Ah, thank you. I’m on my way.
 Kaoru: Now... to the stage of Shakespeare!
-(White cut)
+(White transition)
 (Background change)

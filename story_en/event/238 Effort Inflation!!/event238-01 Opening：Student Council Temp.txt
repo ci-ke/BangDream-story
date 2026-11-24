@@ -23,7 +23,7 @@ Tsugumi: Everyone~! Please line up before buying! Students who don't line up don
 Student B: Oh, we have to line up. The end of the line is over there. Let's go!
 Ako: Wow, lines are starting to form! That's our student council president~.
 LOCK (Rokka): ... At this rate, I'm still...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Class 2A]
@@ -41,7 +41,7 @@ Ako: Yeah, Tsugu-chin even said you were a big help. Have some confidence!
 LOCK (Rokka): Ako-chan, Asuka-chan... Thank you.
 LOCK (Rokka): But I don't want it to keep being this way after all. I want to be a student council member students can depend on.
 LOCK (Rokka): That's why I'll work even harder at today's student council meeting! I can't be a temporary member anymore!
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]

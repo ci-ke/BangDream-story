@@ -12,7 +12,7 @@ Gacha phrase: What it leads to is "conceit" and "complacency."
 Toko: Alright, we're doing the new song, everyone! Let's do it~!
 Tsukushi & Nanami: Yeah~!
 Rui: ...
-(Black cut)
+(Black transition)
 Tsukushi: Boom, boom, tatata... Huh? Oh, that's wrong.
 Tsukushi: Hm... This song's pretty hard, huh, Nanami-chan?
 Nanami: Huh? Oh, yeah... It's tough. I'm struggling with it, too~.
@@ -25,7 +25,7 @@ Toko: What...?
 Mashiro: Is your part that hard, Toko-chan?
 Toko: Pfft. As if. I could play this entire thing in seconds flat! Just you watch. Rui, don’t think you've won just because of this phrase, you got that?
 Rui: ... You changed your tune quite quickly.
-(Black cut)
+(Black transition)
 Toko: Ahh! I messed up again! I'm close, though. Really close.
 Mashiro: Toko-chan...
 Rui: ... Enough. I will rewrite the song.
@@ -71,7 +71,7 @@ Nanami: Ahaha. Let's do this, everyone~!
 Rui: ... Ha.
 Rui: ... ?
 Rui: (... Why did I laugh just now?)
-(Black cut)
+(Black transition)
 (Background change)
 
 

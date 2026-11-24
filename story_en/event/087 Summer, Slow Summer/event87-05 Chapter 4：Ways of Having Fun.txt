@@ -17,7 +17,7 @@ Kaoru: Rest your weary heart, Eve-chan. If you have need of anything at all, do 
 Eve: Thank you. Stay safe, everyone.
 Tomoe: Yeah, I better do just that. I don't wanna fall and hurt myself while galloping around!
 Eve: Fufu. Please tell Silver I say hello! See you later, everyone!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Horseback Riding Club]
@@ -35,7 +35,7 @@ Tomoe: Huh? Really?! Yeah, please let me know!
 Kaoru: Excellent. I too am grateful to have gained a horseback riding companion.
 Tomoe: Haha! Thanks! ...Did you hear that, Silver? We'll see each other again someday!
 Silver: Neigh!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Villa - Living Room]
@@ -49,7 +49,7 @@ Eve: Ah, welcome back, you two~...
 Rimi: Wah! Eve-chan, are you alright?! Your face is really red. Did you catch a cold?
 Saya: That's terrible. I'll see if I can find some medicine. For now, just go lay down and-
 Eve: I-I'm fine~. This isn't from a cold... You see...
-(Black cut)
+(Black transition)
 Saya & Rimi: You were in the sauna?!
 Eve: Yes... I really wanted to try it out... I'm sorry for worrying you.
 Saya: No, I'm just glad to know you're okay. Do you really like saunas that much?

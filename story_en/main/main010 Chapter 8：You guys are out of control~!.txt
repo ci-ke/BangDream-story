@@ -19,7 +19,7 @@ All: ...
 Tsugumi: Th-the door opened! What a relief! Okay, let's head inside, everyone!
 Tomoe: ... It's times like this I'm really glad we have Tsugu.
 Moca: Tell me about it~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Studio]
@@ -30,12 +30,12 @@ Kanon: Th-thank you, too!
 Kokoro: Kaoru! You're here!! Okay, time to play a song!
 Kaoru: It is natural for the leading role to arrive late...! Now then, let us bring our song to life!
 Misaki: Th-that's it?! C-come guys...!
-(Black cut)
+(Black transition)
 Himari: Kaoru-senpai is so amazing~!!
 Tomoe: I still can't get over how free-spirited they perform... It's still a mystery how they can get through a song.
 Moca: It's like there's five of me~.
 Tsugumi: But... there's something really fun about it!
-(Black cut)
+(Black transition)
 Tomoe: Thanks for the red carpet. I thought it might be interesting to practice in pairs of the same instruments, but you don't have a keyboard player in Hello, Happy World!
 Misaki: Ah, it's a long name, so just call us Hello Happy.
 Kokoro: Oh. Is it really that strange that we don't have a keyboard player?

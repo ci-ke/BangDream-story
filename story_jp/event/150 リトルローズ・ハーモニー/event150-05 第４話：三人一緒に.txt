@@ -30,7 +30,7 @@ event150-05 第４話: 三人一緒に
 ましろ: 大丈夫かな……？
 あこ: だいじょぶ、だいじょぶ！ この時間ならフロアの掃除とかだと思うから、 早く行けるように手伝ってあげてもいいし！
 あこ: それじゃあGalaxyにレッツゴー！
-(Black cut)
+(Black transition)
 (Background change)
 
 [Galaxy ステージ]

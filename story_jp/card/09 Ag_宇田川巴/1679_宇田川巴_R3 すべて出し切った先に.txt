@@ -19,7 +19,7 @@ Skill name: more than red！
 巴: 大丈夫、大丈夫！　ちょっと手が滑ってさ…… えーと……あっ、お風呂沸いてるか？ すっごい汗かいちゃってさ
 あこ: うん、沸いてるよ。 じゃあお風呂の後、あこと一緒にごはん食べようっ
 巴: おう。じゃ、またあとでな
-(Black cut)
+(Black transition)
 (Background change)
 
 [宇田川家 巴の部屋]

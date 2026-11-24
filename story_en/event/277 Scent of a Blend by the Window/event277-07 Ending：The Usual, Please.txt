@@ -20,7 +20,7 @@ Café customer C: Got it, we’ll wait~.
 Taki: ...Excuse me.
 Tsugumi: Taki-chan, two hot blends and one Earl Grey, please!
 Taki: ! Got it...!
-(Black cut)
+(Black transition)
 
 [After Some Time]
 
@@ -35,7 +35,7 @@ Taki: Yes. Here’s your change.
 Café customer C: Thanks. The coffee was delicious!
 Taki: ...!
 Taki: Thank you very much...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [After Hours]
@@ -65,7 +65,7 @@ Tsugumi: Fufufu, yeah.
 Tsugumi: Not bad, huh!
 Tsukushi & Tsugumi: Fufufu.
 Taki: ...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -83,5 +83,5 @@ Taki: We don’t have a “usual” on our menu.
 Anon: It’s the hot Earl Grey!
 Taki: Ririko-san, sorry. One hot Earl Grey, please.
 Anon: Still so grumpy~. Come on, Rikki, you haven’t changed at all.
-(Black cut)
+(Black transition)
 (Background change)

@@ -8,7 +8,7 @@ Saya decides to speak to her father again. What is the answer she has found?
 
 Saya: Inhale... Exhale...
 Saya: Alright, time to do this.
-(Black cut)
+(Black transition)
 (Background change)
 Saya: I'm home.
 Saya's Mom: Ah, looks like the delinquent daughter has decided to return. Fufufu... Welcome home, Saya.
@@ -19,7 +19,7 @@ Saya's Mom: Saya.
 Saya: Hm?
 Saya's Mom: The next time you decide to leave home, let me know in advance, okay? I'll make sure you have some food to take with you.
 Saya: What did I just say about teasing~...? Thanks though... Mom.
-(Black cut)
+(Black transition)
 (Background change)
 Saya: Dad, I'm back. Can I have a moment? There are some things I want to talk about.
 Saya's Dad: ... Sure. I'm all ears.
@@ -29,11 +29,11 @@ Saya: Right now, I don't know yet what I want to become or what suits me even.
 Saya: Ever since I was little, I've watched you work, and I always just kind of assumed I'd become a baker someday...
 Saya: I like being a baker, of course. I love everything from the smell of baking bread to chatting with happy customers who are about to head home with bread baked by you.
 Saya: But... But you see...
-(White cut)
+(White transition)
 (Background change)
 Rimi: Saya-chan, I think that "but" is something you should pay more attention to.
 Rimi: It's probably where your true answer lies...
-(White cut)
+(White transition)
 (Background change)
 Saya: I want to go to college.
 Saya: I've thought about all the paths that are waiting for me after high school... and the thought of seeing sights I haven't seen yet is the path that excites me the most...
@@ -74,4 +74,4 @@ Jun: It sure looked like one though. Anyway, if Dad makes you cry again, just te
 Saya's Dad: Haha, looks like I got whacked for nothing...
 Saya: Fufu, yeah...
 Saya: Thanks, though, you two... for looking out for me.
-(White cut)
+(White transition)

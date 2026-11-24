@@ -54,7 +54,7 @@ Gacha phrase: あ、見て。一番星
 ロック (六花): ふふふっ。 あ、バスが来ましたよ！　乗りましょう！
 レイヤ (レイ): うん。ほら、チュチュも
 チュチュ (ちゆ): わかってるわよ、急かさないで！
-(Black cut)
+(Black transition)
 (Background change)
 
 [レイヤの部屋]
@@ -64,17 +64,13 @@ Gacha phrase: あ、見て。一番星
 レイヤ (レイ): あ、もうこんな時間なんだ。 スコアの振り返りだけでもやっちゃおう
 レイヤ (レイ): お菓子をたくさんもらったから夜食もあるし
 レイヤ (レイ): 何から食べようかな……あ
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 マスキング (ますき): はちみつキャンディか。 これはレイだな
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 レイヤ (レイ): ますきって、意外とまめだよね
 レイヤ (レイ): ……うん。美味しい
 レイヤ (レイ): （ふふ。なんだかやる気出てきたな）

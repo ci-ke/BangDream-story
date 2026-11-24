@@ -34,7 +34,7 @@ Toko & Tsukushi: Kurata... Kurata-san...
 Nanami: Yeah, you're right. Okay, then that's what I'll focus on too.
 Rui: ... In the end, results are all that matter. However, if that helps you stand on that stage confidently, so be it.
 Mashiro: Yeah, today I'm going to stand on that stage with my head held high...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsukinomori Music Festival - Stage]
@@ -55,7 +55,7 @@ Tsukushi: (It's all thanks to Kurata-san... She's the one who brought us togethe
 Mashiro: (I feel supported by everyone's music... The stage I feared is no longer scary... It's super fun!)
 Mashiro: (This is what I felt at CiRCLE that day. It feels like something amazing is about to happen! Like this is the beginning of something big...!)
 Mashiro: (I still don't see that shining scenery, but... I know that what I'm seeing and feeling right now will lead me to that bright place...!)
-(White cut)
+(White transition)
 (Background change)
 
 [Tsukinomori Girls' Academy - Courtyard]
@@ -90,4 +90,4 @@ Nanami: Ahaha, it's circling us. Looks like it's cheering us on too.
 Mashiro: (The butterfly I saw before was the same type as this one...)
 Mashiro: (It's leaving the courtyard and headed towards the sky... It looks like you found a place to aim for...)
 Mashiro: Fufu, just like me...
-(White cut)
+(White transition)

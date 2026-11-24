@@ -18,7 +18,7 @@ Himari: Tsugu~, I love you~.
 Ran: Try to at least get some more work done before taking a break.
 Tomoe: You heard 'em. Hang in there a bit more, alright?
 Himari: Fine~...
-(Black cut)
+(Black transition)
 Himari: I'm tired~. I wanna take a break~.
 Ran: It's only been a few minutes...
 Tomoe: Hmm~... A short one wouldn't hurt, don't you think?
@@ -57,7 +57,7 @@ Moca: Agreed~.
 Tsugumi: Um... maybe we can take a break once you at least make it halfway through?
 Tomoe: Hahaha... You guys do have a point~...
 Himari: Wah~, Tomoe~! Aren't you supposed to be on my side~?
-(Black cut)
+(Black transition)
 
 
 <That's Our Leader For You!>

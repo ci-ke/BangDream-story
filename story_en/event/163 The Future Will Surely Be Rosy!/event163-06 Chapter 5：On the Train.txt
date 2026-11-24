@@ -22,7 +22,7 @@ Lisa: What?! You looked around for me...?
 Aya: We'd have to catch the train to get there, but what do you think? Going might make you feel a lot better!
 Lisa: Thanks. You really didn't need to do all that...
 Aya: It was nothing. Besides, I want to find something to go with the hat I got yesterday. Come on, let's go!
-(White cut)
+(White transition)
 (Background change)
 
 [Train]
@@ -75,4 +75,4 @@ Aya: Ah! That's true... What do you want to do then...?
 Lisa: Let's just go! I'm all for shopping two days in a row!
 Lisa: I'll help you find something nice to go with your hat☆
 Aya: Okay!
-(White cut)
+(White transition)

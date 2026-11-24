@@ -22,14 +22,14 @@ LOCK (Rokka): That ride over there looks so cool. It’s like something out of a
 Ako: You’re right! It looks all cyberpunk and awesome~!
 Mashiro: “VR Attraction”... “Cyber Battle Zone”... It sounds so intense...
 Ako: Don’t worry! It looks fun—let’s go for it~!
-(Black cut)
+(Black transition)
 Mashiro: Whoa, look at this crowd...! It must be super popular.
 LOCK (Rokka): Looks like a long wait. Maybe we should try a different ride.
 Ako: I’m good with waiting! If it’s with you guys, even standing in line is fun!
 Mashiro: M-Me too...! As long as we’re chatting, I won’t even notice the time.
 LOCK (Rokka): Really? Thanks, you two!
 Ako: All right, let’s hurry and get in line!
-(Black cut)
+(Black transition)
 Ako: That was so much fun~! Hey hey, did you see me blast the enemy—BAM!?
 LOCK (Rokka): I totally saw it! You looked so cool, Ako-chan!
 Mashiro: You were amazing too, LOCK-chan.
@@ -45,7 +45,7 @@ LOCK (Rokka): It’s okay, Mashiro-chan. We’re going with you.
 Mashiro: Really...? Is it not weird...?
 LOCK (Rokka): Not at all! Let’s go, Mashiro-chan!
 Mashiro: ...Okay!
-(Black cut)
+(Black transition)
 LOCK (Rokka): The merry-go-round was so pretty!
 Ako: Yeah! It was super fun!
 Mashiro: Haaah...
@@ -85,7 +85,7 @@ Mashiro: Ah, it's the Fuwacharas...!
 Ako: You're right! They’re walking around handing out balloons~!
 LOCK (Rokka): Mashiro-chan, want to go check it out?
 Mashiro: Yeah, I really do...!
-(Black cut)
+(Black transition)
 LOCK (Rokka): Whoa, there are so many Fuwacharas and little kids here!
 Ako: Even the buildings look super cute~!
 LOCK (Rokka): It says this area is the “town where all the Fuwacharas live.”
@@ -120,11 +120,11 @@ Fluffy Cat Character: Yay, nya~!!
 Ako: Aww, I’m so happy for the kitty! It’s always more fun when you’re with friends!
 LOCK (Rokka): (Ako-chan...)
 LOCK (Rokka): (...All right, I've made up my mind..!)
-(Black cut)
+(Black transition)
 Ako: Aww, that was so cute~!
 Mashiro: Yeah... The story was really sweet, too...!
 LOCK (Rokka): Hey, Ako-chan, Mashiro-chan... For the next ride...
-(Black cut)
+(Black transition)
 Ako: Wait, Rokka, you want to ride that one? It’s small, but it’s still a roller coaster, you know?
 LOCK (Rokka): Yeah. It's not as intense as a real one, but I think I can try this one.
 Ako: Rokka~...! I really appreciate it, but you don’t have to push yourself.
@@ -139,22 +139,22 @@ Mashiro: Okay... I’ll ride it, too...!
 Ako: Then let’s all ride together~!
 Ako: Ehehe... I’ve always wanted to ride a roller coaster with everyone, so I’m super happy!
 Cast: All right, off you go!!
-(Black cut)
+(Black transition)
 (Background change)
 LOCK (Rokka): Eeeeeeeek~~~!! It’s shakinggggggg~~~!!
 Ako: Wheeee~!!
 Mashiro: Waaaaaaah...!!
-(Black cut)
+(Black transition)
 (Background change)
 Ako: That was so much fun~!!
 Mashiro: M-My heart’s still pounding... But it wasn’t as scary as I thought, and... it was kinda fun!
 LOCK (Rokka): Yeah... It had thrills, but it felt kind of refreshing...!
 Ako: Really!? Yay! I’m so happy you both enjoyed the roller coaster!
 LOCK (Rokka): Hehe... I’m really glad I worked up the courage to try it.
-(Black cut)
+(Black transition)
 (Background change)
 Mashiro: Next... I want to check that area out.
 Ako: Sounds good! Let’s go!
 LOCK (Rokka): Yeah!
-(White cut)
+(White transition)
 (Background change)

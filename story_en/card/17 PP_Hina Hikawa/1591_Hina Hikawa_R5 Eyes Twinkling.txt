@@ -28,7 +28,7 @@ Sayo: A walk...? If we do that now, we'll be late for dinner.
 Hina: Just a bit! Like a really tiny bit! I swear I'll make sure we make it home by dinner! Please~?
 Sayo: Oh, fine... But just for a little.
 Hina: Yay~! Let's go then. C'mon, hurry up, hurry up~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Riverbank]
@@ -61,7 +61,7 @@ Hina: Also, don't you think it'd be fun to go shopping for clothes together? We 
 Hina: I know we won't do twinsies anymore, but... it'll be nice to wear something that matches a bit maybe.
 Hina: Oh, you've been wanting to go stargazing, though, huh?  The Summer Triangle's visible now.
 Hina: If we go to where it's easy to see the stars, we'll probably get to see Cygnus and Lyra clearly, and also, and also-
-(White cut)
+(White transition)
 (Background change)
 Hina & Sayo: ...?!
 Hina: Wow, fireworks~! They're so pretty~!
@@ -79,14 +79,14 @@ Hina: You're more important than fireworks! I'm not watching till you tell me!
 Sayo: You can be so...
 Sayo: The fireworks... The way they were reflected in your eyes was so beautiful that I... couldn't help it...
 Hina: Really?! Then I wonder if I can see them in your eyes too. Let's see~...
-(White cut)
+(White transition)
 (Background change)
 Sayo: H-Hina! You're a little close...!
 Hina: Wow~! Your eyes are so pretty~!
 Hina: It's amazing how many sparkling colors there are! So this is what my eyes were like~.
 Hina: Ehehe, our eyes match.
 Sayo: That's enough, isn't it? Just a few more fireworks and we're going home.
-(White cut)
+(White transition)
 (Background change)
 Hina: Aw, you could've at least let me look a bit longer~.
 Hina: But... Fufufu. Today is kinda special~. I'm feeling real boppin'♪

@@ -37,10 +37,10 @@ event280-07 エンディング: 全部全部、埋めて満たして
 ロック (六花): えっ、涙が……！？
 ロック (六花): ま、ますきさん、 私、何かひどいこと言っちゃいましたか！？
 マスキング (ますき): いや、これは、なんつーか……
-(White cut)
+(White transition)
 (Background change)
 マスキング (ますき): ――多分、嬉しいんだな
-(White cut)
+(White transition)
 (Background change)
 
 [駅前]
@@ -71,6 +71,6 @@ event280-07 エンディング: 全部全部、埋めて満たして
 ロック (六花): はいっ！
 チュチュ (ちゆ): あ、ちょっと……！　２人とも待ちなさい！！
 チュチュ (ちゆ): はぁ～…… やっぱりあの２人には首輪をつけておくべきだったわ
-(White cut)
-(White cut)
+(White transition)
+(White transition)
 (Background change)

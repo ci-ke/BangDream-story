@@ -12,22 +12,18 @@ Ran's Dad: I was also told that you haven't been to the nurse's office... So not
 Ran's Dad: A student's job is to study. You will go to school and show up to class tomorrow, you hear me?
 Ran: ... Okay.
 Ran: ...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Student 1: ... Man, I knew Mitake-san would be scary.
 Student 2: Yeah... She gives off that vibe like she's hard to talk to.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Ran: (... There's no way I could say I was on the roof because I don't fit in with that class.)
 Ran: (... And the reason I don't fit in... I can't even talk to Moca and the others about that... What do I do?)
 Ran: ... I got it!
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -43,7 +39,7 @@ Ran: Y-yes.
 Teacher: Are you listening? It's fine if you're passionate about your studies, but make sure you're paying attention in class.
 Ran: ... S-sorry...
 Ran: (There's something I want to be doing more than just sitting in class...!)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Middle School Class 2B]
@@ -52,7 +48,7 @@ Himari: I have a club meeting today, so I'm gonna go! See ya later!
 Tomoe: I'm going downtown for the festival's taiko rehearsal. Tsugu has a student council meeting today, right? Moca, could you check on Ran?
 Tsugumi: Sorry...
 Moca: Alrighty~. Yes, ma'am. See ya~.
-(Black cut)
+(Black transition)
 (Background change)
 Ran: Hmm... There's gotta be a better word... Uhm...
 Moca: Ra- Hm...?
@@ -72,7 +68,7 @@ Moca: Fiery passion, crashing to the cold concrete...?
 Ran: Stop! No more!!
 Moca: Ran~. What is this? Are you okay?
 Ran: ... Well, actually...
-(Black cut)
+(Black transition)
 Moca: You thought you would take your feelings, slap 'em onto this paper and turn them into a poem? Oh ho~, I see~.
 Ran: Yeah, but... When you say it like that, it's really embarrassing.
 Moca: No, no~. A decent poem that actually expresses how you feel? That's pretty good~.

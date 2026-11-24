@@ -17,7 +17,7 @@ Saya's Mom: I'll handle the rest. You go on to school, Saya.
 Saya: Wait, are you sure?
 Saya's Mom: Don't worry. Here you go. Your lunch.
 Saya: Thanks. Alright, I'm off to school then. Bye~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Recess]
@@ -56,4 +56,4 @@ Rimi: ...
 Saya: Hm? What's the matter, Rimi-rin?
 Rimi: Oh, um, nothing.
 Rimi: (I wonder if everything's okay with Saya-chan...)
-(Black cut)
+(Black transition)

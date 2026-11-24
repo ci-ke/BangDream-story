@@ -8,7 +8,7 @@ Gacha phrase: We should be focusing on what's most important.
 (Character: Chisato Shirasagi, Maya Yamato)
 
 Chisato: That's not what I mean.
-(Black cut)
+(Black transition)
 Chisato: I really think this part should be like this!
 Maya: (Ah, they're at it again...)
 Maya: (Aya-san and Chisato-san always get heated up during personal practice~.)
@@ -68,7 +68,7 @@ Chisato: Thank you for supporting Pastel＊Palettes today!
 Chisato: Everyone's hard work is what allowed us put on a perfect show.
 Chisato: Thank you so very much!
 Chisato: Good work everyone!
-(Black cut)
+(Black transition)
 (Background change)
 Chisato: ... Phew.
 Chisato: Oh, {{userName}}-san. Hello.

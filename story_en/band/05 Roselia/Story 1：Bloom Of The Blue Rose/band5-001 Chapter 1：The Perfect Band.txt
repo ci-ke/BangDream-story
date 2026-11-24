@@ -14,7 +14,7 @@ Lisa: I'm fine! Sorry, I wasn't looking where I was going...
 Student 1: ... That was Minato-san, wasn't it? She's... not the easiest to get along with... You really have a gift, huh Imai-san.
 Lisa: No no, Yukina's a really nice girl! Honestly! She had the biggest, sweetest smile you know! It's just recently she's a little... I dunno, different...
 Lisa: ... Ah! Yukina?! Sorry, I've gotta run!
-(Black cut)
+(Black transition)
 (Background change)
 Lisa: Yukina~! Ahh... phew... Gotcha!
 Yukina: ...!
@@ -25,7 +25,7 @@ Yukina: ... I'm not going to that store. I don't have the time. I don't have tim
 Lisa: ... Hmm. Okay! Don't worry about it. I'm pretty much used to it by now anyway.
 Lisa: But still, the accessory store's right by the live house, right? I'm just saying we could at least walk there together♪
 Yukina: ......
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -44,7 +44,7 @@ Ako: ... Hey, Rin-rin. Is that a guitar case she's carrying? She must be in a ba
 Rinko: (Ako-chan always talks about her sister and her band... It's amazing, really... A whole world I could never be a part of...)
 Ako: Rin-rin, let's get going! I want to keep a tight schedule today!
 Rinko: Ah. Okay...
-(Black cut)
+(Black transition)
 (Background change)
 Lisa: So how was the test, Yukina? Do you wanna hear my results? Do you?
 Yukina: ...... I have more important things on my mind right now.

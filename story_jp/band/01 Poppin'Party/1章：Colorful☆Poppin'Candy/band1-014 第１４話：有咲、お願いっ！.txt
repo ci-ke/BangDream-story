@@ -59,7 +59,7 @@ band1-014 第１４話: 有咲、お願いっ！
 たえ: 有咲は優しい
 香澄: うん！　優しい！
 有咲: だーかーらー！　やめろってそういうの！ おだてたって何も出ないからな！
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌日]
@@ -67,22 +67,22 @@ band1-014 第１４話: 有咲、お願いっ！
 沙綾: 有咲、今日は学校来てなかったみたいだね
 香澄: 合宿、どうなったかな。有咲のおばあちゃん、 許してくれたかなー。……あっ、有咲から連絡。 『羽沢珈琲店にいるから全員来い』だって！
 りみ: 有咲ちゃん、どうしたんだろう……？
-(Black cut)
+(Black transition)
 (Background change)
 
 [羽沢珈琲店]
 
 有咲: 来たか
 香澄: 有咲！　合宿……
-(White cut)
-(CG insert: card_normal_19)
+(White transition)
+(Illustration: card_normal_19)
 有咲: ほれ
 香澄: ……わわっ！ 何これ？　カギ？
 有咲: 今週末。土曜と日曜
 香澄: え？
 有咲: お前が責任者だからな。カギ、預けたからな。 何かあっても知らないからな
 香澄: ！
-(White cut)
+(White transition)
 (Background change)
 りみ: それ、って……
 有咲: ……あんま騒いで近所迷惑になるなよな

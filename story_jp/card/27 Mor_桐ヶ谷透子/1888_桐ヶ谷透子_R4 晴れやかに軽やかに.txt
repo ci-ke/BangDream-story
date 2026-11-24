@@ -51,7 +51,7 @@ Gacha phrase: だってこの５人で 行きますよね、正月旅行！
 七深: あはは、そうしよっか～
 つくし: も～……今度会ったら謝っておかないと……
 透子: ちょっと、なんで誰も信じてくれないわけ～！？
-(Black cut)
+(Black transition)
 (Background change)
 
 [住宅地]
@@ -64,7 +64,7 @@ Gacha phrase: だってこの５人で 行きますよね、正月旅行！
 チュチュ (ちゆ): え？
 瑠唯: それじゃ
 チュチュ (ちゆ): えっ……なんなのよ急に……調子狂うわね……
-(Black cut)
+(Black transition)
 (Background change)
 
 [桐ヶ谷家 呉服屋]
@@ -72,7 +72,7 @@ Gacha phrase: だってこの５人で 行きますよね、正月旅行！
 透子: ……っくしゅ！
 透子: あれ？　風邪かな……？
 透子: あ、それとも誰かがあたしの噂してたり？ ま、透子さんは天才だし、噂されてもしょーがないか～！ あははっ！
-(White cut)
+(White transition)
 (Background change)
 
 

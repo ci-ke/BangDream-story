@@ -29,7 +29,7 @@ Kokoro: Now that that's settled, let's go talk to her as soon as we get off! I'l
 Kanon: ... No, I can handle it on my own. I'd rather let you two focus on our concert tonight.
 Hagumi: Are you going to be alright, Kano-chan-senpai?
 Kanon: Don't worry. I'll be fine. Me, and Misaki-chan, too...
-(Black cut)
+(Black transition)
 (Background change)
 Hagumi: Ah! Mii-kun and Nico-rin got off the Ferris wheel!
 Kaoru: Welcome back, my friends. Was the exquisite scenery to your liking?
@@ -56,21 +56,17 @@ Nicolina: ... And for that, I thank you from the bottom of my heart.
 Kokoro & Hagumi & Kaoru & Misaki & Kanon: ...
 Nicolina: I'm sorry, we were on our way to the concert stage, weren't we? I can't wait to see the best show of my life!
 Kokoro: You bet! We'll make sure our concert puts an even bigger smile on your face than ever before!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Smile Land - Staff Room]
 
 Misaki: (I've got to do my best for Nicolina's sake...)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Nicolina: The courage that Hello, Happy World! lent me on that day... I now return to you, Misaki-san.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Misaki: (... Once we're done with the show... It's my turn...)

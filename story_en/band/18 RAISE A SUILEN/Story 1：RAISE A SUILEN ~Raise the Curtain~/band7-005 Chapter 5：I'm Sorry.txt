@@ -9,17 +9,17 @@ Rokka accepts CHU²'s pushy invitation. But every time she sees her, she runs aw
 Asuka: Are they still following you...? You know, that RAS band...
 LOCK (Rokka): Yes...
 Asuka: They've even followed you all the way to school... They must be pretty desperate.
-(White cut)
-(CG insert: card_normal_967)
+(White transition)
+(Illustration: card_normal_967)
 CHU² (Chiyu): We want to recruit you as our guitarist, Rokka Asahi!
 LOCK (Rokka): ...!
 LOCK (Rokka): ... Huh? Whaaat?!
 LOCK (Rokka): I... I'm sorry...
-(Black cut)
+(Black transition)
 (Background change)
 Asuka: You turned them down just like that, huh...?
 LOCK (Rokka): I was scared, and it came out of nowhere. What's more, she said they're trying to crush Poppin'Party and Roselia...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]
@@ -34,7 +34,7 @@ Asuka: Phew... You can come out now, Rokka.
 LOCK (Rokka): That was so close~...
 Asuka: ... You know, those girls seem to understand how talented you are. They said they saw a video of you at the culture festival.
 LOCK (Rokka): So they saw my performance...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station - Train Platform]
@@ -45,7 +45,7 @@ Yukina: Would you like some milk tea?
 CHU² (Chiyu): Urgh?! Yukina Minato...
 Yukina: Did you forget your wallet?
 CHU² (Chiyu): I-I never carry cash with me... And I'll take a black coffee.
-(Black cut)
+(Black transition)
 CHU² (Chiyu): S-so bitter...
 Yukina: ...
 CHU² (Chiyu): To think I'd be treated to coffee by the enemy...
@@ -59,7 +59,7 @@ Yukina: You... You're very similar.
 CHU² (Chiyu): What?
 Yukina: Understood. I will consider entering Girls Band Challenge.
 CHU² (Chiyu): I look forward to your response. Farewell.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Asahi Bathhouse]

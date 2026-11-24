@@ -7,23 +7,19 @@ event339-01 オープニング: 約５５００ｋｍの彼方
 令王那: ウィッグを被って、可愛い服に身を包んで――
 令王那: そうすれば、私はいつだって『パレオ』になれた
 令王那: 優等生の『私』じゃなくて、最強の『パレオ』に――
-(White cut)
+(White transition)
 (Background change)
 パレオ (令王那): …………
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 令王那の母: 本当に行くの？ まだ中学生なのに友達同士で海外なんて、 やっぱり危ないんじゃ……
 令王那の母: それにその格好、目立ちすぎるんじゃない？ もう少し落ち着いた服にしたほうが……
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 パレオ (令王那): …………っ
-(Black cut)
+(Black transition)
 (Background change)
 
 [空港]
@@ -59,7 +55,7 @@ event339-01 オープニング: 約５５００ｋｍの彼方
 マスキング (ますき): おーい、チュチュ何やってんだ？ 早く来いよ！
 チュチュ (ちゆ): 今、行くわよ！
 パレオ (令王那): ……
-(Black cut)
+(Black transition)
 (Background change)
 
 [シンガポール 観光地]

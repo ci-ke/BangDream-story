@@ -22,7 +22,7 @@ Nanami: Why don't you try imagining it then~? Practice convincing her in your mi
 Nanami: That way, you won't have to worry about things being awkward if you fail~. And if it works out, you can try it out on her for real!
 Mashiro: D-do you think it'll really work that way...?
 Nanami: Don't worry. Just give it a try~! Imagine it... Toko-chan is in front of you~...
-(White cut)
+(White transition)
 Toko? (Toko): Shiro~! You done with class? Wanna go home together? There's this new shop that opened up recently that looks real nice~!
 Mashiro: U-um, Toko-chan... About the highlight of our new song... Do you think you can make up with Rui-san...?
 Toko? (Toko): Aw~, there's no need to bring that up now, is there? I'm kinda sick of it!
@@ -31,13 +31,13 @@ Toko? (Toko): It's totally fine! It's all Rui's fault, anyway!
 Mashiro: B-but... Umm...
 Toko? (Toko): Are you done, Shiro? Let's get going! That place has an extra-large pudding~!
 Mashiro: W-wait... I-I'm not done yet... P-please stop pulling me...!
-(White cut)
+(White transition)
 Mashiro: She managed to take control of the situation from me...
 Nanami: Ahaha... Toko-chan does seem pretty hard to control~.
 Nanami: Why don't we try with Rui-rui?
 Mashiro: Huh? Are you sure about convincing Rui-san...? She seems harder to convince...
 Nanami: But Toko-chan won't listen, right? Come on. Rui-rui is before you~...
-(White cut)
+(White transition)
 Rui? (Rui): ... Kurata-san? Do you need something?
 Mashiro: U-umm, I...
 Rui? (Rui): ... ? If there is something you wish to say, please state it clearly.
@@ -48,7 +48,7 @@ Mashiro: M-maybe... you could be nicer to Toko-chan...
 Rui? (Rui): That will not help her become better at playing. Rather than worry about others, you should focus on your own task.
 Rui? (Rui): How much progress have you made on the lyrics?
 Mashiro: I-I... Well, um... I-I'll do my best...
-(White cut)
+(White transition)
 Mashiro: ... I need to work more on the lyrics...
 Nanami: Sh-Shiro-chan?! You look so sad!
 Mashiro: I'm sorry, Nanami-chan. I couldn't convince Rui-san either...

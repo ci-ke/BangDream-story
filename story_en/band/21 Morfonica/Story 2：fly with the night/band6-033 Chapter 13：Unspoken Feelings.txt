@@ -49,11 +49,11 @@ Mashiro: After starting Morfonica and growing to love this band... I don't want 
 Rui: ... Then why do you continue?
 Rui: There are many times I imagine you must have suffered throughout your time in the band.
 Rui: You must know the pain of knowing your efforts would not be acknowledged. Of losing faith in your own ability. So why do you continue?
-(Black cut)
+(Black transition)
 (Background change)
 Mashiro: ... Because I want to believe in myself.
 Mashiro: Because I want to become someone that can believe in myself...!
-(White cut)
+(White transition)
 (Background change)
 Mashiro: Sure, being a part of Morfonica taught me how scary it is when you can't become the person you want to be. But it also taught me who that person is in the first place.
 Rui: ... You can believe in yourself.
@@ -76,5 +76,5 @@ Rui: ... And what meaning would that have for me?
 Mashiro: I don't know... but I do think it would be a good chance for you to think about what kind of person you want to be.
 Mashiro: And after that, if you still want to give up on music, I won't stop you anymore...
 Rui: Kurata-san...
-(Black cut)
+(Black transition)
 (Background change)

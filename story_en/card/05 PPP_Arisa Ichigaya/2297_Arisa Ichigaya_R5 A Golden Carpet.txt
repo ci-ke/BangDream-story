@@ -60,7 +60,7 @@ Arisa: Wait, I already got a reply?! Looks like they're both free.
 Saya: Then let's do Saturday. I wanna go as soon as possible!
 Rimi: Yeah! I can't wait!
 Arisa: Yeah... "I'm looking forward to it too"... There.
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -81,7 +81,7 @@ Arisa: No, I don't think that's a thing...
 Rimi: Ah, looks like they're handing out pamphlets over there. I'll go grab one.
 Kasumi: You're right! Let's go too!
 Arisa: Hey, don't run. It's dangerous.
-(Black cut)
+(Black transition)
 Saya: Whoa, there's so much stuff~
 Arisa: Yeah. I looked into it a little, but do you guys have anywhere you wanna go?
 Rimi: Hmm... I think I'd like to try making an owl out of susuki plumes.
@@ -94,7 +94,7 @@ Tae: Nice. Talking about pampas grass is making me crave some yakisoba.
 Arisa: Th-that came out of nowhere. And how's that related to pampas grass?
 Tae: But the color's similar, right? Pampas grass and yakisoba.
 Arisa: The color... Well, I guess it kind of is...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Road to the Pampas Grass Field]
@@ -108,7 +108,7 @@ Saya: I made sure to take pics of everyone's work!
 Kasumi: Oh yeah, Saya, you took tons of photos! Show us later, show us~!
 Saya: Sure, I'd love to.
 Arisa: Oh, isn't it about time the pampas grass field comes into view?
-(White cut)
+(White transition)
 (Background change)
 
 [Pampas Grass Field]
@@ -123,7 +123,7 @@ Saya: You looked into all that?! Thanks, Arisa!
 Tae: I-it's not like I did it just for you! I just got curious too...
 Arisa: Fufu, still... Thank you.
 Saya: It's really beautiful...
-(White cut)
+(White transition)
 (Background change)
 Arisa: H-hey! Don't just take pics out of nowhere!
 Saya: Sorry, sorry. You looked so picture-perfect, I couldn't help it.
@@ -143,5 +143,5 @@ Saya: Thanks to you, Arisa, it's shaping up to be an awesome event.
 Arisa: It's not like it's because of me... Your photos of the pampas grass were really pretty, so that gave me the idea.
 Saya: Fufu, I only took it because you looked pretty, Arisa.
 Arisa: Wh-what?! Quit saying weird stuff and let's get going already!
-(Black cut)
+(Black transition)
 (Background change)

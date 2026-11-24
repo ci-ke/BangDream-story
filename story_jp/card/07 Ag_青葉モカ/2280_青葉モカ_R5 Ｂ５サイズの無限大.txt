@@ -37,7 +37,7 @@ Gacha phrase: ついに大作曲家モカちゃん先生も ノートデビュ�
 モカ: もし本当にノートを作るなら 記念すべき１冊目は自分で選びたいかな～って
 蘭: そっか。それもそうだね
 モカ: うん。蘭のモカちゃんへの熱い気持ちだけ 受け取っておきま～す
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌日]
@@ -52,14 +52,14 @@ Gacha phrase: ついに大作曲家モカちゃん先生も ノートデビュ�
 モカ: （これはー……真っ白で自由帳っぽい。 いろいろあるけど、どういうタイプがいいんだろ）
 モカ: （う～～ん……悩みすぎて、頭から煙が出そう～）
 モカ: 今日はやめておこっかな……
-(White cut)
+(White transition)
 (Background change)
 モカ: （なんでもない日の、なんでもないパンの味）
 モカ: （これは、飛ばされちゃったら嫌だなあ）
-(White cut)
+(White transition)
 (Background change)
 蘭: モカが覚えておきたいって思うなら、 そうするのもいいんじゃないって思っただけ
-(White cut)
+(White transition)
 (Background change)
 モカ: …………
 モカ: やっぱり、もうちょっと探してみよーっと

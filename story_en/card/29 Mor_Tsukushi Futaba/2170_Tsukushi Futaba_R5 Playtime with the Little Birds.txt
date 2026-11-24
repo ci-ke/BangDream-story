@@ -24,7 +24,7 @@ Tsukushi: I’d love to help Hazawa Coffee however I can! And I’m also curious
 Tsugumi: I see. Thanks, Tsukushi-chan.
 Tsugumi: In that case, I’ll go make us something to drink. Could you spread out the magazines in the meantime?
 Tsukushi: Yes, leave it to me!
-(Black cut)
+(Black transition)
 Tsukushi: These days, cafés are all so unique, aren’t they?
 Tsugumi: Totally. With the café boom lately, I feel like there are more types than ever.
 Tsukushi: And trends change so fast, too. Toko-chan seems to keep up, but sometimes I have no idea what she’s talking about.
@@ -107,7 +107,7 @@ Tsukushi: I’m sure she’d love this atmosphere! Let’s send her some photos 
 Tsugumi: Fufu, good idea. Oh, that reminds me...
 Tsukushi: What is it?
 Tsugumi: I remembered that the magazine said we could actually interact with the birds here. Since we’re here, why not give it a try?
-(Black cut)
+(Black transition)
 Tsugumi: Wow~, so this is the bird interaction area.
 Tsukushi: They’re allowed to roam freely here...! A-and some of them are bigger than I expected...
 Tsugumi: Wah?!
@@ -122,13 +122,13 @@ Tsugumi: I see... In that case, I’m sure the birds want to be friends with you
 Tsukushi: Relax and accept them...
 Tsugumi: Look, that one on the perch over there looks like it’s deciding where to go next.
 Tsukushi: Oh, that one...! I’ll stretch out my arm so it has a place to land...
-(Black cut)
+(Black transition)
 (Background change)
 Tsukushi: W-Whoa...! It perched on me...!
 Tsugumi: Fufu, looks like you’ve already made a new friend.
 Tsukushi: Amazing... I never thought I’d get to interact with them like this... Fufu, it’s so cute...
 Tsugumi: Tsukushi-chan, you’ve got such a wonderful look on your face. Here, let me take a picture for you.
-(Black cut)
+(Black transition)
 (Background change)
 Tsukushi: The bird café was so much fun! Thank you for inviting me!
 Tsugumi: No, thank you for coming with me. I had a great time too.

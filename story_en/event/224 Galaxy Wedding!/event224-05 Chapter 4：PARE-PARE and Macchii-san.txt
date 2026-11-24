@@ -11,7 +11,7 @@ Nanami: Ahh, it's so loud~.
 Rinko: Kya...! Th-that scared me... Sparks shot out from some machines... Th-these special effects are amazing...
 Hina: ... It seems like the ship landed safely...! But the alien invader is taking me to a church...
 Hina: I only have a few moments left to talk to you. Everyone, please open the door in front of you...!
-(White cut)
+(White transition)
 (Background change)
 Nanami: Oh wow, it's a forest~. We're inside, but this set is incredible.
 Arisa: Hey, I wonder if there are more hidden things here too. There are a lot of pieces of what looks like the ship we were just in sticking out of the ground...
@@ -35,7 +35,7 @@ Rinko: E-everyone... the guard is coming our way...
 Arisa: C-crud! Alright, let's hide until it passes us!
 Nanami: Ahh! Wait for me~.
 PAREO (Reona): Nanami-san, this way!
-(Black cut)
+(Black transition)
 PAREO (Reona): ... It looks like the guard passed by without noticing us. I apologize for pulling you quickly like that.
 Nanami: No, you saved me~.
 Arisa: PAREO, you guys alright~?!
@@ -61,7 +61,7 @@ Arisa: Hey~... Hey~, you two!
 PAREO (Reona): Ah! Wh-what is it, Arisa-san!
 Arisa: I figured out when we should go for the gate without getting seen by the guard. So when I give the signal, run like crazy!
 Arisa: ... Go now!
-(Black cut)
+(Black transition)
 (Background change)
 Arisa: Huff, huff... W-we managed to make it to the gate without being captured...!
 Rinko: Y-yes... I thought we might be too slow and get caught...

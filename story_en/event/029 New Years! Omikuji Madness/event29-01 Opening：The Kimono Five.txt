@@ -24,7 +24,7 @@ Kokoro: I wonder why I dreamed of something like that. It was really fascinating
 Misaki: Hey, that's way more than just fascinating! Honestly, I'm surprised there are even people who have dreams like that...
 Kokoro: Really? Anyway, it was really fun, so I think we should try it sometime!
 Misaki: Uh, yeah, sure, we'll consider it. Well, why don't we head to the shrine now?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shrine - Entry Path]
@@ -52,7 +52,7 @@ Ako: Yay, that sounds fun! I'm in!
 Misaki: I don't mind, but... will you be okay, Rinko-senpai? I have a feeling that things are going to get pretty lively since Kokoro is here...
 Rinko: I-I'll be... okay... Ako-chan... already looks happy, after all...
 Kokoro: Okay, then we're decided! Yeah! I'm already getting excited!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shrine - Entry Path]
@@ -66,7 +66,7 @@ Maya: Ahaha~, that's so like you, Eve-san! I think they are wonderful ideas! I h
 Eve: I'll do my best! Daily devotion!
 Eve: Oh, the staff are calling us... I wonder what is going on.
 Maya: It seems like there's something happening over there and they want us to interview someone... Let's get moving!
-(Black cut)
+(Black transition)
 Kokoro: Okay, next I'll do a backflip! Watch carefully, everyone!
 Ako: Wow~! Kokoro's amazing!
 Misaki: Ugh, c'mon... Cut it out before you break something.

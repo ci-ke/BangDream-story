@@ -22,7 +22,7 @@ Tomoe: Yeah. Why don't we share later?
 Ako: Mhm! Of course I want to share snacks with my sister!
 Tomoe: Cool. Alright, I'm gonna go get changed. Be right back.
 Ako: Okay! I'll be waiting~♪
-(Black cut)
+(Black transition)
 Tomoe: Ako, all done. Oh, you put the snacks onto some plates.
 Ako: Yep! Should be easier to eat them this way I think.
 Tomoe: Thanks. But you know, before we eat these, there's something I want to do...
@@ -45,7 +45,7 @@ Tomoe: Yeah, me too. So, which song should we play?
 Ako: I really like this one! Can we do versus mode for this song?
 Tomoe: That's cool with me. Okay, just gotta choose the song, and... Start!
 Ako: Fufufu, I won't be defeated!
-(Black cut)
+(Black transition)
 Tomoe: Oh man, I lost! I hate to say it, but I didn't stand a chance!
 Ako: Yay~! My hidden power... was kinda like "Bam!"... and my true potential was unlocked, leading me to victory~♪
 Ako: Ehehe, I haven't played this game in forever, but the muscle memory's still there!
@@ -66,7 +66,7 @@ Ako: I don't want you to get sick again, but if you do, just know that you're in
 Tomoe: Haha, I can really count on you, huh?
 Ako: Okay, Sis! Let's play another round!
 Tomoe: Alright, but I'm not gonna lose this time!
-(Black cut)
+(Black transition)
 
 [One Hour Later]
 

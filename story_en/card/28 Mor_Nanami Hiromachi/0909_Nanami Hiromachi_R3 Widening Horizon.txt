@@ -24,7 +24,7 @@ Tsukushi: I don't think I've ever heard of a high school student who reads those
 Nanami: I-is it that unusual...? W-well, I read normal stuff, too. Like, err...
 Toko: Ah, I think this is the place! We're here!
 Nanami: Phew...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall - Knick-Knack Shop]
@@ -42,7 +42,7 @@ Nanami: Th-they can't...? Err, I didn't exactly know, I just kind of, well...
 Tsukushi: Look guys! They've got character phone cases over there!
 Toko: For someone who was so mad before, you sure are having fun now, Futaba~!
 Tsukushi: D-did you really have to bring that up now?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall]
@@ -55,7 +55,7 @@ Toko: Seriously?! Everyone's been to an arcade at least once!
 Nanami: Everyone has?! Let's go then!
 Tsukushi: Wh-why did she suddenly become so interested...?
 Nanami: This time, I'm going to make sure I enjoy things like a normal high-schooler would...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall - Arcade]

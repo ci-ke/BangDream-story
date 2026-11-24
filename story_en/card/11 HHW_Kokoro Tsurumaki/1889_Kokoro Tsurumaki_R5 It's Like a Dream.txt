@@ -80,7 +80,7 @@ Misaki: She also isn't the type to oversleep.
 Hagumi: I'm a bit worried~ Why don't we all go look for her in her room?
 Kanon: Yeah. We should go ask the housekeepers about her too.
 Misaki: I hope nothing's wrong…
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsurumaki Residence - Kokoro's Room]
@@ -88,12 +88,12 @@ Misaki: I hope nothing's wrong…
 Hagumi: Kokoron, are you there~?
 Kokoro: Hmm, hmm….♪
 Misaki: Kokoro, I'm opening the door, okay?
-(White cut)
+(White transition)
 (Background change)
 Kokoro: Tralala~♪ Falala...♪
 Kanon: Kokoro-chan, you were in your room all along… What are you doing?
 Kokoro: …? Oh...?
-(White cut)
+(White transition)
 (Background change)
 Kokoro: Why's everyone gathered here?
 Misaki: What do you mean why? We were supposed to have a meeting about our live show today.
@@ -140,5 +140,5 @@ Misaki: … Can't stop you when you get like this. Well, we were supposed to hav
 Kanon: Yes! Let's do that! I'll start collating everyone's ideas in my notebook.
 Kokoro: Hey everyone, what do you think about a live show like this?
 Kokoro: We'll have a jack-in-the-box full of sweets, and we'll burst flying out of it! There'll be a delicious marshmallow drum set, a sweet guitar, and…
-(White cut)
+(White transition)
 (Background change)

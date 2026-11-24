@@ -46,25 +46,21 @@ event319-04 第３話: Star Break
 チュチュ (ちゆ): でしょうね。練習はどうする？ 日程をずらしてもいいけど
 レイヤ (レイ): それは、ちゃんとやる。 切り替えられるから大丈夫
 レイヤ (レイ): 私は、RASのフロントマンだから
-(Black cut)
+(Black transition)
 (Background change)
 レイヤ (レイ): …………
 レイヤ (レイ): （『ボーカルは星』…… その言葉を道しるべに、バンドをやってきた）
 レイヤ (レイ): （それ自体は間違ってなかったと思う。絶対に）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 レイヤ (レイ): 何やろうか？ 次のライブのセトリも決まってないし、好きな曲で――
 マスキング (ますき): やらねえ
 レイヤ (レイ): えっ……
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 レイヤ (レイ): （ますきの中では、あの時にもう……）
-(White cut)
+(White transition)
 (Background change)
 レイヤ (レイ): （花ちゃん、バンドって難しいや……）

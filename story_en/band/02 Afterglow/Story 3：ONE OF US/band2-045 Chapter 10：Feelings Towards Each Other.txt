@@ -43,8 +43,8 @@ Tsugumi: A-are you okay, Himari-chan? Please don't cry...!
 Himari: Tomoe, Tsugu...?
 Tsugumi: The two of us were discussing things and started to worry about you, Himari-chan.
 Tsugumi: You said you were going to find a solution, and we couldn't exactly force you not to, but...
-(White cut)
-(CG insert: card_normal_1054)
+(White transition)
+(Illustration: card_normal_1054)
 Tomoe: Let us help. Figuring it out together is the least we can do, right?
 Himari: ...
 Tomoe: But before that...
@@ -53,7 +53,7 @@ Tomoe: So that's what people are saying. Now I know what you all think of us.
 Tomoe: If you have something to say, I'm happy to listen. But I won't stay silent while you make my bandmate cry.
 Tsugumi: I understand how you must feel, but please listen to our side of the story as well!
 Audience A: L-let's go...!
-(White cut)
+(White transition)
 (Background change)
 Moca: Ah, off they go~...
 Tsugumi: Y-you sure told them, Tomoe-chan...

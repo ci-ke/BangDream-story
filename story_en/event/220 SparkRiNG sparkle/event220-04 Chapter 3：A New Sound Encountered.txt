@@ -23,7 +23,7 @@ Kasumi: Why wouldn't we? Just how long do you think we've been together?
 Arisa: ... I suppose so. Thanks.
 Tae: Alright, let's try playing a song from the top then!
 Saya: Sure! Ririko-san, we're ready now~!
-(Black cut)
+(Black transition)
 Kasumi: Wow, wow, wow! Wow~!
 Rimi: I know we haven't been able to practice much because we've been busy, but...
 Saya: I never expected us to be in such perfect harmony...
@@ -56,7 +56,7 @@ Kasumi: Coming~! Sorry, we have to go and help a bit! You guys go ahead!
 Saya: We'll catch up soon!
 Rimi: Okay! Let's go then.
 Arisa: S-sure...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]

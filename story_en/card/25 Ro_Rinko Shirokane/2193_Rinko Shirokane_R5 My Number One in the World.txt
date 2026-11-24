@@ -16,7 +16,7 @@ Rinko: Ako-chan...
 Rinko: (Ako-chan has always... given me courage...)
 Rinko: (...Yes, even back then...)
 Rinko: (When I joined Roselia... and having a live to prepare for... during that very first practice...)
-(White cut)
+(White transition)
 (Background change)
 Yukina: Rinko. Your notes still lack sharpness.
 Rinko: I-I’m sorry...
@@ -51,7 +51,7 @@ Ako: Besides, I’ve always wanted to hear your piano properly.
 Ako: Ehehe, maybe I’m lucky getting to hear Rin-rin’s true sound before everyone else.
 Rinko: Eh...?
 Ako: Okay, let’s start—
-(Black cut)
+(Black transition)
 Ako: Amazing, amazing! Rin-rin, that performance was so cool!
 Rinko: U-uh... yeah... I can’t even believe it myself...
 Rinko: (Why...? Just a minute ago, my fingers wouldn’t move at all...)
@@ -72,14 +72,12 @@ Yukina: Break’s over.
 Yukina: Rinko, can you do this?
 Rinko: Yukina-san... I...
 Rinko: ...Yes... I can...!
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Rinko: (Back then too... Ako-chan gave me courage.)
 Rinko: (So this time, I’ll be the one—)
-(White cut)
+(White transition)
 (Background change)
 
 

@@ -14,7 +14,7 @@ Misaki: They're probably practicing for the festival. Okay, are you satisfied no
 Kokoro: Practicing Taiko?! I wanna see! What about you, Kasumi?
 Kasumi: Yeah! Me too! I think the sound is coming from the direction of the shrine. Let's go check it out!
 Misaki: A real curious bunch, these two...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shrine - Pavilion]
@@ -47,7 +47,7 @@ Kokoro: That's amazing! So you get a boost of energy by saying soi-ya?! I wanna 
 Kasumi: Huh? Me too, Kokoron! How about we do it together?! Ready... Set...
 Kasumi & Kokoro: Soi-yaaa~!
 Misaki: (Sigh... There's just no keeping up with these two...)
-(Black cut)
+(Black transition)
 
 [After Practice]
 

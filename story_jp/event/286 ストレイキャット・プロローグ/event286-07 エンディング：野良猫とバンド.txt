@@ -33,7 +33,7 @@ event286-07 エンディング: 野良猫とバンド
 楽奈: ？
 楽奈: わかった
 オーナー: 全く……本当かねえ
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌日]
@@ -68,5 +68,5 @@ event286-07 エンディング: 野良猫とバンド
 立希: 楽奈も。突っ立ってないで早く
 楽奈: うん
 楽奈: バンドやろ
-(Black cut)
+(Black transition)
 (Background change)

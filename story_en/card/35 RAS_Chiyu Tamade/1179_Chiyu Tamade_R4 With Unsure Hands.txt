@@ -36,7 +36,7 @@ PAREO (Reona): Yes! I am sure we will be able to meet many adorable animals!
 MASKING (Masuki): Yeah, yeah... So, let's go! Come on, you too, CHU²!
 CHU² (Chiyu): Huh?! I told you, I don't want to- H-hey! Wait a minute!
 CHU² (Chiyu): Hmph~! No fair...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Zoo]
@@ -53,7 +53,7 @@ CHU² (Chiyu): ... It was definitely more intense than I'd expected. It was also
 MASKING (Masuki): Hm? Did you say somethin'?
 CHU² (Chiyu): N-no. It's nothing!
 CHU² (Chiyu): Come on, our time here is limited! Time to move on! Next!
-(Black cut)
+(Black transition)
 CHU² (Chiyu): Oh... What is up with that animal? The "okapi."
 CHU² (Chiyu): I can't believe it only has stripes on its legs! And its torso is more like a giraffe than a zebra. It doesn't make any sense.
 CHU² (Chiyu): And that bird leering at me over there. It hasn't moved an inch since we got here. Are you sure it's not a statue?
@@ -79,7 +79,7 @@ PAREO (Reona): Phew~. We have seen quite a lot of animals! Umm, the next nearest
 LOCK (Rokka): Ah...! It says "petting zoo" over there!
 LAYER (Rei): Oh yeah, that's the reason we came here in the first place.
 PAREO (Reona): Yes! Let's go!
-(Black cut)
+(Black transition)
 
 [Zoo - Petting Area]
 
@@ -122,7 +122,7 @@ LAYER (Rei): That proves that it feels safe in your arms, CHU².
 CHU² (Chiyu): Does it?
 LAYER (Rei): Animals are straightforward creatures. They can't fall asleep somewhere they don't feel secure.
 CHU² (Chiyu): ... Hmm...
-(Black cut)
+(Black transition)
 PAREO (Reona): Wow, capybara's really do have stiff fur...!
 MASKING (Masuki): I think if you stroke it here it'll doze off.
 LOCK (Rokka): Huh, is that true?!

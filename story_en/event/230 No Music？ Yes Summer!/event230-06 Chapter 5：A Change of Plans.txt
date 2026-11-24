@@ -33,7 +33,7 @@ Sayo: Then it is settled. Let us gather up our belongings.
 Lisa: Alrighty, leave the driving to me☆ It'll be a short trip to the neighboring beach!
 Sayo: Imai-san, please be sure to drive safely.
 Lisa: I-I know~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Neighboring Beach]
@@ -48,7 +48,7 @@ Rinko: ... Right... I'm not really one for things like that...
 Rinko: But... I'd like to give it a try... I also... want to try going on a walk in the sky with all of you...
 Lisa: I see. Then let's become one with the wind together!
 Rinko: Fufu... Right...
-(Black cut)
+(Black transition)
 (Background change)
 
 [After Parasailing]

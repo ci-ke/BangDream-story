@@ -12,34 +12,34 @@ Taki: ... Captain, huh?
 Taki: (I didn't mean to be conscious of it.)
 Taki: (... But that's the only way I know.)
 Taki: … It's all I've ever picked up, watching her.
-(Black cut)
+(Black transition)
 (Background change)
 Club Member A: Welcome to the brass band, new students!
 Club Member B: Let me see, you're... the aspiring trumpet player!
-(Black cut)
+(Black transition)
 (Background change)
 Taki: (--a memory that will never fade away)
-(Black cut)
+(Black transition)
 (Background change)
 Club Member A: ... Hmm? Your last name is Shina...
 Club Member A: Do you happen to have an older sister in the High School division? Her name is Maki-san, and she's the head of the wind club there!
 Club Member B: Oh, wow, that's great! I can't believe her younger sister is joining us!
-(Black cut)
+(Black transition)
 (Background change)
 Taki: （--Stop it.)
-(Black cut)
+(Black transition)
 (Background change)
 Club Member A: See, she's gotta be worth a hundred members!
 Club Member B: I'm indebted to Maki-san~. I'm counting on you!
-(Black cut)
+(Black transition)
 (Background change)
 Taki: (--I'm not like that.)
 Taki: (I know myself better than anyone else.)
-(Black cut)
+(Black transition)
 (Background change)
 Taki: ...
 Taki: I have to do it right.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Courtyard]
@@ -50,7 +50,7 @@ Taki: Messages... None from her as expected. Actually, even the one I sent earli
 Taki: ... What the heck is she thinking...?
 Taki: ...
 Taki: Anyway, I need to find her as soon as possible.
-(Black cut)
+(Black transition)
 (Background change)
 Handicraft Club Member: Kaname-san... I haven't seen her today.
 Taki: I see... Thanks.
@@ -67,7 +67,7 @@ Handicraft Club Member: I was going to give this... to Kaname-san when she came 
 Taki: ... Matcha cookies...
 Handicraft Club Member: If you'd like, you can eat them with the other band members.
 Taki: ... Thank you.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Behind The School]
@@ -96,5 +96,5 @@ Taki: ...
 Taki: Hey, have you seen a big stray cat?
 Taki: … Sigh.
 Taki: Why can it never go smoothly for once…
-(Black cut)
+(Black transition)
 (Background change)

@@ -10,7 +10,7 @@ LAYER and MASKING finish their last practice. Which drink will LAYER take...?
 
 Staff: This will be our final rehearsal before the concert. If there are any issues, let's be sure to work them out today!
 LAYER & MASKING: Okay.
-(Black cut)
+(Black transition)
 LAYER (Rei): I didn't make any mistakes, and I played through all of our songs without losing focus... I'd say I did pretty okay.
 MASKING (Masuki): Heh, can't believe you just said that about your own performance.
 LAYER (Rei): You say it all the time, Masuki.
@@ -27,7 +27,7 @@ Staff: What would you like, Wakana-san?
 LAYER (Rei): Let's see...
 LAYER (Rei): I'll have the black coffee.
 MASKING (Masuki): ... Sigh~...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]

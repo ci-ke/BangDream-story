@@ -11,13 +11,13 @@ The girls come up with a plan to help Tomoe thank everyone for their gifts!
 Moca: "Codename Moca-chan, checking in. I've arrived at the club building"... And send.
 Tsugumi: "Thank you, Moca-chan! Send me another message when you've found the girl you're looking for!"
 Moca: "Roger that. Over and out." Things are getting Tsugurific over there. Might be time for me to go Mocatastic~.
-(Black cut)
+(Black transition)
 (Background change)
 Ran: "I'm ready to go over here too. No one has passed by yet."
 Ran: Maybe I should check the classrooms while I'm at it... Oh, a message from Moca.
 Moca: "Ran, you gotta come up with a cool codename too~. What about Brioche~?"
 Ran: ... Sigh. "That's just the name of a type of bread. Besides, you're not even using one. Anyway, I'll let you guys know if I make contact."
-(Black cut)
+(Black transition)
 (Background change)
 Tomoe: Sounds like Ran and Moca are all set up. I don't know about Himari though. She hasn't sent anything yet...
 Tsugumi: ... Oh! Looks like a message just came in. "Made it to my location! I'll go look for someone who matches the description."
@@ -33,7 +33,7 @@ Tomoe: Yup! Teacher's lounge, right?! Then I'll head to the club building, but l
 Tsugumi: Of course! And I think you know this already, but-
 Tomoe: No running in the hallway, yeah? Cool, I'm off!
 Tsugumi: It starts with one... I'm going to do everything I can too!
-(Black cut)
+(Black transition)
 (Background change)
 Tsugumi: I wonder if Tomoe-chan made it to the musical venue yet... Ah, a message from Himari-chan.
 Himari: "Tomoe's here giving a gift! How many are left?"
@@ -54,19 +54,15 @@ Himari: "Okay, I'm gonna go check the classrooms! I will not miss her. I promise
 Tomoe: "Ran, Himari, thanks. I'll take a look around the school building!"
 Tsugumi: ... Everyone's trying so hard. I have to do something too...!
 Tsugumi: Where would a wind-ensemble student go...? Hmm... I feel like I heard something related to this before...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Tsugumi: Ahaha... So this next girl; is she part of the dance club as well?
 Tomoe: Nah, she plays in a wind ensemble. I met her one day when I was waiting for you guys on the roof.
 Tsugumi: On the roof? We've never met her though...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Tsugumi: ...! That's right! I'm pretty sure I wrote down the reason she was on the roof...!
 Tsugumi: ... Here it is! "Tomoe-chan, go to the roof! She should be there since her club isn't meeting today!"
 Tomoe: "Oh yeah! Nice job, Tsugu! I'm on it!"

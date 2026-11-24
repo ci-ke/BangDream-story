@@ -27,7 +27,7 @@ Aya: Ohh, a special program? I wonder what kind it'll be! Good luck, Chisato-cha
 Chisato: Fufu, thank you. I will take my leave now then.
 Aya, Hina,  Eve & Maya: Bye~!
 Aya: (A special program~... Chisato-chan's so amazing. I need to work harder.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -43,14 +43,14 @@ Eve: Over here, everyone!
 Mio: Hello, we're...
 ViVidCanvas: The brilliant and vibrant ViVidCanvas!
 Mio: We'll be joining the show as Pastel＊Palettes' sister group. We'll do our best to make this show fun!
-(White cut)
-(CG insert: card_normal_1085)
+(White transition)
+(Illustration: card_normal_1085)
 Hina: Hey~! That brilliant and vibrant thing was my idea!
 Mio: Y-yes... We tried to think of other introductions, but we weren't able to come up with anything better... We were hoping you would allow us to use it.
 Hina: Oh, sure. Use it as much as you want. I'm not in ViVidCanvas, so it's not like I can use it anyway~.
 Hina: But don't forget to thank me every time you use it~.
 ViVidCanvas: Okay!
-(White cut)
+(White transition)
 (Background change)
 Aya: Ahaha. Now then, could you introduce yourselves one at a time?
 Mio: Yes. Hello, everyone. I am ViVidCanvas' leader, Mio Serizawa. I want to become an idol that can sing, dance, and act.

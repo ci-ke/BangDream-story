@@ -37,7 +37,7 @@ Sayo: Then I will be even more strict than usual. Are you ready for that?
 Toko: Of course! You should brace yourself too, Sayo-san~.
 Sayo: Fufu... We should eat these fries now. They'll get cold.
 Toko: Okay~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -76,5 +76,5 @@ Kanon: Chisato-chan, I know we talked about how we might not see everyone as oft
 Chisato: Yes... It seems like there was nothing to worry about.
 Tae: Chisato-senpai, Kanon-senpai~! C'mon, hurry up~!
 Chisato: Fufu... We're coming.
-(White cut)
+(White transition)
 (Background change)

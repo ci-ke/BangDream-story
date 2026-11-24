@@ -30,7 +30,7 @@ Chisato: Okay, I'll see you later.
 Kanon: …... Phew, my heart was pounding …..
 Kanon: She didn't notice, did she? We didn't talked about Valentine's Day, so I think it's fine ......
 Kanon: Hmm, I wonder if Chisato-chan will be happy with my surprise. All right, I have to go shopping first.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential area]
@@ -69,7 +69,7 @@ Kanon: Well, for madeleines, you need unsalted butter. We have tea leaves at hom
 Kaoru: Do you have baking powder?
 Kanon: Oh, yes. I have to buy baking powder too. Thank you, Kaoru-san.
 Kaoru: You're welcome. Well then, let's go before this adorable kitten gets cold.
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -93,7 +93,7 @@ Kaoru: I'm sure we can do it. After all, it's made with Kanon's admirable feelin
 Kanon: Thank you, Kaoru-san. Well, first we have to melt the chocolate by boiling it in hot water. ......
 Kaoru: Then, I'll stay here and chop the chocolate.
 Kanon: Yes, please. Let's see, a bowl, a thermometer and ...... Oh, I have to boil the water first!
-(Black cut)
+(Black transition)
 Kanon: …... Done～！
 Kaoru: The chocolate seems to have hardened without any problem. Fufu, you've truly made a beautiful chocolate as fleeting as a blossom.
 Kanon: I owe Kaoru-san who came up with the idea of making it in the shape of Michelle. Thank you.
@@ -137,5 +137,5 @@ Kanon: Ehehe ...... I was actually going to bake black tea madeleines too. But I
 Chisato: Oh, black tea madeleines? Then let's make them together later. I mean, of course, the three of us.
 Kaoru: Oh, that's a wonderful idea. It would be the most beautiful memory!
 Kanon: Yeah. ......! Then, I'll go make some tea.
-(Black cut)
+(Black transition)
 (Background change)

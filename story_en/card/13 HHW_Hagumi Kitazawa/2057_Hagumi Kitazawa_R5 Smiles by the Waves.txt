@@ -26,7 +26,7 @@ Hagumi: Yeah. Alright, here goes... one, two...!
 Hagumi & Kasumi: Spin, spin... spin, spin...
 Kasumi: It stopped!
 Hagumi: And the destination is—...
-(Black cut)
+(Black transition)
 (Background change)
 Hagumi & Kasumi: The beach~~~!
 Hagumi: It’s so blue and beautiful! If we had swimsuits, I’d jump right in.
@@ -48,7 +48,7 @@ Hagumi: I love playing with you too, Kaa-kun! What should we do next?
 Kasumi: Hmm... Oh, how about building a sandcastle!? Let’s make the biggest, fanciest one ever!
 Hagumi: Wow, that sounds awesome! Let’s even dig tunnels! We haven’t done that before, right?
 Kasumi: Nope, pretty sure it’s our first time! Alright, let’s build it here!
-(Black cut)
+(Black transition)
 Kasumi: Ah! Aw~... it collapsed again. We probably need more water, huh?
 Hagumi: Yeah. We don’t have buckets like when we were little, but I’ll bring water with both hands!
 Kasumi: I’ll help! Two people’s better than one.
@@ -68,7 +68,7 @@ Girl A: Then let’s all build it together~! I’ll go get some water!
 Kasumi: Let’s go fetch it together, big sis will help!
 Hagumi: Kaa-kun, I’ll go join everyone by the castle!
 Kasumi: Got it! I’ll be right there~!
-(Black cut)
+(Black transition)
 Kasumi: Okay, now gently... gently... so the tunnel doesn’t collapse...
 Hagumi: Almost there... hang in there...!
 Girl B: Ah, something touched me!
@@ -81,7 +81,7 @@ Hagumi: We had a blast too! Thanks for letting us join!
 Girl B: Hey hey, what should we play next!? Let’s play more!
 Kasumi: Hagu, what do you wanna do next!?
 Hagumi: Hmm... Oh! Then let’s try that game Kokoron and I invented the other day—
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -111,7 +111,7 @@ Hagumi: Then I’m glad I brought them today! I’m so happy you got to see the 
 Kasumi: Me too~! I’ll never forget something this cute after seeing it once.
 Hagumi: Go ahead and dig in! Dad’s croquettes are top-tier too!
 Kasumi: Okay, thanks for the food!
-(Black cut)
+(Black transition)
 Kasumi: Thanks for the meal. Everything was delicious~.
 Hagumi: Phew~, I’m pretty full now~.
 Kasumi: Yeah. That was my first ever Michelle rice ball... so good~...
@@ -136,17 +136,17 @@ Hagumi: Yeah! Ehehe, looks like we’ve got more fun on the way!
 Kasumi: Alright, then let’s see... what new and fun stuff can we find around here~...
 Hagumi: Oh, Kaa-kun! I feel like there’s something over that way!
 Kasumi: Really!? Let’s check it out!
-(Black cut)
+(Black transition)
 (Background change)
 Hagumi: Kaa-kun! Run, run!
 Kasumi: Ahaha, wait for me~!
-(White cut)
+(White transition)
 (Background change)
 Kasumi: Haa... haa... you really are fast, Hagu...!
 Hagumi: Ehehe. You think so?
 Hagumi: Here, Kaa-kun! You must be thirsty!
 Kasumi: Thanks! Gulp gulp... ahhh~! So good~!
-(White cut)
+(White transition)
 (Background change)
 Hagumi: Ahaha! That “ahhh~” just now sounded just like my dad after a bath!
 Kasumi: Eh? Was it that close!?
@@ -155,5 +155,5 @@ Hagumi: Might be! That’s our fifth “first”!
 Kasumi: Alright, we’ve got more to find! Let’s go, Hagu!
 Hagumi: Ah! Wait up~, Kaa-kun!
 Hagumi & Kasumi: Ahahahaha
-(White cut)
+(White transition)
 (Background change)

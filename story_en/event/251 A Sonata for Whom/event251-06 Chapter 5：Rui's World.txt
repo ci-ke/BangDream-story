@@ -18,7 +18,7 @@ Rui: Every time I faced regrets from the past, the world I saw became more vivid
 Rui: The traditions of Tsukinomori, the school culture that respects the independence of the students, the students who live each day to the fullest.
 Rui: I wanted to cherish this world, and I didn't want it to change--. I naturally began to think that way.
 Mashiro: ...
-(White cut)
+(White transition)
 Mashiro: Rui-san, you love Tsukinomori.
 Mashiro: Because you love it, you didn't want to turn your eyes away from the changes.
 Mashiro: From Rui-san now, I can see the warm sun and the endless clear blue sky or something like that...
@@ -39,19 +39,15 @@ Rui: Because I thought one person was enough. But that naive thinking led to thi
 Rui: But I thought there was still something I could do.
 Rui: So I tried to negotiate again, using the National Academic Achievement Test as a bargaining chip, but...the result was the same.
 Rui: There was nothing more I could do. So I was about to give up. But...
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Toko: Everyone has been waiting for Tsukinomori Music Festival for a long time...!
 Toko: Our school is still as cramped as ever, but...I'm feeling a little bit better...
 Toko: Just for that one day we could have a good time like before...
 Toko: We're going to bring the stage to life, and make it the best day ever!
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Rui: Kirigaya-san's words changed my mind.
 Toko: No, I don't understand what you mean...
@@ -89,5 +85,5 @@ Tsukushi: (...I'm sure I can't.)
 Tsukushi: (That's because I've used the rules as an excuse to avoid what's right in front of me...)
 Tsukushi: (Rui-san...no, Toko-chan too, you two were really shining.)
 Tsukushi: （I want to be like you two. To believe in myself and do what I can do without hesitation--.)
-(Black cut)
+(Black transition)
 (Background change)

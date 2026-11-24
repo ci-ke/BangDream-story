@@ -7,7 +7,7 @@ Rinko is struggling to practice the song for her competition. Yukina asks Rinko 
 Rinko: My reason for picking up piano... stems from a certain concert...
 Rinko: My mother brought me... And the pianist I saw that day... gave the most beautiful performance...
 Rinko: I knew... that I wanted to play the piano in the exact same way... so I began taking lessons...
-(White cut)
+(White transition)
 (Background change)
 Rinko: ...!
 Piano Teacher: Amazing, Rinko-chan! You can already play that difficult of a piece?
@@ -18,7 +18,7 @@ Piano Teacher: If you can handle something like this, then I think you're ready 
 Rinko: B-but competitions... are...
 Piano Teacher: Don't worry. You've already won awards at smaller events, so you'll be fine with stepping up onto a larger stage.
 Rinko: O-okay...
-(White cut)
+(White transition)
 (Background change)
 Yukina: That's a tad surprising. I assumed you would've been more hesitant about participating.
 Rinko: It's not as though I was on board with it... Thinking of all those people watching me... had me terrified, even back then...
@@ -27,7 +27,7 @@ Rinko: Nothing could have made me happier... And so, in spite of my fears... I a
 Yukina: I follow you so far...
 Rinko: But I was young... and I had no idea what it really meant... to be under such a big spotlight...
 Rinko: My mother brought me... to a huge venue, as big as a concert hall... and that's where I was to play...
-(White cut)
+(White transition)
 (Background change)
 Rinko: (This place... is a lot bigger than the other ones...)
 Rinko: (There are so many people... and they're all staring at me...)
@@ -42,7 +42,7 @@ Rinko: ...?!
 Rinko: (I messed up...! But I always get that part right...!)
 Rinko: (Ah! I can't give up now...! I have to keep playing...!)
 Rinko: (What comes next...? Uhhh... Oh no... I can't remember...)
-(Black cut)
+(Black transition)
 (Background change)
 Yukina: ... I see. So that's what happened.
 Rinko: It was horrifying... which is why I refused... to participate in any more competitions...

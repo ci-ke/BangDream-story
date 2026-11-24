@@ -28,7 +28,7 @@ Ako: ... I'm doing everything I can to help us... to help Roselia find their own
 Ako: And... and... I hate that we might not even be able to enter the contest!
 Sayo: ... What do you mean?
 Ako: ... I met with Rin-rin at the station today, and...
-(Black cut)
+(Black transition)
 Sayo: ... I understand, Udagawa-san. Minato-san. Is what they are saying true?
 Yukina: ......
 Sayo: ...... As long as you make it to the main stage, you don't need us or this contest. Is that right?
@@ -43,33 +43,25 @@ Sayo: ... But all along, you were just saying whatever you needed to whoever wou
 Ako: ... Wait, so... Me and the others... we're all only here to help Yukina-san perform at the festival...?
 Rinko: ... Ako-chan, no one is saying that...
 Ako: ......
-(Black cut)
-(CG insert: card_normal_83)
-
-(Memory cut-in)
-
+(Black transition)
+(Illustration: card_normal_83)
+(Flashback in)
 Yukina: The whole band has improved well, in such a short time, too. That goes for you too, Ako, Rinko.
 Yukina: Ako, Rinko... Lisa. Are you prepared to fully devote yourselves to Roselia?
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 Ako: Praising us for improving so well... asking us to devote everything to the band... Those were all just lies, too?!
 Rinko: Ako-chan... Wait... come back...
 Lisa: Wait, both of you...!
 Sayo: Minato-san. I truly respected the belief that you had in us all. And now I feel...
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Sayo: I just want to practice my guitar! Get out of here!!
 Sayo: I have to get better... I will get better... Ready for the contest...
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 Sayo: ... I feel incredibly let down.
 Lisa: Sayo. Please, wait a second. Let's just hear what Yukina has to-

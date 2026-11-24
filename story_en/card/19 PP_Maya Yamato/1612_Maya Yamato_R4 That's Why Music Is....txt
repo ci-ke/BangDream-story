@@ -12,7 +12,7 @@ Gacha phrase: If you can't put your feelings into words, please tell me with you
 LOCK (Rokka): Hmm, I got here a little early... Huh?
 LOCK (Rokka): I can hear drumming... Is that Masuki-san? It sounds like... she's playing "R·I·O·T," but...
 LOCK (Rokka): Her drumming seems a little different from normal...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Galaxy - Stage]

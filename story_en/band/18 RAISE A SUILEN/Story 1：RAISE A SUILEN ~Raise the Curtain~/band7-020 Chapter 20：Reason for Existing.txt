@@ -14,10 +14,10 @@ MASKING (Masuki): I like cute things too, so if you're gone, I'll miss you. Besi
 Reona: I do not like liars. I know Chiyu is not waiting for me.
 LOCK (Rokka): That's not true! Please don't quit, PAREO-san!
 Reona: You're asking for the impossible. I thought it would be fine as long as Chiyu had PAREO by her side, but...
-(Black cut)
+(Black transition)
 (Background change)
 CHU²: Shut up! You're no use to me alone!
-(Black cut)
+(Black transition)
 (Background change)
 Reona: PAREO lost her reason for existing... So please-
 LOCK (Rokka): Hold on just a darn minute!
@@ -42,8 +42,8 @@ Reona: That's...
 CHU² (Chiyu): PAREO~!
 PAREO (Reona): CHU²-sama...! Wh-what are you doing here...?!
 CHU² (Chiyu): PAREO... PAREO... PAREO...! Forgive me! I shouldn't have said such mean things... I'm sorry...
-(White cut)
-(CG insert: card_normal_1026)
+(White transition)
+(Illustration: card_normal_1026)
 PAREO (Reona): Ohhh~! CHU²-sama~!
 CHU² (Chiyu): P-PAREO...! You're squeezing me too tight!
 PAREO (Reona): My sincerest apologies for skipping a concert without permission! My sincerest apologies for refusing to pick up the phone! I did not mean to trouble you~!
@@ -52,7 +52,7 @@ PAREO (Reona): I shall never leave you again! I shall always be by your side, CH
 CHU² (Chiyu): P-PAREO! The others are watching! It's embarrassing!
 PAREO (Reona): There is nothing to be embarrassed about!  Something like this would never embarrass me!
 CHU² (Chiyu): ...
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): Fufu... Looks like that's settled... Right?
 MASKING (Masuki): Right.
@@ -64,4 +64,4 @@ MASKING (Masuki): Gimme a break, will ya?
 LOCK (Rokka): Fufufu.
 CHU² (Chiyu): Argh~! PAREO!
 PAREO (Reona): CHU²-sama~!
-(White cut)
+(White transition)

@@ -23,7 +23,7 @@ Maya: That's actually why we have the lights turned on during encores. You shoul
 Aya: And don't forget the people all the way in the back, okay?
 ViVidCanvas: Okay!
 Aya: Alright, time for the encore!
-(Black cut)
+(Black transition)
 (Background change)
 Aya: That was ViVidCanvas~! Please give them a round of applause~!
 Aya: Thank you so much for today. And thank you so much, ViVidCanvas!
@@ -43,31 +43,31 @@ Aya: Each of us will continue being idols in our own way, so please continue to 
 Pastel＊Palettes: Please and thank you!
 Aya: Do you guys like idols~?!
 Aya: Alright, then please listen to our final song! "TITLE IDOL."
-(White cut)
+(White transition)
 Chisato: (There is no telling what the future holds, but even so, I still want to understand...)
 Chisato: (I know that what lies ahead will be a clear image of my dream, where I continue to be a part of Pastel＊Palettes!)
-(White cut)
+(White transition)
 Hina: (Life's so fun because the future's unknown~.)
 Hina: (I wonder what challenges we'll overcome together as a group? Just thinking about it makes me feel so boppidy-bop-boppin'♪)
-(White cut)
+(White transition)
 Eve: (Even if the future cannot be known, I know we will be okay so long as we are together! We are all different, but the way we care about each other and Pastel＊Palettes are the same!)
 Eve: (I shall guard you all so that we may pass the torch along in this unending saga!)
-(White cut)
+(White transition)
 Maya: (The future is a mystery. That's why I have to come up with my own answer... Doing so will be my way of being an idol while still being true to myself!)
 Maya: (It's okay if my answers are wrong. It's okay if things don't work out. Because being an idol is about walking that very path!)
-(White cut)
+(White transition)
 Aya: (I'm not afraid anymore... I can keep going even though I don't know what'll happen... I feel it. I can feel everyone encouraging me.)
 Aya: (That's why...)
 Aya: (Everything will be okay...)
 Aya: (We'll continue weaving the story of idols together!)
-(White cut)
+(White transition)
 (Background change)
 Mio: Just look at the stage... They're so radiant...
 Serina: But someday... we'll have to become greater than them...
 Shino: Let's do our best... so that we can also help other people dream!
 Mio: ... Yes! No matter how far off things may look right now, all we can do is give it our best! We'll just have to work harder, and harder... That's all we can do!
 ViVidCanvas: Yeah~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [After The Show]
@@ -100,5 +100,5 @@ Aya: H-hey, Chisato-chan, help me out~.
 Chisato: Fufufu. I am sure you'll manage.
 Aya: Ch-Chisato-chan~...
 All: Hahahahaha.
-(White cut)
+(White transition)
 (Background change)

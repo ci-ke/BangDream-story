@@ -28,7 +28,7 @@ Rimi: (The bigger the obstacle I overcome, the prettier the view on the other si
 Rimi: (That must be why I'm so drawn to the idea.)
 Rimi: (The fact that it feels so impossible... no, the fact that it is impossible, is what makes me want to see what lies ahead.)
 Rimi: (I want to meet that bigger and better me that's waiting there.)
-(White cut)
+(White transition)
 (Background change)
 
 [Evening]
@@ -68,4 +68,4 @@ Kasumi: Mmm~! I'm starting to feel so excited~! Alright, you know the drill!
 Arisa: Hold it, hold it, we're on the train... We should at least keep it down if we are...!
 Kasumi: Okay~! Ready~...?
 Poppin'Party: Popipa! Pipopa! Popipapa! Pipopa~!
-(Black cut)
+(Black transition)

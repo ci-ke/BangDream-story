@@ -23,10 +23,10 @@ event122-06 第５話: プールサイドの激闘
 ひまり: そ、そういうことなら引き受けてもいいけど……
 蘭: ……はぁ。 まあ、今さら言ってもしょうがないか
 巴: そうそう！ それじゃ、優勝目指してがんばろうぜ！
-(White cut)
+(White transition)
 (Background change)
 一同: おー！
-(White cut)
+(White transition)
 (Background change)
 
 [試合開始後]

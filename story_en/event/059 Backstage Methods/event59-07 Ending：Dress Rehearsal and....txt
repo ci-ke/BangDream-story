@@ -45,7 +45,7 @@ Kaoru: This is the very prince costume I have been yearning for. Ahh, and this f
 Rinko: I-I'm glad you find it... fleeting enough...
 Maya: Say, Shirokane-san... you've not only nailed all the stage terms but you've somehow managed to understand Kaoru-san-speak, too...
 Rinko: N-now that you mention it... I suppose you're right... Fufu...
-(Black cut)
+(Black transition)
 (Background change)
 Kaoru: Maya, the actors have finished getting into wardrobe. Shall we get the crew ready and start the dress rehearsal?
 Maya: Yes, absolutely! Oh, a dress rehearsal is-
@@ -66,4 +66,4 @@ Aya: Yup. You're right... It's totally fleeting, I think!
 Yukina: Yes. Fleeting, indeed.
 Maya: Huhehe. It really is... fleeting...
 Maya: Looks like we're ready to go! Lightboard operator... Fade to black!
-(Black cut)
+(Black transition)

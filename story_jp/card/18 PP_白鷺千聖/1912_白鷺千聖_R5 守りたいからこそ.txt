@@ -9,7 +9,7 @@ Gacha phrase: 私たちが、いま一番避けなければ ならないのは�
 
 [TIS２回戦に向けたレッスン中……]
 
-(Black cut)
+(Black transition)
 (Background change)
 
 [レッスンスタジオ]
@@ -79,7 +79,7 @@ Pastel＊Palettes: ……
 彩・日菜・麻弥・イヴ: あははっ
 千聖: ふふ……
 千聖: （……まだわからないことも多いけれど、 パスパレのことを想うナオさんの気持ちは、本当なんだわ……）
-(Black cut)
+(Black transition)
 (Background change)
 
 

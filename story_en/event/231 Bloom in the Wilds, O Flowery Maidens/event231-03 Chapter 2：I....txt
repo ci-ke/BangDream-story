@@ -10,7 +10,7 @@ Hina sees how hard Aya is pushing herself.
 
 Aya: Pant, pant, pant... Be conscious of every part of my body... And keep my eyes on the audience...
 Aya: ... No, it won't be enough. Remember what Nao-san said yesterday...
-(White cut)
+(White transition)
 (Background change)
 
 [During Rehearsals a Few Days Earlier]
@@ -26,12 +26,12 @@ Aya: Th-there's still time left! I'm not giving up yet...
 Nao: ... Suit yourself. By the way, you might want to make sure you eat and drink properly. You're an idol. You shouldn't be letting yourself get so pale.
 Aya: I'll be more careful. Thank you for everything!
 Chisato: Aya-chan...
-(White cut)
+(White transition)
 (Background change)
 Aya: ... What am I even supposed to do then...?
 Aya: No. If I'm going to end up stopping in my tracks, I need to practice! I'm sure the answer will be there somewhere...!
 Aya: Oh! It's almost time to do some extra rehearsing with everyone. Gotta hurry...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Rehearsal Studio]
@@ -60,7 +60,7 @@ Aya: Huh? Wh-why?! I just tripped a little. I can totally still practice!
 Chisato: Nao-san mentioned it, too, but you're visibly exhausted. I won't tell you to stop trying. However, I don't want you to collapse from exhaustion either...
 Eve: Please, at least rest today. We will try to find a solution for you while you do!
 Aya: Okay... Thanks, guys. I'll go home and rest then.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency - Hallway]
@@ -71,7 +71,7 @@ Aya: ("The winners will perform at the Budokan!" The stage where every idol drea
 Aya: ("... Someone who never gets discouraged, and never gives up! Someone who always smiles!")
 Aya: Guys... I'm sorry! I...!
 Hina: ... Gosh, you really are so you~, Aya-chan♪
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]
@@ -88,5 +88,5 @@ Hina: But like Chisato-chan said, I don't want you collapsing either. That's why
 Aya: Okay... Sorry for the trouble. And thanks.
 Hina: All good~. Let's start practicing. Every second counts, right?
 Aya: Yeah, true!
-(Black cut)
+(Black transition)
 (Background change)

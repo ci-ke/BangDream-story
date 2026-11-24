@@ -42,7 +42,7 @@ Ran: Thanks. Anyway, there you have it.
 Ran: Looks like they're done talking too, so I'll be going now.
 Ran: Thanks for the tea. See you.
 Toko: Anytime~! Good luck with the band trip~! And I'm really looking forward to that new song~!
-(White cut)
+(White transition)
 (Background change)
 
 [A Few Days Later]
@@ -63,7 +63,7 @@ Himari: Er... I-I'd never let that happen! And aren't you excited too~?
 Ran: ... Yeah. I am.
 Himari: For real?
 Ran: Yeah... So let's do everything we can to pull this band trip off.
-(Black cut)
+(Black transition)
 
 
 <After the Band Trip>

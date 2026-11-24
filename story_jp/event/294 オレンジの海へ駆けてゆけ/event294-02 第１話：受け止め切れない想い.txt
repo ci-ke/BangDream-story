@@ -42,14 +42,14 @@ event294-02 第１話: 受け止め切れない想い
 つぐみ: そっか……
 つぐみ: でも、やっぱりどうしてもつらくなったら 私たちに連絡してね。すぐ駆けつけるから
 巴: うん……わかった
-(Black cut)
+(Black transition)
 (Background change)
 
 [宇田川家 玄関前]
 
 巴: …………
 巴: ……はぁ…… よし……
-(Black cut)
+(Black transition)
 (Background change)
 巴: ……ただいま……
 あこ: ！　おねーちゃん、おかえりなさい……！
@@ -64,10 +64,10 @@ event294-02 第１話: 受け止め切れない想い
 あこ: え……
 巴: あ……その、また今度聞くよ。 ちゃんと聞くから……ごめん
 あこ: ――……っ
-(Black cut)
+(Black transition)
 (Background change)
 巴: ……はぁ……
 巴: ……なんだよ、今度聞くって……
 巴: （あんな顔させて……本当、何やってんだろう）
-(Black cut)
+(Black transition)
 (Background change)

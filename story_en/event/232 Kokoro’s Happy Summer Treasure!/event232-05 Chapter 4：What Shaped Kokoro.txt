@@ -42,7 +42,7 @@ Kanon: Kokoro-chan...! Misaki-chan...!
 Hagumi: Kokoron! Mii-kun! Where are you~?!
 Misaki: Hmm... Those voices...!
 Kokoro: That's gotta be Kanon and the others! Everyone~! We're here~!
-(Black cut)
+(Black transition)
 (Background change)
 Kaoru: Kokoro...! Misaki...! What a relief it is to find you safe.
 Misaki: We're alright. We found our way back.
@@ -72,4 +72,4 @@ Kaoru, Hagumi, Kanon & Misaki: Huh?!
 Hagumi: Happi, are you sure...?
 Happi: Mhm, I am. I don't mind showing it to you all.
 Kokoro: Okay! Then tell us all about your treasure!
-(Black cut)
+(Black transition)

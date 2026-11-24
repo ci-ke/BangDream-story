@@ -44,7 +44,7 @@ event333-07 エンディング: 音の咲くリビング
 友希那: 楽しみね
 燐子: はい…… わたしも、楽しみです……
 友希那: 一緒に行きましょう。 Roseliaの、行きつく先まで
-(Black cut)
+(Black transition)
 (Background change)
 
 [AMF 当日 夜]
@@ -62,5 +62,5 @@ event333-07 エンディング: 音の咲くリビング
 友希那: …………！ ……ふふ
 友希那: そうね。 私の思うRoseliaらしい、とても幸せなライブだったわ
 友希那: ～～♪
-(White cut)
+(White transition)
 (Background change)

@@ -32,7 +32,7 @@ event220-06 第５話: 葉桜を見つめて
 沙綾: ん？
 香澄: あさってのライブ、絶対にいいライブにしようね！
 沙綾: うん！
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌日]
@@ -67,21 +67,17 @@ event220-06 第５話: 葉桜を見つめて
 有咲: あはは、総会もその感じでいけるって
 美咲 (ミッシェル): ま、とにかく。総会の片づけが終わったら ハロハピみんなで観に行くから
 有咲: うん、香澄たちもきっと喜ぶよ。 すっげーいいライブにするから、楽しみにしてて
-(Black cut)
+(Black transition)
 (Background change)
 
 [市ヶ谷家 有咲の部屋]
 
 有咲: ふぅ～…… 寝る前に明日の進行のチェックしとくか
-(Black cut)
-
-(Memory cut-in)
-
+(Black transition)
+(Flashback in)
 (Background change)
 美咲 (ミッシェル): なんていうか、ポピパはやっぱり仲良しだね～。 離れてても、ちゃんと心は繋がってるっていうか
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 有咲: ……当たり前だろ、そんなの……

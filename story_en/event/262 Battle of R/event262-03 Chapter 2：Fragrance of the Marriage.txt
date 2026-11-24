@@ -15,10 +15,10 @@ Tomoe: R-Right...
 MASKING (Masuki): Is this turning into a situation where even Yukina-san ends up helping...?
 Arisa: No way, there’s no chance Yukina-senpai would...
 Hagumi: Hey, Minato-san. Actually, you see, Tomo-chin and Masukin are...
-(Black cut)
+(Black transition)
 (Background change)
 Cat: Meow.
-(Black cut)
+(Black transition)
 (Background change)
 Yukina: I see... for a ramen festival.
 Hagumi: So, we all decided to help out with the ramen festival!
@@ -36,7 +36,7 @@ MASKING (Masuki): Even so...
 Yukina: ...I can feel your passion loud and clear.
 Yukina: To see what form your passion takes... I’ll take on that role.
 Arisa: No way... seriously!?
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -68,7 +68,7 @@ Yukina: My favorite is black tea with honey.
 Arisa: Ah... let’s save that one for after the meal.
 MASKING (Masuki): Hey, Tomoe. Want to try making a bowl based on all these ideas?
 Tomoe: Yeah, that's right!
-(Black cut)
+(Black transition)
 MASKING (Masuki): ...All right, Tomoe.
 Tomoe: Here, the bowl. You're on soup duty. I'll handle the curry.
 MASKING (Masuki): Got it. Then I'll...

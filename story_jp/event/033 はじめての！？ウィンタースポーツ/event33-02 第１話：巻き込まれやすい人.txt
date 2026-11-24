@@ -26,10 +26,8 @@ event33-02 第１話: 巻き込まれやすい人
 麻弥: えっと……ちょっと話が見えないんですけど、 今日、ジブンはどうして呼ばれたんでしょうか？
 美咲 (ミッシェル): え……？　日菜さんから何も聞いてないんですか？
 麻弥: ……へ？　ジブンは昨日……
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 
 [スタジオ]
@@ -39,10 +37,8 @@ event33-02 第１話: 巻き込まれやすい人
 日菜: あ、もしもし？　明日の朝７時に、駅前のバス広場に集合ね！ 遅れないでねー！
 麻弥: え！？　あの……！
 麻弥: ……切れてる
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 
 [駅前]
@@ -55,7 +51,7 @@ event33-02 第１話: 巻き込まれやすい人
 麻弥: えっ、高速バス……？　これはどういう……
 美咲 (ミッシェル): 大和さん、今は諦めて乗りましょう
 麻弥: ……？
-(Black cut)
+(Black transition)
 (Background change)
 
 [高速バス　車内]

@@ -83,7 +83,7 @@ Moca: I'm really, really sorry~. Are you hurt~?
 Marina: No. What about you, Moca-chan? I'm sorry. Now your books are all on the floor...
 Moca: It's not your fault. I was carrying way too many. I should have grabbed a basket~.
 Marina: Hang on, we'll help you pick them all up! {{userName}}-san, give me a hand!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Headed Home From The Bookstore]
@@ -104,7 +104,7 @@ Moca: By the way, I didn't just get shojo manga. I grabbed a few books that are 
 Marina: Ah, I'm reading that one too! The latest volume was so good!
 Moca: Really~? I haven't read it yet, but now I'm even more excited~.
 Marina: So you like that genre, huh? In that case, I've got a couple recommendations, although they're not super recent...
-(Black cut)
+(Black transition)
 Moca: I never thought I'd be able to talk about manga with you guys~. You both sure know your stuff~.
 Moca: Thank you for all your help. Sorry you ended up carrying these all the way to my house~.
 Marina: It's fine! It was fun talking with you!

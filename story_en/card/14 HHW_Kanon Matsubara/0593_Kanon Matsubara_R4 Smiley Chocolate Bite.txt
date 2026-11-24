@@ -50,7 +50,7 @@ Kokoro: When we got to the studio, this treasure chest was just sitting there!
 Misaki: Well... That is a treasure chest, I'll give you that. ... Although it looks like a paper model to me.
 Kanon: M-Misaki-chan... Uhm... You see...
 Misaki: ... I'm not totally sure what's going on, but I think I've got it. Kanon-san, would you come here for a second?
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Lobby]
@@ -60,7 +60,7 @@ Kanon: Yes. I got here a little early, so I just put it down in the studio...
 Misaki: And since the three dummies were all excited about finding it, you couldn't bring yourself to say anything.
 Kanon: They looked like they were having so much fun... What should I do~?!
 Misaki: Hmm~... It'd be best if we could play along with those three and deal with the treasure chest at the same time... I've got an idea. Leave it to me.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]

@@ -30,7 +30,7 @@ Tomoe: Huh? If you say it like that, I wanna know even more~.
 Ako: I'll tell you when it's set, so look forward to it!
 Tomoe: What's this about? You're being weird. C'mon, eat up quickly.
 Ako: Okay~! Time to dig in~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Recess]
@@ -115,7 +115,7 @@ Tomoe: Oh yeah. Wanna play a dancing game? It's been a while. We've got some tim
 Ako: Let's do it! I secretly did some training the other day, so I got even better~! I won't lose to you, Sis~!
 Tomoe: Don't push your luck. I ain't losing to you either~!
 Tomoe: Alright, ready? Let's start!
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Day Of The Show]
@@ -132,10 +132,10 @@ Tomoe: Ain't it obvious? I'm in peak condition... Let's show 'em how we really a
 Himari: Fufu, that's our drummer!
 Moca: I'm all pumped up too~.
 Ran: Okay. Let's go then.
-(Black cut)
+(Black transition)
 (Background change)
 Ako: Oh, they're here! Sis~! Afterglow~!
 Ran: We're Afterglow... Don't take your eyes off us.
 Tomoe: (Let's show 'em what we've got!)
-(White cut)
+(White transition)
 (Background change)

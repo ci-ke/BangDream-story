@@ -18,21 +18,17 @@ LOCK (Rokka): It reminded me of the first time I ever heard your drumming.
 LOCK (Rokka): Like it was saying “Look at me!”—like a growl from someone starving for attention.
 LOCK (Rokka): Back then, you were seriously cool, Masuki-san.
 MASKING (Masuki): .........
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Masuki: Hah? Then why are you even doing music?
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 MASKING (Masuki): (Yeah, back then I was dead set on making everyone around me recognize my sound...)
 MASKING (Masuki): (I wanted people who could keep up with me... bandmates who’d actually play alongside me.)
 MASKING (Masuki): (But now—)
-(Black cut)
+(Black transition)
 (Background change)
 MASKING (Masuki): I get it now... I needed everyone in the whole venue to see me.
 MASKING (Masuki): I wanted everyone at our shows to acknowledge that I’m the best. And since I couldn’t make that happen, I just threw a fit...
@@ -52,7 +48,7 @@ MASKING (Masuki): Sigh~... First on the way back from Inoshima, now this— You�
 LOCK (Rokka): Ahhh, stop messing up my hair, please~!
 MASKING (Masuki): Ahaha! No way, just stay put and take it!
 LOCK (Rokka): Eek~~~! Please stop~~~~!!
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -69,7 +65,7 @@ LAYER (Rei): “Is Galaxy open today?”
 MASKING (Masuki): It’s a day off today, so yeah, free enough.
 LAYER (Rei): “Then I’ll be there in about an hour. Wait for me. We’re practicing.”
 MASKING (Masuki): What, hey! ...She hung up right after saying that. She’s seriously mad.
-(Black cut)
+(Black transition)
 (Background change)
 MASKING (Masuki): (––Rei’s coming to pick a fight, huh.)
 MASKING (Masuki): (Just like LOCK said, RAS got this far by butting heads like that. But still...)

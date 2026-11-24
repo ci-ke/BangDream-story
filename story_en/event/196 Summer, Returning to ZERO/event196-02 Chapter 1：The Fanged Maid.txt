@@ -37,7 +37,7 @@ Blonde Maid: Deep within the great forest which sprawls out behind this mansion,
 Blonde Maid: When attempting to enter the Sanctuary, please keep this close to you at all times. It will serve as the key to leading you to the fortuneteller.
 Eve: Is this... a necklace...? What a beautiful blue stone.
 Blonde Maid: Please, take care on your journey. No matter what happens in the Sanctuary, I ask that you keep your resolve and will, and I pray for your safety.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ruins]
@@ -49,7 +49,7 @@ Kanon: According to that maid, the fortuneteller is in here, right...?
 Chisato: Yes. But the door is closed... How are we supposed to get in...?
 Eve: Oh! Look! This keyhole is the same shape as the blue stone in our necklace!
 Kanon: You're right. So if we put this stone in here...
-(White cut)
+(White transition)
 (Background change)
 Chisato: Incredible. Green fields and blue sky as far as you can see... Is this what they call "projection mapping"...?
 ???: Hello. I've been waiting for you.

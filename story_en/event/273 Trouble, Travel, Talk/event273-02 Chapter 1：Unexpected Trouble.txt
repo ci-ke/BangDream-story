@@ -26,7 +26,7 @@ Sayo: No, Imai-san! It’s dangerous to stand up while the bus is in motion!
 Lisa: Y-Yeah, I know that, but...!
 Rinko: Ahh... the bus stop’s getting further and further away...
 Lisa: Ako~! Yukina~~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Souvenir Shop]
@@ -36,7 +36,7 @@ Yukina: Yes, me too.
 Ako: Thanks so much for helping look for it, Yukina-san!
 Yukina: Oh, it was nothing. Anyway, let’s head back to the bus stop.
 Ako: Okay!
-(Black cut)
+(Black transition)
 
 [Bus Stop]
 

@@ -23,7 +23,7 @@ LOCK (Rokka): Nothing! I was just thinking that we're playing like a band!
 Maki: Like I've been telling you, we've always been playing like a band.
 Maki: ... Fufu. Alright, guys, here we go.
 LOCK (Rokka): Okay!
-(Black cut)
+(Black transition)
 
 [A Few Hours Later]
 
@@ -34,7 +34,7 @@ Aoi: You say that, but even you've got to have your limits... Where do you get s
 Maki: We got tricked.
 LOCK (Rokka): People often say that about me...
 Yuka: I bet they do~. Ahaha!
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -59,7 +59,7 @@ Yuka: What's the "Ladies Meal"?
 LOCK (Rokka): It's the fried rice that Masuki-san makes. The rice is fluffy and topped with really fragrant sesame seed oil. It's so good.
 Aoi: Ramen and fried rice... That's a heavy meal.
 LOCK (Rokka): Don't worry. The ramen and the fried rice at Galaxy Ramen are good. You'll be finished before you know it.
-(Black cut)
+(Black transition)
 MASKING (Masuki): Okay, here's your ramen! And your Ladies Meals.
 LOCK (Rokka): Thank you. Let's eat. Blow... Blow...
 Yuka: Whoa~, you weren't lying! The ramen here is so good~.
@@ -84,5 +84,5 @@ MASKING (Masuki): ...
 Maki: ... Well, that's enough about the past. What's important now is the Flower Jam. We only have a little time left... Let's keep working hard, alright, Rokka-chan?
 LOCK (Rokka): Of course! We are definitely, definitely going to have a great show!
 Mirror Dreams: Yeah~!
-(Black cut)
+(Black transition)
 (Background change)

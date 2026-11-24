@@ -17,7 +17,7 @@ Mashiro: Wow... It's bright red. What is that...?
 Great Nanny: Attention, there is a patch of popokute herbs one hundred meters ahead of you.
 Mashiro: One hundred meters in front of us? Tsukushi-chan, let's try going this way.
 Tsukushi: Ah! Mashiro-chan, wait...
-(Black cut)
+(Black transition)
 Tsukushi: We have one, two, three... six sacks! We did it! We got a ton!
 Tsukushi: It's all thanks to you again for finding the area with the popokute herbs!
 Mashiro: Fufu. We took a little too much, though. I think we're going to have a hard time carrying it all back...
@@ -28,7 +28,7 @@ Mashiro: That's the skill I got when I used Picky Eater earlier. I'll aim for th
 Wolf Monster: Yelp!
 Tsukushi: Wow~! You wound thread around the wolf monster's legs!
 Mashiro: Phew, I'm glad that worked...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Goblin Town]

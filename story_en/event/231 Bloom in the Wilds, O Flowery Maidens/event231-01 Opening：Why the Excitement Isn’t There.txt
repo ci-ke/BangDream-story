@@ -28,7 +28,7 @@ Nao: Alright, girls... Go show them what you've got.
 Pastel＊Palettes: We will!
 TIS Staff: Okay, everyone, are all of you ready? Cameras are rolling in three! Three, two, one...
 TIS Host: Dear viewers, this is the moment you've all been waiting for! The Tokyo Idol Summit... begins now!
-(White cut)
+(White transition)
 (Background change)
 
 [A Few Days Later]
@@ -58,7 +58,7 @@ Film Crew Member: The pleasure's all ours! I hope you don't mind having us filmi
 Aya: To be honest, I'm a little nervous... but I think we have what it takes!
 Nao: Alright then~, let us hear what you've got. Just once should do.
 Pastel＊Palettes: Okay!
-(Black cut)
+(Black transition)
 Aya: ... Th-thank you very much...! Wh-what do you think, Nao-san?
 Nao: ... Hmm, let's see. Solid playing and performances. Very easy to watch. You've definitely improved.
 Aya: Really?! Hooray~!
@@ -84,5 +84,5 @@ Aya: ...
 Chisato: Aya-chan... Don't worry. We can all figure this out together.
 Aya: O-okay... Thanks, Chisato-chan.
 Aya: (Nao-san said it's my fault... I wonder what's missing...)
-(Black cut)
+(Black transition)
 (Background change)

@@ -17,7 +17,7 @@ PAREO (Reona): Now, the light! Please! With your own hands!
 LOCK (Rokka): O-okay...!
 LOCK (Rokka): Monsters! Good night-!!
 LOCK (Rokka): Hyah!
-(White cut)
+(White transition)
 (Background change)
 Onboard announcement: Congratulations! Mission cleaaar!! The sacred flame calms the monsters. It's all right now. Thanks to your bravery, this ship has been saved~~~!!
 PAREO (Reona): We did it, LOCK-san! Mission cleared!
@@ -61,5 +61,5 @@ LAYER (Rei): LOCK, you got this!
 CHU² (Chiyu): Well, just hurry up and get it over with.
 LOCK (Rokka): Whaaaaaa?! A-at least tell me what I'm supposed to talk about!
 PAREO (Reona): Fufu... Have a safe trip, brave hero!
-(White cut)
+(White transition)
 (Background change)

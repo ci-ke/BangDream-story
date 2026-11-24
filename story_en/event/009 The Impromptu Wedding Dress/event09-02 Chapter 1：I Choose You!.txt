@@ -32,7 +32,7 @@ Person: Thank you so much. Alright, see you tomorrow.
 Saya: ...
 Saya: (I was so quick to say yes, but... will I really be able to pull this off?)
 Saya: ... I should get to the cafe for now. Rimi-rin is waiting for me.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hazawa Coffee]
@@ -42,7 +42,7 @@ Saya: Sorry I kept you waiting.
 Rimi: You were talking for a long time. Is everything okay?
 Rimi: Also... You look a bit worried, Saya-chan... If you want to talk about it, I'm happy to listen.
 Saya: Thanks. So I was talking to that person we saw earlier, and...
-(Black cut)
+(Black transition)
 (Background change)
 Kaoru: Ahh... What a fabulous day. It seems the sun is putting up a fight, in an attempt to not be outdone by my elegance.
 Kaoru: Who was the first to pronounce that beauty is a sin...?

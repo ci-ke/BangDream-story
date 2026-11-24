@@ -6,7 +6,7 @@ In the morning, Maya quietly slips out of the tent—
 
 Maya: Mmm...
 Maya: (Is it morning already? Better not wake anyone...)
-(Black cut)
+(Black transition)
 (Background change)
 Maya: Hmm... Grinding beans in the morning feels like a bit much, so I’ll go with cocoa today...
 Maya: ...Whew, that warms me right up.
@@ -52,5 +52,5 @@ Himari: Oh, you're right~. Masuki might not mind, but Aya-san and Rimi will prob
 Himari: Hmmm, in that case, let's keep this our little secret!
 Maya: ...Then let’s keep it our little secret!
 Maya & Himari: Huhehe. Fufufu.
-(White cut)
+(White transition)
 (Background change)

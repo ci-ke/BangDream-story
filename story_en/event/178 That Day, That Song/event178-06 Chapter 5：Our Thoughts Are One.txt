@@ -21,7 +21,7 @@ Aya: Yeah. We seem to be affected by Maya-chan's passion.
 Hina: I love seeing her eyes sparkle. It really puts me in a "Let's do this~" sorta mood.
 Aya: I know what you mean! It makes me feel like I can't afford to lose out either. Okay, time to do my best~.
 Maya: Now then, let's try going through it from the top once more! Here we go!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Break]
@@ -41,7 +41,7 @@ Chisato: Well then, the two of us should get going. I'm sorry we're not able to 
 Maya: Please don't worry about it. Chisato-san, Hina-san, please do your best on your assignment!
 Maya: Now then, why don't we use the remaining time to get the three of us as in sync as we can?
 Eve & Aya: Yes! Okay!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -67,5 +67,5 @@ Eve: Fufu. As I thought, we all feel the same way!
 Maya: ... I won't let the support you're giving me go to waste...
 Maya: I'll show my all to Kana-san... I promise!
 Eve: Let's do our best!
-(Black cut)
+(Black transition)
 (Background change)

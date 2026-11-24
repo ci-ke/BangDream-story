@@ -79,7 +79,7 @@ Tae: Guess I'll play the guitar. I came here for this after all.
 Tae: Hmm? That's a breeze. Where did it come from?
 Tae: One of the windows is open. I guess someone forgot to close it yesterday.
 Tae: I have to close it. Oh......!
-(White cut)
+(White transition)
 (Background change)
 Tae: Woah...
 Tae: ...... It's beautiful.
@@ -90,7 +90,7 @@ Tae: (I see.)
 Tae: (I'm the only one here, in this moment.)
 Tae: ......
 Saya: Oh, Otae. I guessed you were already here.
-(White cut)
+(White transition)
 (Background change)
 Tae: ...... Saya.
 Saya: Good morning. When I saw the weather today, I just couldn't hang around at home, so I ended up coming early.
@@ -125,4 +125,4 @@ Saya: Sure. And we can show it to everyone too.
 Saya: So that we can look back at anytime, both scenes like today, and the ordinary scenery that we always see... All these scenery are the precious times we spent together with everyone at this school.
 Saya: Okay, here we go.
 Saya: Three, two, one…
-(White cut)
+(White transition)

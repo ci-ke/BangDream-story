@@ -8,7 +8,7 @@ Tsukushi: (I’ve always loved Halloween. Even someone like me could feel like I
 Tsukushi: (If the little me saw who I am now, I wonder what she’d think. Have I become “something”...?)
 Mashiro: Achoo!
 Tsukushi: !
-(Black cut)
+(Black transition)
 (Background change)
 Mashiro: It’s gotten a bit chilly now that it’s dark... I should’ve asked for a hot drink instead~...
 Tsukushi: Mashiro-chan, want to use my jacket? Even as a lap blanket it’ll help.
@@ -59,7 +59,7 @@ The Pumpkin Gentleman: Now then, milady. With a wave of this wand, you can cast 
 Tsukushi: ...Hero... Me...?
 The Pumpkin Gentleman: We’ll go on the count of three. 3, 2, 1—
 Tsukushi: —Take that!
-(White cut)
+(White transition)
 (Background change)
 Mashiro: Wow, the castle lit up...!
 Nanami: Wow, fireworks~. Tsu-chan really looks like she used magic~.
@@ -69,5 +69,5 @@ Tsukushi: Ah, th-thank you...! Thank you so much!
 Toko: Yikes~ Come back with your head held high next time~.
 Nanami: But that’s so Tsu-chan. She’s humble and not confident, but hardworking and kind—our leader.
 Toko: Totally!
-(White cut)
+(White transition)
 (Background change)

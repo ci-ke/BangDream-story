@@ -27,7 +27,7 @@ Kanon: True! Thanks to meeting my bandmates, I've really come to enjoy playing m
 Kanon: Last time I was mostly a nervous wreck, but this time, I'm hoping to put on a performance like the ones the others and I always do.
 Chisato: Fufu. What an exciting concert it is certain to be.
 Kanon: Mhm, it's going to be one amazing show!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Day of the Street Performance]
@@ -66,4 +66,4 @@ Kanon & Arisa: You bet!  We will!
 Kanon: Fufu. Okay, we had better get started. Are you ready, Arisa-chan?
 Arisa: Phew~. Yes, whenever you are.
 Kanon: Alright, then... Let's do this!
-(White cut)
+(White transition)

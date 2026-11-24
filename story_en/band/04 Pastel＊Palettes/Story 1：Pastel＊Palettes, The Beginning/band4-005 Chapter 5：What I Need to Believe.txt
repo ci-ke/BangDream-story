@@ -21,22 +21,18 @@ Eve: Is that all we can do right now? Just wait? I want to try to help...
 Hina: I just want to find out what's happening. I'm not trying to be all negative like Eve-chan here, I just can't stand sitting around is all.
 Aya: ......
 Aya: (My big chance up on stage... And all the music stopped...)
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Aya: Ah... Ah...!
 Aya: (I can't make a sound...!)
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 Aya: (I knew I couldn't let us fail. So why couldn't I do anything to stop it?)
 Aya: (If it was one of my training lessons, I'd know I had to do whatever it took, and I'd take the right action and turn it all around...!)
 Aya: ... I'm just a fool...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Offstage]
@@ -48,7 +44,7 @@ Chisato: (Choose a path of zero failure.)
 Staff: Chisato-san! I was just about to come and see you. I wanted to apologize for the problems around today's performance.
 Chisato: I'm sure you must be very busy, but do you think you would be able to explain to me what exactly it was that went wrong?
 Staff: Of course. The first problem happened when...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]
@@ -57,7 +53,7 @@ Aya: Chisato-chan's taking a long time out there... What if there was another is
 Eve: It is a little worrying.
 Hina: Ah~, I'm so bored! I can't take it any more. I'm gonna go see if I can find her.
 Aya: Ah, Hina-chan!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Offstage]
@@ -72,7 +68,7 @@ Chisato: Of course, it was a big problem we faced today. But I need you all to g
 Chisato: ... So strong that you won't even need me around.
 Chisato: However much more experienced I am, there's still a limit to what I can do, after all.
 Hina: So strong we won't even need you...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]

@@ -33,12 +33,12 @@ band5-026 第６話: 響く不協和音
 友希那: ４人だけでも練習を続けましょう
 燐子: どうして……あこちゃんにそんなこと……言うんですか……？
 友希那: 燐子……？
-(White cut)
-(CG insert: card_normal_440)
+(White transition)
+(Illustration: card_normal_440)
 燐子: きっと……わたしたち……どれだけ練習したって…… 音なんか……あいません……！
 燐子: こんな演奏……誰も……振り向いてくれません……！
 燐子: だって……誰も……みんなの音、聴いてないから……っ！！
-(White cut)
+(White transition)
 (Background change)
 リサ: 燐子！！！
 友希那: ……

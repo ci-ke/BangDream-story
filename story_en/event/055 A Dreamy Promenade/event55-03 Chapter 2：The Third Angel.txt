@@ -19,7 +19,7 @@ Kanon: I think the inbound and outbound lines run on different platforms. The on
 Chisato: I-is that how this works? I had no idea...
 Chisato: L-let's hurry to that other platform. The train will be here any moment!
 Kanon: O-okay!
-(Black cut)
+(Black transition)
 Misaki: And there goes Kanon-san, running like her life depends on it...
 Kaoru: To think they would mistake their departure platforms... Fufu, Chisato and Kanon are quite talented when it comes to surprises.
 Misaki: It's not funny, Kaoru-san. They almost ended up going in the complete opposite direction.
@@ -38,7 +38,7 @@ Aya: Well, I'm on my way to a new café about two stops from here♪
 Aya: After catching wind of their supposed 3D latte art, I thought I could snap the perfect photo for social media!
 Misaki: Wait, so you're going to the same place as Kanon-san and Shirasagi-senpai...?
 Aya: Kanon-chan and Chisato-chan? Uhm, what're you talking about...?
-(Black cut)
+(Black transition)
 Kaoru: ... And that is the extent of things.
 Aya: W-wow, it makes me feel a bit worried for Kanon-chan. But I really had no idea that Chisato-chan was so bad with trains.
 Kaoru: People from all walks of life have secrets of which they do not speak.
@@ -54,7 +54,7 @@ Misaki: What?!
 Aya: I've never seen Chisato-chan run so quickly...
 Kaoru: It would appear they intend to board this very train. Quickly, let us do the same!
 Misaki: W-wha-?! Hold up, I just said that this tr- Wait, I said~! Are you listening~?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [On The Train]

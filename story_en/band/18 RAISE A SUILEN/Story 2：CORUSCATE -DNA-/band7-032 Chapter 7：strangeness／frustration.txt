@@ -18,7 +18,7 @@ MASKING (Masuki): Got the file.
 CHU² (Chiyu): I know it still needs to be refined, but I will say it has the potential to be my best work ever.
 LOCK (Rokka): Wow~, it must be really amazing to make you say that...! I'm so excited!
 CHU² (Chiyu): Alright, review the score, everyone. Practice begins in half an hour.
-(Black cut)
+(Black transition)
 
 [30 Minutes Later]
 
@@ -31,7 +31,7 @@ LAYER (Rei): I... feel the same way.
 CHU² (Chiyu): ...!
 CHU² (Chiyu): A-anyhow, let's play through it once. Just keep going even if you make mistakes. I won't interrupt.
 MASKING (Masuki): Let's do this then! One, two, three, four...
-(Black cut)
+(Black transition)
 CHU² (Chiyu): OK! Considering it was our first time, that was a pretty good performance!
 CHU² (Chiyu): How does it feel after playing it?
 LOCK (Rokka): It's definitely a very RAS song! Now I just need to practice it a lot more to make it a part of me!
@@ -45,7 +45,7 @@ CHU² (Chiyu): ...
 PAREO (Reona): I am sure it is because we only just started practicing!
 LOCK (Rokka): Yes! Let's keep playing it together so that we can turn it into our band's greatest song!
 CHU² (Chiyu): ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [After Practice]
@@ -56,8 +56,8 @@ MASKING (Masuki): Hey, Rei... How you feel about the song?
 LAYER (Rei): Hmm~, you don't pull any punches, do you...?
 MASKING (Masuki): Not tryin' to put ya on the spot or anythin'. It's just that I can't figure it out myself. CHU² was tootin' her own horn, so I was wonderin' what it'd be like, but...
 LAYER (Rei): It didn't live up to the hype?
-(White cut)
-(CG insert: card_normal_1376)
+(White transition)
+(Illustration: card_normal_1376)
 MASKING (Masuki): I guess? Nah, I think it's a plenty good song. It's just, I dunno...
 MASKING (Masuki): ...
 MASKING (Masuki): ... Man, this is frustratin'. Can't find the damn words!
@@ -65,7 +65,7 @@ LAYER (Rei): I know what you mean. I can't figure out how to explain it either..
 MASKING (Masuki): Off... Yeah, think that might be it.
 LAYER (Rei): The thing is... I'm not sure what's causing it.
 MASKING (Masuki): Well, as PAREO said, we just started practicin'. Maybe we'll see once we've played it some more.
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): Maybe... Yeah, that's probably it...
 MASKING (Masuki): Thanks. Feel a bit better after talkin' with ya.

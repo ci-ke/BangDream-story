@@ -26,7 +26,7 @@ event52-02 第１話: Welcome to トコナッツパーク
 友希那: だ、だから水着は苦手だって……
 あこ: ほらほら、こっちですよ！　早く早く〜！
 友希那: ！　ちょっと待って……！
-(Black cut)
+(Black transition)
 (Background change)
 
 [トコナッツパーク 水着ショップ]

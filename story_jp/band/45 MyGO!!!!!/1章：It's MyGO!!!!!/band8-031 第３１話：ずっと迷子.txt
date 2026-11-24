@@ -7,7 +7,7 @@ band8-031 第３１話: ずっと迷子
 燈: またダメになった。 ぜんぶ、ぜんぶ
 燈: かなしいのはいやだ。 つらいのはいやだ
 燈: やらなければよかった。 なにもかも、なにもかも
-(Black cut)
+(Black transition)
 (Background change)
 
 [羽丘女子学園 1-A教室]
@@ -18,14 +18,14 @@ band8-031 第３１話: ずっと迷子
 燈: あの……愛音ちゃん……
 愛音: ……あ、かなこちゃんえりちゃん、おはよー
 燈: …………
-(Black cut)
+(Black transition)
 (Background change)
 燈: あるのにさわれなくなってしまって。 見えるのになくなってしまって
 燈: ぜんぶなくなってしまった。 なにもかも、なにもかも
 燈: なにも言わなかったから。 また――人間になれなかった……
 燈: どうすれば……
 ？？？: ――危ないよ
-(Black cut)
+(Black transition)
 (Background change)
 
 [大階段]
@@ -54,17 +54,17 @@ band8-031 第３１話: ずっと迷子
 ？？？: 歌、みたいだね
 燈: え……？
 ？？？: 歌って伝わる気がするよね。 上手に言えないことも。言葉以上に気持ちが
-(White cut)
+(White transition)
 (Background change)
 燈: （声が出ない……うまく歌えない……）
 燈: （やっぱり私は……）
 燈: （……祥ちゃん？）
-(White cut)
+(White transition)
 (Background change)
 燈: （あの時、祥ちゃんに伝わったのかな……？）
 ？？？: それじゃ、もう行くよ。 気持ち、伝わるといいね
 燈: 歌……
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG エントランス]
@@ -74,5 +74,5 @@ band8-031 第３１話: ずっと迷子
 凛々子: あはは、いいけど、急だな～
 凛々子: あ～、このライブは頭ならちょっといけるかな。 短くても大丈夫？
 燈: ……よろしくお願いします
-(Black cut)
+(Black transition)
 (Background change)

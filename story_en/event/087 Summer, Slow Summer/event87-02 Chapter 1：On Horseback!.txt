@@ -30,7 +30,7 @@ Tomoe: Alright, let's do this! I wanna ride a horse already!
 Eve: Me too! I've always wondered what it felt like to have the wind blow through your hair as you ride a horse... I bet it feels great!
 Rimi: If Kaoru-san's our teacher, then I'm sure I can do it...!
 Kaoru: Now then, our horseback riding lesson can officially begin!
-(Black cut)
+(Black transition)
 Kaoru: Has everyone mounted their steeds?
 Eve: Y-yes.
 Saya: Sort of... Urgh, although I feel a bit shaky.
@@ -58,7 +58,7 @@ Kaoru: That horse can be a bit fussy at times. I personally do not think Silver 
 Tomoe: Ahaha! This horse is a real cutie! Nice to meet you, horsey!
 Kaoru: However, it seems Tomoe-chan can handle it. Now that everyone has mounted their horses, let us practice walking slowly.
 Eve, Rimi & Saya: Okay.
-(Black cut)
+(Black transition)
 Tomoe: Onward, Silver!
 Saya: Whoa... She's already galloping around...
 Kaoru: Hahaha! Tomoe-chan, Silver! Don't wander off too far ahead!

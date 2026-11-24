@@ -27,7 +27,7 @@ Saya: I bet everyone appreciates that. Oh, right—do you know if Michelle came 
 Tomoe: Doesn’t seem like it. It’s New Year’s, so she’s probably got her hands full too.
 Saya: I see... Hmm...
 Saya: Actually, Rinko-senpai and I are taking photos for the contest right now—
-(Black cut)
+(Black transition)
 Tomoe: The downtown photo contest, huh? I bet you’ll do great, Saya. Good luck!
 Saya: Fufu, thanks.
 Saya: Oh, by the way, Tomoe—when you think of something New Year’s-y, what comes to mind?
@@ -49,7 +49,7 @@ Tomoe: Okay. See you around!
 Saya: See you.
 Tomoe: ...So they’re out hunting for something New Year’s-themed for the photo contest, huh?
 Tomoe: Is she seriously planning to enter a photo of Rinko-san with a mandarin...?
-(Black cut)
+(Black transition)
 The greengrocer: One mandarin, coming right up. Thanks for your purchase!
 Saya: ...
 Saya: Sorry to keep you waiting, Rinko-senpai. I got the mandarin, but...
@@ -63,5 +63,5 @@ Saya: Oh, hey—since we’re back near downtown anyway, why don’t we take a b
 Rinko: Your house...? Are you sure it’s not a bother...?
 Saya: Not at all, I’d love to have you!
 Rinko: Thank you very much... Then... I’ll take you up on your offer...
-(Black cut)
+(Black transition)
 (Background change)

@@ -4,7 +4,7 @@ band8-001 第１話: 冷たい雨
 
 (Character: 高松燈, 千早愛音, 長崎そよ, 椎名立希)
 
-(Black cut)
+(Black transition)
 (Background change)
 燈: あ……
 そよ: 祥ちゃん！ よかった～、来てくれて！
@@ -36,7 +36,7 @@ band8-001 第１話: 冷たい雨
 睦: …………
 睦: 私は……バンド、楽しいって思ったこと一度もない
 燈: …………
-(Black cut)
+(Black transition)
 (Background change)
 
 [羽丘女子学園 中庭]
@@ -61,5 +61,5 @@ band8-001 第１話: 冷たい雨
 愛音: やっと気づいてくれた。 ずっと話しかけてたんだけど……
 燈: あの、さようなら……！
 愛音: ……何？　あれ……
-(Black cut)
+(Black transition)
 (Background change)

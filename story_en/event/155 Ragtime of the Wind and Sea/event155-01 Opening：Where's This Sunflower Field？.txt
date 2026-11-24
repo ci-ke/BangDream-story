@@ -39,7 +39,7 @@ Rimi: Even though she didn't have to, Kokoro-chan cleaned the windows in the hal
 Saya: Really~? Fufu, I bet everyone else in class will be happy about that too.
 Kokoro: Oh, Moca's here too! What were you two talking about?
 Moca: Hi, Kokoro-chan~. Saya and I were talking about...
-(Black cut)
+(Black transition)
 Kokoro: I see now. So what's the place in that photo look like?
 Saya: Here, this is it...
 Kokoro: Wow! That place is sooo beautiful! Blue skies, a field of sunflowers, and white seagulls! I'm getting excited just looking at this photo!
@@ -63,4 +63,4 @@ Saya: ... Thanks, girls. Alright, tomorrow we'll go on our sunflower field adven
 Kokoro: Then this is happening! Mmm~, I'm getting so excited!
 Moca: Well then, ladies, let's meet up in front of the station tomorrow morning~.
 Saya: Okay. See you all tomorrow!
-(White cut)
+(White transition)

@@ -34,7 +34,7 @@ Gacha phrase: 今日は持ってきてくれたマンガ 全巻制覇するぞ�
 蘭: まぁ少しくらいなら…… ちょっと考えてみる
 ひまり: じゃあ決まり！ 週末、モカの家で発表会ってことで！
 蘭・モカ・つぐみ・巴: お～！
-(Black cut)
+(Black transition)
 (Background change)
 
 [週末]
@@ -70,7 +70,7 @@ Gacha phrase: 今日は持ってきてくれたマンガ 全巻制覇するぞ�
 巴: モカのやつ、すごく真剣に悩み始めたな
 つぐみ: ふふ、喜んでもらえてるみたいでよかった
 モカ: よ～し、あたしが最初に読むのは～――
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -103,7 +103,7 @@ Gacha phrase: 今日は持ってきてくれたマンガ 全巻制覇するぞ�
 ひまり: 後で集合時間とか送るから。 それじゃあね～
 モカ: は～い……
 モカ: さてと……
-(Black cut)
+(Black transition)
 (Background change)
 モカ: …………
 モカ: （あ、これ絶対ひーちゃんが好きな展開だ）
@@ -114,18 +114,18 @@ Gacha phrase: 今日は持ってきてくれたマンガ 全巻制覇するぞ�
 モカ: …………
 モカ: ふぁ……
 モカ: ……すぅ……
-(Black cut)
+(Black transition)
 (Background change)
 ？？？: ……カ……モカ……起きて……
 モカ: ん……
-(White cut)
+(White transition)
 (Background change)
 巴: おはよう、モカ。今日はゆっくりだな。 もしかして、あれからずっと読んでたのか？
 蘭: それにしても寝すぎ。もうお昼前だよ
 つぐみ: まぁ今日もお休みだし、 少しくらいはいいんじゃないかな
 ひまり: ダメダメ！ この後みんなでお出かけするんだから！
 モカ: ……ふふ
-(White cut)
+(White transition)
 (Background change)
 つぐみ: どうしたの？　モカちゃん
 モカ: ううん。 なんか今の起こされ方、マンガの始まりみたいだったなって
@@ -140,5 +140,5 @@ Gacha phrase: 今日は持ってきてくれたマンガ 全巻制覇するぞ�
 つぐみ: あの時の蘭ちゃん、確かに覚醒してたかも
 蘭: もう、あたしの話はいいから
 一同: あははっ
-(White cut)
+(White transition)
 (Background change)

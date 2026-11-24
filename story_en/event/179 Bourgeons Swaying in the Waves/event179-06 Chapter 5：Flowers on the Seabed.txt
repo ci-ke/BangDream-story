@@ -36,7 +36,7 @@ Kaoru: Fufu, it seems I have swayed you. Well then, I shall commandeer the ship'
 Rui: No, that will not be necessary.
 LAYER (Rei): Huh?
 Rui: I have brought mine with me. I cannot go a single evening without playing my violin.
-(Black cut)
+(Black transition)
 (Background change)
 MASKING (Masuki): (That's weird... I can't find Rui anywhere...)
 MASKING (Masuki): (She's also meant to be on break around now.)
@@ -46,7 +46,7 @@ Female Customer: Oh, is a violin performance taking place somewhere?
 Female Customer: Hey, let's go and see!
 MASKING (Masuki): (What a pretty sound. It's straightforward, clear, and pulls you in instantly.)
 MASKING (Masuki): (Who's even playin' it...?)
-(Black cut)
+(Black transition)
 (Background change)
 MASKING (Masuki): Rui...?
 Female Customer: What a lovely show... It feels as if my soul is being cleansed.
@@ -65,7 +65,7 @@ Tomoe: But I get what you mean. And I agree.
 MASKING (Masuki): Tomoe...
 Tomoe: Ah, I think the song is wrapping up. Masuki, you've got something to say to Rui, right?
 MASKING (Masuki): ... Yeah.
-(Black cut)
+(Black transition)
 Female Customer: That was an amazing performance...!
 Rui: Thank you.
 MASKING (Masuki): Rui.

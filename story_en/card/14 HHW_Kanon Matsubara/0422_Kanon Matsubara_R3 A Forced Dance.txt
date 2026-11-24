@@ -70,7 +70,7 @@ Marina: Huh? Kanon-chan?
 Kanon: Marina-san, {{userName}}-san, good afternoon. Are you on your breaks?
 Marina: Yup. We just started. If you're not busy, why not sit down and have a cup of tea with us?
 Kanon: Are you sure? Thank you so much.
-(Black cut)
+(Black transition)
 Marina: By the way, I heard you guys had it pretty rough the other day.
 Kanon: The other day...? Ah, do you mean the Fluffy Mascot Competition?
 Kanon: Y-yes, it was very tough... We thought Michelle was going to be the only one representing Hanasakigawa...

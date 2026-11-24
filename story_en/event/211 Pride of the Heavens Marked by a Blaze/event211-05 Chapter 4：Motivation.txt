@@ -26,7 +26,7 @@ Marina: Hrm? I thought I recognized those voices. It's Ran-chan and Tsugumi-chan
 Ran: Marina-san, hi. Are there any rooms available now?
 Marina: Well~, I think there are a few... but you don't want to be with Tomoe-chan and the others? The three of them are already practicing.
 Ran & Tsugumi: Huh?
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Studio]
@@ -70,5 +70,5 @@ Ran: Right. Admiration, respect, feeling beneath them, rivalry, let's hit them w
 Ran: And...
 Ran: ... Let's beat Roselia so we can really walk our own path.
 Tsugumi, Himari, Moca & Tomoe: Yeah! Alright!
-(Black cut)
+(Black transition)
 (Background change)

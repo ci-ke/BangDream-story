@@ -17,7 +17,7 @@ Tomoe: Yeah. Walking into a place with a “Closed” sign felt kinda exciting, 
 Tsugumi: Fufu, I kinda get that.
 Tomoe: Alright, let’s get started! You’ve got all the ingredients for the gâteau au chocolat, right?
 Tsugumi: Yep, all the equipment's ready too. Let’s head to the kitchen.
-(Black cut)
+(Black transition)
 (Background change)
 Tsugumi: Okay then, can you chop up the chocolate bars?
 Tomoe: Got it. ...Whoa, harder than I expected.
@@ -47,7 +47,7 @@ Tomoe: Okay! Uh... anything I should be careful of...?
 Tsugumi: Hmm, not really. You don’t have to be nervous.
 Tomoe: But I don’t want to mess up~! We’re the ones eating this after all.
 Tsugumi: Fufu, fair point. But don’t worry, I’m sure it’ll turn out tasty!
-(Black cut)
+(Black transition)
 (Background change)
 Tsugumi: Dust it with powdered sugar... and done!
 Tomoe: Wow~, not bad at all!

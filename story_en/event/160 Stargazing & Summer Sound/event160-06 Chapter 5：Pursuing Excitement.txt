@@ -19,7 +19,7 @@ Kasumi: ...! Saya...! Ngh~, Sayaaa~.
 Saya: Wh-what's wrong?
 Kasumi: Sayaaa~. Come to the kitchen with me~.
 Saya: ... Fufu. Sure thing.
-(Black cut)
+(Black transition)
 Kasumi: Phew, this is yummy~! I feel refreshed~!
 Saya: Fufu, that's good. That hallway is a little scary to walk down alone at night, isn't it?
 Kasumi: Thanks, Saya! This ramune has brought me back to life! Here, this is your one. It's nice and cold!
@@ -33,7 +33,7 @@ Kasumi: Hey, since we're here, why don't we go outside and look at the sea and t
 Saya: Sure, but... aren't you sleepy?
 Kasumi: Nope! All this staring out the window woke me up! Come on, let's go, Saya!
 Saya: ... Okay!
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Beach]

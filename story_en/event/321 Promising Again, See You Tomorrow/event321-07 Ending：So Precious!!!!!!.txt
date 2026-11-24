@@ -36,7 +36,7 @@ Kasumi: See you tomorrow~!
 Arisa: Just go home already! See you tomorrow~!
 Arisa: ...See you tomorrow, huh.
 Arisa: Heh... It's really nice. It really is.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Monday]
@@ -73,5 +73,5 @@ Tae: You really love Kasumi, don't you, Arisa?
 Kasumi: Arisa~~~~!! I love you too, Arisa, like, a ton!!
 Kasumi: Oh! If we're doing this, wanna get even more matching stuff? Like a desk mat, or a bento box! And and, after that~...
 Arisa: You-... Don't get carried away-!!!
-(White cut)
+(White transition)
 (Background change)

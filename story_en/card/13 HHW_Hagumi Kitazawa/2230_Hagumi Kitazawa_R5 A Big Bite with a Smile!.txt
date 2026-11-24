@@ -90,7 +90,7 @@ Kokoro: Fufu, I’m getting more and more interested! Let me help too!
 Hagumi: What?! Really? Thanks, Kokoron!
 Hagumi: Alright, let’s make the best Jumbo Croquette Burger ever together!
 Hagumi & Kokoro: Yeah~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsurumaki Residence]
@@ -107,7 +107,7 @@ Hagumi: Mine’s got a spicy sauce, and it goes great with the bun.
 Kokoro: Mine has a thick, savory Japanese-style sauce.
 Hagumi: Eh~, now I’m curious about that one too!
 Kokoro: There’s still a ton left, so let’s keep the taste-testing going!
-(Black cut)
+(Black transition)
 Hagumi: The buns from this shop are super chewy and filling.
 Kokoro: Mine is soft and fluffy, so it’s easy to eat. I’ll have a taste of yours too, Hagumi.
 Kokoro: Wow, you’re right—it’s super chewy! Hmm... they’re all so good, it’s hard to choose.
@@ -121,7 +121,7 @@ Kokoro: Fufu, that makes me really happy.
 Hagumi: Then it’s decided—this bun it is~!
 Kokoro: Yeah, let’s get it ordered!
 Hagumi: Thanks, Kokoron! Next up is picking the sauce!
-(Black cut)
+(Black transition)
 Hagumi: Alright, now we’ve decided on everything we need for the croquette burger!
 Kokoro: Yeah, all that’s left is pairing it with your croquette.
 Hagumi: Okay, here we go...!
@@ -137,7 +137,7 @@ Hagumi: Yeah! Okay, time to try it for real!
 Hagumi: Let’s eat~!
 Hagumi: Nom nom...
 Hagumi & Kokoro: Delicious~~!!
-(White cut)
+(White transition)
 (Background change)
 
 [The Day of Hospitality Fair]
@@ -151,5 +151,5 @@ Hagumi: It’s all thanks to you helping me the whole time, Kokoron. Really, tha
 Kokoro: No, thank you. I had so much fun, Hagumi!
 Hagumi: Ehehe. Oh, that’s right... I saved a couple for us to eat as staff meals!
 Hagumi: Let’s eat them together! Here you go, Kokoron♪
-(White cut)
+(White transition)
 (Background change)

@@ -20,7 +20,7 @@ Tsugumi: Ah, stop, Moca-chan! We're selling those!
 Moca: I know, I know~. I was just playing a little prank on you guys~.
 Kanon: Ahaha...  Ah, we can help you carry everything, Saya-chan.
 Saya: Thank you. We parked our car over there, and if you go over, my dad will hand you the buns.
-(Black cut)
+(Black transition)
 Saya: ... Alright, I think that's everything.
 Rimi: Wow, look at all the cornets... Just seeing them makes me smile~.
 Tsugumi: Ahaha, you really love cornets, don't you, Rimi-chan?
@@ -92,7 +92,7 @@ Saya: I guess you could say it's a habit I picked up while looking after my sibl
 Kanon: Really...? I have a little brother too, but I'm nothing like that...
 Saya: Kanon-senpai?
 Kanon: N-nothing! Never mind!
-(Black cut)
+(Black transition)
 Rimi: The bun display is all ready.
 Saya: Yup! It looks great!
 Saya: All the cute buns are in the front, and it's got dimension, so people will notice it, even from far away.

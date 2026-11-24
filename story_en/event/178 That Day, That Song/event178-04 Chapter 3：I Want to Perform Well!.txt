@@ -20,7 +20,7 @@ Aya: Ah... I should be good for then too!
 Eve: I have a magazine assignment, so I may be a little late, but I believe I will be able to join you!
 Chisato: Maya-chan. Hopefully we'll be able to show Kana-san a good performance.
 Maya: Right!
-(Black cut)
+(Black transition)
 (Background change)
 
 [One Week Later]
@@ -61,5 +61,5 @@ Kana: I'm looking forward to you surprising me during your performance today as 
 Maya: O-okay!
 Staff: Now then, let's have Kana-san watch you perform.
 Aya: Okay! Are you ready, everyone? Here we go~!
-(Black cut)
+(Black transition)
 (Background change)

@@ -22,7 +22,7 @@ Aya: It sure sounds like the two of you are super pumped!
 Misaki: Huh? Were you listening to a word I said?!
 Kokoro: Hurry up, Misaki! Let's get started!
 Misaki: Okay, okay. I'm coming.
-(Black cut)
+(Black transition)
 Kasumi: Looks like they're all ready, so take it away~!
 Kokoro: Here we go! Whee~!
 Hagumi: Wow! Kokoron and Mii-kun are so good~!
@@ -35,7 +35,7 @@ Kokoro: Hm? Misaki, what's wrong with everyone? I thought we'd see more smiles t
 Misaki: I told you, remember? Our performance is so good, it's actually frightening. I knew we shouldn't have gone this far...
 Kokoro: I don't really get it, but come on, Misaki! Now that we're done warming up, let's move on to the main event!
 Arisa: What?! That was the warm-up?! What kind of juggling are they going to do?!
-(Black cut)
+(Black transition)
 Kasumi: And there you have it, folks! Kokoron and Misaki-chan's juggling act~!
 Aya: I never expected to see someone juggle while riding a unicycle... That was incredible~!
 Kokoro: It was super fun too! Which is why we'll be adding juggling to Hello, Happy World!'s live act!
@@ -44,7 +44,7 @@ Misaki: Kokoro, calm down and think for a moment. You're scaring Kanon-san.
 Kokoro: I am? Alright, then how about we have Michelle do it?
 Misaki: Sigh~...  We'll talk about this later...
 Kasumi: Give it up one more time for Kokoron and Misaki-chan!
-(Black cut)
+(Black transition)
 Aya: This talent show sure is going by fast, isn't it? We're already down to the last two acts!
 Arisa: There are still two acts to go, huh...? It's gonna be pretty tough following that juggling performance.
 Rimi: You're right. Whatever comes next has to get the audience really excited...
@@ -62,4 +62,4 @@ Kasumi: You were in a five-person girls band just like us, weren't you, Marina-s
 Marina: It's been a while since then, so I might be a bit rusty, but I'll give it my all!
 Aya: And with that, Marina-san, take it away!
 Marina: Hoo~... Haa~...  Okay~! Here I go!
-(Black cut)
+(Black transition)

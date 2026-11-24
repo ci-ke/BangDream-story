@@ -9,50 +9,38 @@ event314-02 第１話: 相対するということ
 [白金家 燐子の部屋]
 
 燐子: （……この人たちと、対バンをするんだ……）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 燐子: 悲壮……
 リサ: え……？
 燐子: 激しくて、鋭くて……痛い程の心の叫び…… ただそれが美しく、どうしようもなく胸を打つ…… そんな音……ですね……
 燐子: これが……AMFのステージ……
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 燐子: （オルフェスに出演した時は…… その気迫に、ただ圧倒されるばかりだった……）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 燐子: （もう終わってしまう……わたしたちのオルフェスが…… こんなにも……あっという間に……）
 燐子: （少しでも長い距離を走りたい。 １ｍでも、１歩でも、１ｃｍでも…… ミラさんの言葉が、棘みたいに心に突き刺さってる……）
 燐子: （……だめ、今は集中しよう…… わたしたちは、今に向き合うと決めたんだから……っ）
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 燐子: 対バン、するんだ……
 燐子: （ステージで感じた……あの無力感……）
 燐子: （ああいう覚悟をもったバンドと、 また同じステージに立ったとき…… 今のRoseliaは……わたしは、何を感じるんだろう……）
 燐子: （あの日から……わたしたちも挑戦を続けてきた……）
 燐子: （この前のライブでは……あのプロたちが放っていた熱を…… 自分たちの中にも感じられた……）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 友希那: そうね。でも、この熱はまだ芽生えたばかり
 友希那: これを自分たちの武器として確かなものにした時、 満を持してオルフェスのステージに立てるはずよ
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 燐子: （もしかしたら……この対バンツアーで、 その熱を確かなものにできるのかもしれない……）
 燐子: ……ううん……『かもしれない』じゃ、ダメなんだ……
@@ -60,7 +48,7 @@ event314-02 第１話: 相対するということ
 燐子: （きっと、これからRoseliaは…… もっとモチベーション高く、練習していける……）
 燐子: （……でも、それだけでいいのかな……？）
 燐子: （もっと意識的に…… 今だからこそ、やるべき準備があるはず……）
-(Black cut)
+(Black transition)
 (Background change)
 
 [後日]

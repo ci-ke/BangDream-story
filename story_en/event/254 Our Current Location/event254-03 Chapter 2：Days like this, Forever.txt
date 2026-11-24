@@ -49,7 +49,7 @@ Saya: Hmm... But we’ve got enough time to go give them a quick update, don’t
 Tae: Yeah, I want to express this feeling directly.
 Kasumi: Right? Right?! Hey, it’s a good idea, isn’t it, Arisa~~~
 Arisa: Ugh, fine, I get it already, so stop clinging to me!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yotsuba Women’s University - Front Gate]
@@ -66,7 +66,7 @@ Band Member B: Nah, it’s not anything that big. It just kind of happened... Li
 Band Member A: Haha, don’t be shy. Anyway, we’re totally gonna crush it at the festival, so let’s do this!
 Saya: Hehe, you all seem so close. That’s really nice.
 Arisa: (So... they’re all at the same university... huh.)
-(White cut)
+(White transition)
 Kasumi: Good morning, everyone! Hey, guess what— I finished the lyrics for the new song we’re doing at the next live!
 Rimi: Really? I’m so excited to hear Kasumi-chan’s lyrics!
 Saya: Everyone’s done after fourth period today, right? Since third period got canceled, I’ll head to the basement early.
@@ -75,7 +75,7 @@ Arisa: Okay. I’ll head over first and wait for you there.
 Kasumi: Mm~! I’m so excited for after school! Alright, let’s meet up again at lunch. Oh, and today’s B lunch special is fried chicken!
 Arisa: Kasumi, your obsession with food hasn’t changed at all since high school.
 Saya, Rimi & Tae: Haha! Hehe!
-(White cut)
+(White transition)
 Arisa: (...Yeah, that’s true. Going to Yotsuba together with everyone... that’s an option too, isn’t it?)
 Arisa: (I mean, getting the recommendation is great and all, but it’s not like I’m absolutely set on going to Keiho or anything...)
 Band Member A: Since you’re here, why don’t we grab some tea on campus? The cafeteria at Yotsuba has some really delicious food!
@@ -85,5 +85,5 @@ Rimi: Oh, Kasumi-chan, O-Tae-chan! W-Wait up~!
 Arisa: Seriously, those two... they’re never shy or hesitant about anything,  are they?
 Saya: Hehe, that’s one of their good points. Come on, Arisa, let’s go too.
 Arisa: Ugh, fine, I guess I don’t have a choice.
-(Black cut)
+(Black transition)
 (Background change)

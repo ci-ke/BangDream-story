@@ -16,16 +16,12 @@ event187-03 第２話: Regret
 ロック (六花): え、え～っと……
 ロック (六花): （練習はうまくいってるのに、 バルハラとの対バンが終わってからずっとこんな雰囲気……）
 ロック (六花): （みんな、あの言葉がなんとなく心に引っかかってるんや……）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 客席: お前たちなんてステージに立つ資格ないっ！！
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 ロック (六花): （……だめだめ、今暗い顔しとってもなんにもならん！）
 ロック (六花): （余計なことが気になるのは練習に集中してない証拠！ 気合いを入れてがんばればいつものRASに戻れるはずや！）

@@ -34,14 +34,14 @@ Anon: I'm sorry! I'm okay now! Let's do it!
 Tomori: (Anon-chan, I'm glad...)
 Tomori: (I'll do my best too...)
 Tomori: (Saki-chan is here...)
-(White cut)
+(White transition)
 (Background change)
 Tomori: ("The vocalist is such a tryhard"...)
-(White cut)
+(White transition)
 (Background change)
 Sakiko: I came here today because I have something to say.
 Sakiko: ... I'm going to quit CRYCHIC.
-(White cut)
+(White transition)
 (Background change)
 Tomori: (Is Saki-chan going to listen to my song...?)
 Soyo: (Tomori-chan...?)
@@ -58,13 +58,13 @@ Tomori: (... Saki-chan?)
 Sakiko: ...
 Tomori: (I wonder why...)
 Tomori: (I don't know why, but...)
-(White cut)
+(White transition)
 (Background change)
 Tomori: (I feel like Saki-chan is cheering me on.)
-(White cut)
+(White transition)
 (Background change)
 Rana: Interesting woman.
-(Black cut)
+(Black transition)
 Tomori: ...
 Anon: Thanks, everyone!!
 Rana: Hmmm...
@@ -88,26 +88,26 @@ Taki: (Stray Cat, starting as she pleases...)
 Taki: (But it's fine. I also thought it would be a waste to end with just one song.)
 Soyo: (Even Taki-chan...)
 Soyo: (I already said we shouldn't play Haruhikage...)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 Mutsumi: That's not CRYCHIC's “Haruhikage”...
 Sakiko: ...
 Soyo: (What...? Saki-chan? Why...?)
 Sakiko: ...
 Soyo: (Saki-chan...)
-(White cut)
+(White transition)
 (Background change)
 
 [RiNG - Offstage]
@@ -130,5 +130,5 @@ Taki: That girl cried, and so what? It has nothing to do with us, right?
 Soyo: ... That's terrible...!
 Anon: Oh...  Soyo-san!
 Tomori: ...
-(Black cut)
+(Black transition)
 (Background change)

@@ -11,14 +11,14 @@ All: Ooo~.
 Kasumi: Whoa~, your bento looks super yummy today, Arisa~!
 Arisa: Except... you say that every single day the moment you see it.
 Kasumi: It's kinda like all of the different colors make me even hungrier just by looking at it. O-Tae, I know you're thinking the same thing, right?
-(White cut)
-(CG insert: card_normal_427)
+(White transition)
+(Illustration: card_normal_427)
 Tae: I think... I want a hamburg steak. Hey, Arisa. Will you trade with me? Your steak for my lettuce.
 Arisa: For lettuce?! Is that a joke?!
 Rimi: O-Tae-chan, I can give you mine if you'd like.
 Tae: Yeah? Thanks, Rimi! I am forever in your debt.
 Saya: O-Tae... That's a bit over the top, don't you think?
-(White cut)
+(White transition)
 (Background change)
 Classmate: Oh, Ichigaya-san, there you are. One of the teachers was just looking for you. They want you to stop by the teachers' lounge during recess.
 Arisa: Huh? The teachers' lounge...? Uhh, okay. Thanks for letting me know. I'll stop by soon.
@@ -32,7 +32,7 @@ Kasumi: That student said the teacher wants to see you during recess, right? Let
 Kasumi, Saya, Tae & Rimi: Yeah~!
 Kasumi: Ah! Wait, Arisa didn't say anything! I'll ask again!
 Arisa: Hello, we're not in elementary school, you know! Do we all really have to yell together before we eat?! Pft, please! Leave me out of it!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Teachers' Lounge]
@@ -44,11 +44,11 @@ Arisa: O-oh...
 Homeroom Teacher: Is it possible that balancing school and your band could be affecting your work? It's fine if you want to take your music seriously, but you have tests coming up soon. You have to think of your future-
 Arisa: Sensei...! Th-the... The band has nothing to do with my grades. And the last test we had was just a bit difficult, so I had a hard time, that's all... I have no problem balancing the two.
 Arisa: Ah, how about we do this then? On the next test, I'll...
-(Black cut)
+(Black transition)
 Arisa: ... Hmph! Gimme a break.
 Arisa: (What was that all about? That wasn't anything like I imagined it would be... I mean, sure, I have been spending more time with Kasumi and the others, and I have been studying less...)
 Arisa: Either way... I said I can balance the two, so... I can't back out now...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ichigaya Residence - Basement]

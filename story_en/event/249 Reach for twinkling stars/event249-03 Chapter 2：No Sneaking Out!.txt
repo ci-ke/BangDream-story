@@ -35,7 +35,7 @@ LAYER (Rei): I got it.
 LAYER (Rei): Then, we'll be waiting for you at the Food Court in the Shopping Mall. Call me when you're nearby.
 LAYER (Rei): Yeah, yeah... I know I'm being sneaky. I'm going to hang up now. See you later.
 LAYER (Rei): ... As expected. My prediction was right on.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall - Food Court]

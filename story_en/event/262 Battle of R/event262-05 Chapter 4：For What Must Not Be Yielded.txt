@@ -7,10 +7,8 @@ As Tomoe stands troubled beneath the sunset sky, a dazzling golden radiance appe
 [After School]
 
 Tomoe: Sigh...
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 ???: Tomoe!
 Tomoe: !...Ah, Himari. What’s up?
@@ -29,10 +27,8 @@ Tomoe: Yeah. We both had things we weren’t willing to compromise on, and neith
 Tomoe: It’s not about who’s right or wrong. I just feel like there’s a better way, but we couldn’t find it...
 Himari: That means it’s something really important to both of you...
 Himari: Then maybe you should try telling her how you feel. If you do, I’m sure she’ll listen.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Tomoe: ......
 Tomoe: (...Yeah. Himari’s right.)
@@ -46,7 +42,7 @@ Tomoe: Masuki... what are you doing here?
 MASKING (Masuki): I came because I have something to talk to you about. Can you spare a minute?
 Tomoe: ...That's funny. I was just thinking the same thing.
 MASKING (Masuki): Then... hop on. Here, your helmet.
-(Black cut)
+(Black transition)
 (Background change)
 MASKING (Masuki): I’ve been thinking this whole time—how can we make a ramen that the boss would truly be proud of?
 MASKING (Masuki): If I could bring my idea of the ultimate ramen to life, I thought the boss would definitely approve.
@@ -60,11 +56,11 @@ Tomoe: The heart of ramen is the ultimate soup.
 MASKING (Masuki): Knew you’d say that.
 MASKING (Masuki): That’s why—we’re heading to the one place where we can talk this out for real.
 Tomoe: You mean...
-(White cut)
+(White transition)
 (Background change)
 MASKING (Masuki): Hold on tight, Tomoe!
 Tomoe: Whoa!?
-(Black cut)
+(Black transition)
 (Background change)
 Tomoe: This is... Galaxy? And there are two drum sets?
 MASKING (Masuki): Here, take the sticks. Sit at that drum kit.

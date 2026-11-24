@@ -22,20 +22,16 @@ Maya: W-Wait, hold on! That’s so sudden...
 Writer: You know, don’t you think Pastel＊Palettes’s producer is way too strict? I watched the documentary, and it was seriously nerve-wracking.
 Writer: I mean, just because they used to be an idol doesn’t mean they should push so hard. Just between us, don’t some of the members feel a bit fed up with it?
 Maya: That’s not true—!
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Nao: ... Let's swap vocalists.
 Aya: What...?
 Nao: Hikawa, you double up as the guitarist and vocalist. Maruyama, you learn some other instrument. Yeah, that should do it.
 Eve: What are you... saying...?
 Maya: Hold on, please! There's no way I can accept having Aya-san removed as our vocalist.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Maya: ......
 Aya: That’s not true!
@@ -50,7 +46,7 @@ Aya: I’m fine. That person seemed awfully curious about Nao-san, though.
 Maya: ...I don’t know why, but we should report this to the staff as soon as we get to the office. They might go bother the others, too.
 Aya: Yeah, you’re right... Oh, wait! About that third-round challenge they mentioned...! Uh, let me check the official site...
 Maya & Aya: ...What!?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [A few hours later]
@@ -96,5 +92,5 @@ Aya: Yeah...! Please, let us all tackle this challenge together!
 Nao: ...Thank you.
 Nao: Let’s face this once-in-a-lifetime challenge and overcome it together!
 Aya: Yes!
-(Black cut)
+(Black transition)
 (Background change)

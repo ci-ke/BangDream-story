@@ -37,7 +37,7 @@ event215-04 第３話: 縁
 透子: もっちろん！　紗夜さんこそ、覚悟してくださいよ～
 紗夜: ふふ……さあ、そろそろいただきましょう。 ポテトが冷めてしまいます
 透子: はーい！
-(Black cut)
+(Black transition)
 (Background change)
 
 [住宅街]
@@ -76,5 +76,5 @@ event215-04 第３話: 縁
 千聖: ええ…… そんな心配はする必要なかったのかもしれないわね
 たえ: 千聖先輩、花音先輩ー！ 早く早く～～！
 千聖: ふふ……今、行くわ
-(White cut)
+(White transition)
 (Background change)

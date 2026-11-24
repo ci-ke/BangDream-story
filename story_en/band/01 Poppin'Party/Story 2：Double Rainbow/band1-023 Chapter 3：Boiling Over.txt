@@ -23,7 +23,7 @@ Kasumi: Oh... Ah, that reminds me! O-Tae! Does it seem like we'll have a place t
 Tae: Not yet, but I've contacted a number of people.
 Kasumi: Ah, I know! Maybe you should ask Arisa to help you out. Saya can't. She's gotta help out at her store! We can ask Arisa about it later.
 Saya: Well, anyway, I don't want any of you overdoing it. Your body has to hold up too. Otherwise, there's no point in doing all this.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ichigaya Residence - Basement]
@@ -56,13 +56,13 @@ Arisa: Stop. Do you have to shout right into my ear? I can hear your voice echoi
 Kasumi: Whoa. I'm sorry, Arisa~. You don't have to get so angry~.
 Arisa: I'll leave it to you to decide! The lyrics are your job. Don't worry about what I'd think!
 Kasumi: Don't say that~. It wouldn't hurt for you to help me just a bit.
-(White cut)
-(CG insert: card_normal_426)
+(White transition)
+(Illustration: card_normal_426)
 Rimi: E-excuse me, Arisa-chan. I wanted to ask you something too. I have these two ideas for the melody leading up to the chorus, and I'm not sure which one to go with...
 Arisa: ... Sigh. I don't care. Either is fine. Rimi-rin, you're the one writing the music, right? You decide... And no more asking me to do all this extra crap!
 Rimi: ...?!
 Rimi: ... ... I-I'm sorry... Arisa-chan...
-(White cut)
+(White transition)
 (Background change)
 Saya: Ah, Rimi-rin?! Come back!
 Arisa: ... Ah.

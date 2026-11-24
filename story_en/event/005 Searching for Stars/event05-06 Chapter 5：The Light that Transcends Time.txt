@@ -28,13 +28,13 @@ Kasumi: ... What's wrong, guys? Why is everyone so loud...? Is there something o
 Hina: Look! It's a meteor shower!!
 Kasumi: ...!! Whoa~... That's amazing...!
 Hina: Now that we're all up, let's go outside!
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Wow~...!
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Look! The sky is covered in stars!! ... It's so pretty...
-(White cut)
+(White transition)
 (Background change)
 Tsugumi: Amazing...!
 Ran: I know...! I've never seen so many shooting stars before.
@@ -65,6 +65,6 @@ Ran: Right now, we should be stargazing... Not singing.
 Tsugumi: Yeah. Especially with the way the sky looks now. Right?
 Kasumi: ... I see. Yeah, you're right. If I play now, we might not be able to hear the beating of the stars.
 Hina: Alright, then why don't we spend some time just looking at this starlit sky?
-(White cut)
+(White transition)
 (Background change)
 Kokoro: Yeah! This shiny, sparkling, starlit sky! Okay, let's do it!

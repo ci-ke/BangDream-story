@@ -56,17 +56,13 @@ event106-03 第２話: 有咲の決意
 花音: 有咲ちゃんと一緒にストリートライブができたら、 すごく楽しくやれそうな気がするんだ
 有咲: 楽しく……？
 花音: ここまでの準備もとっても楽しかったから
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 花音: あのストリートライブは、 私がハロハピに入るきっかけになった大切なライブなんだ
 花音: それなのに、あの時のことを 覚えてないのはもったいないなって、 この前のストリートライブを見てたら、ふと思っちゃった
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 有咲: …………うん。 ……わかりました。そしたら――
 有咲: はい、やります

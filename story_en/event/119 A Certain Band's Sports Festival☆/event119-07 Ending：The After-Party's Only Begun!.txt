@@ -28,11 +28,11 @@ Tae: Three!
 Saya: Two!
 Arisa: One!
 Kasumi: Zero~!
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Oh... the sound is back to normal~!
 Tae: Check it out! The entrance lights are on!
@@ -43,7 +43,7 @@ Tae: The lights flickered on just as Kasumi's guitar rang out. It was like she s
 Kasumi: No way, it was a total coincidence~.
 Arisa: More like it was all planned out by Kaoru-san. Oh well, at least the crowd is fired up now.
 Kasumi: And it's our job to crank up the heat even more~! Let's get this show started, guys~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [After-Party]
@@ -78,4 +78,4 @@ Saya: ... Nice smiles, everyone. Fufu, what a great photo♪
 Sayo: All girls band members participating in the after-party concert, please gather backstage.
 Kasumi: Ah, that's us! Come on, it's time for another awesome show~!
 Poppin'Party: Yeah~!
-(White cut)
+(White transition)

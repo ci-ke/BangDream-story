@@ -51,7 +51,7 @@ event132-07 エンディング: 『五人』で輝く景色を目指して
 ましろ: うぅっ……え、ええと――
 ましろ: か、輝く景色に向かって、飛び立とう……っ！
 つくし・透子・七深: おー！！！
-(Black cut)
+(Black transition)
 (Background change)
 
 [ライブ開始]
@@ -65,7 +65,7 @@ event132-07 エンディング: 『五人』で輝く景色を目指して
 ましろ: （これが、CiRCLEの景色…… 香澄さんも同じ景色を見てたのかな？　わからないけど……）
 ましろ: （また『何かが始まりそうな予感』がしてる……！ 今、私、早くライブがしたいって思ってる……！）
 ましろ: それでは聞いてください。まずは――
-(White cut)
+(White transition)
 (Background change)
 
 [ライブ終了]
@@ -89,7 +89,7 @@ event132-07 エンディング: 『五人』で輝く景色を目指して
 瑠唯: バンドの技術を向上させることに異論はないわ
 七深: しろちゃん、きっと大丈夫だよ～。 みんなでなら……ね？
 ましろ: うん。みんな、よろしくね
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)

@@ -6,7 +6,7 @@ Rinko is practicing today's graduation speech when a visitor arrives.
 
 Rinko: As the surface of the Hanasakigawa River sparkles with the spring sunlight... the sakura that overcame the harsh winter welcomes the coming of a new season...
 Rinko: Today, on this auspicious day... we...
-(White cut)
+(White transition)
 (Background change)
 
 [Shirokane Residence - Rinko's Room]
@@ -30,7 +30,7 @@ Rinko: I imagine... Hina-san's valedictory speech... will be... quite the experi
 Ako: Me too! The entrance ceremony was really fun, so it'll probably be something super unforgettable again!
 Rinko: Fufu... I wouldn't be surprised... Anyway, we should probably head out... Let's go together until we have to part ways.
 Ako: Yeah, of course!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hikawa Residence - Living Room]
@@ -60,7 +60,7 @@ Sayo: Alright, thank you.
 Hina: Mmm~, I'm getting this fuzzy feeling in my chest! Let's hold hands today while we're going.
 Sayo: You're going to be a college student soon, you know...? Well, just today.
 Hina: Yay~! C'mon, let's go!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Minato Residence - Entrance]
@@ -86,9 +86,9 @@ Yukina: For whatever reason, I find myself wanting to do just that... Is it odd?
 Lisa: Nuh-uh, not at all! It's the route we've taken to school this whole time, after all. How about we take time to share memories while we're at it?
 Yukina: Okay. Shall we, then?
 Lisa: Yeah, let's go!
-(White cut)
+(White transition)
 (Background change)
 Rinko: Today, on this auspicious day...
 Rinko: ... we graduate.
-(White cut)
+(White transition)
 (Background change)

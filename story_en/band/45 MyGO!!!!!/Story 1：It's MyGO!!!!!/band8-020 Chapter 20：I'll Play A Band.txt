@@ -36,7 +36,7 @@ Tomori & Anon & Soyo: What? What?
 Soyo: Woah Taki-chan, you're amazing. You mean you can compose music too?
 Taki: I'm still studying how, but since Tomori already wrote the lyrics, I'll do it.
 Taki: I'll make sure it's a good song, so please wait for me.
-(Black cut)
+(Black transition)
 
 [A Few Days Later]
 
@@ -49,7 +49,7 @@ Soyo & Anon & Tomori: What?
 Soyo: The song... is already done? Taki-chan, you're amazing!
 Anon: For real? It's only been about 3 days since you started working on it, right?
 Taki: I put it on my phone, so listen to it.
-(Black cut)
+(Black transition)
 Taki: ... It's like this, but what do you all think?
 Soyo: It's really good! I think it goes perfectly with the lyrics Tomori-chan wrote.
 Anon: It's a real solid song!
@@ -75,5 +75,5 @@ Taki: No... I'll put it in now and rewrite it.
 Soyo & Anon: What!?
 Taki: Stray Cat... Come every day for practice from tomorrow on.
 Rana: Okay.
-(Black cut)
+(Black transition)
 (Background change)

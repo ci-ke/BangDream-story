@@ -41,7 +41,7 @@ Tomoe: Hey, are you okay? Don’t tell me you’re catching a cold…
 Ako: It’s just a little tickle in my nose, that’s all. Geez, you’re such a worrywart, sis.
 Tomoe: Alright, if you say so… But we’ve got a full day tomorrow, so let’s get some sleep early tonight.
 Ako: Mmm… Fine. Goodnight, sis.
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Morning]
@@ -49,7 +49,7 @@ Ako: Mmm… Fine. Goodnight, sis.
 Ako: Ugh… morning already… Today’s our outing, so I need to get up early…
 Ako: Huh? Wait… why does my body feel so heavy…?
 Ako: …Achoo!  Ugh… this feeling… could it be…?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Udagawa Household – Living Room]
@@ -61,7 +61,7 @@ Tomoe: Ako… check your temperature.
 Ako: W-what? Come on, sis. I’m super fine! I’m definitely not sick!
 Tomoe: If you don’t check, we’re not going out together.
 Ako: Wha—!? Ugh… fine…
-(Black cut)
+(Black transition)
 (Background change)
 Tomoe: 37.5°C… Yeah, no doubt about it. You’ve got a cold.
 Tomoe: You should stay home and rest today. We’ll go out another time, okay?

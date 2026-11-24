@@ -11,7 +11,7 @@ Sayo: Thank you. Sorry you had to spend your time looking for them.
 Rinko: It's no problem... That's what library workers do... If you ever need a book... let me know...
 Rinko: Why... do you need... so many star-related books though...?
 Sayo: Well, actually...
-(Black cut)
+(Black transition)
 Rinko: Oh... I see...
 Sayo: That's why I asked you to look. I suggested that she carry out club activities, but I was unsure what an astronomy-club activity looks like.
 Sayo: I figured it'd be better to have a grasp of the topic, just in case.
@@ -28,7 +28,7 @@ Sayo: That reminds me, you're in the astronomy club here...
 Kokoro: Since you like stars, we should look at them together sometime! I can't tell you how amazing it feels to gaze at a star-filled sky!
 Rinko: Uhhh, uhm... I... Well...
 Sayo: This is unrelated to our interests. We have a different reason for reading these.
-(Black cut)
+(Black transition)
 Sayo: ... That's what's really going on.
 Kokoro: Oh, cool! An event to show everyone how fun it is to be in an astronomy club sounds awesome!
 Kokoro: Hey, Sayo! I wanna join Hina so we can do it together!
@@ -39,7 +39,7 @@ Sayo: (That's perfect for receiving a favorable evaluation.)
 Sayo: ...? What happened to Tsurumaki-san?
 Rinko: She... ran off... She was going pretty fast too...
 Sayo: O-oh...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hazawa Coffee]

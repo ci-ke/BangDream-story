@@ -18,7 +18,7 @@ Skill name: 背、伸びた〜？
 モカ: ちょっと、トイレ～
 ひまり: よ、よくこんな時にトイレに行けるよねぇ？
 モカ: それじゃあいってきま～す
-(Black cut)
+(Black transition)
 (Background change)
 
 [事務所　廊下]

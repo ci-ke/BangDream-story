@@ -48,7 +48,7 @@ MASKING (Masuki): Hm?
 LAYER (Rei): ...No, it’s nothing.
 LAYER (Rei): Ah, we should actually hurry or we will be late to practice. Let’s go, Masuki.
 MASKING (Masuki): ...Yeah?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Later That Night]
@@ -59,23 +59,19 @@ MASKING (Masuki): (I’ve been rewatching that old festival video Maya-san sent 
 MASKING (Masuki): (My playing really was rough. Technically I was nowhere near there...)
 MASKING (Masuki): (But still, there’s something about it that draws you in. Like I was screaming with my whole body, “Look at me, I’m right here!”)
 MASKING (Masuki): ......
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 LAYER (Rei): Honestly, deep down I was just thinking, “What a selfish way to play,” and kind of exasperated.
 LAYER (Rei): But, maybe just a little...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 MASKING (Masuki): (Just a little... What was Rei about to say back then?)
 MASKING (Masuki): (...Agh, the drums in this video are so damn loud! They grab your ears, sure, but man, it’s still rough all over...!)
 MASKING (Masuki): (It’s not like I’m trying to hog the spotlight. But I’ve got no intention of hiding in someone else’s shadow or fading into the background, either.)
 MASKING (Masuki): (Someday, I’ll put on a performance that grabs the eyes and ears of everyone in the venue. Absolutely...!)
-(White cut)
+(White transition)
 (Background change)
 
 

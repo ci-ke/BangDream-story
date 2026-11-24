@@ -43,7 +43,7 @@ Student B: I don't know. But that was definitely the first time I've ever seen h
 Maya: ... Fufu.
 Kaoru: Maya? What is it? You look somewhat elated.
 Maya: Oh, it's nothing. I was just thinking how some things never change.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Audio Research Club]
@@ -63,7 +63,7 @@ Maya: Not yet~. You're referring to that legendary amp's later model, right? The
 Audio Research Club Member A: We have one stored on this shelf right here. Would you like to take a look? We also have some vintage pieces and some overpowered amps made by upperclassmen.
 Maya: What? May I?! Wow. Yes, please!
 Kaoru: Fufu...
-(Black cut)
+(Black transition)
 
 [After Some Time]
 

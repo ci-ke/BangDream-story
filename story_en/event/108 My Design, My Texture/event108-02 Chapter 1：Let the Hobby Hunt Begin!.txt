@@ -23,7 +23,7 @@ Yukina: But to be quite honest, I have no idea what is going on here. Care to ex
 Moca: Oh, I guess it did go down like that~.
 Saya: Moca...
 Saya: Um, I must apologize. This is all because of me. You see...
-(Black cut)
+(Black transition)
 Yukina: Someone to assist in finding a new hobby... Okay, now I finally understand the goal of this meeting.
 Yukina: But why me? I have nothing I would consider a hobby, so I do not see how I am qualified to help.
 Moca: Ohhh, well said, Minato-san. That is the reason you were summoned here~.
@@ -41,7 +41,7 @@ Moca: Hey now, don't sweat the minor details~. Let's get out there and start loo
 Saya: Wait, where exactly are we going?
 Moca: You'll know when we get there~.
 Saya: Huh~?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsurumaki Residence - Outside]

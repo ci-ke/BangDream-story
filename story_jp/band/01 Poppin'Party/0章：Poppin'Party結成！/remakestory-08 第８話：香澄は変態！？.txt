@@ -17,7 +17,7 @@ remakestory-08 第８話: 香澄は変態！？
 香澄: あ、これ？ えへへ、ランダムスターって言うんだ♪
 たえ: 変態だ……
 香澄: え……？
-(Black cut)
+(Black transition)
 (Background change)
 
 [昼休み]
@@ -38,7 +38,7 @@ remakestory-08 第８話: 香澄は変態！？
 有咲: そんな言い方はしてねぇ！
 沙綾: てか、なんで変態？
 香澄: わかんな〜〜い！
-(Black cut)
+(Black transition)
 (Background change)
 
 [午後の授業]
@@ -58,7 +58,7 @@ remakestory-08 第８話: 香澄は変態！？
 沙綾: あ、あはは…… 香澄とおんなじことしてる人がいる
 先生: はい、時間ですよ。 終わってないのは……戸山さんと花園さんね。 放課後、がんばって完成させましょう
 香澄・たえ: はい…… はい
-(Black cut)
+(Black transition)
 (Background change)
 
 [放課後]
@@ -68,7 +68,7 @@ remakestory-08 第８話: 香澄は変態！？
 有咲: ふーん……
 りみ: あの、私ひとりだけど練習しに行ってもいい？
 有咲: えっ、う、うん。別にいいけど……
-(Black cut)
+(Black transition)
 (Background change)
 香澄: 縫っても縫っても終わんない……！ うう、今日中に完成なんて無理だよ〜
 香澄: はあ…… ちょっとだけギターで気分転換しよ

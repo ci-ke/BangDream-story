@@ -16,7 +16,7 @@ Moca: Yeah, yeah, that's what I'm talking about.
 MC: Let's move on to the next band, Afterglow!
 Tsugumi: Here comes our turn...!
 Ran: Okay, let's go.
-(Black cut)
+(Black transition)
 (Background change)
 
 [G.B.T. Finals Stage]
@@ -24,7 +24,7 @@ Ran: Okay, let's go.
 Ran: ...
 Ran: --Yeah.
 Ran: We're Afterglow. Please listen to our first song--.
-(Black cut)
+(Black transition)
 (Background change)
 MASKING (Masuki): ... What's this performance?
 LAYER (Rei): That's a totally different approach from the performance last time.
@@ -34,15 +34,15 @@ CHU² (Chiyu): It's amazing that a band with such an unstable playing stance cou
 MASKING (Masuki): But I feel even that instability is part of their charm.
 MASKING (Masuki): CHU², you were also actually excited to see what they'd show us today.
 CHU² (Chiyu): But I didn't think I'd be shown something so different.
-(Black cut)
+(Black transition)
 LAYER (Rei): From the sound of the five of them today... I feel a kind of determination that I've never seen before.
 LAYER (Rei): Until now, there was an atmosphere of "We don't care if we burn out at any time"... they were looking for a place to burn out and I felt like that feeling of impatience was coming out in the music.
 LAYER (Rei): Today...
 CHU² (Chiyu): We've found a place to burn out -- or something like that.
-(Black cut)
+(Black transition)
 LOCK (Rokka): Eh?... Does that mean...
 LAYER (Rei): ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [G.B.T. Finals - Offstage]
@@ -58,9 +58,9 @@ Himari: Ran, let's watch the results together~!
 Ran: I'm on my way.
 Ran: ... Then, see you later.
 MC: The winning band this time is--.
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 
 [One Week Later]
@@ -74,5 +74,5 @@ Moca: Maybe I'll take a picture and send it to them.
 Moca: Oh, here they come~. You're late.
 Moca: Look, the sunset is so beautiful. I was just thinking of taking a picture and sending it to you.
 Moca: Well, let's start practicing~. Today too, "same as always", please--.
-(White cut)
+(White transition)
 (Background change)

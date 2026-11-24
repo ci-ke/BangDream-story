@@ -37,7 +37,7 @@ Hina: That's the spirit. We're all in this together, right? ... Ahh. I should be
 Eve: I think I'll go home too! Goodbye!
 Aya: Goodbye!
 Aya: Have to be positive...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency - Hallway]
@@ -54,7 +54,7 @@ Chisato: What is it? Did I say something wrong?
 Hina: You've got all this experience, and you said all those things in that meeting today, but... I thought maybe you might be just as unsure as the rest of us.
 Hina: Well, either way, let's all do our best♪ See ya.
 Chisato: ... I just want to succeed. That's all.
-(Black cut)
+(Black transition)
 (Background change)
 
 [One Week Later]
@@ -63,7 +63,7 @@ Chisato: ... I just want to succeed. That's all.
 
 Coach: That's all for today's class. Good job everyone.
 All: Thank you!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency - Meeting Room]
@@ -88,8 +88,8 @@ Maya: Umm... About 5 years now, I think... I only started working for this agenc
 Chisato: Are you looking to become a musician yourself one day?
 Maya: Well... either that or an engineer.
 Chisato: I see... Just one more thing. Could you take off your glasses for me?
-(White cut)
-(CG insert: card_normal_75)
+(White transition)
+(Illustration: card_normal_75)
 Maya: U-umm... L-like this...?
 Chisato: ... Yes. Just as I thought. You're beautiful. Maya-san... Will you join Pastel＊Palettes?
-(White cut)
+(White transition)

@@ -27,7 +27,7 @@ Kanon: The Happy Thief is probably going to do something just as amazing, and I 
 Misaki: Haha, yeah. They do have Kokoro and Hagumi's hype to live up to...
 Misaki: ... Wonder if Kaoru-san's gonna be alright...
 Kokoro: ... Ah! I see it! That must be Castle Vollmond!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Castle Vollmond]
@@ -54,7 +54,7 @@ Happy Phantom Thief (Kaoru): For now, however, I bid you farewell!
 Kaoru: She is getting away! Quickly now, we must make way to that room!
 Kokoro: Alright! Let's go, Hagumi, Kanon, Misaki!
 Hagumi: Yeah!
-(Black cut)
+(Black transition)
 (Background change)
 Kaoru: Hmm, it seems she has already managed to elude our grasp despite being by the window in this room just mere moments earlier...
 Kokoro: They might still be around! We should split up!

@@ -27,9 +27,9 @@ Gacha phrase: どう！？　似合ってる！？
 つくし: ふふっ……あははっ！ 透子ちゃん、すっごい面白いことになってるよ！
 透子: マジ！？　あたしも見たい！ 写真撮って写真！
 七深: おっけー。広町にお任せあれ～。 それじゃいくよ～
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 
 

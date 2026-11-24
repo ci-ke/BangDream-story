@@ -9,7 +9,7 @@ As preparations for the closing ceremony live move forward, Charlotte is once ag
 Hagumi: Aa-chan, Aa-chan! Where should I carry this?
 Arisa: Ah, can you take that to the front of the stage?
 Hagumi: Got it! Be right back~!
-(Black cut)
+(Black transition)
 (Background change)
 Hagumi: ...Huh? Isn't that...
 Charlotte: —Yes, make sure to have that ready too.
@@ -22,7 +22,7 @@ Hagumi: .........
 Charlotte: ...What is it? You’re done here, aren’t you?
 Hagumi: Chari-rin, you don’t have any work right now, right? Then come with me! I’ve got something I need help with!
 Charlotte: Huh!? Help with what—hey, stop pulling me!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Class]
@@ -55,7 +55,7 @@ Student B: Seriously, how’d you paint it so smooth? Tell us, tell us!
 Charlotte: L-like I said, I just moved the brush... in one direction, like this...
 Hagumi: Ooh~, Chari-rin, teach me too~!
 Misaki: ............
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Hallway]
@@ -86,5 +86,5 @@ Misaki: So... I want you to really try facing her.
 Misaki: Because now, I think you two could finally understand each other.
 Charlotte: ...That’s ridiculous!
 Charlotte: It’s because I believed those sweet-sounding words that I lost my smile...
-(Black cut)
+(Black transition)
 (Background change)

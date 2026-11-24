@@ -28,7 +28,7 @@ Anon: Well, then... Do you have any cocoa?
 Soyo: Yes, I do.
 Anon: Then I'll have some cocoa. I'll help you make the drinks. Come on, Rikki! You do it all the time, don't you?
 Taki: I do. But why are you in charge?
-(Black cut)
+(Black transition)
 Soyo: Then, Tomori-chan, can you fill the cups with hot water?
 Tomori: Yeah...!
 Soyo: You don't have to be very precise. The hot water is just to warm up the cups.
@@ -50,7 +50,7 @@ Soyo: We divide the roles between us so that she can focus on her work. I don't 
 Taki: Is that why you are such a role model child in front of your mother?
 Soyo: ...Why don't you drink your coffee quickly before it gets cold?
 Tomori: …
-(Black cut)
+(Black transition)
 Tomori: The rain hasn't stopped at all.
 Taki: With this downpour, we won't be able to go home for a while. Hmm... Stray Cat? Why are you taking out your guitar?
 Soyo: Rana-chan, could you please not play the guitar now? You'll disturb my mother.
@@ -62,5 +62,5 @@ Soyo: Stop it.
 Anon: I wonder if there's anything we can do to pass the time... Oh, I remember!
 Anon: I just remembered I have something good~.
 Rana: ?
-(Black cut)
+(Black transition)
 (Background change)

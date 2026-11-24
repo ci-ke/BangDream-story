@@ -63,7 +63,7 @@ Gacha phrase: 私はもっときれいな 色が好きだな
 愛音: そよりん、なんか今日優しくない？
 そよ: 別に？　いつもと変わらないよ
 愛音: そうかなー？　まあ、いっか
-(Black cut)
+(Black transition)
 (Background change)
 
 

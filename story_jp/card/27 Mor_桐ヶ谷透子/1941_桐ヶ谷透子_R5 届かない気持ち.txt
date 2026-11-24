@@ -21,7 +21,7 @@ Gacha phrase: あたしたちの気持ちを、 なんだと思ってるんだ�
 七深: え？　あるけど……
 透子: なら、ちょっと手伝って！　行くよ……っ
 七深: わっ、とーこちゃん！？　引っ張らないでぇ～～～
-(Black cut)
+(Black transition)
 (Background change)
 
 [広町家 アトリエ]

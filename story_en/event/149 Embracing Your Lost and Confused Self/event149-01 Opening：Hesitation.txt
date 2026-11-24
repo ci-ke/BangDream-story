@@ -18,7 +18,7 @@ Rinko: Oh, no... Nothing like that... I just... need to think some things throug
 Lisa: I see~. I've never been in the student council, but I imagine that it must be really tough~.
 Rinko: Ah, um... Imai-san...
 Rinko: Could I... tell you about something...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Hours Prior]
@@ -34,7 +34,7 @@ Arisa: However, our workload has increased recently, so we are considering reque
 Rinko: That... does make sense, yes.
 Arisa: I brought it up today in hopes of discussing how to handle the issue from here on.
 Rinko: Thank you very much... Ichigaya-san. I would now like to... open the floor to suggestions...
-(Black cut)
+(Black transition)
 Rinko: Okay, then.. I believe the matter has been discussed at length, so now we can... come to a decision...
 Rinko: Ah... Before we vote, are there any present... who are opposed... to the proposal as it stands...?
 Arisa: No objections.
@@ -49,7 +49,7 @@ Rinko: (In favor of... or against... Both sides had valid points...)
 Rinko: (I was hoping to do this through a majority... but the deciding vote is now mine to make...)
 Arisa: ... Um... Rinko-senpai?
 Rinko: Ah... um... Shall we... discuss the issue a little further...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Riverside]
@@ -62,7 +62,7 @@ Rinko: Huh...?
 Lisa: You always consider how the other side feels, you know? I mean, you're super aware of that kind of stuff.
 Rinko: How the other side... feels...
 Lisa: Anyway, don't let it get to you. Racking your brain too much won't help.
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE Café]

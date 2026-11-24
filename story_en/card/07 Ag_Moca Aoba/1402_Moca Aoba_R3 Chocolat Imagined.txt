@@ -52,7 +52,7 @@ Nanami: Ahaha, it would be nice if that happened. Ah, do you think you could giv
 Nanami: I have managed to narrow things down at least. Um, they're saved on my phone... This one, this one, and this one too...
 Moca: Fu fu fu~, I shall bestow my sage advice on you, for I am an expert when it comes to the giving and taking of chocolates for friends~.
 Nanami: Hooray~. Thank you so much.
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -90,5 +90,5 @@ Moca: I would definitely give it my seal of approval~.
 Moca: Ah, I just remembered I was planning on going to Tsugu's. There are a lot of new special Valentine's Day items on the menu, and I intend to conquer them all~.
 Marina: All right, good luck. See you!
 Moca: Yup~. See ya~.
-(Black cut)
+(Black transition)
 (Background change)

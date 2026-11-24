@@ -35,7 +35,7 @@ Eve: I see... If we ring it too many times, it'll be noisy for the gods!
 Ako: After that you bow twice, then clap your hands twice, and bow one more time, right...?
 Misaki: That's right, two bows, two claps, one more bow.
 Eve: I see... I've got it! Thank you very much!
-(Black cut)
+(Black transition)
 Kokoro: It's almost our turn!
 Rinko: We need to... get our offerings ready...
 Ako: Eve, do you know about the offerings?
@@ -47,7 +47,7 @@ Misaki: You still had it up until when you got your fortune slip, right?
 Ako: Ah... maybe you just left it at the shop?
 Eve: Th-that might be possible... What should I do...? It contained some important things...
 Maya: If we hurry, it might still be where you left it! Let's go and get it!
-(Black cut)
+(Black transition)
 
 [Shrine - Fortune Slip Shop]
 

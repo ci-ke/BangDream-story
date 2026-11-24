@@ -28,23 +28,19 @@ band3-012 第１２話: 笑顔に戻さなきゃ！
 はぐみ: 商店街の、ソフトボールチームの子がね。 この前、車の事故で足を怪我しちゃったの 前に少し、こころんにも会ってるんだけど。あかりって子
 花音: あの子…… そ、それならすぐに病院に
 はぐみ: うんっ、商店街の人たちもね、だから すぐ救急車よんで、病院で手術ってなったの。 ……でも……
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 はぐみ: あれ。かーちゃんからメッセージ？ どうしたんだろ。珍し…… …………
-(Black cut)
+(Black transition)
 (Background change)
 はぐみ: ごっ、……ごめん、また、遅れちゃって……！ はぁ……はぁ、はぁ。 ……はぁ……
-(Black cut)
+(Black transition)
 (Background change)
 はぐみ: う、うん……チームは順調なんだけど、 ちょっと……病院に…… ——でも大丈夫っ！　さあ、バンドしよっ
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 ミッシェル: あ。もしかして、あの時のメッセージ…… いつも遅刻してたのも、その子が関係して……？
 はぐみ: うん……
 ミッシェル: え。じゃあ……あのあと、 その……間に合わなかったっていうか…… 経過があんまり、よく……ないの？

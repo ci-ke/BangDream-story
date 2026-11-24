@@ -27,7 +27,7 @@ Lisa: So when it does, I'm in awe. Like, isn't seeing the streets covered in a b
 Yukina: Yes. I don't disagree with you there.
 Lisa: Right? I love snowy days! It feels like it's gonna be a special day, you know?
 Yukina: Fufu, perhaps it does.
-(Black cut)
+(Black transition)
 Lisa: I'm so glad you finished your homework on time~.
 Yukina: Thank you for helping me.
 Lisa: No worries! Okay, we should go home now!
@@ -63,7 +63,7 @@ Yukina: Fufu, me too.
 
 [Haneoka Girls' Academy - Courtyard]
 
-(White cut)
+(White transition)
 (Background change)
 Yukina: The flower beds and benches are covered in snow.
 Kaoru: Fufu, the snow sprinkled on branches resembles white flowers.
@@ -77,13 +77,13 @@ Hina: I dunno! We could make snowmen or something? Or have a snowball fight!
 Lisa: Sounds good! Let's do both☆
 Kaoru: Fufu, let us use our fleeting existence to bring forth color into this silver-hued world.
 Hina: Yeah! It's starting to get boppin'♪
-(Black cut)
+(Black transition)
 Hina: Phew, that was so much fun~! Let's take a break!
 Maya: I agree. My legs feel like jell- Whoa!
 Yukina: ...?!
 Kaoru: Are the two of you alright?
 Maya: I-I'm fine... Sorry, Minato-san, I didn't mean to make you fall...
-(White cut)
+(White transition)
 (Background change)
 Yukina: ...
 Lisa: Yukina, are you okay? I hope you're not hurt-
@@ -97,7 +97,7 @@ Lisa: Really? Then... Whee!
 Lisa: Fufu. It's so comfy. I like when the snow falls on my cheeks♪
 Maya: We were running around earlier, so it's nice to have the snow cool us down~.
 Kaoru: Fufu... Laying atop the snow and conversing with dear comrades... How fleeting.
-(White cut)
+(White transition)
 (Background change)
 Hina: That was so much fun! I'm proud of the snow sculpture I made of Sis!
 Maya: Fufu, you really captured Sayo-san's features! I'm impressed!
@@ -125,4 +125,4 @@ Lisa: Oh, but...
 Yukina: Yes?
 Lisa: It's gonna get even more special, so don't leave me just yet, okay?
 Yukina: Fufu, of course.
-(White cut)
+(White transition)

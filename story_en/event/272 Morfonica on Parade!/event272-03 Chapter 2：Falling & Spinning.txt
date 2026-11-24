@@ -7,7 +7,7 @@ They have fun at an amusement park, but unease appears on their faces...!?
 [Amusement Park - Boat Ride]
 
 Mashiro: Kyaaaa~~~~~~~~!!!
-(Black cut)
+(Black transition)
 (Background change)
 Toko: That was soooo much fun! The pirate ship was huge, right!?
 Nanami: Yeah yeah. And the cannon went BOOM! It was super intense~.
@@ -29,7 +29,7 @@ Nanami: Rui-rui, you remembered what Shiro-chan said.
 Rui: Well, we might not get another chance to come back here, so I figured it’d be best to buy it now.
 Tsukushi: Fufu. Then let’s go get some caramel popcorn and that cute container!
 Mashiro: Yeah!
-(Black cut)
+(Black transition)
 Mashiro: Sweet and crunchy... It’s so good!
 Nanami: Shiro-chan, can I have some popcorn too~?
 Mashiro: Sure, here you go. Oh, look. When you flip this switch...
@@ -41,7 +41,7 @@ Tsukushi: I was thinking we could eat a bit later to avoid the restaurant rush. 
 Toko: Sounds good~! So, what’s next?
 Tsukushi: It’s a bit of a walk, but I was thinking we could go to that new show-style attraction.
 Tsukushi: I read the music and visuals are beautiful, so I think everyone will love it!
-(Black cut)
+(Black transition)
 
 [Amusement Park - Show Attraction Entrance]
 
@@ -62,7 +62,7 @@ Nanami: I’m fine with either, but I kind of want to enjoy the decorations whil
 Toko: Which means~...
 Toko: Rejoice, Rui~! I’m gonna spin it so fast, you’ll never forget it!!
 Rui: Sigh... Do whatever you want.
-(Black cut)
+(Black transition)
 
 [Amusement Park - Teacup Ride]
 

@@ -16,7 +16,7 @@ Sayo: They have a good selection of guitars and basses as well. I had no idea ev
 Studio Staff: We're a back studio for a live house, so we have quite a good collection of equipment. We have all the standard things you'd expect from a music shop, plus some unique odds and ends too, so it's perfect for trying new things.
 Studio Staff: Take the list with you. If there's anything you want to rent, just call the front desk from the phone inside your studio room.
 Yukina: Thank you.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio Room]
@@ -31,7 +31,7 @@ Yukina: ...
 Yukina: ... Well, I worked out the chord progression for our new song, so I'd like to start on the melody today.
 Sayo: Let's start with that as a base then.
 Rinko & Ako: Okay!
-(Black cut)
+(Black transition)
 
 [Ten Minutes later]
 
@@ -73,7 +73,7 @@ Rinko: Phew...
 Ako: Rin-rin, were you able to do it?
 Rinko: Yes... it went okay, Ako-chan... They said they'll bring everything... immediately...
 Yukina: In that case, let's just wait for everything to arrive.
-(Black cut)
+(Black transition)
 
 [Five Minutes Later]
 

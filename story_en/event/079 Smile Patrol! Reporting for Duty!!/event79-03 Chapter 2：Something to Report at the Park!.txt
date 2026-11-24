@@ -20,7 +20,7 @@ Kokoro: Why would we be? We're the Smile Patrol, aren't we? How can we call ours
 Hagumi: Yep, she's got a point. It's not a patrol if we pack up and leave already. You don't want to be known as the Garbage Gang, right?
 Kokoro: Okay, Smile Patrol! We head to our next destination! Move out~!
 Hagumi, Kaoru & Kanon: Yeah~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]
@@ -37,7 +37,7 @@ Kaoru: Direct your gaze toward the child sitting upon that bench. What an undeni
 Kanon: A child on a bench...? The one over there? Reading manga all alone...?
 Hagumi: Hey, you're right...! And staring at the other children with such a sad face! That has to feel so lonely!
 Kokoro: We can't stand by and let this happen! Duty calls! Smile Patrol, time to head out!
-(Black cut)
+(Black transition)
 Kokoro: Why, hello there. Mind if I sit next to you?
 Kid: ... Huh? Who are you?
 Kokoro: I'm a part of the Smile Patrol!
@@ -50,7 +50,7 @@ Kid: W-we are not friends! I just want to read!
 Hagumi: Oh, I know! Why don't we play tag?! I bet that'll be tons of fun!
 Kaoru: Playing house is another option. A plethora of acting skills can be learned from such a game.
 Kid: You guys are annoying~! Go away!
-(Black cut)
+(Black transition)
 Hagumi: Sigh, that didn't go so well...
 Kaoru: Such obstinate rejection. Every opportunity for conversation extinguished before our very eyes...
 Hagumi: Sorry, Kokoron... We're not worthy of being in the Smile Patrol...

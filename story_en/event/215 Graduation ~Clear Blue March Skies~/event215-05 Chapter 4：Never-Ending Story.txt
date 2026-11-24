@@ -56,7 +56,7 @@ Hagumi: When I become a third-year, I'll study so hard that it'll knock your soc
 Hina: Mhm! You two are amazing~. I feel so boppin'♪
 Hina: In any case~, Tsugu-chan! Another chocolate cake, please~!
 Tsugumi: Got it! I'll be right back.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Avenue Of Sakura Trees]
@@ -99,5 +99,5 @@ Rimi: I can't help it~.
 Kaoru: Fufu, those fleeting tears shall make me shine even brighter...
 Kaoru: Kaoru Seta's play has only just begun. Pay attention to me from now on as well, my adorable little kitten.
 Rimi: ... I will!
-(White cut)
+(White transition)
 (Background change)

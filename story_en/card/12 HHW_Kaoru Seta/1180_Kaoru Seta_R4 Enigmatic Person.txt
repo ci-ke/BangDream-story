@@ -47,7 +47,7 @@ Kaoru: It appears you will be photographing me. For today, I am in your hands.
 Asuka, LOCK & Ako: Let's work hard together! Let's do this!
 Kaoru: First, could you capture me here on this crisp morning? For the initial shot... Yes, this pose will suffice...
 LOCK (Rokka): Huh? O-okay!
-(White cut)
+(White transition)
 Kaoru: Ahh, I feel a breathtaking portrait being born. Rokka-chan, next, I must insist you take another while I do this pose.
 Asuka: Why has this become a proper photo shoot...? We were asked to take ordinary photos of Kaoru-senpai, but are these okay...?
 Ako: They're funny, so I think it's fine!
@@ -64,7 +64,7 @@ Kaoru: The time of day, the look of the sky, the subject's pose... The angle at 
 Kaoru: Reflecting on this, my next pose should be- Rokka-chan, could you take it from a little further to the right this time?
 LOCK (Rokka): A little to the right... Is this enough?
 Kaoru: Yes, that is the superior position. Could you take the photo as you are?
-(White cut)
+(White transition)
 Kaoru: Now, behold what you have created.
 LOCK (Rokka): Umm... Ah! You're shining just like before...!
 Asuka: Even though it's cloudy? How...?
@@ -116,7 +116,7 @@ Asuka: No way, it must've been a coincidence.
 Kaoru: Hmm... I see. What a wonderful affair.
 LOCK (Rokka): But it looks like she's actually speaking with them...
 Asuka: No, she can't be... She can't be, right?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Gymnasium]
@@ -160,4 +160,4 @@ Asuka: She understands how she appears in photos, enjoys talking to birds, and i
 LOCK (Rokka): We've been taking photos of her all day, but the more I learn about Kaoru-senpai, the more of an enigma she becomes... What a peculiar person...
 Kaoru: What touching serves you both made... It is true what they say, that flowers bloom swiftly.
 Kaoru: Ahh, how fleeting...
-(Black cut)
+(Black transition)

@@ -9,19 +9,15 @@ As Misaki contemplates her place in the band, a certain someone appears...
 [Park]
 
 Misaki: ...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Kokoro: If you really feel that way, how come you're not smiling?
 Misaki: ...!
 Kokoro: You're kinda making this face like your stomach hurts.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Misaki: (If the others do everything they can, then there's no point in me being around...)
 Misaki: (Is there something I can actually do for Hello, Happy World!...? Is there a way for me to be like Michelle...?)
 Kaoru: Oh my, if it isn't Misaki. To think we'd run into each other in such a place.
@@ -35,7 +31,7 @@ Kaoru: I believe that meeting here is proof that fate is at work... May I ask yo
 Misaki: What...?
 Kaoru: I will not insist if you have other matters to attend to... However, I'd truly appreciate it if I could hear your impressions.
 Misaki: No, I don't have anything pressing. It's fine...
-(Black cut)
+(Black transition)
 Kaoru: ... That is what I currently have. Thoughts?
 Misaki: Yeah, it's fitting for you. Very over the top. Should be good, I think...
 Misaki: Oh, but I think you need something that sounds more "fun." It'll bring out more of the theme park kind of vibe.
@@ -53,8 +49,8 @@ Kaoru: Fufu, not a day goes by when my words aren't both fleeting and brilliant.
 Misaki: What? That happens every single day...
 Misaki: ... Hey, can I ask you a question?
 Kaoru: Please do. A question from an adorable little kitten is always welcome.
-(White cut)
-(CG insert: card_normal_519)
+(White transition)
+(Illustration: card_normal_519)
 Misaki: You play a lot of different characters on stage, right? Do you ever fill roles that are different than the one you want?
 Kaoru: In other words, roles I do not wish to play? I am certainly requested for flashy, stand-out roles quite often. Still, I have played other types of characters as well.
 Kaoru: A nameless villager, an animal, the spirit of a well... The list goes on.
@@ -64,14 +60,14 @@ Misaki: You know, like you want people to look at you based on something else...
 Kaoru: Some are concerned about the difference between their perceived image and their true self. An old friend of mine had the same issue.
 Kaoru: Still, I cannot say that I've ever felt negatively about a role.
 Kaoru: Every version of me is still me. Whether or not it's a me I desire to be is irrelevant. If it's what others want, if it makes someone else happy, then it's a me I should love, and it's one I can be proud of.
-(White cut)
+(White transition)
 (Background change)
 Misaki: Every version of you is you...
 Kaoru: We've been talking for quite some time. I shall be taking my leave.
 Misaki: Ah, yeah. Sorry for asking you such a weird question.
 Kaoru: It bothers me none. I can only hope that what I said may bring you a little closer to finding your answer.
 Misaki: A-ahaha... Kaoru-san, you really are a genius sometimes...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - School Gate]
@@ -83,7 +79,7 @@ Kanon: What are you doing here?
 Hagumi: Just thinkin' about some stuff... What about you?
 Kanon: I was on my way to a club meeting... You seem kind of sad. Is something wrong?
 Hagumi: I talked to Mii-kun this morning...
-(Black cut)
+(Black transition)
 Kanon: ... Oh. That's what happened...
 Hagumi: Ohhh, I don't know how to make her feel better~.
 Hagumi: She's worried about something, but she won't tell us what it is.

@@ -24,7 +24,7 @@ Kaoru: No need to be nervous. Just remember my advice, and stand onstage with co
 Hagumi: Y-yeah...!
 Kokoro: All right, let's go! We'll make this the best show ever, all together!
 All: Yeah!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Kaoru Seta Land - Theater]
@@ -36,7 +36,7 @@ Little kittens: ...!
 Michelle (Misaki): (All of Kaoru-san's fans are watching the stage, holding their breath...)
 Michelle (Misaki): (...All right, I'm up next.)
 Michelle (Misaki): "So you've shown yourself, Prince~! You're not getting past here~!"
-(Black cut)
+(Black transition)
 Kokoro: "Princess, we're definitely coming to save you!"
 Kanon: "But... maybe that prince can save her..."
 Michelle (Misaki): (It's finally Hagumi's turn... Do your best, Hagumi...!)
@@ -69,16 +69,12 @@ Kaoru: I'm sure this is the work of that wicked witch's spell.
 Kaoru: Let me undo them with my magic. Three, two, one...
 Kaoru: Fufu, now you're free.
 Kaoru: Now, take one step toward the window.
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Kaoru: And when you do, I, as your prince... will make you a princess, without fail. You can relax.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Hagumi: ...!
 Kaoru: Yes, one more step. The outside world is right before you. Hold my hand tight.
@@ -86,7 +82,7 @@ Hagumi: "W-will you take me away...?!"
 Michelle (Misaki): (Kaoru-san, incredible...! She got the story back on track so naturally...!)
 Kaoru: "Ah, of course. I'll show you that smile of yours... the one you never knew you had, again and again."
 Hagumi: "Yes...!"
-(White cut)
+(White transition)
 (Background change)
 Kaoru: "Now, open your eyes wide. Look... Isn't it beautiful?"
 Hagumi: "Ah...! The world beyond the window is so dazzling..."
@@ -96,5 +92,5 @@ Narrator: "And so, the princess escaped the kingdom with her prince. She was inv
 Little kittens: Wooooooow!
 Kokoro: You did it! Kaoru, Hagumi!
 Hagumi: Yeah! Hehehe...
-(White cut)
+(White transition)
 (Background change)

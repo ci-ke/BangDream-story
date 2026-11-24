@@ -4,21 +4,19 @@ event291-02 第１話: もし、燃え盛る青薔薇ならば
 
 (Character: 宇田川巴, 湊友希那, 氷川紗夜, 今井リサ, 宇田川あこ, 白金燐子)
 
-(Memory cut-in)
-
+(Flashback in)
 あこ: おねーちゃん、バンド始めたの！？
 巴: ああ、蘭やひまりたちと一緒にな。 アタシは、もちろんドラム担当だ！
 あこ: わあ～！ おねーちゃん、太鼓上手だもんね！
 あこ: おねーちゃんならきっと、世界一のドラマーになれるよ！
 巴: ああ！ もちろんだ！
-(White cut)
+(White transition)
 (Background change)
 あこ: （あの日のおねーちゃんは、とっても嬉しそうだった）
 あこ: （すごくキラキラしてて、まぶしくて、カッコよくて…… あこはぼんやりと、いいなぁって思ってたんだ）
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-out)
+(Flashback out)
 
 [音楽事務所 スタジオ]
 
@@ -38,11 +36,9 @@ event291-02 第１話: もし、燃え盛る青薔薇ならば
 燐子: あこちゃんが、巴さんみたいに……？
 燐子: それって…… どんな感じ、なのかな……？
 あこ: うーんとねー……
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 友希那: ――今日は来てくれてありがとう。 とても素晴らしいライブができたわ
 友希那: メンバーを紹介するわ。 私は湊友希那
 友希那: ギター、氷川紗夜
@@ -59,11 +55,9 @@ event291-02 第１話: もし、燃え盛る青薔薇ならば
 リサ: みんな、楽しもうね
 あこ: さあ！！ 最後まで最高に盛り上がっていこうぜ！！
 観客: わあああああああ！！
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 あこ: ……こんな感じかな？
 燐子: あ、あこちゃん…… それって……
 あこ: うん……

@@ -25,7 +25,7 @@ Kasumi: Yay~! We're having a takoyaki party~!
 Tae: Takoyaki, takoyaki~♪
 Rimi: Just so you know, my grandma makes the world's meanest takoyaki.
 Saya: Ooh~, can't wait. In we go then~.
-(Black cut)
+(Black transition)
 
 [Rimi's Grandmother's House - Living Room]
 
@@ -77,5 +77,5 @@ Tae: I'll move our stuff over to the corner.
 Tae: Ah... Rimi's bag is open.
 Tae: ...?
 Tae: High School Study Abroad?
-(Black cut)
+(Black transition)
 (Background change)

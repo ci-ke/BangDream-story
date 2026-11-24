@@ -22,7 +22,7 @@ Demon Princess Ako (Ako): Th-they're all gone, okay...?
 Sayo: Are you sure? They might take us by surprise again...
 Lisa: ... Hm? Has anyone seen Yukina?
 Sayo, RinRin & Demon Princess Ako: Huh?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Deep Within Rogolo Mine]
@@ -30,7 +30,7 @@ Sayo, RinRin & Demon Princess Ako: Huh?
 Yukina: Where am I...? Sigh... I can't believe everyone just up and disappeared on me... What a pain.
 Yukina: Is that... a person? I suppose I have no choice but to ask for help...
 Yukina: Pardon me...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Rogolo Mine]
@@ -49,7 +49,7 @@ Demon Princess Ako (Ako): I-Infernal Skeleton Soldier!
 RinRin (Rinko): Calm down, Ako-chan! It only attacks people who enter its field of vision!
 Demon Princess Ako (Ako): Y-Yukina-san... I need you to move this way... very, very carefully. Can you do that?
 Yukina: ...? Yeah, okay.
-(Black cut)
+(Black transition)
 
 [Rogolo Mine]
 

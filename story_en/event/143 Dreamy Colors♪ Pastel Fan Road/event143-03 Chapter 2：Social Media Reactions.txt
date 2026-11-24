@@ -14,7 +14,7 @@ Eve: Well, I was nervous...
 Hina: Hmm... Honestly, I didn't think it was very boppin'. You seemed kinda different from usual.
 Maya: H-Hina-san... Although, I also felt like you weren't having too good of a time, Eve-san... Did something happen?
 Eve: T-to tell you the truth...
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Previous Night]
@@ -34,7 +34,7 @@ Radio Staff: This is your first time doing radio, right? Would you be able to ha
 Eve: W-well, I'm not sure, but... this is-
 Radio Staff: Please leave this to the pros. You won't make any mistakes if you just follow the script. Now, we don't have any more time, so let's run through it.
 Eve: O-okay...
-(Black cut)
+(Black transition)
 (Background change)
 Eve: That is what happened.
 Hina: I see. So that's why it was so boring. The radio staff don't get you at all, Eve-chan.
@@ -53,7 +53,7 @@ Eve: I see! That is a wonderful idea.
 Hina: They're really missing out if they don't know what's so interesting about you, Eve-chan. You should show them what you've got in that proposal like, bang, shebang!
 Maya: That's right. Let's work hard and make them understand you properly! I'll help too!
 Eve: Fufu, thank you both. I will do my best for the fans!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Living Room]
@@ -86,5 +86,5 @@ CHU² (Chiyu): Whatever. Great. Now that that's out of the way, bring me some je
 PAREO (Reona): Ufufu, CHU²-sama~♪ I have enough love to go around for both you  and Pastel＊Palettes, so there is no need to be jealous~.
 CHU² (Chiyu): Just get me some jerky already!
 PAREO (Reona): Yes, Master♪
-(Black cut)
+(Black transition)
 (Background change)

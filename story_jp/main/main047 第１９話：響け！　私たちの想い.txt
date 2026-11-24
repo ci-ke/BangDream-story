@@ -15,7 +15,7 @@ main047 第１９話: 響け！　私たちの想い
 美咲 (ミッシェル): 花音さん……
 花音: だから今日は、そんな人達のこともえいって引っ張って、 勇気をあげられるようなライブにしたい！　 美咲ちゃん、がんばろうね！
 美咲 (ミッシェル): はい。がんばりましょう
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE ステージ]
@@ -27,7 +27,7 @@ main047 第１９話: 響け！　私たちの想い
 つぐみ: ぜ、全然暇じゃないですよ〜！ 日菜先輩、ステージの確認、一緒にやりましょうっ！
 日菜: えー、さっき見たじゃん〜
 つぐみ: うう、紗夜さん助けて……
-(Black cut)
+(Black transition)
 (Background change)
 
 [３０分後]
@@ -44,24 +44,24 @@ main047 第１９話: 響け！　私たちの想い
 有咲: 開演しまーす！！ Roseliaのみなさん、準備お願いします！
 あこ: よーっし！！　あこ達で会場を闇の力で染めちゃうぞー！！
 燐子: が、がんばらなくちゃ……！
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE ステージ]
 
 友希那: Roseliaです。まずは１曲――
-(Black cut)
+(Black transition)
 蘭: Afterglow、行くよ！！
-(Black cut)
+(Black transition)
 彩: みなさんこんにちは〜っ！！　Pastel＊Palettes、 最後まで盛り上がって行きましょー！！
-(Black cut)
+(Black transition)
 こころ: ハッピー！　ラッキー！　スマイル！　イエーイ！！ ハロー、ハッピーワールド！　のはじまりよーっ！！
-(Black cut)
+(Black transition)
 香澄: Poppin' Party！　 最後の最後までみーんな盛り上がってくださいね〜〜！！
 香澄: みんな、全力のライブ！　お客さんもステージに向かって どんどん押してきて、そのままステージに上がっちゃいそうな 勢いで……
 香澄: まさに、お客さんをステージに引っ張り上げるような ステージ！　
 香澄: あとは――
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE 楽屋]

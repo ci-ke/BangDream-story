@@ -38,7 +38,7 @@ Eve: I also practiced various poses while recalling what things had been like du
 Chisato: Fufu. I can't wait to see the results of your hard work then.
 Maya: Oh, it looks like your kimono is ready, Eve-san. You're being called over by the staff.
 Eve: Thank you for letting me know, Maya-san! I will be on my way then!
-(Black cut)
+(Black transition)
 Staff: Wakamiya-san's on-site~!
 Eve: I-I look forward to working with all of you...!
 Maya: Wow...! Eve-san looks so beautiful. The kimono suits her perfectly.
@@ -114,7 +114,7 @@ Eve: You have helped me come to my senses!
 Maya: It was nothing. We just want to see you at your most beautiful.
 Chisato: The staff are professionals. I'm sure they'll be able to help you.
 Eve: Yes...! I'm going to go and talk to them about my kimono belt!
-(Black cut)
+(Black transition)
 
 [Wisteria Park]
 

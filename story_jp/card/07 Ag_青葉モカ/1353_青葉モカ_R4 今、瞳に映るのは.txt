@@ -64,7 +64,7 @@ Gacha phrase: おお〜、 蘭、いい顔してるね〜
 モカ: （いやぁ、みんないい顔してるな〜）
 巴: おいモカ、ぼけーっとしてられないぞ！ 今からこのパターンで合わせるって話、聞いてたか？
 モカ: すまん、すまん。 いーよ、とことんやっちゃお〜！
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -99,5 +99,5 @@ Gacha phrase: おお〜、 蘭、いい顔してるね〜
 モカ: 聞くまでもないですよ〜。 もちろん弾いていきます〜！
 まりな: あははっ、じゃあスタジオの準備できたら呼ぶね
 モカ: よろしくお願いしまーす
-(Black cut)
+(Black transition)
 (Background change)

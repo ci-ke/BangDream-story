@@ -21,7 +21,7 @@ Kanon: I guess we should divide the tasks and get started, too.
 Hagumi: I'm on it! I want to be on meat duty! I brought a ton of meat from home that's perfect for curry!
 Kanon: I'm looking forward to it. Okay, Hagumi-chan will oversee the meat. Kaoru-san, should we chop the vegetables?
 Kaoru: Certainly. Let us cut them with elegance.
-(Black cut)
+(Black transition)
 Kanon: I think I'll start by cutting up the potatoes. They all look so splendid and delicious.
 Kanon: We harvested so many vegetables. I'm sure the people who eat them will have smiles on their faces, just like us!
 Kaoru: Yes... Sniff... There is no doubt in my mind... Sob...
@@ -59,7 +59,7 @@ Hagumi: Oh~. Umm, what should we do, Kano-chan-senpai?
 Kanon: Hmm... L-let's make some more! I want to put a smile on everyone's faces!
 Kaoru: I concur. We are, after all, a band that makes the world smile.
 Hagumi: Alrighty! I'll do my very best!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residence of Misaki's Grandma - Indoors]

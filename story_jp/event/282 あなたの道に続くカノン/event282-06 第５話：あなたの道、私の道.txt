@@ -14,7 +14,7 @@ event282-06 第５話: あなたの道、私の道
 瑠唯: 倉田さん……？　何か用かしら？
 ましろ: う、うん……実はるいさんに話があって……
 瑠唯: わかったわ
-(Black cut)
+(Black transition)
 (Background change)
 
 [帰り道]
@@ -33,11 +33,11 @@ event282-06 第５話: あなたの道、私の道
 ましろ: 何をすればいいかわからないまま、 ただどこかに向かって進んで……
 ましろ: つまずいたり迷ったり、回り道をしたりしながら、 なんとかやってきただけだから
 瑠唯: …………
-(White cut)
+(White transition)
 (Background change)
 ましろ: ……自分を信じたいから
 ましろ: 自分を信じられる自分になりたいから……！
-(White cut)
+(White transition)
 (Background change)
 瑠唯: ……それでも自分を信じて進むことができる。 それが倉田さんだものね
 ましろ: そ、そんな風に言ってもらうような、 すごいことじゃないと思うけど……
@@ -75,16 +75,16 @@ event282-06 第５話: あなたの道、私の道
 ましろ: ……うん！
 瑠唯: ……曲のことは、もう少しだけ時間をちょうだい
 ましろ: ふふ、待ってるね
-(Black cut)
+(Black transition)
 (Background change)
 
 [八潮家 瑠唯の部屋]
 
 瑠唯: ……
-(White cut)
+(White transition)
 (Background change)
 瑠唯: （感情を優先した先にあるものは『希望』。 無限の可能性が私を押し上げてくれる。彼女たちと一緒に……）
-(White cut)
+(White transition)
 (Background change)
 瑠唯: （……あの時感じた無限の可能性は、 今の私にとっては希望でもあり、不安でもある）
 瑠唯: （けれど、Morfonicaにいることを決めたのなら。 後は進むだけ。私の目指す目的地へ）

@@ -31,16 +31,12 @@ event277-02 第１話: もし良かったらなんだけど
 ひまり: 私たち誰も都合がつかなくって、どうしようってなってたんだよね
 立希: （羽沢先輩の家って、羽沢珈琲店のことでしょ……？ 私が、あそこで……？）
 立希: （ま、待て待て待て……落ち着け、私……っ！）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 愛音: えー。りっきーお客さんに興味なさすぎじゃない？ あと普通に愛想悪すぎ～！
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 立希: （そんなの、迷惑にしか……っ！）
 蘭: 確か、立希ってRiNGのカフェ店員もやってるよね。 香澄とか沙綾と一緒に
@@ -57,7 +53,7 @@ event277-02 第１話: もし良かったらなんだけど
 立希: え……と……
 蘭: 無理なら断っていいから。気にしないで
 立希: …………
-(Black cut)
+(Black transition)
 (Background change)
 
 [数日後]
@@ -69,5 +65,5 @@ event277-02 第１話: もし良かったらなんだけど
 立希: ……よろしくお願いします
 立希: （……出来ませんって、一言言えば良かったのに）
 立希: （なんで引き受けてるんだろう、私……）
-(Black cut)
+(Black transition)
 (Background change)

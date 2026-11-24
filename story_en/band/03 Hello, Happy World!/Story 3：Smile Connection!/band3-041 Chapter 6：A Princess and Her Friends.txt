@@ -24,11 +24,11 @@ Nicolina: But I am afraid of going somewhere I am unfamiliar with... And I know 
 Kanon: It is quite scary going somewhere new for the first time. But we will be right there beside you.
 Kanon: Today, we will try our best to find something you will enjoy, Nicolina-san.
 Nicolina: You are all too kind...
-(Black cut)
+(Black transition)
 Hagumi: Nico-rin! Nico-rin! I found something awesome!
 Nicolina: Oh? Erm, what is that...?
-(White cut)
-(CG insert: card_normal_1116)
+(White transition)
+(Illustration: card_normal_1116)
 Hagumi: Yeah! It's a Happinelle croquette! I found a place selling them!
 Hagumi: My family runs a meat shop and we sell croquettes! So I just have to compare them!
 Hagumi: Eat one with me, Nico-rin! They're fresh out the fryer, so I bet they'll be really yummy!
@@ -38,7 +38,7 @@ Hagumi: ...!
 Hagumi: I've never thought about that before... They do have meat in them, but it's mostly potato...
 Hagumi: But they're our most popular product... Hmm, I'll have to ask my dad when I get back to Japan!
 Hagumi: You're amazing, Nico-rin! I never thought I'd make this kind of discovery in another country!
-(White cut)
+(White transition)
 (Background change)
 Nicolina: O-oh... By the way, what is this "Nico-rin" you speak of...?
 Hagumi: It's a nickname for you! When you become friends with someone, it's best to call 'em by a nickname!

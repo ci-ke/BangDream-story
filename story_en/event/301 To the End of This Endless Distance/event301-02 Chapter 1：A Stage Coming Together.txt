@@ -31,7 +31,7 @@ Yukina: Actually, I brought a rough draft of a song I’ve been working on.
 Ako: What!? You’ve already written a song, Yukina-san!?
 Yukina: Yes. I’d like you all to listen to it first. I want to hear your impressions.
 Lisa: Then let’s hear it.
-(Black cut)
+(Black transition)
 Yukina: —And that’s what I’ve got so far.
 Ako: It’s suuuuper cool~!! I wanna drum to it already!
 Rinko: It’s got power and momentum... It’s definitely difficult, but that makes it a fitting challenge...
@@ -68,19 +68,15 @@ Yukina: It’s not about comparing ourselves to other bands. Objectively, this i
 Sayo: Yes, you’re right...
 Sayo: (Just like Minato-san said, objectively speaking, the fact that we can hold a live at the same scale as Pastel＊Palettes... that’s all it is.)
 Sayo: (But... on the flip side, that means I, too, am a guitarist capable of performing in a venue equal to Hina’s...)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Sayo: ...Hina.
 Hina: Hm~?
 Sayo: ...Someday, I want to be able to hold my head high... and stand on the same stage as you.
 Hina: I want you beside me too! I can’t wait for that someday to come♪
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Sayo: (—The place I’ve been striving for... is almost within reach.)
 Sayo: (...Is it really?)

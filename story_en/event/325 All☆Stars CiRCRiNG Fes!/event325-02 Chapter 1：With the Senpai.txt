@@ -8,14 +8,14 @@ Tomori comes to the RiNG for shuffle band practice, but...
 
 Tomori: (...ten minutes until we're supposed to meet.)
 Tomori: (A shuffle band... I wonder what it'll be like...)
-(White cut)
+(White transition)
 (Background change)
 Taki: Tomori, what'd you get in the draw? Let me see.
 Tomori: Um... this.
 Taki: ...Yeah, with this group? They're all kind upperclassmen, so you don't need to worry.
 Taki: I can't go with you to practice starting tomorrow, but... well, you'll be fine. Good luck.
 Tomori: Okay...
-(White cut)
+(White transition)
 (Background change)
 Tomori: (...Playing in a band with upperclassmen...)
 Lisa: Hey~! Tomori!
@@ -23,7 +23,7 @@ Tomori: Oh, um... Imai-san. Hello...
 Lisa: Practice starts today. Looking forward to it☆
 Lisa: We're still a little early, but wanna wait inside?
 Tomori: Oh, yes...
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG - Entrance]
@@ -82,5 +82,5 @@ Lisa: Hope there's a table open~.
 Tomori: U-Um...
 Tomori: ...I-It's nice to meet you...!
 Lisa, Arisa, Kaoru & Maya: Nice to meet you! Same here!
-(Black cut)
+(Black transition)
 (Background change)

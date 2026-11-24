@@ -28,7 +28,7 @@ Ran & Tomoe & Himari & Tsugumi: ...
 Ran: Moca... There's no way that's gonn-
 Tsugumi: It opened!
 Himari: Well then, should we take a peek inside...?
-(White cut)
+(White transition)
 (Background change)
 Ran: It's c-cold... Where are we...? Huh? A snowy mountain?
 Tomoe: Oh! Isn't that Mont Blanc over there? I've seen it before in a photo book.
@@ -39,7 +39,7 @@ Himari: No, it hasn't! This is nothing like what I had in mind! Not to mention, 
 Himari: I wanted to go somewhere nice and warm, like a resort!
 Moca: Then how about we go back through the door again~? There's a chance we'll be teleported to another place~.
 Himari: You're right! Okay, let's try it! Let me picture where I want to go~... Alright! Open sesame!
-(White cut)
+(White transition)
 (Background change)
 Moca: ... Oh, my~. This place sure looks warm.
 Tsugumi: If anything, it's a little hot... I didn't realize your dream destination was out in the wilderness, Himari-chan...
@@ -47,7 +47,7 @@ Himari: No~! This isn't right either!
 Himari: Eek! What's that?! There's a giant bug flying around! And I can hear freaky bird songs!
 Himari: Why does this keep happening~?! I wanna go somewhere nice and calm!
 Himari: I'm trying again! Open sesame!
-(White cut)
+(White transition)
 (Background change)
 Ran: ... This is...?
 Tomoe: A calm place... Just like you wanted, Himari...
@@ -55,7 +55,7 @@ Moca: Hii-chan... I had no idea you wanted to be a spelunker.
 Himari: Of course, I don't!
 Himari: Why am I being forced to explore these caves?! I wanna be somewhere bright and sunny, not this dark place!
 Himari: One more try! Open sesame!
-(White cut)
+(White transition)
 (Background change)
 Tomoe: Whoa! It's so bright...! Where are we now?!
 Himari: A scorching sun... Sand as far as the eye can see...
@@ -74,4 +74,4 @@ Tomoe: What the heck is Yamabuki Bakery doing in the middle of the desert?!
 Moca: There's even a sign that says it's all-you-can-eat, only for today~. Could this be... my wish coming true?
 Himari: This is terrible timing! Eating buns right now will make our mouths bone dry!
 Ran: Still, we have no choice but to push forward. Let's go, everyone...!
-(White cut)
+(White transition)

@@ -27,7 +27,7 @@ Saya: A wha-... Ah, that's right, the shortcut!
 Tomoe: Man, I completely forgot about that. There's a small little path behind all the shops, isn't there?
 Tsugumi: I used to take it all the time, but not so much anymore.
 Hagumi: Over here, over here! I use it all the time, so I know it really well!
-(Black cut)
+(Black transition)
 (Background change)
 Saya: It's been awhile since I've taken this road.
 Tomoe: Same here. I always thought it was a shortcut as a kid, but it's really not.
@@ -53,7 +53,7 @@ Tsugumi: So that really happened? Ah, although now that I think about it, I supp
 Hagumi: It's always nice to talk to her, but we don't have time! We'll skip this turn...!
 Ako: Yeah! If I don't eat something soon, I might fall over!
 Tomoe: Then, come on, we better hurry to the next turn!
-(Black cut)
+(Black transition)
 (Background change)
 Saya: ... Alright, looks like we got passed all the kids.
 Hagumi: Miss Tanuki~! Miss Tanuki, where are you~?!

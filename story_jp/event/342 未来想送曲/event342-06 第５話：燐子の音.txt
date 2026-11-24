@@ -19,45 +19,37 @@ event342-06 第５話: 燐子の音
 来場客D: Roseliaの曲だったりして
 友希那: ……あなたの演奏、楽しみにしているわ
 あこ: あ、始まるよ！
-(Black cut)
+(Black transition)
 (Background change)
 あこ: わあ～～ どの人も上手～～
 紗夜: そうですね。 さすが、教授推薦の学生たちです
 アナウンス: 次は、芸術学部音楽学科ピアノコース所属、 １年、白金燐子さんです
 あこ: あっ。 りんりんの番だ……！
 燐子: ………………
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 燐子: ……っ……わ、わた……し……っ ……っ！　……きたい！
 あこ: ！？ り、りんりんの大きな声、初めて……
 燐子: わ、わたし……みなさんと……弾きたいです……っ　 が、がんばります……お、おねがい……します……っ！！
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 燐子: （あの日、勇気を振り絞って出した言葉で…… わたしの道は拓かれた……）
 燐子: （苦手だった人前にも…… 少しずつ、立てるようになって……）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 あこ: でも、りんりん緊張したままだよね……？
 燐子: うん……緊張はしてるけど……これでいいと思うんだ……
 燐子: 怖くて怖くて……逃げ出したくなるような ことだからこそ……乗り越えたいって思ってるから……
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 燐子: （ステージから見た光景は…… たくさんの瞳が、わたしを見つめていて……輝いていて……）
 燐子: （Roseliaにいたから…… わたしは、強くなれた……）
 燐子: （わたしの音は…… １人で鳴らすより……）
-(White cut)
+(White transition)
 あこ: りんりん、すごい…… いつもと違う……
 リサ: そうだね…… なんか、遠く感じるっていうか……
 燐子: ………………
@@ -75,7 +67,7 @@ event342-06 第５話: 燐子の音
 来場客B: うん…… でも、なんか違う……
 リサ: この演奏、ライブみたい…… 聴いててノッてくるっていうか……
 リサ: 楽しい……！
-(White cut)
+(White transition)
 (Background change)
 燐子: （この音が、わたしの答え）
 燐子: （わたしは、バンドマンとして生きる）
@@ -86,6 +78,6 @@ event342-06 第５話: 燐子の音
 燐子: （わたしはこの道を選ぶと決めたから。 これ以外の道を選ばないことを、決めたから）
 燐子: （ううん。ずっと前から決めてたから）
 あこ: りんりん……！
-(White cut)
+(White transition)
 (Background change)
 燐子: ……ありがとうございました

@@ -32,7 +32,7 @@ LOCK (Rokka): Mmm~, I love how this makes us feel like a true band~!
 MASKING (Masuki): Yeah! It's pretty cool stuff...!
 PAREO (Reona): ...? Is everything alright, Massu-san?
 MASKING (Masuki): Say... I've got a bit of a request... There's somethin' I wanna have engraved with y'all...
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): W-we're still not there yet...?! Just how far up this mountain do you plan on dragging me...?!
 MASKING (Masuki): You alright, CHU²? We're almost at the top of the stairs, so you'll be able to see it soon. Here we go.
@@ -71,7 +71,7 @@ PAREO (Reona): Yes. We will not all fit in the photograph unless you move in clo
 CHU² (Chiyu): Sheesh... Is this good enough?
 MASKING (Masuki): Yeah! Perfect!
 MASKING (Masuki): Alright~! Ready~? Three, two, one...
-(White cut)
+(White transition)
 (Background change)
 
 

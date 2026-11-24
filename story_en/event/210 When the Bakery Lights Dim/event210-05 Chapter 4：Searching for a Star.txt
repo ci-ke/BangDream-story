@@ -44,10 +44,10 @@ Rimi: ...
 Rimi: Saya-chan, I think that "but" is something you should pay more attention to.
 Rimi: It's probably where your true answer lies...
 Rimi: And maybe that "but" is also what your dad wanted you to pay more attention to.
-(White cut)
+(White transition)
 (Background change)
 Saya's Dad: Did you think it through properly before deciding you want to take over the bakery?
-(White cut)
+(White transition)
 (Background change)
 Saya: Oh...
 Saya: ... I... I don't think I've been facing the issue properly...
@@ -83,4 +83,4 @@ Kasumi: Saya...!
 Saya: And once this whole thing's over, let's work on the rest of the song... together!
 Kasumi & Tae & Rimi & Arisa: Yeah!  Okay.
 Saya: Alright, wish me luck!
-(White cut)
+(White transition)

@@ -37,7 +37,7 @@ Kids: Just leave her. She's always like this.
 Akari: ......
 Hagumi: ......!! D-dedication...! We can do it...!
 Michelle: ......
-(Black cut)
+(Black transition)
 Nurse: There we go. That was Hello, Happy World! Let's give them a big round of applause~.
 Hagumi: Hey, so... I've been practicing a lot. Do you think I got better?
 Michelle: ......
@@ -50,7 +50,7 @@ Kokoro: I've got it, Akari! I accept your challenge!!
 Michelle (Misaki): What? What the hell are you talking about now...?
 Kokoro: We'll have a staring contest! I'll show you just how good I am! There's no way I'm gonna lose!
 Akari: ... Huh?
-(Black cut)
+(Black transition)
 Kokoro & Hagumi: Pu-pu-puu~! Bero-bero-bu~~! Take that!
 Kaoru: The most interesting occurrences are those that come topsy-turvy!
 Akari: ......
@@ -58,7 +58,7 @@ Nurse: Erm... I'm sorry, everyone. Visiting hours are just about over. Let's whe
 Hagumi: Ah, Akari... She's gone...
 Michelle (Misaki): Come on. We should probably leave too.
 Kokoro: Strange. I wonder what's wrong.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walk Home]

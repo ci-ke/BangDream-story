@@ -33,7 +33,7 @@ Rui: Do you know something?
 Rimi: Um, about us going to the yummy-looking hamburger shop near the station...
 Ran: We'll... do that next time, okay?
 Rimi: Ohh...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Meanwhile...]
@@ -41,7 +41,7 @@ Rimi: Ohh...
 Toko: Hey~! Shiro~!
 Toko: Ohh~...I've been looking for two days and haven't even seen a sign of Shiro...
 Toko: Where did you run off to... Shiro...? I thought we had become best buds...
-(White cut)
+(White transition)
 (Background change)
 Toko: Ooh-wee~, another day of busting up a bunch of devils~! I'm the greatest! The greatest there ever was!
 Kitten: ...
@@ -68,14 +68,14 @@ Shiro: Meow~...
 Toko: Oh, don't look so worried! I think Shiro is the perfect name for you!
 Shiro: Meow~, meow~.
 Toko: Nice to meet you, Shiro! You know, it feels like we've met before!
-(White cut)
+(White transition)
 (Background change)
 Toko: Just... where did you go... Shiro...?
 Toko: ... I know!
 Toko: If I try to think like Shiro, then I'll know where they went, right? Jeez, I really am a genius!
 Toko: Shiro is a scaredy cat, so they wouldn't go down a big street like this. So... Shiro would go this way!
 Toko: Okay, off I go! I'm coming for you, Shiro~!
-(White cut)
+(White transition)
 
 
 <Where's Shiro? Pt.2>
@@ -98,7 +98,7 @@ Rui: Rimi, we are on duty now.
 Rimi: Y-yes, ma'am...
 Ran: ... I heard something really loud just now over there...
 Rui: ... We should hurry.
-(Black cut)
+(Black transition)
 (Background change)
 Toko: Shiro~! Wait~!
 Shiro: Me-meow~!
@@ -113,7 +113,7 @@ Ran: That's as far as you go.
 Toko: Huh? Ran...?
 Ran: ... There, there, that's a good kitty. Hold still for a sec, okay?
 Toko: I-I'm boxed in... I'm finished...
-(Black cut)
+(Black transition)
 Rui: ... I would like to know how you feel about your actions this time.
 Toko: I-I said I'm sorry! Can't you tell by the way I'm down on my knees begging for forgiveness?!
 Rui: ... Honestly. Do you have any idea how much your selfish actions inconvenienced our team...?
@@ -144,4 +144,4 @@ Ran: Um... It looks like it doesn't like that, doesn't it?
 Toko: What? Open your eyes! It's practically clinging to me! It definitely loves me!
 Rimi: I think it's just tired from running, isn't it...?
 Toko: Good kitty~, good kitty~! I'll never let you go again~! You and I are gonna always be together~! Right, Shiro~?!
-(White cut)
+(White transition)

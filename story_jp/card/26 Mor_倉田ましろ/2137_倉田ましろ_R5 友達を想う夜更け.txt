@@ -27,18 +27,14 @@ Gacha phrase: 目指す目的地が わからない、かぁ……
 ましろ: あ、そうじゃなくて……
 瑠唯: そう、それならいいけど
 ましろ: （るいさん、今日はいつも通りだ……）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 瑠唯: 今回作った曲には、いずれこの曲を 演奏するための必要な技術を盛り込んでいるわ
 瑠唯: 私は……あなたに渡した曲を、いつかモニカで演奏したい。 それが今の私の目指す目的地よ
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 ましろ: （あの曲に、私が歌詞をつける……）
 ましろ: （今までは自分の歌詞に曲をつけてもらっていたけど…… 完成した曲に歌詞をつけるのって……どうすればいいんだろう）
 透子: シロ、どうした～？
@@ -46,7 +42,7 @@ Gacha phrase: 目指す目的地が わからない、かぁ……
 ましろ: あ、ごめん、大丈夫……！ 続き、始めよう
 ましろ: （今はライブに向けて、この曲に集中しなきゃ……！）
 瑠唯: ………………
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌日]
@@ -55,18 +51,14 @@ Gacha phrase: 目指す目的地が わからない、かぁ……
 
 ましろ: （午前の授業、全然集中できなかったな……）
 ましろ: （るいさんが私に託してくれた曲…… スコアからるいさんの強い想いを感じた……）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 瑠唯: いつかあなたがこの曲をライブでやりたいと思ったときに、 歌詞をつけてちょうだい
 瑠唯: それまで、この曲はあなたに預けるわ
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 ましろ: （でも……るいさんと私、いつもと立場が逆転しちゃったな……）
 ましろ: 私、るいさんの期待に応えられるのかな……
 クラスメイトA: 倉田さん、ちょっといいかな？
@@ -90,7 +82,7 @@ Gacha phrase: 目指す目的地が わからない、かぁ……
 ましろ: うん！
 ましろ: （今は、目の前にある道を進もう……それがいつか…… るいさんがモニカでやりたい曲に通じる道だと思うから）
 ましろ: （そしてその時は、 まだ誰も見たことのないモニカをみんなに見てもらおう……！）
-(White cut)
+(White transition)
 (Background change)
 
 

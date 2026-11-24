@@ -31,11 +31,11 @@ Mashiro: A-Actually...!
 Mashiro: Since this word rally is a downtown collaboration, I think the keyword has to be hidden somewhere in downtown~...
 Tae: Oh, really? Then let’s climb down.
 Mashiro: I-I’ll take the stairs... Waaah!
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 Mashiro: Oof...
 Tae: Sorry, I bumped into you... Mashiro, are you okay?
@@ -48,7 +48,7 @@ Mashiro: Sigh...
 Moca: Good luck with the word rally~.
 Tae: Yeah, leave it to us. Let’s go, Mashiro.
 Mashiro: Wah! P-Please wait, Tae-san~!
-(Black cut)
+(Black transition)
 (Background change)
 Tae: By the way, what exactly is marshmallow rabbit? I’ve seen the plushies, but I don’t really know.
 Mashiro: A-Um... It’s a character from a novel called "Fairy Legends"...
@@ -88,5 +88,5 @@ Mashiro: (Maybe we could even become friends...)
 Tae: Oh, Mashiro! I can see downtown from here!
 Tae: Come on, let’s go find marshmallow rabbit!
 Mashiro: Wah! P-Please don’t pull me...!
-(Black cut)
+(Black transition)
 (Background change)

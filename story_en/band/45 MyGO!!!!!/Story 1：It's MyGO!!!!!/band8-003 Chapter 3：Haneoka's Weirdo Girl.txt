@@ -9,7 +9,7 @@ Anon starts looking for her band members.  She comes across the sound of a piano
 Anon: Looking for members at a live music club, huh?...
 Anon: I don't want to do it that badly, and I hope to find members at school...
 Anon: Hmmm... this piano sound... From the music room?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy Music Room]
@@ -27,7 +27,7 @@ Anon: Oh...  sorry for the suddenness. I'm Chihaya, first year, class A.
 Anon: Oh, please call me Anon. I'm looking for band members, and I'm a guitarist and vocalist...  I'm looking for a keyboardist or something...
 Sakiko: ... No, I'm sorry. I'm unable to fulfill that request.
 Anon: ... No...?  I thought I'd found a great keyboardist...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy Hallway]
@@ -42,7 +42,7 @@ Tomori: Um, are you okay...? Did you fall down...?
 Anon: Oh, I'm fine, I'm OK. I just chafed my palm a little...
 Tomori: ... Plaster!
 Anon: ... Eh? Hey, hey...! Where are you suddenly going!?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy Astronomy Club Room]
@@ -93,5 +93,5 @@ Anon: No need to apologize, get ready! We're going to karaoke, Tomori-chan!
 Tomori: ... Karaoke?
 Anon: When you're in a gloomy mood, it's best to go out and have fun! I'll go out with you. Come on, let's go!
 Tomori: Eh? Eh?
-(Black cut)
+(Black transition)
 (Background change)

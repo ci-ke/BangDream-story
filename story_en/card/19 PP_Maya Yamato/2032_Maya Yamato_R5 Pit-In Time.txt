@@ -20,7 +20,7 @@ Maya: Besides, it’s a good chance to review what I learned at driving school!
 Chisato: Fufu, that’s great to hear. I hope the fans get to see a whole new side of you, Maya-chan.
 Aya: Good luck, Maya-chan! We’ll be cheering for you from the studio!
 Maya: Yes, thank you so much!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Recording Studio]
@@ -32,7 +32,7 @@ Eve: Along the way, she’ll face many trials prepared by the show...! Let’s c
 Maya: “This is Maya Yamato reporting from the scene! I’m all set and ready to go at any time!”
 Hina: Oh, Maya-chan’s sitting in the driver’s seat! Ahaha, it feels so fresh!
 Chisato: Fufu. Alright then, let’s begin. The “Maya Yamato Driver Test” starts now!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Roadside]
@@ -46,7 +46,7 @@ Aya: “Wh-what’s that supposed to mean~!?”
 Maya: Next question... Places I want to visit by car? Hmm, that’s a tough one... There are so many more options now.
 Maya: I’d love to take a long trip—maybe go camping in the mountains. Being able to pack gear into a car really opens things up.
 Maya: Also... I’m still a beginner, so I might be nervous, but I’d love to go on a drive with all of Pastel＊Palettes someday!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Recording Studio]
@@ -63,7 +63,7 @@ Chisato: It’s when you park your car between two others lined up in a row. You
 Chisato: Normally, there’d be real cars in front and behind the parking space, but... for safety, we’ve used cones placed just barely apart.
 Aya: So if she can park without touching the cones, the challenge is a success!
 Eve: I see...! It sounds tough, but do your best, Maya-san!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Roadside]
@@ -77,7 +77,7 @@ Eve: “Just a little more... That focus is amazing!”
 Maya: ...How did I do?
 Hina: “Oh~! She didn’t hit a single cone! Challenge complete!!”
 Maya: Phew... I’m so glad that went well!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Recording Studio]
@@ -87,7 +87,7 @@ Hina: And you looked like you were having so much fun while driving. Even the st
 Aya: Alright, we’re already heading into the final stretch of the segment! The next one’s the last challenge!
 Eve: Yes! Let’s head to the checkpoint ourselves and wait for Maya-san!
 Aya: The “Maya Yamato Driver Test”... Look forward to the exciting concluh-shun... I-I mean, conclusion!
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -101,7 +101,7 @@ Maya: What!? The tire's flat!?
 Maya: ...Ah, you mean that was part of the plan. Ahaha, right.
 Maya: We'll be changing the tire at that garage up ahead... So that's the final challenge.
 Maya: Got it! Looks like the rest of Pastel＊Palettes is here too, so I’ll give it my all to the very end!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Garage]
@@ -145,7 +145,7 @@ Eve: Maya-san, you look like you're really enjoying this...!
 Maya: Ah, sorry... I just get in the zone when working with tools. It feels similar to setting up gear.
 Chisato: Fufu. Even here, your hobby comes in handy. That’s so very you, Maya-chan.
 Maya: Ahaha, maybe you're right.
-(Black cut)
+(Black transition)
 Maya: ...And finally, tighten the lug nuts... Done!
 Maya: Tire change complete!
 Chisato: Nice work. That was an impressive performance. The results, of course... are perfect!
@@ -153,7 +153,7 @@ Aya, Eve & Hina: Congrats! Congratulations! Congrats~!
 Maya: Thank you so much! I’m really glad everything went smoothly!
 Maya: I was a little nervous at first... But thanks to this segment, I got to experience so many important things for future driving!
 Maya: If this helped other new drivers too, I’d be so happy! Thanks so much for watching today!
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -170,5 +170,5 @@ Hina: Work is great and all, but don’t forget about our plan to go on a drive 
 Maya: Of course! Let’s definitely do it!
 Aya: Where should we go first? We mentioned a bunch of places on the show too—like the mountains, the beach, shopping...
 Maya: Sounds good! If I’m with all of you, I’m sure we’ll have a great time no matter where we go!
-(Black cut)
+(Black transition)
 (Background change)

@@ -16,13 +16,13 @@ MASKING (Masuki): ... Hm? Oh, guess I got a message from Rei.
 : "It's great that you were able to make up."
 MASKING (Masuki): Ah~, man~, she's so annoyin'...
 MASKING (Masuki): Well, I guess I can at least reply with a sticker, seein' as she gave me a lot of advice for makin' up with PAREO...
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): But Masuki. When you feel like making up...
-(White cut)
+(White transition)
 (Background change)
 MASKING (Masuki): ... Ah.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Port Town]
@@ -53,5 +53,5 @@ PAREO (Reona): Wait... What?!
 PAREO (Reona): D-did she ride here on her motorcycle for several hours just to say that...?!
 PAREO (Reona): Ohh~, Massu-san...!
 PAREO (Reona): That really is so like you! Fufu.
-(White cut)
+(White transition)
 (Background change)

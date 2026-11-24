@@ -27,7 +27,7 @@ event343-03 第２話: ありのままの私たち
 香澄: え、え～っと……ブックストア……本屋さん……？ ぜ、全然わかんないよぉ～……！
 りみ: The bookstore is on the second floor.
 外国人観光客: Really？　That's a relief……
-(Black cut)
+(Black transition)
 外国人観光客: You saved me！　Thank you for your kindness！
 りみ: You're welcome. Have a nice day.
 沙綾: りみりん、すごい……！
@@ -37,24 +37,20 @@ event343-03 第２話: ありのままの私たち
 香澄: 英語があんなに話せるのもすごいけど、 知らない人とあんなに堂々と話せるなんて……！
 香澄: なんか、出会ったばっかりの りみりんを思い出しちゃったよ～！
 りみ: あ……
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 外国人観光客: Excuse me
 りみ: えっ？
 外国人観光客: Could you give me〜……
 りみ: ええっ、どうしよう！ なんだか困ってるみたいだけど……
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 沙綾: そういえばりみりん、 前に知らない人とも堂々と話せるようになりたいって 言ってたよね
 りみ: 言われてみれば……あんまり抵抗なくなってるかも
 りみ: （香澄ちゃんたちに言われるまで、忘れてたなぁ…… あの頃の自分……）
-(Black cut)
+(Black transition)
 (Background change)
 
 [ショッピングモール フードコート]

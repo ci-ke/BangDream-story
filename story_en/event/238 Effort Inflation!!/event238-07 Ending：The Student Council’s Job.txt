@@ -25,7 +25,7 @@ Ako: Look, lines are forming! She's amazing~!
 Tsugumi: Yeah, she's really doing her best!
 Ako: Tsugu-chin, look! Rokka managed the lines! She's not a temporary member now, right?
 Tsugumi: She hasn't been for a while now. She's the student council's shining hope, after all.
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]
@@ -45,7 +45,7 @@ Tsugumi: Oh, that's it! Let's put it up on the bulletin board like we do for the
 Tsugumi: We're obviously not going to have it in the newspaper, but we can respond to this submission and also thank all the students!
 LOCK (Rokka): Wow~, the student who sent that submission is gonna be so happy! The other students will read it and be so thrilled that something like this happened in Haneoka.
 Tsugumi: That'd be nice. Let's write a response together then!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Entrance]
@@ -72,7 +72,7 @@ LOCK (Rokka): Yes! Tsugumi-senpai, we should put it back up again. Here goes.
 Tsugumi: ... Okay, perfect.
 Tsugumi: Let's put up our response on the bulletin board then! There's still so much student council work to do, after all!
 LOCK (Rokka): Yeah. Let's be extra Tsugurific today too!
-(Black cut)
+(Black transition)
 (Background change)
 Tsugumi: To the student who sent the submission about the entrance painting,
 Tsugumi: Thank you so much for your appreciation! As the student council and as Haneoka students, we are happy to have our precious painting displayed at the entrance again.
@@ -83,4 +83,4 @@ Tsugumi: And to everyone who responded to our feelings, we would like to extend 
 LOCK (Rokka): Haneoka's student council shall continue to do our best to protect what everybody loves and cherishes!
 Tsugumi: If anything is bothering or worrying you, no matter what it may be, please send your submissions to the suggestion box any time! The student council is...
 Tsugumi & LOCK: Your number one ally!
-(White cut)
+(White transition)

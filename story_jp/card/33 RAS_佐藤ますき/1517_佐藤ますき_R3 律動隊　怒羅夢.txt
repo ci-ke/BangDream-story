@@ -54,7 +54,7 @@ Skill name: やっぱRASはこうだよな
 ロック (六花): もちろんです！
 マスキング (ますき): じゃ、また明日チュチュのスタジオでな
 ロック (六花): はい、また明日。 ますきさん、気をつけて帰ってくださいね～！
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -93,5 +93,5 @@ Skill name: やっぱRASはこうだよな
 マスキング (ますき): 今日はチュチュのスタジオに早めに入って自主練しようと思って。 RASの音を支えるにはそれくらいやらねーと
 マスキング (ますき): まりなさん、{{userName}}、 そんじゃまた！
 まりな: うん、またね。練習がんばって！
-(Black cut)
+(Black transition)
 (Background change)

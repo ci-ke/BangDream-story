@@ -49,19 +49,19 @@ Yukina: ... I...
 Yukina: ...
 Lisa: Ah, Yukina...!!
 Sayo: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
 
 Yukina: ...
-(White cut)
-(CG insert: card_normal_437)
+(White transition)
+(Illustration: card_normal_437)
 Yukina: ...!
 Yukina: Ngh... Sniff...
 Yukina: (I don't understand any of it... What I'm doing... Why I can't figure any other way to deal with this problem...!)
 Yukina: (It's all moving farther and farther out of reach... If this keeps up, I might lose everything...)
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Yukina... senpai?
 Yukina: ... Toyama-san?

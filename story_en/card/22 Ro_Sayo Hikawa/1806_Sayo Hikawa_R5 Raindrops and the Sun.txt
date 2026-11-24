@@ -10,7 +10,7 @@ Gacha phrase: I've always hated the rain.
 Sayo: "Cumulonimbus clouds rose from the edge of the cobalt blue sky."
 Sayo: "Like misshapen cotton candy, they swelled and expanded."
 Sayo: "The thought of this town being swallowed whole one day scared me a little."
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Certain Town]
@@ -54,7 +54,7 @@ Tsugumi: The other day, Himari-chan told me about an app that helps you take goo
 Tsugumi: I'll pull it up now... Umm, the camera should be this high... and the angle... Okay.
 Tsugumi: Sayo-san, I'm ready!
 Sayo: ... Alright. Please go ahead.
-(White cut)
+(White transition)
 
 [After Some Time]
 
@@ -64,7 +64,7 @@ Sayo: Yes, exactly. Let's return to the car, the-
 Sayo & Tsugumi: ...?!
 Tsugumi: S-Sayo-san. Was that...?
 Sayo: ... Speaking of which, the sky has gotten slightly dark...!
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -75,7 +75,7 @@ Sayo: ... Speaking of which, the sky has gotten slightly dark...!
 Sayo: "The rain poured down heavily as if it were throwing a tantrum."
 Sayo: "The weight on my chest and the words that tasted bitter on my tongue."
 Sayo: "If only the rain could melt and wash them away."
-(Black cut)
+(Black transition)
 (Background change)
 
 [Back Alley]
@@ -108,7 +108,7 @@ Tsugumi: Yeah... It's one of my favorite scenes.
 Sayo: "I've always hated the rain."
 Sayo: "It would clearly show the outline of my weak, frail, and scrawny self."
 Sayo: But now...
-(White cut)
+(White transition)
 (Background change)
 Tsugumi: The rain doesn't seem like it will stop...
 Sayo: ... Hazawa-san. Shall we run to the car?
@@ -128,5 +128,5 @@ Tsugumi: Yeah... I am! Let's go!
 Sayo: Right... On "Now!" then.
 Tsugumi: Okay...!
 Sayo & Tsugumi: Now!
-(White cut)
+(White transition)
 (Background change)

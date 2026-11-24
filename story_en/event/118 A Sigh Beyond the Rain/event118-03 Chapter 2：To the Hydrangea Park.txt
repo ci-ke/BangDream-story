@@ -9,7 +9,7 @@ Eve's worries won't go away. She decides to do something to cheer herself up.
 Eve: Hmm... This book says, "Zanshin is the beautiful remnants of movement."
 Eve: In the "Book of Bushido," it says zanshin means "to respect your opponent after your move and have empathy." I feel like the more I read, the less I understand...
 Eve: Oh no, is it that late already? I must hurry up and go to bed. I do not want everyone worrying about me on our day out tomorrow... I need to cheer up...
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Weekend]
@@ -53,7 +53,7 @@ Saya: Oh, this? I brought snacks to share with everyone. It's just something for
 Eve: Wow... I cannot wait!
 Himari: Now then, to the hydrangea park we go! I've already looked up the route to the park on my phone, so follow me♪
 Eve: Yes! Time for battle!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hydrangea Park]

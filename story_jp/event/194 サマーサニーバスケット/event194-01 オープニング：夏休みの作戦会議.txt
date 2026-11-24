@@ -62,9 +62,9 @@ event194-01 オープニング: 夏休みの作戦会議
 つくし: う～ん…………そうだね。 私も川なら大丈夫かも
 透子: そんじゃ、決まり！　せっかくだしキャンプもしようよ！ バーベキューとかしてさ～
 七深: いいねいいね！　早速スケジュール決めちゃお～
-(Black cut)
+(Black transition)
 (Background change)
 七深: ――パパ、制作中にごめんね。 聞きたいことがあって
 七深: あのね、今度友達と川遊びに行くんだけど――
-(Black cut)
+(Black transition)
 (Background change)

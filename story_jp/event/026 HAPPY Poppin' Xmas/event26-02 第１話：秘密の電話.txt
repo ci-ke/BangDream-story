@@ -38,7 +38,7 @@ event26-02 第１話: 秘密の電話
 たえ: 私も、それがいいと思う
 有咲: ま、確かにここでウダウダ言ってても仕方ねーし、 沙綾の言う通り、とりあえずCiRCLEに行ってみるか
 香澄: うん！ それじゃあ、しゅっぱーつっ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE受付]

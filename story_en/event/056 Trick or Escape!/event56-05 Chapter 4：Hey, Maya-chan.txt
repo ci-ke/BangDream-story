@@ -12,7 +12,7 @@ Eve: And we have darts on the wall here! And playing cards decorating the wall o
 Chisato: It seems like we have entered an amusement room of sorts.
 Eve: Chisato-san! Maya-san! Look! There's another card on the table in the middle of the room!
 Chisato: Oh, you're right. I'm sure that's where we'll find our puzzle. Let's go take a look!
-(Black cut)
+(Black transition)
 Eve: It has the same design as the ones from earlier! I am going to read it out loud!
 Eve: Let's see... "Jack with all the sweets just hates to share. Jack without sweets cries as it's unfair."
 Maya: Wh-what is that supposed to mean...? Did you figure it out, Chisato-san?
@@ -35,7 +35,7 @@ Maya: ...?!
 Maya: A-anyway, following Eve-san's logic, there should be jack-o'-lanterns in here somewhere, right?!
 Eve: Yes! There should definitely be  a jack-o'-lantern with all the sweets, and a jack-o'-lantern without any!
 Maya: W-well, what are we waiting for? Let's try to find them!
-(Black cut)
+(Black transition)
 
 [10 Minutes Later]
 
@@ -63,7 +63,7 @@ Eve: You're right, that is what it's called! I get it now! I've figured it out, 
 Chisato: Let's go take a look at the playing cards displayed on the wall! Sorry, but can you help too, Maya-chan? It's probably okay to ask you to do that much, right?
 Maya: Ch-Chisato-san, if there's something you want to say, you should just come right out and say it~!
 Chisato: Nope, I got nothing~♪
-(Black cut)
+(Black transition)
 Eve: This jack of spades is the last one!
 Chisato: It's really impressive that you can put candies inside the mouth of the cards. It must have been quite the task to prepare.
 Eve: Here you go, Jack-san. Hope you enjoy the candy~! In you go!

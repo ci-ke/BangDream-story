@@ -27,7 +27,7 @@ Himari: Ah, I need to check theirs too! I'm sure they'll be fine. Their performa
 Himari: Huh? Umm... Wait, what?
 Tsugumi: What is it?
 Himari: My friend's number... isn't here...
-(Black cut)
+(Black transition)
 
 [Audition Hall - Hallway]
 
@@ -65,8 +65,8 @@ Producer: I hate to be the one to tell you this, but a band that can't pull in a
 Tomoe: How can you say something like that?
 Tsugumi: E-everyone is trying their best to put on a great show...!
 Moca: That's right. Even us~...
-(White cut)
-(CG insert: card_normal_1051)
+(White transition)
+(Illustration: card_normal_1051)
 Ran: ... I've heard enough. I understand what kind of event this is now.
 Himari: Ran...
 Ran: I'll say this only once... You have no right to judge bands like that!!
@@ -75,6 +75,6 @@ Ran: Every band puts their heart and soul into reaching their own goals...!
 Ran: Who do you think you are, dismissing people's sincerity by measuring it with your made-up criteria?
 Ran: We're in this band for our own purpose, not yours!!
 Himari, Tomoe, Tsugumi & Moca: ...!
-(White cut)
+(White transition)
 (Background change)
-(Black cut)
+(Black transition)

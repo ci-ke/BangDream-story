@@ -27,7 +27,7 @@ Sayo: Fufu. Sounds like everyone got to give theirs to the people they wanted to
 Lisa: Then let’s exchange our chocolates and message cards too!
 Ako: I’ve been waiting for this! I was really looking forward to it~.
 Sayo: Now, let’s go grab our things then.
-(Black cut)
+(Black transition)
 Lisa: Wow~! Yukina, you used a rose decoration on your wrapping? It’s so detailed!
 Yukina: I had to redo it a few times, so having it stared at like that is a little embarrassing...
 Lisa: Come on, it’s so pretty I almost don’t want to open it~!
@@ -64,5 +64,5 @@ Sayo: Not at all. Writing it down helps your feelings stay with someone even lon
 Lisa: Ahaha, yeah, that’s true.
 Ako: Huh? You two seem to be getting along really well~. What were you talking about?
 Sayo: Fufu. Just sharing some things we don’t usually get to say—along with our chocolates.
-(White cut)
+(White transition)
 (Background change)

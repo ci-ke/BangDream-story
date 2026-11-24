@@ -4,18 +4,14 @@ At Roselia’s live show, Ako’s words left Tomoe shaken—
 
 (Character: Ran Mitake, Moca Aoba, Himari Uehara, Tomoe Udagawa, Tsugumi Hazawa, Yukina Minato, Ako Udagawa)
 
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Tomoe: Here, hold the sticks like this. Hold them more gently.
 Ako: Wow! They move so easily! Thanks, sis!
 Ako: I’m gonna become a cool drummer just like you!
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Ako: I won’t look up to anyone anymore.
 Ako: And—
@@ -26,19 +22,15 @@ Himari: Tomoe...!
 Moca: Tomo-chin...
 Yukina: ——♪
 Tomoe: (That wasn’t just me mishearing... was it? “I’m not going to look up to anyone anymore”...?)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Ako: I’m gonna be cool like sis~!
-(White cut)
+(White transition)
 (Background change)
 Ako: ——......
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 Tomoe: (That’s... Ako, right now...)
 Tomoe: (Right... Ako’s a professional drummer now, playing on such a big stage... And yet I’m still...)
@@ -50,7 +42,7 @@ Ran: Yeah. Let’s find somewhere she can calm down.
 Tomoe: B-but the show’s still—
 Himari: Right now you’re more important!! Come on, let’s go.
 Tsugumi: Excuse us! Coming through, sorry...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Plaza Near the Venue]

@@ -28,16 +28,12 @@ event275-04 第３話: もし私にもできたなら
 美咲 (ミッシェル): こころ、花音さん困ってるでしょ。 無理強いするものじゃないよ
 こころ: あら、そうなの？
 花音: ごめんね、勧めてくれるのは嬉しいけど…… やっぱり私は、お世話班のほうが……
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 イルカトレーナー: みなさん、イルカたちと一緒に楽しみましょー！
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 花音: （……でも、トレーナーさんも、イルカさんも、 すごく素敵だったな……）
 花音: （水は怖いけど、１人じゃないし…… 少しだけなら……）

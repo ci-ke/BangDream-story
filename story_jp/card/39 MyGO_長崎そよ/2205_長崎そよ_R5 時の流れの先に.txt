@@ -17,7 +17,7 @@ Gacha phrase: ……MyGO!!!!!のライブ、 観にこない？
 そよ: （まったくもう……）
 そよ: ……
 そよ: （写真、か……）
-(Black cut)
+(Black transition)
 (Background change)
 
 [カラオケ]
@@ -31,7 +31,7 @@ Gacha phrase: ……MyGO!!!!!のライブ、 観にこない？
 祥子: （まずは次のマスカレードの劇の台本、 それから新曲の制作……）
 祥子: ！
 祥子: ……時間だけは平等ですのね
-(Black cut)
+(Black transition)
 (Background change)
 
 [繁華街]
@@ -93,7 +93,7 @@ Gacha phrase: ……MyGO!!!!!のライブ、 観にこない？
 そよ: （今なら、撮れる……？）
 そよ: （ううん、やめとこう）
 そよ: （とっておかなくても……今は、いつだって）
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG ステージ]
@@ -114,7 +114,7 @@ Gacha phrase: ……MyGO!!!!!のライブ、 観にこない？
 燈: このうたで、届くように
 そよ: （あんなふうに、伝えられちゃったから）
 そよ: 剥き出しの自分を――
-(Black cut)
+(Black transition)
 (Background change)
 
 [ステージ]
@@ -129,7 +129,7 @@ Gacha phrase: ……MyGO!!!!!のライブ、 観にこない？
 オブリビオニス: （時の流れは、もう戻ることはありません）
 オブリビオニス: （ここで生き、ここで死ぬと決めた以上）
 祥子: 剥き出しの自分を――
-(White cut)
+(White transition)
 (Background change)
 そよ・祥子: 受け入れていかなきゃ 隠し通して見せますわ
-(White cut)
+(White transition)

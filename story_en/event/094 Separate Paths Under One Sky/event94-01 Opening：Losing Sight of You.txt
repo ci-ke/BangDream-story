@@ -23,7 +23,7 @@ Himari: Awww~! Ran, you're growing up so fast~!
 Ran: Knock it off. Anyway, sorry for all the trouble, but I can't practice with you guys for a while. I'll get in touch once I'm done.
 Tomoe: Roger that! Go do your thing, Ran!
 Moca: Good luck, Ran~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Several Days Later]
@@ -49,7 +49,7 @@ Tsugumi: Now that you're here, Ran-chan, why don't we go out and grab a bite to 
 Ran: Sure, works for me. I want to hear how you guys are doing too.
 Moca: We're the same as always, though~.
 Himari: Fufu. Okay, let's head out!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Restaurant]

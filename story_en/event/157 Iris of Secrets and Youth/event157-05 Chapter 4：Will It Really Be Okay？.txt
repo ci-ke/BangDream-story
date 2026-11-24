@@ -32,7 +32,7 @@ Toko: You guys are late~. And you're the ones who are always telling me to arriv
 Tsukushi: W-we're not late! You're just early!
 Nanami: Fufu... Hi, welcome to our restaurant.
 Nanami: Allow me to show you to your table. This way, please~.
-(Black cut)
+(Black transition)
 Nanami: Thank you for your order. That will be two orange juices, one iced tea, and one tropical juice. Will that be all?
 Tsukushi & Mashiro: Ohhh~.
 Tsukushi: You seem so grown-up!
@@ -83,5 +83,5 @@ Tsukushi & Mashiro: Really?!
 Toko: Actually, that was my plan all along. That's why I brought a lot of samples. There's enough for Roselia too, Lisa-san!
 Lisa: Gee, thanks~! I bet Yukina and the others will also love it. I'll be sure to wear it!
 Nanami: (Everyone likes it a lot... Toko-chan was right...)
-(Black cut)
+(Black transition)
 (Background change)

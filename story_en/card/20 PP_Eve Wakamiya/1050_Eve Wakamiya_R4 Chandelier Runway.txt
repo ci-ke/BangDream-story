@@ -47,7 +47,7 @@ Aya: Hey, let's all go see the show together!
 Maya: Absolutely! I have seen Eve-san work as a magazine model, but this will be my first time to witness her walk across the runway!
 Chisato: Yes, I am looking forward to it. Do your best, Eve-chan.
 Eve: Okay! I will strive to make it enjoyable for you all!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Convenience Store]
@@ -86,7 +86,7 @@ Chisato: Quiet, everyone, I think it's starting.
 Aya: Wow, they all look so slim and cool~! And their clothes are wonderful too.
 Hina: Ah, there's Eve-chan! You can do it, Eve-chan~♪
 Maya: H-Hina-san, not so loud.
-(White cut)
+(White transition)
 (Background change): Still
 Aya: Wow...
 Hina: So cool~...!
@@ -95,7 +95,7 @@ Chisato: She seems very confident. The way her skirt sways out with each step is
 Maya: I agree...! Maintaining that dashing vibe in such high heels... So cool.
 Hina: Now that's a stylish outfit. I want to try it on~!
 Aya: She looks so cool and composed. Just like an adult. It's almost like she's a different person from the one I know... Eve-chan... you're amazing...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]
@@ -119,7 +119,7 @@ Eve: Oh, okay! I'll be right there!
 Chisato: Then we will be taking our leave now. Once again, you did very well today.
 Hina: Good job, Eve-chan. Later~♪
 Eve: O-okay...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Event Venue - Outside]
@@ -146,5 +146,5 @@ Maya: Okay, see you at tomorrow's rehearsal. We'll fill you in on all the great 
 Aya: Yeah! I'll get all my thoughts in a row first.
 Hina: Oh, maybe she'll fill up another notebook~.
 Eve: Yay, how exciting! I can hardly wait until tomorrow!
-(Black cut)
+(Black transition)
 (Background change)

@@ -17,7 +17,7 @@ Ran: Why don't we just ask?
 Moca: Hii-chan, what's going on~? Why the long face~? Did someone forget to eat their breakfast~?
 Himari: I ate breakfast! I had mini pancakes and hot cocoa and~... Wait, none of that's important right now!
 Himari: Guys, listen. I'm in some serious trouble!
-(Black cut)
+(Black transition)
 Tomoe: I've heard that if you forget homework for that teacher's class, they give you double the amount next time...
 Moca: Wowzers, Hii-chan~. Well, math isn't till... Oh, this afternoon~.
 Himari: I know! So I still have time...! If I do my homework during lunch, maybe I can make it.
@@ -42,7 +42,7 @@ Himari: I most certainly do not~! Argh~. You really are a big meanie, Moca!
 Ran: Well, if you two are going to help, I will too.
 Moca: Ran, you're so nice~. Welp, I guess the genius Moca-chan should also lend a hand, eh~?
 Himari: You'll both help too~...? Aww, guys~! Thanks so much~!
-(Black cut)
+(Black transition)
 
 [Recess]
 
@@ -78,7 +78,7 @@ Moca: What other class's homework did you forget~?
 Himari: This is different~! Next week, I have a practice tennis match. It'd be nice if you all could come...
 Himari: Can you...?
 Tomoe: There it is... There's that face again...!
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -107,7 +107,7 @@ Himari: Huh?! Really?!
 Moca: Wow~. Tomo-chin, such generosity~.
 Himari: Tomoe, thank you~!
 Tsugumi: Fufu. It'll be a little party to celebrate all your hard work!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Restaurant - Drink Station]
@@ -130,7 +130,7 @@ Tomoe: Ah, me too!
 Tsugumi: Can I also try?
 Himari: Sure thing! All of you can have a taste!
 Himari: Say ahh~!
-(White cut)
+(White transition)
 Moca: Ah, you're right. This is good~. The sourness of the strawberries is a nice touch~.
 Tsugumi: It's just the right amount of sweetness! I could keep eating and never grow tired of it! Maybe I'll try this for a new cake!
 Himari: Right~?! Fufu. I've got a really good eye for sweets♪ Ran, you try some too!

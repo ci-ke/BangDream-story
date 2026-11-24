@@ -16,7 +16,7 @@ Saya: I know what you mean. The new scenery can really put a little spring in yo
 Saya: We better finish decorating the bakery soon too~.
 Hagumi: Ah, since we're pretty much done with our shop, why don't I help?!
 Saya: Really?! Thanks, I'd appreciate it~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yamabuki Bakery]

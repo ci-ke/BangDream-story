@@ -20,7 +20,7 @@ Tae: Congratulations, Kanon-senpai.
 Saya: Kanon-senpai, congratulations on your graduation.
 Saya: I can still remember the time we all went to the hydrangea park. The smell of the rain, the colors of the hydrangeas floating on the pond...
 Saya: The photos I took that day are all my precious treasures. We should go there again sometime!
-(Black cut)
+(Black transition)
 (Background change)
 Ran: Matsubara-san, congratulations on graduating.
 Ran: Thank you for everything. You put a lot of effort into preparing for the sakura party, and you made sure everyone was having a good time.
@@ -37,16 +37,16 @@ Tomoe: But now, I can say this with confidence. You're the perfect and best drum
 Himari: Kanon-san, congratulations on graduating!
 Himari: It's amazing how you can find so many delicious cakes and sweets!
 Himari: We should look for good cake shops together sometime! Let's make a promise!
-(Black cut)
+(Black transition)
 (Background change)
 Ako: Kanon, congrats on graduating!
 Ako: So? Did you have fun every day? As fellow drummers, let's keep doing our best~!
-(Black cut)
+(Black transition)
 (Background change)
 Eve: Kanon-san, congratulations on your graduation.
 Eve: Chatting with you during tea ceremony club has been a lot of fun!
 Eve: After you have settled down, let us celebrate your graduation and college entrance by making tea together and eating delicious teacakes!
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): Kanon, congrats on graduating. You seem like the type to hide behind someone's shadow, so I was surprised to see you play the drums so fearlessly with your band.
 CHU² (Chiyu): Playing the drums in a way that supports such chaotic music can only be done by someone truly bold.
@@ -63,7 +63,7 @@ MASKING (Masuki): But when you're playin' the drums for Hello, Happy World!, you
 PAREO (Reona): Kanon-san, congratulations on your graduation♪
 PAREO (Reona): You are fond of cute things, right? I am too.
 PAREO (Reona): I understand this is not the right time to ask, but I hope we can discuss cute things one day♪
-(Black cut)
+(Black transition)
 (Background change)
 Mashiro: Kanon-san, congratulations on graduating.
 Mashiro: You're so kind and gentle... When I'm with you, I feel at ease...
@@ -80,7 +80,7 @@ Toko: I'm obsessed with how someone like you is the drummer for the wild and wac
 Rui: Matsubara-san, congratulations on your graduation.
 Rui: It seems you are using the birthday present I gave you previously. Thank you.
 Rui: Please take care of Morfonica from now on as well.
-(Black cut)
+(Black transition)
 (Background change)
 Hagumi: Kano-chan-senpai, congrats!
 Hagumi: I've been thinking about whether or not graduating from Hanasakigawa means you'll stop being my senior.
@@ -91,7 +91,7 @@ Misaki: But I wanna say it, so I will. Congratulations on graduating and enterin
 Kokoro: Kanon, congrats on graduating!
 Kokoro: I'm supposed to keep it short and sweet, but I can't fit everything I wanna say to you.
 Kokoro: So I'll tell you everything later, okay? For now, I just wanna say one thing... I love you, Kanon!
-(White cut)
+(White transition)
 (Background change)
 
 

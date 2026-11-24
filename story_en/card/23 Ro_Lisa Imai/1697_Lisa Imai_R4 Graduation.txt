@@ -21,7 +21,7 @@ Tae: Let's go see the mermaid again with everyone next time!
 Saya: Lisa-san, congratulations on graduating!
 Saya: I had a lot of fun talking about baking snacks and just chatting with you.
 Saya: I'm actually trying to bake a new kind of bread. If you don't mind, please give me some advice!
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: Congrats on graduating, Lisa!
 Kokoro: We did a lot of things together, didn't we? That dragon dance we did in China Town was so fun! We should keep going to more places!
@@ -31,17 +31,17 @@ Hagumi: Let's dance together and perform live again!
 Misaki: Lisa-san, congratulations on graduating.
 Misaki: I received a lot of advice from you regarding handicrafts and so much more... Really, you've helped me a lot.
 Misaki: I'm nowhere close to your knitting skills, but I've gotten better at it, so expect a present of some kind one of these days.
-(Black cut)
+(Black transition)
 (Background change)
 Ako: Lisa-nee~! Congrats on graduating!
 Ako: Whenever I messed up, you always told me it was okay and encouraged me. That's why I could practice a lot for Roselia...!
 Ako: From now on and forever and ever, let's keep doing our best! And let's go through an NFO event again~!
-(Black cut)
+(Black transition)
 (Background change)
 Eve: Lisa-san, congratulations on your graduation!
 Eve: I had a lot of fun being a part of the handmade market with you!
 Eve: My pouch-making skills have improved, so I am planning on making a backpack next! I would like to ask for your tutelage!
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): ... Lisa, congrats on graduating.
 CHU² (Chiyu): Roselia's charm comes from its fine balance between intensity and encompassing warmth. It's not an exaggeration to say that that charm is all because of you.
@@ -57,7 +57,7 @@ MASKING (Masuki): You sure are really good at bakin'. I know a place that sells 
 PAREO (Reona): Lisa-san, congratulations on your graduation!
 PAREO (Reona): I sincerely appreciated the wonderful advice you offered when I came to you about my repertoire of recipes!
 PAREO (Reona): If it's alright, I would like to discuss a new recipe with you. I hope we can continue our relationship♪
-(Black cut)
+(Black transition)
 (Background change)
 Mashiro: Lisa-san... C-congratulations on graduating.
 Mashiro: I've always thought you're amazing because you can talk to anyone so easily, no matter who they are...
@@ -71,7 +71,7 @@ Nanami: ... Oh, I'd be happy if you could join me in my hunt for more prizes in 
 Rui: Imai-san, congratulations on your graduation.
 Rui: We may be in Roselia's care... in the future as well.
 Rui: Please look after Morfonica from now on as always.
-(Black cut)
+(Black transition)
 (Background change)
 Himari & Toko: Lisa-senpai! Congratulations on graduating!  Lisa-san, congrats on graduating~!
 Himari: You're so fashionable, kind, and skilled with your hands! You're like an upperclassman and big sister figure that I can look up to!
@@ -91,7 +91,7 @@ Tsugumi: Also, I had a lot of fun that time we went stargazing with everyone. We
 Moca: Lisa-san~, congrats on graduating~.
 Moca: Thanks to you, working at the convenience store is always fun~.
 Moca: I'll be in your care a lot from now on too. Thanks in advance~.
-(White cut)
+(White transition)
 (Background change)
 
 

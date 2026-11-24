@@ -14,7 +14,7 @@ Mashiro: ...Ah, Rui-san!
 Rui: Kurata-san...? Do you need something?
 Mashiro: Y-yeah... I actually have something I wanted to talk to you about...
 Rui: Alright.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]
@@ -33,11 +33,11 @@ Mashiro: I’ve almost never known what path I should take.
 Mashiro: I’ve always just kept moving forward without knowing what I should do...
 Mashiro: Tripping, getting lost, taking detours... that’s how I’ve made it this far.
 Rui: .........
-(White cut)
+(White transition)
 (Background change)
 Mashiro: ...Because I want to believe in myself.
 Mashiro: Because I want to become someone I can believe in...!
-(White cut)
+(White transition)
 (Background change)
 Rui: ...And even so, you keep moving forward believing in yourself. That’s who you are, Kurata-san.
 Mashiro: I-I don’t think it’s anything that admirable or worth praising...
@@ -75,16 +75,16 @@ Rui: Yes. I don’t know if the destination I see is the right one, but I want t
 Mashiro: ...Okay!
 Rui: ...Give me just a little more time with the song.
 Mashiro: Fufu, I’ll be waiting.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yashio Residence - Rui's Room]
 
 Rui: ......
-(White cut)
+(White transition)
 (Background change)
 Rui: (What lies beyond choosing emotion is hope. Infinite possibilities lifting me up—together with them...)
-(White cut)
+(White transition)
 (Background change)
 Rui: (...That boundless potential I once felt—right now, it’s both hope and anxiety for me.)
 Rui: (But if I’ve chosen to be part of Morfonica, then all that’s left is to move forward—toward the destination I seek.)

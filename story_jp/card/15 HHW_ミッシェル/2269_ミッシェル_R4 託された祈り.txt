@@ -64,7 +64,7 @@ Gacha phrase: お父さん……
 美咲 (ミッシェル): でも……やってみよう、かな……？
 薫: ああ。美咲ならきっと最良の選択をして、 最良の結末を迎えられるはずさ
 花音: 私もそう思う。 がんばってね、美咲ちゃん！
-(Black cut)
+(Black transition)
 (Background change)
 
 [夜]
@@ -74,21 +74,17 @@ Gacha phrase: お父さん……
 美咲 (ミッシェル): （今のあたしが考えてることを、 改めて親と話してみる、かあ……）
 美咲 (ミッシェル): （薫さんと花音さんは背中を押してくれたけど、 昔のことを今更謝るのって、やっぱり恥ずかしいかも……）
 美咲 (ミッシェル): （でも……）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 薫: ああ。美咲ならきっと最良の選択をして、 最良の結末を迎えられるはずさ
 花音: 私もそう思う。 がんばってね、美咲ちゃん！
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 美咲 (ミッシェル): ……よしっ！
 美咲 (ミッシェル): あの……！ ちょっといいかな？ 話したいことがあって……
-(White cut)
+(White transition)
 (Background change)
 
 

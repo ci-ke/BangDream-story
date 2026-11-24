@@ -13,7 +13,7 @@ event60-07 エンディング: vs
 客２: アタシも！　Afterglowチェックしよっと！ 良かったらおすすめ教えてよ！
 客３: ねえ、帰りにファミレス寄らない？ 今日のライブについて誰かと語りたくってさ！
 客４: いいね！　行こう行こう！
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE 楽屋]

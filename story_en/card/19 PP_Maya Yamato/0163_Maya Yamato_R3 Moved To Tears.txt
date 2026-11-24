@@ -19,7 +19,7 @@ Announcer: Thank you for coming to today's performance. If you would like a souv
 Maya: (Pamphlets...? Oh, I just thought of a great idea! But I'll need to buy one of those first.)
 Maya: Aya-san, I'm gonna go buy one, and then I'll head straight to the dressing room. Join us once you're feeling a bit more relaxed. We'll be waiting.
 Aya: Mhm... See you soon...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]

@@ -14,7 +14,7 @@ Arisa: We ran into the church as soon as the gate opened, and then that event st
 Nanami: I hope we finished first. Right, PARE-PARE?
 PAREO (Reona): Right...!
 Arisa: Ah! A door in the back opened, and someone's coming through it!
-(White cut)
+(White transition)
 Hina: Everyone, thank you so much for coming to save me...! You are the very first group to make it to my location!
 PAREO (Reona): W-we are...?!
 Nanami: Yay, we made it~! We're first~! We did it, PARE-PARE! Congratulations~!
@@ -37,7 +37,7 @@ Nanami: PARE-PARE...
 Nanami: That is what you really want to do right now?
 PAREO (Reona): Yes, of course it is!
 Nanami: I see~... Taking a special picture with everyone is just the kind of thing teenagers do. I'm so happy. Thanks, PARE-PARE.
-(Black cut)
+(Black transition)
 Hina: Hey, you three in the back, come more to the middle~!
 Nanami: Wow, I don't think I want to be any more in the center than I already am~...!
 PAREO (Reona): (Sigh~, Hina-chan is next to me in a wedding dress...! If I stop and think about it, this is truly amazing...! Am I dreaming? If I am, I don't ever want to wake up~!)
@@ -62,5 +62,5 @@ Hina: Fufu, I see!
 PAREO (Reona): Kya! H-H-H-H-H-H-H-H-H-Hina-chan?!
 Hina: It sounds like you worked really hard, so here's your reward! Hug~!
 PAREO (Reona): Sigh~, I am in heaven... I am so happy I was born~...!
-(White cut)
+(White transition)
 (Background change)

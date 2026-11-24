@@ -18,7 +18,7 @@ LAYER (Rei): (Right... It's been a while since I've sung in front of people as "
 LAYER (Rei): (But, somehow... beneath the nerves, my heart's dancing.)
 LAYER (Rei): Huu...
 LAYER (Rei): -----♪
-(Black cut)
+(Black transition)
 LAYER (Rei): Thank you very much.
 LAYER (Rei): Ah, th-thank you. I'm really happy so many of you stopped to listen.
 LAYER (Rei): (This is fun... What should I sing next? Since I'm here, maybe I could even take a request from someone-)
@@ -41,7 +41,7 @@ LAYER (Rei): Thanks. I'll be waiting.
 Audience Member B: Huh, it's over already?
 Audience Member C: You were really good~
 LAYER (Rei): ...!
-(Black cut)
+(Black transition)
 (Background change)
 LAYER (Rei): Masuki!
 MASKING (Masuki): Huh? Rei?!

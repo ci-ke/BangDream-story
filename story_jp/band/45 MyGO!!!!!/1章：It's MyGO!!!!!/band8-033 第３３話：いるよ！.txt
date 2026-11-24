@@ -21,7 +21,7 @@ band8-033 第３３話: いるよ！
 燈: ギター、弾いて！！
 愛音: ……っ！
 燈: あっ……愛音ちゃん！ 待って……！
-(Black cut)
+(Black transition)
 (Background change)
 
 [羽丘女子学園 屋上]
@@ -40,28 +40,28 @@ band8-033 第３３話: いるよ！
 燈: 一緒に…… 一緒に、迷子になろう
 愛音: …………
 愛音: ……あ～あ、 燈ちゃんのせいだよ
-(Black cut)
+(Black transition)
 (Background change)
 
 [月ノ森女子学園 校門前]
 
 愛音: そよさん、待って。話があるの
 そよ: ついてこないで
-(Black cut)
+(Black transition)
 (Background change)
 愛音: そよさん！
 そよ: いい加減にして
-(Black cut)
+(Black transition)
 (Background change)
 そよ: いつまでついてくるつもり？
 愛音: 話聞いてくれるまでついてくから！
-(Black cut)
+(Black transition)
 (Background change)
 愛音: そよさん……って！ なにこのマンション……！？
 そよ: ……うちだけど
 愛音: え〜、すご……
 そよ: はぁ……もういいや。 うち、入れば？
-(Black cut)
+(Black transition)
 (Background change)
 
 [長崎家 リビング]
@@ -82,7 +82,7 @@ band8-033 第３３話: いるよ！
 そよ: ……見栄で始めたくせに
 愛音: そうだよ。 私たちが始めたバンドじゃん
 そよ: ……っ
-(Black cut)
+(Black transition)
 (Background change)
 そよ: ……だったら、私が終わらせてあげる
-(Black cut)
+(Black transition)

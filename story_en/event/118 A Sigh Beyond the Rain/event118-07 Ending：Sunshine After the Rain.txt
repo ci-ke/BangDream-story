@@ -19,7 +19,7 @@ Kendo Club Advisor: I'm glad you were able to find the answer by yourself, Wakam
 Eve: No, I believe it was necessary. This experience has opened my eyes to many new things. And it is all thanks... to the hydrangeas.
 Kendo Club Advisor: Huh? Hydrangeas?
 Eve: Oh, it is nothing! I look forward to your continued coaching!
-(Black cut)
+(Black transition)
 
 [After Practice]
 
@@ -59,4 +59,4 @@ Chisato: Good idea, we should invite Himari-chan.
 Eve: Then off we go!
 Chisato: Come now, Eve-chan, you're still in your kendo uniform. Quickly, go get changed.
 Eve: Hehehe... Pardon me! I will go change, so please wait here!
-(White cut)
+(White transition)

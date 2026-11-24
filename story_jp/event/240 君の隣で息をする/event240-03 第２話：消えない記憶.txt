@@ -12,34 +12,34 @@ event240-03 第２話: 消えない記憶
 立希: （意識してるつもりは、なかったけど）
 立希: （……でも、私が知ってるやり方なんて、 それくらいしかないから）
 立希: ……ずっと、見てきたし
-(Black cut)
+(Black transition)
 (Background change)
 部員A: 新入生のみんな！　吹奏楽部にようこそ！
 部員B: えーと、あなたは……トランペット志望の子だね
-(Black cut)
+(Black transition)
 (Background change)
 立希: （――いつまで経っても、消えてくれない記憶）
-(Black cut)
+(Black transition)
 (Background change)
 部員A: ……あれ？　椎名って苗字……
 部員A: もしかして、高等部にお姉さんいない？ 真希さんって名前で、あっちの吹部の部長さん！
 部員B: え、すごいすごい！　妹さんが入ってくれるなんて！
-(Black cut)
+(Black transition)
 (Background change)
 立希: （――やめて）
-(Black cut)
+(Black transition)
 (Background change)
 部員A: ね、百人力って感じ！
 部員B: 真希さんにはお世話になったからな〜。期待してるね！
-(Black cut)
+(Black transition)
 (Background change)
 立希: （――私は、そんなんじゃない）
 立希: （私のことは、誰より私がわかってる）
-(Black cut)
+(Black transition)
 (Background change)
 立希: …………
 立希: ちゃんと、やらなきゃ
-(Black cut)
+(Black transition)
 (Background change)
 
 [花咲川女子学園 中庭]
@@ -50,7 +50,7 @@ event240-03 第２話: 消えない記憶
 立希: ……あいつ、何考えてるわけ……？
 立希: …………
 立希: とりあえず、早いとこ探さないと
-(Black cut)
+(Black transition)
 (Background change)
 手芸部部員: 要さん……は今日は見てないですね
 立希: そっか……ありがとう
@@ -67,7 +67,7 @@ event240-03 第２話: 消えない記憶
 立希: ……抹茶のクッキー……
 手芸部部員: よかったら、バンドのみなさんでどうぞ
 立希: ……ありがとう
-(Black cut)
+(Black transition)
 (Background change)
 
 [花咲川女子学園 校舎裏]
@@ -96,5 +96,5 @@ event240-03 第２話: 消えない記憶
 立希: お前さ、でかい野良猫見てない？
 立希: ……はぁ
 立希: なんでいつも、上手くいかないんだよ
-(Black cut)
+(Black transition)
 (Background change)

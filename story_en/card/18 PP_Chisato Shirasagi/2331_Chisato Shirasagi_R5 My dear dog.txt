@@ -46,7 +46,7 @@ Aya: Wow, he's doing a double high-five!
 Eve: Whoa, he can even play dead?! You two are totally in sync!
 Chisato: Right? He's just so cute.
 Chisato: I've still got plenty more cute stories. Like-
-(Black cut)
+(Black transition)
 Eve: I can see why it's hard to choose which one to tell!
 Aya: Yeah, yeah! If I were Chisato-chan, I'd wanna tell them all too!
 Chisato: Fufu, I'm glad to hear that.
@@ -61,7 +61,7 @@ Chisato: Thank you. Talking about Leon has made me want to see him all of a sudd
 Eve: That sounds great! I'm sure Leon-kun will be happy too.
 Aya: If you take any new pictures, send them to us too.
 Chisato: Fufu, I will.
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -102,12 +102,12 @@ Chisato: I think he can tell you're not used to it yet, so he's checking on you.
 Aya: Oh... He's so cool, being that considerate~!
 Chisato: Good for you, Leon. Getting praised by Aya-chan.
 Leon: Woof!
-(White cut)
+(White transition)
 (Background change)
 Chisato: Fufu, good boy.
 Aya: Wow...
 Chisato: Wanna try petting him too, Aya-chan?
-(White cut)
+(White transition)
 (Background change)
 Aya: I can?! Then... Leon-kun, good boy.
 Aya: Wow, his fur's all fluffy and warm... When I'm doing this, it just makes me want to get a pet even more~
@@ -130,5 +130,5 @@ Aya: Oh, are those in your bag Leon-kun's toys?
 Chisato: Yeah. They're all Leon's favorites, but... Let's go with his number one today.
 Leon: Woof woof!
 Chisato: All right, here we go...! Hyah!
-(Black cut)
+(Black transition)
 (Background change)

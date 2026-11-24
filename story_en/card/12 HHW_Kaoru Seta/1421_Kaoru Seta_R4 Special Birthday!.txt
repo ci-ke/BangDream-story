@@ -27,9 +27,9 @@ Kaoru: Ah, yes. What do you say to preserving this spark for eternity in the for
 Hagumi: Ah! But we don't have a camera! What do we do?
 Kokoro: Hm... Oh? Someone left a camera here!
 Misaki: Ah~. Seems like we have some thanking to do later. Alright, I'll take the photo~. Say cheese.
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 
 
@@ -62,7 +62,7 @@ Chisato: While pouring all your feelings into a single flower is undeniably you.
 Chisato: If you're that overflowing with emotion, then why not just pour all of those feelings into your gifts?
 Kaoru: All of them...
 Kaoru: Yes, that's it!
-(Black cut)
+(Black transition)
 Kaoru: My deepest gratitude, Chisato. Thanks to you, I have made my decision.
 Chisato: I didn't do anything.
 Kaoru: Fufu. Your humbleness is also quite fleeting... Ah, excuse me? May I trouble you with a request for some flowers?
@@ -72,5 +72,5 @@ Kaoru: This... is for you and your beautiful, fleeting heart. For helping me.
 Chisato: ...
 Kaoru: Thank you, Chisato.
 Chisato: ... Well, if that's the case, then sure. I'll take it.
-(Black cut)
+(Black transition)
 (Background change)

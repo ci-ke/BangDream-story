@@ -41,7 +41,7 @@ event286-04 第３話: 楽奈とギター
 楽奈: …………
 楽奈の母: アンプに繋いでいいのは、いつになったらだっけ？
 楽奈: ……ちゅうがくせ
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌年の春]
@@ -53,10 +53,10 @@ event286-04 第３話: 楽奈とギター
 楽奈の母: 楽奈、ほら。A組だって！
 楽奈の母: ……あれ？
 楽奈の母: ちょ……楽奈？　楽奈！？
-(Black cut)
+(Black transition)
 (Background change)
 楽奈: はっ、はっ、はっ、はっ……
-(Black cut)
+(Black transition)
 (Background change)
 オーナー: ちょっと楽奈、どうしたんだい？
 楽奈: ギターちょうだい！
@@ -64,12 +64,12 @@ event286-04 第３話: 楽奈とギター
 オーナー: あんた、入学式はどうした！？
 楽奈: はぁ、はぁ……
 楽奈: ……♪
-(White cut)
+(White transition)
 (Background change)
 楽奈: …………
 楽奈: （かっこいい）
 楽奈: （わたしも、やりたい）
-(White cut)
+(White transition)
 (Background change)
 オーナー: だめだよそのギターは。 私が初めて買った――
 楽奈: これがいい

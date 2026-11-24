@@ -9,19 +9,15 @@ Yukina ponders why the audience left during Roselia's show...
 Yukina: ...
 Yukina: (What was it about today's performance that made the audience leave?)
 Yukina: (We're clearly much better than we were before. We've even been overcoming our individual weaknesses... And yet...)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Staff: I don't mean to be rude at all, but were you girls nervous by any chance? I feel like your performance today left a different impression than before...
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Yukina: What exactly... is different...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -33,7 +29,7 @@ Ako: ...
 Yukina: Ako? The count, please.
 Ako: ... Ah, o-okay...!
 Rinko: ...
-(Black cut)
+(Black transition)
 Sayo: ... Time's almost up.
 Yukina: Everyone, be sure to fix your individual problem spots by next rehearsal. Alright, we'll end here. Let's clean up.
 Roselia: Great job today, everyone. Good stuff, guys!
@@ -64,7 +60,7 @@ Rinko: Yukina... san...?
 Lisa: H-huh? I'm sorry, Yukina... Did I miss something...?
 Yukina: I'll be off now...
 Ako: What happened to Yukina-san...?
-(Black cut)
+(Black transition)
 (Background change)
 Yukina: (We have to bring it all back...)
 Yukina: (Our music... Our seriousness...)

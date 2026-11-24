@@ -29,7 +29,7 @@ Anon: Oh, no, she just started playing on her own.... What are we gonna do?
 Soyo: I guess we'll just have to go along with it. Tomori-chan, can you do it?
 Tomori: Uh... yeah...!
 Taki: ... Ah, come on...!
-(Black cut)
+(Black transition)
 Taki: You gotta be kidding me… Playing through our entire repertoire from that point…
 Rana: Is our live show still away?
 Taki: … Huh? Live show?
@@ -51,7 +51,7 @@ Rana: Can I go now?
 Tomori: Ah… Um…
 Taki: ... Sigh.
 Taki: Okay, I'll buy you a parfait... Stay until the end.
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG Cafeteria]
@@ -78,5 +78,5 @@ Taki: We haven't decided on a leader.
 Taki: ... But if we leave it alone, it'll just drag on like this.
 Taki: I want to do this properly... So that we can continue doing this for the rest of our lives.
 Tomori: ... Taki-chan...
-(Black cut)
+(Black transition)
 (Background change)

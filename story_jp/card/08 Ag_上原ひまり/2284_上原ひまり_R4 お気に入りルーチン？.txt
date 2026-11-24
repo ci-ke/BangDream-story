@@ -19,7 +19,7 @@ Gacha phrase: 久しぶりのライブなのに やらないの！？
 ひまり: あ、そのお店ってイートインスペースあるんだっけ？
 蘭: どうだったかな。でも、近くに公園はあったよ
 ひまり: そっか。それじゃあ、買ったらそこで食べよ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [公園]
@@ -73,7 +73,7 @@ Gacha phrase: 久しぶりのライブなのに やらないの！？
 蘭: まったく、メロンパンひとつで大げさなんだから……
 つぐみ: ふふふっ
 ひまり: それじゃあいくよ？ じゃーんけーんぽんっ！
-(Black cut)
+(Black transition)
 (Background change)
 
 

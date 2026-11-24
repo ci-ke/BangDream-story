@@ -39,21 +39,21 @@ LAYER (Rei): What are you talking about? I’ve been saying we need to actually 
 LAYER (Rei): Sigh... fine.
 LAYER (Rei): How about the new song? I’ll play the other members’ parts from the tracks CHU² gave me.
 MASKING (Masuki): Sure.
-(Black cut)
+(Black transition)
 LAYER (Rei): Geez...!
 MASKING (Masuki): (Ah... this is the usual setup. I’m always watching Rei... watching “LAYER’s” back.)
 LAYER (Rei): ――――♪
 MASKING (Masuki): (She’s really mad, huh? I’ve never heard her play like this.)
 MASKING (Masuki): (No wait... it was kind of like this when she challenged President Hayamiya too.)
 MASKING (Masuki): (It’s just the first time she’s ever directed it at me.)
-(White cut)
+(White transition)
 (Background change)
 MASKING (Masuki): (—In the end, I couldn’t even fight her. What’s the point of protecting my pride over the band?)
 MASKING (Masuki): (But you, Rei... you’d probably swallow something like this down and push past it without a problem. You’ve been carrying yourself as RAS’s LAYER, after all.)
 MASKING (Masuki): (Hey, Rei.)
 MASKING (Masuki): (If I get stronger, shine like crazy up on stage, and stand shoulder to shoulder with you again...)
 MASKING (Masuki): (Then let’s have another fight when that time comes.)
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): (I can’t see her, but I can hear the sound. She’s drumming like she’s having the time of her life...)
 LAYER (Rei): (It’s irritating... don’t just go clearing your head on your own.)
@@ -61,10 +61,8 @@ LAYER (Rei): (Is she trying to provoke me? ...Fine, I’ll play along.)
 LAYER (Rei): ――――♪
 LAYER (Rei): (Masuki really pisses me off. I’m this angry right now, and yet the more we play together, the more I get drawn in, totally caught up in it.)
 LAYER (Rei): (Honestly, ever since the beginning, Masuki’s playing has—)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Rei: ! Geez...!
 Masuki: Haha!
@@ -72,6 +70,6 @@ Masuki: (The more I push her, the more her own style comes out. For all her talk
 Rei: (She keeps veering farther and farther away from the direction she was told to go...)
 Rei: (Super provocative, and no one else is keeping up. She really drums however she wants.)
 Rei: (But when I’m playing with her... I can’t help but get fired up too... Her sound—)
-(White cut)
+(White transition)
 (Background change)
 Rei: (It’s crazy fun!)

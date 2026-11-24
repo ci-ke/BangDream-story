@@ -37,7 +37,7 @@ event297-05 第４話: ふたりいる
 燈・立希: ……？
 愛音: モーティスって、Ave Mujicaの芸名でしょ？ え、え？　どういうこと？
 そよ: ……睦ちゃんは今、あの子の中で眠ってるの
-(Black cut)
+(Black transition)
 (Background change)
 
 [SPACE跡地]
@@ -58,7 +58,7 @@ event297-05 第４話: ふたりいる
 モーティス: ！　……かわいい
 楽奈: モーティス、気に入ったって
 モーティス: …………！
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG 非常階段]

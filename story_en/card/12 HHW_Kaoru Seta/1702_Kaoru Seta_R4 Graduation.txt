@@ -21,7 +21,7 @@ Tae: Let's talk guitar again! And please keep being you even in college!
 Saya: Kaoru-san, congratulations on graduating.
 Saya: The first thing that comes to mind when I think of us is that wedding photoshoot.
 Saya: I was nervous the whole time, but I was able to smile thanks to you. Keep on making the people around you smile.
-(Black cut)
+(Black transition)
 (Background change)
 Ran: Seta-san, congratulations on graduating. It feels weird because I've heard more about you from Himari than I have from you personally.
 Ran: I can see why you're well-liked by everyone though. You're unconventional in a lot of ways, but you're a good person who makes everyone smile.
@@ -39,17 +39,17 @@ Himari: I-it's my turn?! O-oh no, I told myself I would smile during this record
 Himari: But anyway, this is for seeing you off, so... Kaoru-senpai, congratulations on your graduation!
 Himari: It's been such a pleasure to go to the same school as you. I'll always keep supporting you...! And I'll send you fan mail again, so please be sure to read it!
 Himari: Kaoru-senpai... I love you! Thank you so much for everything!
-(Black cut)
+(Black transition)
 (Background change)
 Ako: Kaoru, congrats on graduating!
 Ako: I want to be able to strike cool poses and say cool stuff like you do on stage...!
 Ako: Like this...! Judgement of darkness strike you! It is but that...!
-(Black cut)
+(Black transition)
 (Background change)
 Eve: Kaoru-san, congratulations on your graduation!
 Eve: I still remember how touched I was when I visited your uncle's villa, and it reminded me of the scenery in Finland.
 Eve: I will continue to dedicate myself so that I can also show you some wonderful scenery from on stage someday!
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): Kaoru, congrats on graduating. I consider your ability to enchant the crowd from on stage to be top-tier.
 CHU² (Chiyu): Keep honing your performance. That's what suits you the best.
@@ -65,7 +65,7 @@ MASKING (Masuki): So I'd like to say this from my heart... Congrats on graduatin
 PAREO (Reona): Kaoru-san, congratulations on your graduation!
 PAREO (Reona): I have actually recorded videos of your mannerisms and the way you carry yourself on stage to use as references for myself!
 PAREO (Reona): Fufu, I thought I might as well use this opportunity to tell you. I continue to look forward to your future accomplishments♪
-(Black cut)
+(Black transition)
 (Background change)
 Mashiro: K-Kaoru-san, congratulations on your graduation...!
 Mashiro: I felt a little nervous about speaking to you because you've always been surrounded by so many people.
@@ -82,7 +82,7 @@ Toko: Please teach me some guitar pointers again! Promise, okay?
 Rui: Seta-san. Congratulations on your graduation.
 Rui: Thank you very much for what you did when we were aboard that cruiser.
 Rui: Please continue to look after Morfonica.
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: Kaoru, congrats on graduating!
 Kokoro: Hey, what does it feel like to graduate? Does thinking about the future excite you?
@@ -93,7 +93,7 @@ Hagumi: Ehehe, I can't wait to hear what you have to say!
 Misaki: Kaoru-san, congratulations on graduating.
 Misaki: Seeing as I've already come clean to you about so many things... I'm not really sure what to say now...
 Misaki: ... Well, keep doing your best in your own way. It'll feel weird if you don't.
-(White cut)
+(White transition)
 (Background change)
 
 

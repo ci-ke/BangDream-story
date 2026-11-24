@@ -29,8 +29,8 @@ Mashiro: What is it?
 Toko: All those bands at the concert had their own stage costumes, right?
 Toko: Well, I figured we should have some too, so I whipped us up something myself!
 Mashiro & Tsukushi: Wh-what?!
-(Black cut)
-(CG insert: card_normal_908)
+(Black transition)
+(Illustration: card_normal_908)
 Toko: Ta-dah~! Well, what do you think of our brand new stage outfits?!
 Tsukushi: Huh?! You made this amazing outfit yourself?!
 Rui: It seems very well-made and comfortable.
@@ -40,7 +40,7 @@ Mashiro: A professional?
 Toko: Ah, did I never tell you guys? My family has been running a kimono shop for generations.
 Toko: I know a lot of people in the apparel industry, so I've even started my own brand as a hobby.
 Toko: Which is why I decided to make our stage costumes!
-(Black cut)
+(Black transition)
 (Background change)
 Mashiro: ...
 Nanami: Shiro-chan, are you in there? You're freezing up again~!

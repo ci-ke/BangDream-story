@@ -41,7 +41,7 @@ Arisa: Phew, that's a relief...I-I mean... I take that back!
 Arisa: Okay, so I got wrapped up in the excitement there a bit, but who made you quiz master?!
 Tae: And now for the next question. There are 10 questions in total. Good luck!
 Arisa: And who said I'd be a contestant in this little game?!
-(Black cut)
+(Black transition)
 Tae: ... Arisa, you got a perfect score! Unbelievable!
 Rimi: Ahaha... Arisa-chan, you sure are smart!
 Arisa: Come on, these are just general facts. Anybody with even a smidgen of animal-related knowledge could answer these.
@@ -72,7 +72,7 @@ Tae: I didn't think to bring an umbrella, so I'm stuck waiting under this awning
 Marina: Nope! We're on our break now! Not much we can do without umbrellas, though.
 Tae: I see... If you don't mind, perhaps we can pass the time together until the storm passes?
 Marina: Fufu, you bet! Sitting alone in this downpour would be a bit boring!
-(Black cut)
+(Black transition)
 Tae: I haven't seen rain like this for a while... And it came out of nowhere, too. The sun was out in full force this morning.
 Tae: Yeah, that's true. It's a good thing that the rain held off until today, or it would've ruined everything...
 Tae: Mhm, I meant our beach trip. Sun and sand go together, after all.
@@ -89,7 +89,7 @@ Tae: ... You've got that right.  I didn't know she had that side to her. It was 
 Tae: The watermelon itself was also quite good.  It sure was a lot of fun.
 Marina: It really was~. I'm glad I was chosen to be an event judge.  ... Oh, I brought you back a little souvenir, {{userName}}-san!  I'll give it to you later, okay?
 Tae: Ah, so did I. I'll be sure to bring it with me the next time I go to the studio.
-(Black cut)
+(Black transition)
 (Background change)
 Tae: ... Oh good, the sun's back out.
 Tae: Thank you very much for spending the afternoon with me. Please look forward to your souvenir. I hope you'll like it.

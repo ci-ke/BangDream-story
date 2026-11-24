@@ -25,9 +25,9 @@ Gacha phrase: とっても……嬉しいです
 リサ: 燐子、このあとパーティの用意してあるから、楽しみにしててね！ と、その前に……記念写真、撮っておこ！ ほら燐子、こっちむいて！　ほらほら～もっと笑って！
 燐子: こ、こうですか……？
 リサ: うんうん！　すっごくいい感じ！ それじゃあいくよ～。 はい、チーズ☆
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 
 

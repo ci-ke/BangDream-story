@@ -25,7 +25,7 @@ remakestory-19 第１９話: ポピパのお手伝い
 沙綾: 今日ってバイトの日じゃないよね？　何かあったの？
 たえ: それが、スタッフが全員インフルエンザで倒れたって……
 香澄・有咲・りみ・沙綾: ええーーっ！！
-(Black cut)
+(Black transition)
 (Background change)
 
 [SPACE ロビー]
@@ -44,7 +44,7 @@ remakestory-19 第１９話: ポピパのお手伝い
 たえ: オーナー
 オーナー: ……今日だけ頼むよ
 香澄: はい！　がんばります！
-(Black cut)
+(Black transition)
 (Background change)
 
 [SPACE 楽屋]
@@ -66,7 +66,7 @@ remakestory-19 第１９話: ポピパのお手伝い
 有咲: オーナーこええ……
 りみ: 真面目にやろっか
 沙綾: そういえば、おたえの姿が見えないけど……？
-(Black cut)
+(Black transition)
 (Background change)
 
 [SPACE ロビー]

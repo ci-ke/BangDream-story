@@ -8,7 +8,7 @@ The day of Cross×Point Fes. The morning air was biting cold.
 
 Hina: Brr~, it's cold...! My nose is all tingly...!
 Hina: Today's finally the day...!
-(Black cut)
+(Black transition)
 (Background change)
 Sayo: Cold...!
 Sayo: Hina, close the window. We turned the heat on, so you're just wasting it.
@@ -23,7 +23,7 @@ Hina: ...Hey, Sis.
 Sayo: Mm?
 Hina: Today's gonna be fun!
 Sayo: ...Yes.
-(Black cut)
+(Black transition)
 (Background change)
 
 ["Cross×Point Fes." - Dressing Room]
@@ -43,7 +43,7 @@ Aya: But Hina-chan, was that okay? Weren't there more things you wanted to talk 
 Hina: It's fine! We already talked this morning.
 Hina: Now all we have to do is step onstage.
 Chisato: Right... Then let's get ready too.
-(Black cut)
+(Black transition)
 (Background change)
 Staff: Roselia, one minute until showtime!
 Ako: Okaaay!
@@ -54,14 +54,14 @@ Sayo: Hah...
 Yukina: ...Sayo.
 Sayo: No problem.
 Yukina: Then let's go.
-(White cut)
+(White transition)
 (Background change)
 Sayo: ...
 Sayo: (I imagined it so many times... what it would feel like when a dream I'd had for years finally came true.)
 Sayo: (I thought I'd be overwhelmed, fulfilled... maybe even cry from happiness.)
 Sayo: (But now that the moment is here, I finally understand. What I'm feeling is...)
 Sayo: (Nothing but pure, crystal-clear transparency.)
-(Black cut)
+(Black transition)
 (Background change)
 Hina: It's starting...!
 Eve: Whew, the cheering's incredible just from their entrance!
@@ -78,7 +78,7 @@ Hina: Guitar really is so much fun...! Ahh, I wanna play again soon...!
 Eve: Hina-san, let's give it everything we've got too!
 Hina: Yeah! Let's have just as much fun as that... No, way, way, waaaaaay more!
 All: ...!
-(Black cut)
+(Black transition)
 Aya: Thank you so much for that huge cheer! Our next song will be our last!
 Aya: Wave your hands up high and have fun until the very end-!
 Hina: ...♪
@@ -91,7 +91,7 @@ Sayo: Come to think of it, you once said Hina’s sound was like a marbled patte
 Rinko: Yes... What do you think Hina-san’s sound is like today...?
 Sayo: Well...
 Sayo: ...It’s the most vivid and dazzling it’s ever been.
-(White cut)
+(White transition)
 (Background change)
 Hina: Pant... pant... That was so fuuuun!
 Hina: Hey, the crowd was totally fired up today, right?! Even I got super pumped~!

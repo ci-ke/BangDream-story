@@ -9,10 +9,10 @@ Tae: Let's go, Rei.
 LAYER (Rei): Hana-chan? What do you mean go? And where?
 Tae: On stage. Everyone's waiting for our encore.
 LAYER (Rei): Wait...! What's going on...?!
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): Oh, it was a dream...
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Hours Later]
@@ -48,7 +48,7 @@ LAYER (Rei): Yeah. I was in the singing class, and Hana-chan was in the guitar c
 Arisa: You were... crying?
 LAYER (Rei): I was. My classmates said the way I sang was weird because I didn't sound like a kid.
 LAYER (Rei): It made me really sad because I loved singing. Singing at the music school stopped being fun, so I'd cry at this nearby park...
-(Black cut)
+(Black transition)
 (Background change)
 
 [About 7 Years Ago...]
@@ -76,7 +76,7 @@ Tae: ... Oh~, it's not bad. You should try it too. Anyway, bye~.
 Arisa: ...
 Arisa: Wh-what was that... girl...? There's no way hot melon cider would be good...
 Arisa: Ew... It's awful... I knew it...
-(Black cut)
+(Black transition)
 (Background change)
 Arisa: So that was you, huh...? I remember now.
 Tae: Oh~. I had no idea we'd known each other since we were kids!

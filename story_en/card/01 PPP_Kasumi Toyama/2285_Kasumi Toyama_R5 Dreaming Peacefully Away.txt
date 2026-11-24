@@ -26,7 +26,7 @@ Saya: Fufu, I just thought you were adorable.
 Rimi: Yeah, I was thinking that too.
 Arisa: Gah- Quit looking at me like that! Now stop being weird and practice!
 Kasumi: Okay! All right, then... Next song, here we go~!!
-(Black cut)
+(Black transition)
 Kasumi: Nnngh~! We played a ton, didn't we~~~?!
 Arisa: Wow, it's gotten pretty late. Let's call it here for today.
 Rimi: Yeah... I still wanna play more together, but...
@@ -87,7 +87,7 @@ Kasumi: Fufuun! I'd never smelled this one before!
 Rimi: I wonder what kind it is. I'm so excited~
 Kasumi: Standing around out here is kinda awkward, so c'mon, hurry and get inside~
 Arisa: This isn't your house... Jeez.
-(Black cut)
+(Black transition)
 (Background change)
 Tae: Phew... I'm full.
 Kasumi: That cheese and bacon bread earlier was sooo good~! I could've eaten a bunch!
@@ -106,7 +106,7 @@ Tae: Yeah, okay, let's clear the table... Then we gotta figure out how to lay ou
 Rimi: If we line them up normally, they might not all fit... So maybe mix vertical and horizontal...?
 Kasumi: Whoa, it's like a puzzle! I wanna be in the middle~!
 Arisa: Help out first, Kasumi! Umm... how about like this...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Hours Later]
@@ -125,7 +125,7 @@ Arisa: Rimi, you got old real fast there.
 Rimi: Huh?! No way?!
 Kasumi, Arisa, Saya & Tae: A-hahahaha!!
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 Saya: -Rimi-rin, Kasumi. It's morning already~
 Kasumi: Mmm... mmmgh...

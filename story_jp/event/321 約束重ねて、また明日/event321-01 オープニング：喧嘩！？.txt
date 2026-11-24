@@ -56,5 +56,5 @@ event321-01 オープニング: 喧嘩！？
 香澄: え？
 有咲: ～～～っ！ もういい、知らん！
 香澄: あ、有咲ぁ～～～！
-(Black cut)
+(Black transition)
 (Background change)

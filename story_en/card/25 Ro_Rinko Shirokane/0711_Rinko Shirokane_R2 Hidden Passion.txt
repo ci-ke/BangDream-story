@@ -10,7 +10,7 @@ Skill name: Power to Fight Back
 
 Lisa: Whoops, did I get here too early? Well, as everyone knows, you gain the most ground when you're motivated! I'll just go ahead and get started first.
 Lisa: Huh? What's this? The room's already been signed into. Looks like someone got here before me...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]

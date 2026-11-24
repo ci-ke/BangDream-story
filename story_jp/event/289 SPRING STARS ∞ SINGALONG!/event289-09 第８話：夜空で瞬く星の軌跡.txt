@@ -6,7 +6,7 @@ event289-09 第８話: 夜空で瞬く星の軌跡
 
 香澄: ――……！
 有咲: 香澄ー、そろそろ時間だぞ
-(Black cut)
+(Black transition)
 (Background change)
 香澄: はーい
 有咲: 絶対話聞いてねーな…… おい、そろそろ出番なんだから――
@@ -59,7 +59,7 @@ event289-09 第８話: 夜空で瞬く星の軌跡
 まりな: Poppin’Partyのみんな、準備できてる？ そろそろステージへお願いします！
 香澄: よーし、それじゃあ行こう！
 Poppin’Party: ポピパ！　ピポパ！　ポピパパピポパ～～！
-(White cut)
+(White transition)
 (Background change)
 香澄: 皆さ～～ん、こんばんはーーーー！！ 私たち～……
 Poppin’Party: Poppin’Partyです！
@@ -76,7 +76,7 @@ Poppin’Party: Poppin’Partyです！
 千聖: （でも、ポピパの演奏を聴いていると、 心臓の鼓動が速くなって体を動かさずにはいられないような…… そんな感覚になるわ）
 千聖: （何かが始まる予感に胸が震える時と同じ、あの感覚）
 観客: わああああ！！
-(White cut)
+(White transition)
 香澄: はぁ……はぁ…… 大きな声援、ありがとうございまーす！
 観客: わあああ……！
 香澄: 今日のライブ本っ当に楽しくて、ずっとずっとやりたいけど…… 次が、最後の曲です……！
@@ -93,9 +93,9 @@ Poppin’Party: Poppin’Partyです！
 香澄: ――音楽に乗せて、あの星空の向こうまで！
 観客: わあああああああ！！！
 燈: …………
-(Black cut)
+(Black transition)
 (Background change)
 燈: （違う色の、たくさんの星）
 燈: （同じ空で輝いてる）
-(White cut)
+(White transition)
 (Background change)

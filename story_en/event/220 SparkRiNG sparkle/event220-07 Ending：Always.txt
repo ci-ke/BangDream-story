@@ -23,18 +23,14 @@ Tae: That was some great emceeing, Arisa!
 Arisa: S-sure... Hey, guys! Last song, remember?
 Kasumi: Oh, right! Okay then, please enjoy our last song!
 Arisa: ...
-(Black cut)
-
-(Memory cut-in)
-
+(Black transition)
+(Flashback in)
 Arisa: Poppin'Party will always be Poppin'Party!
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Arisa: (I... I did say it properly just now... Right...?)
-(Black cut)
+(Black transition)
 (Background change)
 
 [After The Concert]
@@ -68,24 +64,20 @@ Kasumi: Ah~! That hit the spot~...! Oh, Hagu! Hey~, Hagu~!
 Arisa: H-hey, Kasumi! You'll spill your juice if you run!
 Arisa: ... Fine, ignore me. Sheesh...
 Arisa: ...
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Arisa: Poppin'Party will always be Poppin'Party!
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Arisa: (... Right, guys...?)
 Arisa: (... Our next show will also be amazing, won't it? This is probably just me overthinking things...!)
 Kasumi: Ahahaha! That was Oddie's voice, wasn't it, O-Tae?
 Tae: Nuh-uh. Listen good. I'll do it again.
 Kasumi: Hey, Arisa, you listen too, will you? It has to be Oddie!
 Arisa: ... Oh, fine~. Lemme hear it~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]
@@ -102,5 +94,5 @@ Yukina: ... By the way, Hanazono-san. There's something I would like to discuss 
 Tae: Discuss? What is it?
 Yukina: ... Do you have any interest in being a studio musician?
 Tae: Huh...?
-(Black cut)
+(Black transition)
 (Background change)

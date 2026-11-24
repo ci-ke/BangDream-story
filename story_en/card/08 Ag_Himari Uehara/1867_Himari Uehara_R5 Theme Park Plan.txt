@@ -43,7 +43,7 @@ Ran: ... Doesn't she know we'd still go even without these conditions?
 Tsugumi: Yes, based on what she's told us, it does sound pretty interesting.
 Tomoe: Well, all this motivation she has right now will likely help make our show better. Sounds like a win-win to me.
 Moca: I, for one, can't wait to find out how Hii-chan's little proposal will play out for her during our next show~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Week]
@@ -73,7 +73,7 @@ Himari: This is for real, right?! No takebacks?!
 Ran: No takebacks.
 Himari: Aww...
 Himari: You guys are the best~...!
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -91,7 +91,7 @@ Himari: So long as we stick to it, we should have the best day ever...!
 Ran: You actually made a plan...?
 Tomoe: You must be really excited about this, Himari.
 Himari: Alright, let's go!
-(Black cut)
+(Black transition)
 Himari: Phew~! Ride number ten has now been completed~!
 Tsugumi: Thanks to your plan, Himari-chan, we've been able to try out so many rides that we skipped over last year.
 Moca: I have to say, it's rare to see a plan of yours going so smoothly~.
@@ -112,19 +112,19 @@ Moca: Come on, Hii-chan, let's go line up~.
 Himari: Wh-whoa! You want me to go so badly that you're pushing me? A-are you really sure about this though...?
 Tsugumi: Yes, and don't worry, I'm sure time will fly while we're chatting. It looks like that's the end of the line.
 Himari: Guys... Thanks so much~...!
-(Black cut)
+(Black transition)
 Himari: By the way, how did you do on the quiz the other day? I... kinda bombed it...
 Tsugumi: Fufu, maybe we can review everything together then.
-(Black cut)
+(Black transition)
 Himari: I put a lot of thought into figuring out ways to avoid messing up my parts...
 Tomoe: Then I guess we won't be seeing you mess up next time either~.
-(Black cut)
+(Black transition)
 Himari: Once we finish this ride, let's go grab some of those limited-time park snacks!
 Moca: Ohhh~. Limited-time... What an alluring ring~.
-(Black cut)
+(Black transition)
 Himari: Oh yeah, about our outfits... I've been thinking it might be fun to have you wear something more cutesy during our shows~!
 Ran: Huh? Why me? Why don't you just wear it instead?
-(Black cut)
+(Black transition)
 Himari: And then... Hm?
 Staff: Next group, please. How many people?
 Tomoe: Five. We've made pretty good progress. I think we should be able to get on soon.
@@ -138,7 +138,7 @@ Ran: True. You never ran out.
 Himari: R-really... Ehehe, well, thanks for being willing to tough it out.
 Staff: Will the next group of five please come this way!
 Himari: Oh, looks like our turn's here! Let's go!
-(Black cut)
+(Black transition)
 Himari: That was amazing~!
 Ran: Yeah... I think it even managed to outdo everything I'd heard about it.
 Tsugumi: The starry sky at the end was so pretty too.
@@ -150,5 +150,5 @@ Himari: But once the ride started, it was super fun, and I felt so glad we got t
 Himari: We may not have been on the ride for long, but the fun I had will be with me forever as a memory!
 Himari: Alright! There are still so many things that I want to do!
 Himari: I'm so making a ton of unforgettable memories!
-(White cut)
+(White transition)
 (Background change)

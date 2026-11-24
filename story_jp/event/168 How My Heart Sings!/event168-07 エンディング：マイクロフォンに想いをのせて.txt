@@ -14,7 +14,7 @@ event168-07 エンディング: マイクロフォンに想いをのせて
 香澄: ……！ じゃあ、りみりん！　いつものやつ、お願いっ！
 りみ: うん……！ ……みんな、いくよ！
 Poppin'Party: ポピパ！　ピポパ！　ポピパパピポパー！
-(White cut)
+(White transition)
 (Background change)
 
 [CiRCLE ステージ]
@@ -23,7 +23,7 @@ Poppin'Party: ポピパ！　ピポパ！　ポピパパピポパー！
 りみ: （大丈夫、きっとできる……！ みんなに手伝ってもらったんだから、きっと……！）
 香澄: （りみりん……がんばって……！）
 りみ: 最初の曲、『Dreamers Go!』
-(Black cut)
+(Black transition)
 りみ: はぁ……はぁ…… ４曲目、『ミライトレイン』でした！ 聴いてくれてありがとうございますっ！
 沙綾: （いいよりみりん、ここまでつっかえずに言えてる……！ ）
 たえ: （声も出てるし、ちゃんと前も向けてる）
@@ -70,6 +70,6 @@ Poppin'Party: ポピパ！　ピポパ！　ポピパパピポパー！
 Poppin'Party: Poppin'Partyです！！
 りみ: それじゃあ、最後の曲！ 新曲です！
 りみ: ……っ
-(White cut)
+(White transition)
 りみ: みんな、声を出して、いこーっ！
-(White cut)
+(White transition)

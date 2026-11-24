@@ -22,7 +22,7 @@ Himari: Well, guess I’ll just sit and chill for a bit.
 Himari: Man, I rushed here thinking I was late~.
 Himari: If Tomoe finds out, she’s totally gonna tease me. “You were that excited to hang out~!?” or something.
 Himari: I wish Ran and the others could’ve come too...
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Earlier]
@@ -33,24 +33,16 @@ Ran: ...A shopping mall?
 Himari: Yeah! You’ve gotta take the train to get there, but it’s about to have its grand opening!
 Himari: They’ve got a ton of stores, and there’s a special event going on for the opening!
 Himari: So I was thinking, wouldn’t it be fun if we all went together on our day off?
-
-(Memory cut-in)
-
+(Flashback in)
 Himari: (There were so many things I wanted to check out—I just thought it'd be super fun if we all went together.)
-
-(Memory cut-out)
-
+(Flashback out)
 Ran: This weekend...? Nah, I’ve got family stuff.
 Moca: Me too~ I’m working both Saturday and Sunday~.
 Tsugumi: Me too. I have to help out at the shop this weekend...
 Himari: Eh~! I see, that’s such a bummer...
-
-(Memory cut-in)
-
+(Flashback in)
 Himari: (The grand opening event was only on the first day off, so when I was told they couldn’t go, I remember feeling so disappointed.)
-
-(Memory cut-out)
-
+(Flashback out)
 Tomoe: I’m free this weekend.
 Himari: Wait, really!?
 Ran: Then you two should just go! Tell us all about it next week.
@@ -59,13 +51,9 @@ Moca: There are tons of shops there, right~? Then you two should go scout it out
 Tsugumi: Yeah, I’m not sure if we could make it through everything in just one trip, so next time I’d love for you to share your recommendations, Himari-chan.
 Ran: Exactly. We can always go together another time.
 Himari: You guys...
-
-(Memory cut-in)
-
+(Flashback in)
 Himari: (I could tell they were saying that so I wouldn’t feel bad, and it made me really happy.)
-
-(Memory cut-out)
-
+(Flashback out)
 Tomoe: It’s settled then. Let’s hit up that mall this weekend!
 Himari: Yeah!
 Moca: Oh~ I just looked up the shopping mall, and sure enough, like you said, Hii-chan, there are tons of shops~.
@@ -74,20 +62,20 @@ Tsugumi: Whoa, you’re right. With this many options, it’d be hard to decide 
 Ran: Himari, don’t overeat just ‘cause we’re not around.
 Tomoe: Haha, I’ll keep an eye on her!
 Himari: Jeez~! I won’t do that~!
-(Black cut)
+(Black transition)
 (Background change)
 Himari: (...Okay, I say that, but I just know I’ll end up buying all kinds of stuff thinking we can share it...)
 Himari: (If I do, Tomoe’s definitely gonna tease me~!)
 Himari: (...Alright. Today I’m going to be classy. Elegant. Refined...)
 Himari: (Yes! Like one of those Tsukinomori girls! All graceful and smiling like, “Good day to you.”...)
 Tomoe: ...What are you doing, Himari?
-(White cut)
+(White transition)
 (Background change)
 Himari: Huh?
 Tomoe: You’ve been making like, a hundred different faces over there.
 Himari: T-Tomoe!? Were you watching me the whole time!?
 Himari: Why didn’t you say something~!?
-(White cut)
+(White transition)
 (Background change)
 Tomoe: I was about to, but you looked like you were having fun. What were you doing?
 Himari: Well, that’s~... a secret! A total secret!
@@ -149,5 +137,5 @@ Tomoe: Alright, it’s a plan then!
 Himari: Thanks, Tomoe.
 Tomoe: Don’t mention it. We’re pals, aren’t we?
 Himari: …Ehehe.
-(White cut)
+(White transition)
 (Background change)

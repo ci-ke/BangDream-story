@@ -9,7 +9,7 @@ LOCK has plans to go shopping with MASKING, when somebody appears while she's do
 LOCK (Rokka): It's my day off, but I woke up early out of habit... I guess I can clean the baths ahead of time and text Masuki-san afterward to see when she plans to come...
 MASKING (Masuki): LOCK, you there~?
 LOCK (Rokka): Huh? This voice... M-Masuki-san?!
-(Black cut)
+(Black transition)
 MASKING (Masuki): Yo. Mornings are still pretty cold, huh?
 LOCK (Rokka): Good morning... Wait, it's not even seven yet. Aren't we supposed to be going shopping later?
 MASKING (Masuki): You're the one who wanted to spend as much time together as possible, right?
@@ -18,7 +18,7 @@ MASKING (Masuki): Let's go clean the baths then. You said you do it every day, d
 LOCK (Rokka): What?! No, no! Cleaning them in the morning is my job.
 MASKING (Masuki): C'mon, we're friends, aren't we? This place have a back door employee entrance?
 LOCK (Rokka): M-Masuki-san, hold on~!
-(Black cut)
+(Black transition)
 MASKING (Masuki): Man, that was rough~...! I had no idea cleanin' was such hard work. My arms are stiff.
 LOCK (Rokka): It's because you were cleaning so hard. There was no need to use so much strength~.
 MASKING (Masuki): Wish you'd told me earlier. My fingertips are still throbbin'.
@@ -32,7 +32,7 @@ MASKING (Masuki): ... Hm, wait a second. Don't they have a movie theater that op
 LOCK (Rokka): They do? Movies are usually about two hours long, so that'd be perfect!
 LOCK (Rokka): Let's see... There are two movies we should be able to get to in time for the show.
 MASKING (Masuki): Nice! I've been wantin' to see this one! Crud, we gotta hurry or else we won't make it! Hurry up, LOCK!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall - Movie Theater]
@@ -62,7 +62,7 @@ LOCK (Rokka): Fufufu, no wonder you're smiling right now.
 Announcer: Customers with tickets for "The Rabbits - The Miracle of Starry Hill," showing at screen two, should proceed to the entrance.
 MASKING (Masuki): Crud, the movie's startin'. Let's go grab those tickets.
 LOCK (Rokka): O-okay! Uhhh, my wallet, my wallet~!
-(Black cut)
+(Black transition)
 MASKING (Masuki): Man~, I can't believe it... The movie made me cry a river...
 LOCK (Rokka): Yes~... It was so amazing~...
 MASKING (Masuki): You ended up cryin' even more than me...

@@ -10,7 +10,7 @@ Aya: A hiatus, huh...?
 Aya: (We took a similar break when we first formed our band, but we still kept practicing together...)
 Aya: (And now we can't even do that...)
 Aya: What should we do...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency - Rehearsal Studio]
@@ -42,25 +42,21 @@ Aya: Bushido...?
 Eve: When our fans were fighting, they were able to understand how we felt because we told them!
 Eve: A-and... That's right! Ayumi-san! Aya-san, remember what Ayumi-san told you!
 Aya: What she told me...? Ah!
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Ayumi: Don't worry. I know you can do it, Aya-chan. Do you know why...?
 Ayumi: Because you never get discouraged, and you never give up...
 Aya: And I always smile! I promise I'll become an even greater idol than you!!
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Eve: The Aya-san I know never gets discouraged and never gives up... Don't ever let that change!!
 Eve: Stay true to yourself, and be the wonderful shining Aya-san I've grown to love...!
 Aya: I see... Eve-chan, thank you. I remember now. I wanted to become an idol.
 Aya: To stay true to myself and become a sparkling idol just like Ayumi-san... That's my dream.
-(White cut)
-(CG insert: card_normal_455)
+(White transition)
+(Illustration: card_normal_455)
 Eve: Aya-san...!
 Aya: I want Pastel＊Palettes to keep going.  I want to do it together, the five of us. No, we will do it together!
 Eve: Ooo~, Aya-san... Thank goodness. I was worried I might end up all alone again...
@@ -68,7 +64,7 @@ Aya: Eve-chan, I'm sorry. I didn't mean to upset you... I wasn't being myself, w
 Eve: ... When I was a model, I was always working by myself. It was so lonely.
 Eve: If I was having trouble with something, I had no one to confide in. And if something good happened, I couldn't share it with anyone.
 Eve: With no one to feel the same way I did, I felt so alone.
-(White cut)
+(White transition)
 (Background change)
 Aya: Well, now you have us! Good or bad, we'll get through it. All five of us.
 Aya: Eve-chan. Let's tell the others what we just talked about. We'll let them know we want to continue Pastel＊Palettes.

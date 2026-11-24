@@ -24,7 +24,7 @@ Toko: My habits...? What do you mean?
 Sayo: I am referring to your inability to keep your fingers in a proper position and the unnecessary amount of power you put into your arms.
 Sayo: If we could identify those habits, we would be able to offer you advice for fixing them...
 Toko: Seriously?! I had no idea! I thought I was playing normally~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [After Practice]
@@ -43,21 +43,21 @@ Misaki: She hasn't noticed us at all... Hey~, Kirigaya-san.
 Toko: ...? Ah, Misaki-san! And Kaoru-san too!
 Kaoru: Greetings, Toko-chan. Why does sorrow cloud your face so? Is your heart troubled?
 Toko: Actually, yeah. You see...
-(Black cut)
+(Black transition)
 Kaoru: So the chains of your habits are keeping you from the perfection you so deeply desire...
 Toko: Yeah~! And I have no idea what to do...
 Kaoru: Hmm, would you allow me to offer you my assistance?
 Toko: Huh? Does that mean you'll help me out...?
 Kaoru: Indeed, I shall. As a fellow guitarist, I am certain there is much wisdom I will be able to bestow upon you.
 Toko: Wow~! You're so awesome, Kaoru-san! Thanks so much!
-(Black cut)
+(Black transition)
 Toko: This is the sheet music, and this is the part I'm having trouble with...
 Kaoru: I see... You did mention the cause was your habits. Might I suggest playing this section... fleetingly?
 Toko: Fleetingly...? Oh~, Fleetingly... Gotcha. Fleetingly, huh...?
 Toko: Wait, what's playing fleetingly like?!
 Misaki: ... Kaoru-san, if you've got an idea, it'd be faster if you just showed her by playing.
 Kaoru: Fufu, as the Great Bard himself once said, action is eloquence. And act I shall.
-(Black cut)
+(Black transition)
 Kaoru: Well?
 Toko: Oh~! That was so awesome! I've never seen anyone spin around so much!
 Kaoru: A fleeting turn, was it not? It is a favorite among my little kittens.
@@ -69,7 +69,7 @@ Misaki: It still seemed like a bit much.
 Toko: Ahaha! I kinda know what you mean! I also find myself moving to the beat when I'm playing!
 Toko: I can't believe you can move around and play properly at the same time, Kaoru-san!
 Kaoru: With a little practice, I am sure that you too will be able to do so. Now then, why don't we start from the beginning?
-(Black cut)
+(Black transition)
 Toko: Huff... Puff... This is harder than it looks...
 Kaoru: Fufu, you are doing splendidly. Your performance of the parts I demonstrated are most fleeting.
 Toko: Ahaha, sweet! And thanks, Misaki-san!

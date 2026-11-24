@@ -15,7 +15,7 @@ Tae: Yes! Then let’s get fast food! They’ve got a new limited-time burger st
 Arisa: You don’t have to rush like that, it’s not like I’m gonna run away.
 Arisa: (Could it be that O-Tae... is still hung up on what happened earlier?)
 Arisa: Okay, okay. Just calm down—if you trip, it’ll be dangerous.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Fast Food Store]
@@ -34,7 +34,7 @@ Arisa: Ah... so I really did make you worry. Sorry.
 Tae: No, it’s fine.
 Arisa: ...Hey. About what I said earlier—the stuff I’ve been thinking about. Would you mind listening after this?
 Tae: Yeah, of course.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]

@@ -8,15 +8,11 @@ event187-07 エンディング: Revive
 
 ロック (六花): （ど、どうしよう…… 会場がありえんくらいシーンとしとった……）
 ロック (六花): （私……結局なにも変えられなかったんだ……）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 チュチュ (ちゆ): RASは今日限りで解散するわ……
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 ロック (六花): うぅっ……！
 チュチュ (ちゆ): ………………ぷっ
 一同: あはははははははははははっ！！
@@ -48,7 +44,7 @@ event187-07 エンディング: Revive
 パレオ (令王那): でもさっきのロックさんはヒーローみたいでしたよ
 レイヤ (レイ): それじゃあ今は泣き虫のヒーロー……かな？
 ロック (六花): うぅ～、ほんとによかったですぅ～～……っ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [神社]
@@ -101,5 +97,5 @@ event187-07 エンディング: Revive
 ロック (六花): どうしました、ますきさん？
 マスキング (ますき): やっぱさ……RASはこうだよな
 ロック (六花): はいっ！！
-(Black cut)
+(Black transition)
 (Background change)

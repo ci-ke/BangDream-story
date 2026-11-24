@@ -40,7 +40,7 @@ Toko: Ahaha, Rui's already trying to start a fight with you! This is hilarious!
 Rui: Sayo-san, why do you always send the troublesome ones to me?
 Sayo: Because I trust you the most. Ran is an inexperienced devil hunter. You have done well helping Toko improve, so I know I can rely on you.
 Rui: ... If that is the case, then...
-(Black cut)
+(Black transition)
 Toko: Boy~, I sure am glad you came, Ran~. As you can see, Rui's got zero social skills and is a total drag to be around~.
 Ran: ...
 Toko: Did Sayo-san say you were hunting devils by yourself? Why alone? When did you start devil hunting? Wait, what kinda powers do you have?
@@ -55,7 +55,7 @@ Toko: Huh? What's up?
 Ran: ... There's a devil over there...!
 Toko: Ah, no fair! I'm gonna take it down first!
 Rui: Stop, you two! You must wait for my orders...
-(Black cut)
+(Black transition)
 Girl Downtown (Hagumi): Wh-what are we gonna do~?! The devil is gonna eat all the shop's croquettes~!
 Girl's Friend (Kanon): Fueee~...! The croquettes are important, but we need to run away...!
 Girl Downtown (Hagumi): I'm sorry! The croquettes were so good that I started humming...!
@@ -80,4 +80,4 @@ Girl Downtown (Hagumi): Good luck, you two~! The devil already looks like it's r
 Girl's Friend (Kanon): Both of you, please do your best! Only a little more, and you'll beat the devil!
 Toko & Ran: Ahhh~!
 Rui: ... Those two are incomprehensible...
-(Black cut)
+(Black transition)

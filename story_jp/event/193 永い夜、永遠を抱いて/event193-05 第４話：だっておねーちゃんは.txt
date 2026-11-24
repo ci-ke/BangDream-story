@@ -18,7 +18,7 @@ event193-05 第４話: だっておねーちゃんは
 あこ: それだけみんな、ライブが待ちきれないってことだよ！ このままライブハウスに向かっちゃお〜！
 あこ: ……紗夜さん、今日はめいっぱい楽しみましょうね！
 紗夜: はい
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE ステージ]
@@ -38,7 +38,7 @@ event193-05 第４話: だっておねーちゃんは
 蘭: ――Afterglowでした。ありがとうございました！
 あこ: わ〜〜〜〜！！ おねーちゃん、カッコいい〜〜！！
 紗夜: …………
-(Black cut)
+(Black transition)
 (Background change)
 
 [楽屋]
@@ -72,5 +72,5 @@ event193-05 第４話: だっておねーちゃんは
 巴: でも、そうだな。 そういうあこがいるから、アタシもアタシらしくいられる
 紗夜: …………
 紗夜: （永遠の、ライバル……）
-(Black cut)
+(Black transition)
 (Background change)

@@ -19,7 +19,7 @@ Kasumi: Ooh~, them... It's so obvious who they are.
 Moca: These monsters are most fickle~. There is no telling where they may be wandering about. You must keep a vigilant eye~.
 Ako: Very well! I, Demon Princess Ako, shall use the dark powers of my evil eye to... uhhh... discover the monsters... with a bang!
 Moca: Mmhmm, good luck with a bang~.
-(Black cut)
+(Black transition)
 Ako: Hmm, they're so hard to find. I wonder where Sis and Ran-chan are.
 LOCK (Rokka): We've checked most of the classrooms, but we still haven't been able to find them.
 MASKING (Masuki): You'd figure they'd be easy to spot because of the way they're dressed. They hidin' somewhere or somethin'?
@@ -30,7 +30,7 @@ Kasumi: Yeah! It feels like we've really wandered into a town on Halloween!
 MASKING (Masuki): And those two are supposed to be wandering around this town.
 LOCK (Rokka): Hmm, I wonder where Ran-senpai and Tomoe-senpai are likely to be.
 Ako: If I were Sis and her friends, where would I go...? Ah! I think I got it!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Roof]

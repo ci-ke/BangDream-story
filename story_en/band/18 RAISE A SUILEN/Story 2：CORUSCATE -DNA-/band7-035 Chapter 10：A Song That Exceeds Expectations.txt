@@ -16,7 +16,7 @@ CHU² (Chiyu): Why...?
 (Background change)
 (Background change)
 CHU² (Chiyu): ... Sniff...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]
@@ -40,7 +40,7 @@ MASKING (Masuki): Ah, I've got an idea then. I want all the pent-up energy to be
 MASKING (Masuki): You know, like that thing CHU²'s always sayin' about sharpenin' the emotion of the moment.
 LOCK (Rokka): There's also something I'd like to try out. It's about the interlude-
 LAYER (Rei): S-slow down, guys! We just started...!
-(Black cut)
+(Black transition)
 LAYER (Rei): Sigh~, why don't we take a break now?
 MASKING (Masuki): It's goin' pretty smoothly, huh? Been a while since I've felt this good playin' the drums. Anyway, I'm gonna go grab a drink.
 PAREO (Reona): A moment, please. I would like to accompany you~♪
@@ -59,14 +59,14 @@ LOCK (Rokka): This is mighty amazing!
 LAYER (Rei): L-LOCK~! Do you have any idea how nervous you just made me~?
 LOCK (Rokka): These lyrics are incredible. How did you come up with these phrases...?!
 LAYER (Rei): To be honest... I'm not really sure myself. They just sort of came to me when I was thinking of CHU².
-(White cut)
-(CG insert: card_normal_1377)
+(White transition)
+(Illustration: card_normal_1377)
 LOCK (Rokka): I see~. That must be because of what's been engraved, right?
 LAYER (Rei): Sorry?
 LOCK (Rokka): What you said before. About how our time in RAS has been engraved into us.
 LOCK (Rokka): Hearing you say that made me so happy...
 LOCK (Rokka): It's like we'll never be alone even when we're apart. It really made me feel how close we are.
-(White cut)
+(White transition)
 (Background change)
 PAREO (Reona): I know exactly what you mean! I, too, was very moved!
 MASKING (Masuki): Same here.
@@ -75,7 +75,7 @@ PAREO (Reona): How could you even think to have such a wonderful conversation wi
 MASKING (Masuki): Hey. There's no way it hasn't been engraved into her either then, is there?
 MASKING (Masuki): ... Into CHU² that is.
 LAYER (Rei): Mm-hmm... Without a doubt.
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE Café]

@@ -22,7 +22,7 @@ Moca: You're such a big meanie, Ran~. Don't you trust me~?
 Ran: You're just acting weird.
 Tomoe: Well, if Moca says we should get in, let's get in! We've still got lots of time!
 Moca: Now, my four guests, if you'd kindly follow me.
-(Black cut)
+(Black transition)
 Himari: Mmm~...! That felt great!
 Tsugumi: I feel like I was able to really relax.
 Ran: Yeah, me too. Although, at first... I was wondering why we were going to a hot spring when it's hot out.
@@ -57,7 +57,7 @@ Moca: What's this I hear~? Hii-chan, weren't you saying something about this are
 Himari: Argh~. Don't be mean~!
 Moca: Ahaha~. I'm just joking. I'm glad you like it~.
 Tsugumi: Fufu. Let's keep having lots of fun!
-(White cut)
+(White transition)
 (Background change)
 All: Yeah~!
 

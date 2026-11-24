@@ -16,7 +16,7 @@ CHU² (Chiyu): We were chatting as we walked, so we were probably going slower t
 LAYER (Rei): Wait, did PAREO take that into account?
 PAREO (Reona): Fufu, it’s a special outing, so I didn’t want to rush anyone♪
 PAREO (Reona): Alright then, today’s lunch spot is right this way. Everyone, please follow me~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Inoshima - Diner]
@@ -47,7 +47,7 @@ LAYER (Rei): I-I don’t make that face, do I? Right?
 PAREO (Reona): Hmm...
 LOCK (Rokka): You kinda do...
 LAYER (Rei): What...?
-(Black cut)
+(Black transition)
 Food Cart Clerk: Two raw whitebait bowls, two seafood bowls, and one tempura bowl—thank you for waiting!
 LOCK (Rokka): Thank you so much! Wow, it looks delicious~.
 CHU² (Chiyu): You just had an ice cream monaka, and now you’re eating again?

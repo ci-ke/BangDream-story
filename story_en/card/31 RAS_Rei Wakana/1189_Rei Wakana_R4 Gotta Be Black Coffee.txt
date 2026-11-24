@@ -17,7 +17,7 @@ MASKING (Masuki): What drink do you want? Somethin' other than black coffee, I'm
 LAYER (Rei): You guessed correctly. You know me oh so well.
 MASKING (Masuki): Shut up. Hurry up before I change my mind.
 LAYER (Rei): Fufu. I'll leave it up to you. And thanks.
-(Black cut)
+(Black transition)
 MASKING (Masuki): Sorry, they only had sodas, so... Hm?
 LAYER (Rei): Ah, it might be better to try to match Masuki's drums here... No, but if I do that-
 MASKING (Masuki): You won't be needin' your score anymore~.

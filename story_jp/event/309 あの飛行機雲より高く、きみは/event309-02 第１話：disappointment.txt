@@ -29,7 +29,7 @@ event309-02 第１話: disappointment
 りみ: あ、ううん！ えっと、早く行こっ。 急がないと、ホームルーム始まっちゃう
 香澄: う、うん……！
 香澄・有咲: ……？
-(Black cut)
+(Black transition)
 (Background change)
 
 [昼休み]
@@ -82,5 +82,5 @@ event309-02 第１話: disappointment
 りみ: あむっ…… ふふ、本当だ、美味しいね
 香澄: で、でしょ！ この卵焼き、あっちゃんと一緒に作ってね……！
 沙綾・有咲・たえ: …………
-(Black cut)
+(Black transition)
 (Background change)

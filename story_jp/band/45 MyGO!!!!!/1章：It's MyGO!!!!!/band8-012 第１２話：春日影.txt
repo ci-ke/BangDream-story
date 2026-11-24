@@ -27,21 +27,17 @@ band8-012 第１２話: 春日影
 そよ: もう、立希ちゃんっ！ 燈ちゃん、がんばって！
 燈: うん……大丈夫
 燈: CRYCHICです。 『春日影』やります
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
-(White cut)
-
-(Memory cut-out)
-
+(Flashback in)
+(White transition)
+(Flashback out)
 (Background change)
 燈: はぁ……はぁ……
 祥子: 皆様、ありがとうございます。 CRYCHICでした！
-(Black cut)
+(Black transition)
 (Background change)
 
 [ライブハウス 楽屋]
@@ -73,32 +69,32 @@ band8-012 第１２話: 春日影
 燈: あ、あの……祥ちゃん……？
 祥子: …………
 燈: …………っ
-(Black cut)
+(Black transition)
 (Background change)
 燈: また、何かがズレていたんだと思う
 燈: 私の歌がダメだったから、祥ちゃんもきっと……
-(Black cut)
+(Black transition)
 (Background change)
 祥子: 今日は言うことがあって来ましたの
 祥子: ……CRYCHICを、やめさせていただきますわ
-(Black cut)
+(Black transition)
 (Background change)
 燈: 私がCRYCHICをダメにしたんだ
 燈: それから、練習には行けなくなった。 どんな顔でみんなに会えばいいのかわからなくて
 燈: 『待ってるから』ってメッセージがたくさん来たけど、 一度も返せないまま、時間だけが過ぎて……
-(White cut)
+(White transition)
 (Background change)
 燈: いつのまにか、中学も最後の日になってた
 燈: みんな、校歌を歌いながら泣いてた
 燈: 卒業するのが寂しいって もうここに来なくなることが悲しいって
 燈: でも、私は悲しいよりも先に
-(White cut)
+(White transition)
 (Background change)
 燈: 涙も集めて取っておけたらいいのにって思ってしまった
 燈: 自分だけ泣けないのはどうしてだろう。 冷たいのかな。何かが欠けているのかな。人間として
 燈: みんなみたいに、大事なものがない。 みんなみたいに、涙するほど大事なものがほしい
 燈: あるとすれば、それは――
-(Black cut)
+(Black transition)
 (Background change)
 燈: CRYCHICだった
-(Black cut)
+(Black transition)

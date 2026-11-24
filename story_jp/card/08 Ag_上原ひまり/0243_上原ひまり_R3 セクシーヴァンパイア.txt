@@ -13,7 +13,7 @@ Skill name: ふたりでお揃いの衣装！
 巴: いいアイデア……？
 ひまり: とりあえず私についてきて！ こっち、こっち！
 巴: あ、ちょっと待てって、ひまり……！
-(Black cut)
+(Black transition)
 (Background change)
 
 [演劇部　部室]

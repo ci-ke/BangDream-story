@@ -16,7 +16,7 @@ Himari: Gosh, make sure you don't fall asleep in class, got it?
 Moca: Okaaay~, I'll try~.
 Ran: (She's the same as always, right? Moca hasn't changed, but her guitar playing has...)
 Ran: (In any case, I've got to keep a close eye on her today. I need to figure out what the world looks like from Moca's perspective.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]
@@ -40,7 +40,7 @@ Ran: Where are we going to do this? The restaurant?
 Himari: That'll work! I was just in the mood for some of their new fall-themed desserts, anyway!
 Moca: Don't forget what we're going there for, Hii-chan~. You can't write any reports on the stuff you eat, got it~?
 Himari: I know, I know!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Restaurant]
@@ -70,4 +70,4 @@ Tomoe: Ah, sorry, yea- Wait. You don't, though.
 Tsugumi, Himari & Moca: Ahahaha!
 Ran: (It's the same as always, but there's something here that only Moca can see...)
 Ran: (That passion I can feel from Moca's guitar, it's...)
-(Black cut)
+(Black transition)

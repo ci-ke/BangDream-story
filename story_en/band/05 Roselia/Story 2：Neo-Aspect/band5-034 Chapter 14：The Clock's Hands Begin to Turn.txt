@@ -18,8 +18,8 @@ Rinko: Okay...! We may not have much time, but... this song... can represent the
 Yukina: Starting today, we need to be more focused as we set our sights on our next performance.
 Ako: Okay~!
 Lisa: ... Uhm, actually, I have something I want everyone to eat.
-(White cut)
-(CG insert: card_normal_438)
+(White transition)
+(Illustration: card_normal_438)
 Ako: Wow...! Cookies!
 Yukina: Did... you make these, Lisa?
 Lisa: Not exactly. Sayo and I made them together!
@@ -30,11 +30,11 @@ Sayo: We can expect the cookies to have a positive effect on our ability to perf
 Yukina: Thank you... Mmm, they're good.
 Ako: Yeah! Really, really good! I'm glad we can have cookies again! Thank you, Lisa-nee, Sayo-san!
 Lisa: There you have it. You did it, Sayo!
-(White cut)
+(White transition)
 (Background change)
 Sayo: Now, let us start rehearsal before the effect wears off.
 Rinko: Okay...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]

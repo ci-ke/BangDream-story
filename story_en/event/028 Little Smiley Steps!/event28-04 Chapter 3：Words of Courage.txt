@@ -18,7 +18,7 @@ Kanon: ... H-huh? Where is everyone else...? Hm...? Where... are we?
 Kanon: Fueee... I was so focused on running, I lost track of where we were...
 Kanon: ... Ah, a phone call from Misaki-chan.
 Kanon: ... Yes, hello? Misaki-chan?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Near The Aquarium]
@@ -35,8 +35,8 @@ Misaki: ... Ah, Kanon-san. Sorry about that! Didn't think I'd be interrupted for
 Misaki: We're gonna go to where you are now. What do you see?
 Misaki: Uh-uhm... A red car isn't gonna stand out. Anything else...? A weirdly-shaped building, a strange billboard or poster, anything?
 Misaki: Hm? A guitar-shaped billboard...? Ah, I think I might know where that is! Alright, let's meet beneath that sign!
-(Black cut)
-(Black cut)
+(Black transition)
+(Black transition)
 (Background change)
 
 [Station Near The Aquarium - Outside]
@@ -47,7 +47,7 @@ Kanon: All I have to do is go stand beneath the guitar-shaped billboard.
 Kanon: I'm sorry, little penguin. I'm not so reliable...
 Penguin: Tweet...
 Kanon: ... Alright, shall we get going?
-(Black cut)
+(Black transition)
 Kanon: Uhm, if I just walk along this road, I should be able to reach that billboard...
 Kanon: Is that...?
 Dog: Bark bark bark!

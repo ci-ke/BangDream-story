@@ -22,7 +22,7 @@ band2-004 第４話: 練習、しよう
 つぐみ: そんなに無理はしてないよ～。 ……みんなのほうがすごいんだもん。 バンドに部活にバイトに……私も、頑張らなくちゃ……！
 ひまり: 私、つぐのそういう頑張り屋なところ好きだよ！ んーっ、なんかつぐ見てたらやる気でてきたっ！ 私も部活がんばろーっと！
 つぐみ: ひまりちゃん……！　ありがとう！ うんっ、がんばろう！
-(Black cut)
+(Black transition)
 (Background change)
 
 [放課後]
@@ -33,7 +33,7 @@ band2-004 第４話: 練習、しよう
 つぐみ: あっ、それ、私やりますっ！
 女生徒A: ありがとう、助かるわ。 このデータを集計して、まとめてほしいの。 けっこう量が多いんだけど、今日中にできそう？
 つぐみ: は、はいっ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [羽丘女子学園 テニスコート前]
@@ -50,22 +50,18 @@ band2-004 第４話: 練習、しよう
 ひまり: だってぇ〜、頼られるとうれしくって断れないじゃん〜！ あーーーん！　もう、どうすればいいのー！
 巴: よ、ひまり！　……おいおい、どうしたんだよ。 泣きそうな顔して
 ひまり: 巴～！　助けてぇ～！
-(Black cut)
+(Black transition)
 (Background change)
 
 [スタジオ]
 
 蘭: ……
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 蘭の父: お前には、美竹家の後継だという自覚はあるのか？
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 蘭: ……
 蘭: （全然身が入らないし、曲のアイディアも浮かんでこない……）
@@ -82,7 +78,7 @@ band2-004 第４話: 練習、しよう
 蘭: いい。父さんからだから
 モカ: ……ん。そっか
 蘭: 練習、しよう
-(Black cut)
+(Black transition)
 (Background change)
 
 [帰り道]

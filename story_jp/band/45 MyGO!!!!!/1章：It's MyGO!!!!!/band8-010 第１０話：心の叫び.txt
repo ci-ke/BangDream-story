@@ -56,7 +56,7 @@ band8-010 第１０話: 心の叫び
 立希: は？　何って……
 祥子: ……燈さん、あなたボーカルでしてよ？
 燈: ……え？
-(Black cut)
+(Black transition)
 (Background change)
 
 [帰り道]
@@ -82,5 +82,5 @@ band8-010 第１０話: 心の叫び
 燈: ……でも、スタジオだと緊張して…… こことは違うから……
 祥子: 大丈夫、きっといい方法がありますわ！ 次の練習の時、皆さんに相談してみましょう！
 燈: ……うん
-(Black cut)
+(Black transition)
 (Background change)

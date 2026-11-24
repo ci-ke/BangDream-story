@@ -12,7 +12,7 @@ Himari: I'm gonna invite Ran and the others too. If everyone can come, then we'l
 Tsugumi: Um... I'm sorry, Himari-chan. I don't think I can make it. I have student council.
 Tsugumi: But thanks for the invitation. I'll let you know immediately when I have time...!
 Himari: Student council, huh? Too bad... Some other time then~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Class 2A]
@@ -28,7 +28,7 @@ Himari: Wh-what kind of a reason is that...? Do you have to? How about after tha
 Moca: Uh-uh, no can do~. It's sure to be a long, long battle~...!
 Himari: Seriously, why can't anyone make it today~...?
 Himari: Fine then! I'll just ask Ran...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]
@@ -43,7 +43,7 @@ Himari: Right?! They all have stuff to do... Moca even left early so that she co
 Saya: ... Huh? She did? I haven't seen her though...
 Himari: What? But she said she would... Huh?
 Himari: Wh-what's going on...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Lobby]
@@ -54,9 +54,9 @@ Himari: ... Hm? The others are here, too?
 Marina: Yup, Tomoe-chan, Moca-chan, and even Ran-chan are here. They all came separately and have been practicing on their own... Wait... Did they not tell you, Himari-chan?
 Himari: ...!
 Himari: Excuse me! Do you think I could peek into the studios to see what's going on?
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 Himari: (Why did everyone lie to me in order to practice...? Is there something they can't tell me...?)
 Himari: (They look like they're really struggling with something too...)
@@ -68,22 +68,18 @@ Himari: Ts-Tsugu~!
 Tsugumi: Ahaha, now, now. There's no need to hug me... Anyway, what were you doing, Himari-chan? Weren't you going to play in the studio?
 Himari: Oh... about that... Ran and the others are practicing on their own for some reason...
 Himari: They're acting weird too. It's like they're hiding something... Like they're trying to vent their own frustrations...!
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Himari: (I've been trying not to think about it...Their show... It had something ours doesn't have...)
 Himari: (Comparing us to them has been freaking me out a bit...)
 Himari: There's no way I could tell the guys...
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Himari: Could it be...? Has everyone been feeling the same way...?
 Tsugumi: Himari-chan? What is it?
 Himari: ... Tsugu! I need to tell everyone! I need them to know that we've all been feeling the same way!
 Tsugumi: H-huh? What do you mean?
 Himari: We shouldn't be practicing on our own! We should... No, we have to practice together, now more than ever!
-(White cut)
+(White transition)

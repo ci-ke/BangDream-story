@@ -21,7 +21,7 @@ Rui's Mother: I haven't heard any details, but Rinko-chan's mother said the comp
 Rui's Mother: It was apparently pretty big, so maybe she decided it would be a good time to stop.
 Rui: Oh... I see...
 Rui: (But she said she'd be playing in this one... I wonder what happened.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Music Competition Venue - Lounge]
@@ -35,15 +35,15 @@ Rui's Mother: ... Once your father comes back, we can go out and eat.
 Rui's Mother: It's too bad about the competition, but you did get a hundred on your test at school the other day.
 Rui's Mother: Your teacher said only one other student in your entire grade did. I'm very proud of you.
 Rui: (No... What I want a hundred on isn't a test...)
-(White cut)
+(White transition)
 (Background change)
 Rui: (... It's the violin. I want a hundred for the violin.)
 Rui: (I want to be number one at the violin. I want a gold prize for the violin...)
-(Black cut)
+(Black transition)
 (Background change)
 Rui: (I have to practice more... I have to work harder...)
 Rui: (I'm going to do it next time... for sure...)
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -71,5 +71,5 @@ Violin Teacher: So promise me, okay? No more than two hours of practice tops. Af
 Rui: I promise.
 Rui: (Two hours of practice, then rest... I'll have to remember when I'm practicing at home too.)
 Rui: (I'm getting a gold prize. I'm going to be number one at what I love.)
-(Black cut)
+(Black transition)
 (Background change)

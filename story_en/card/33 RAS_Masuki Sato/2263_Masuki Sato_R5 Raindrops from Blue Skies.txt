@@ -68,7 +68,7 @@ MASKING (Masuki): Yeah, I’ll be fine. Even if I get a little wet, I can just t
 Tomoe: You’re already assuming you’ll use her bath... Well, just don’t catch a cold, alright?~ You’ve got work tomorrow.
 MASKING (Masuki): Got it. See you tomorrow. Good luck at practice.
 Tomoe: You too, Masuki~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -113,5 +113,5 @@ MASKING (Masuki): I’m doing it because I want to, so it’s fine.
 LOCK (Rokka): Really...? Then I’ll look forward to it!
 LOCK (Rokka): The sweets you make are always amazing!
 MASKING (Masuki): Haha. I’ll make them extra special, so get ready.
-(White cut)
+(White transition)
 (Background change)

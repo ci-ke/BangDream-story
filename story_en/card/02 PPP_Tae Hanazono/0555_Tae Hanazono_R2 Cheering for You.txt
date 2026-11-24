@@ -17,7 +17,7 @@ Tae: Rabbits like to be pet, of course. Try behind the ears. It'll be fluffy and
 Rimi: Th-they don't mind? ... You're right. So soft... and warm... Fufu.
 Tae: Another good spot is the underside of the hind leg, near the stomach. Boo-chan, you'd enjoy that, wouldn't you?
 Rimi: A-alright, then...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Class 1A]
@@ -40,7 +40,7 @@ Rimi: Thanks, O-Tae-chan.
 Tae: The next time you feel worn out, even if it's in the middle of writing a song, give it a try.
 Rimi: O-okay! I'll keep it in mind.
 Tae: And now, let the clay-rabbit crafting... commence!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Riverside]
@@ -58,7 +58,7 @@ Tae: Huh? But we still have to go running. It's the most effective change of pac
 Rimi: Running...? Now?!
 Tae: Okay, Rimi! On your mark, get set... Go!
 Rimi: W-wait for me! O-Tae-chan~!
-(Black cut)
+(Black transition)
 
 
 <Image Song>

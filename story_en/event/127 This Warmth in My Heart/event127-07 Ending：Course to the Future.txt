@@ -32,7 +32,7 @@ Mira: Hm?
 Yukina: You placed your full trust in us because you saw a certain feeling in our performance at the fes...
 Yukina: And that feeling also resides within you, forming the core of your music...
 Yukina: Like us, you're also in love with music, aren't you?
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Hours Later]
@@ -45,19 +45,19 @@ Rinko: B-but... I'm sure... some of them are... our fans...
 Ako: Yeah! And even if they don't know us, I'm sure we'll make them like us!
 Yukina: ... Yes. We know our strong points the best.
 Yukina: All right... Let's go.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Live House - Stage]
 
 Yukina: ... We are Roselia. This will be our first song... "Song I am."
-(White cut)
+(White transition)
 Yukina: (I knew it... This is the same as that time. I can feel my senses becoming sharper, and my mind becoming clearer.)
 Yukina: (All my other emotions are being swept away by my love for music.)
 Yukina: (... No, that might not be entirely accurate. The reason I can feel this way is because of the other four and their music.)
 Yukina: (That's why what I should say is...)
 Yukina: (When it comes to Roselia's music, more strongly than anyone, I...)
-(White cut)
+(White transition)
 Mira: Evening, guys~! I wanna hear you all cheer~!
 Mira: ... All right, you guys pass! I'm gonna kick things off with this new song of mine~!
 Ako: ...! Hey, isn't this song...?
@@ -80,4 +80,4 @@ Yukina: Yes. With each path we learn about, our own will become clearer.
 Rinko: Yes... Let's proceed carefully... but confidently...
 Yukina: Indeed. By doing so, I'm sure we'll arrive at our destination eventually.
 Yukina: A shining future where we'll be able to continue to play the music we love...
-(White cut)
+(White transition)

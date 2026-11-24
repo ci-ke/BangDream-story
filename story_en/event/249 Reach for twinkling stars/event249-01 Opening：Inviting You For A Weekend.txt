@@ -12,7 +12,7 @@ LAYER (Rei): By the way, have you seen the DVD I sent you?... Yeah, of the RAS o
 LAYER (Rei): ... What? No, no! We didn't release a DVD of our live show, we just burned the footage for recording purposes. I've already explained it to you before.
 LAYER (Rei): ... Yeah, thanks. I'm going to practice now, so I'll be in touch again later... Okay, bye.
 LAYER (Rei): ... All right! I'll do my best today too!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Studio]
@@ -34,7 +34,7 @@ LAYER (Rei): ... PAREO, let's focus. Can you do it?
 PAREO (Reona): Y-yes, of course!
 LAYER (Rei): Okay...everyone, we only have a little bit of practice left, so let's get pumped!
 PAREO, MASKING & LOCK: Yes! Yup!
-(Black cut)
+(Black transition)
 (Background change)
 
 [One Hour Later]
@@ -64,7 +64,7 @@ LAYER (Rei): ... Not in the mood?
 PAREO (Reona): No, I'm glad...! Let's go shopping!
 LAYER (Rei): Fufu, that's good. Well, I'll see you on our next day off.
 PAREO (Reona): Yes!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Nyubara Residence - PAREO's Room]

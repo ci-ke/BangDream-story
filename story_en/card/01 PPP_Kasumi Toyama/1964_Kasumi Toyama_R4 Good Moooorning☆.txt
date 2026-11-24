@@ -28,7 +28,7 @@ Saya: Yeah, she seems more energized than when it’s not busy...
 Kasumi: It looks like the café is all set for now? Alright, I’ll head to the studio then. Saya, Taki-chan, I'll leave the rest to you!
 Saya: Thanks, Kasumi. Leave this to us.
 Taki: Got it, thanks.
-(Black cut)
+(Black transition)
 Kasumi: Ahhh~! Orange juice during a break is the best~!
 Saya: Hehe, Kasumi, you’re like a salaryman.
 Kasumi: But it’s just so delicious! Getting such tasty juice from Ririko-san, I’m so grateful!
@@ -63,7 +63,7 @@ Kasumi: Ehh~~? Come on, let’s hug~~!
 Saya: Alright, alright, stop bothering your juniors. Break time is about to end.
 Taki: We’ve left the café in Ririko-san’s hands, haven’t we?
 Kasumi: Alright, let’s do our best for the rest of the shift!
-(Black cut)
+(Black transition)
 (Background change)
 
 

@@ -27,7 +27,7 @@ Kasumi: Everyone here is in a panic... I-I should probably get out of here, too.
 Kasumi: B-but Rimi-rin and Misaki-chan aren't back yet... And Kokoron went to check out that zombie exhibition...
 Staff: We ask that you remain calm and make your way out slowly!
 Kasumi: I guess I should follow the staff's instructions for now...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall]
@@ -37,7 +37,7 @@ Kasumi: I also have everyone's bags, so they might be looking for me inside...
 Kasumi: Wasn't there a scene like this in the movie we just watched...? Even though that one person escaped the danger, they went back in for the sake of their friend...
 Kasumi: What should I do...? It could be dangerous inside, but I can still make it if I go now...
 Kasumi: ... That settles it! I can't just leave the others behind!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall - Movie Theater]
@@ -58,7 +58,7 @@ Kasumi: Then... Ohh... What should I do after that?! What can I do?!
 Kasumi: Eeek! Th-they found me...  D-don't eat my brain...!
 Chisato: Calm down, Kasumi-chan. It's me.
 Kasumi: Huh...? Chisato-senpai?
-(Black cut)
+(Black transition)
 
 [Ten Minutes Later]
 

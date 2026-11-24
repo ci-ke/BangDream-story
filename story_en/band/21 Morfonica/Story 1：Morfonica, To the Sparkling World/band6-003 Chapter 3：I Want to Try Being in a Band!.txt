@@ -9,7 +9,7 @@ Her first concert has deeply moved Mashiro. Can she recruit members for a new ba
 Mashiro: (Sigh, that concert was so much fun... When was the last time my heart pounded that fast...?)
 Mashiro: (The music and performances completely sucked me in and brought so much joy to the crowd. The live house and the people on that stage were all shining so bright...)
 Mashiro: (Kasumi-san from Poppin'Party was so cool...)
-(White cut)
+(White transition)
 (Background change)
 Tsukushi & Toko: Oh~, that was amazing~!!
 Tsukushi: Weren't the members of Pastel＊Palettes so cute~?! I can't believe we saw real idols up close and personal~!
@@ -37,7 +37,7 @@ Tsukushi: I didn't know the bands came out to see the audience...!
 Mashiro: Th-they... w-were a lot of fun!! Just amazing!! So cool!!
 Tae: Yes! Isn't that awesome, Kasumi?
 Mashiro: I-I thought maybe I'd start a band of my own!
-(White cut)
+(White transition)
 (Background change)
 Mashiro: (After that, I went home and made a poster to recruit bandmates right away...)
 Mashiro: (Kasumi-san and the other bands were all shining just as brightly as the students at Tsukinomori.)
@@ -54,8 +54,8 @@ Mashiro: I also think this might be a good chance to change myself. Maybe being 
 Tsukushi: I see...
 Mashiro: I got really excited and made these posters, but now I'm wondering if anyone will want to join my band...
 Tsukushi & Toko: ...
-(Black cut)
-(CG insert: card_normal_910)
+(Black transition)
+(Illustration: card_normal_910)
 Toko: Come on, aren't there already two people you should be asking to join?
 Tsukushi: No kidding. Did you forget who you saw that concert with?
 Mashiro: Huh?
@@ -65,7 +65,7 @@ Toko: Who wouldn't after seeing that concert?!
 Tsukushi: Yeah, those bands were all amazing! You can't help but want to be like them!
 Mashiro: Toko-chan, Futaba-san... Uhm, thank you so much...!
 Tsukushi: Fufu, let's give this band our all!
-(Black cut)
+(Black transition)
 (Background change)
 Toko: Now that that's settled, I'll help you put up these posters! Actually, shouldn't we post these in live houses?
 Mashiro: Ah, that's a good idea. Do you think CiRCLE would let us hang some up in their space as well...?

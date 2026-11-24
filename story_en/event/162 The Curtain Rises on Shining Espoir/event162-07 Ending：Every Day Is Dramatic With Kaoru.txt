@@ -60,7 +60,7 @@ Maya: Umm, well... Ah, whatever. Fufu, you're a very... funny person, Kaoru-san.
 Kaoru: What is it, Maya-san? Why the sudden laughter?
 Maya: No, it's nothing. Let's do our best with this play!
 Kaoru: Yes, by all means.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Theater Club - The Day of the Performance]
@@ -69,7 +69,7 @@ Maya: Lighting, I'm going to cue a blackout next. Please shine a spotlight on th
 Maya: Kaoru-san, standby. You ready?
 Kaoru: Yes, indubitably.
 Maya: Then let's do this. Three, two, one... Blackout.
-(Black cut)
+(Black transition)
 (Background change)
 Kaoru: ...
 Interviewer: What does the word "dramatic" mean to you?
@@ -77,8 +77,8 @@ Kaoru: What do I consider dramatic, you ask? My answer remains unchanged. My ent
 Kaoru: I wanted to be strong and kind like a certain girl I know and chose to become so. It was at that time that I raised the curtain on my new life.
 Kaoru: Producing, directing, performing. The life of Kaoru Seta is fleetingly magnificent. And as for the future, I will continue to tread the path of the dazzling spotlight.
 Interviewer: Is that-
-(White cut)
+(White transition)
 (Background change)
 Kaoru: It is... but that. Ahh, how fleeting.
-(Black cut)
+(Black transition)
 (Background change)

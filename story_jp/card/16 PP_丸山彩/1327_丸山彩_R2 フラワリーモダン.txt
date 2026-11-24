@@ -48,7 +48,7 @@ Skill name: 新たなステップ？
 香澄: はい！　絶対行きます！
 有咲: はは……楽しみにしてます……
 彩: ありがとう！ よ～し、早くお客さんに見せられるようにがんばるぞ～！
-(Black cut)
+(Black transition)
 (Background change)
 
 

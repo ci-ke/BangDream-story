@@ -34,7 +34,7 @@ CHU² (Chiyu): (Mom, you've always given me so much support as your child...)
 CHU² (Chiyu): (But the person I am now...)
 CHU² (Chiyu): (... Is the producer of RAISE A SUILEN, the greatest band in existence!)
 CHU² (Chiyu): Hit it, people!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Break]
@@ -48,7 +48,7 @@ MASKING (Masuki): Y'know, CHU²'s really somethin'. Seriously, where does she ge
 LOCK (Rokka): Thanks to her adjustments, there is even more emotion behind each note.
 MASKING (Masuki): Hmm? Hey, where are Rei and CHU²?
 PAREO (Reona): They are still in the studio. Last I saw, they were talking...
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Studio]
@@ -66,11 +66,11 @@ CHU² (Chiyu): "CORUSCATE -DNA-."
 CHU² (Chiyu): Coruscate means to give off light...
 LAYER (Rei): Give off... light...
 CHU² (Chiyu): That's how you appeared that time... At least to me...
-(White cut)
-(CG insert: card_normal_1374)
+(White transition)
+(Illustration: card_normal_1374)
 LAYER (Rei): CHU²! It's your turn now!
 LAYER (Rei): Change the world!
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): ... Thanks, CHU².
 CHU² (Chiyu): What are you thanking me for? We haven't accomplished anything yet.

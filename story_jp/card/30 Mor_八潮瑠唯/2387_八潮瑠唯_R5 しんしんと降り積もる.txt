@@ -56,7 +56,7 @@ Gacha phrase: （雪……）
 透子: ヤバ！　あたし、まだ全然食べてない！
 七深: あはは、みんな急いで～！
 瑠唯: …………
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -84,7 +84,7 @@ Gacha phrase: （雪……）
 透子: 全然ピンと来てない！ ま、ルイだししょうがないか
 つくし: ほらみんな～、そろそろ練習始めるよ！
 七深: はーい。 それじゃ、今日もがんばろ～
-(Black cut)
+(Black transition)
 (Background change)
 
 [住宅地]
@@ -98,22 +98,22 @@ Gacha phrase: （雪……）
 瑠唯: （このペースを維持できれば次のライブも……）
 瑠唯: （……？ 今、上から……）
 瑠唯: ――……あ
-(White cut)
+(White transition)
 (Background change): Still
 瑠唯: （雪……）
 瑠唯: …………
 ましろ: えっと……雪が積もると、学校もお店も家も 全部真っ白に染まるでしょ？
 ましろ: 夜になると音も光も少なくなって まるでモノトーンの世界みたいになるの
 ましろ: その光景が、すごく幻想的に思えるんだ
-(White cut)
+(White transition)
 (Background change)
 瑠唯: 『雪が降り始めたわ』
 瑠唯: （……いえ、そんなこと誰だってすぐ気付くでしょうし わざわざ連絡するほどのことではないわ）
 瑠唯: （それに……どうして今、そんなことを考えたのかしら）
-(White cut)
+(White transition)
 (Background change)
 透子: んー……なんか 楽しいことって誰かと共有したくなるじゃん！
-(White cut)
+(White transition)
 (Background change)
 瑠唯: …………
 透子: 『雪降ってる！』
@@ -124,5 +124,5 @@ Gacha phrase: （雪……）
 瑠唯: …………
 瑠唯: （……明日の朝。 雪は積もっているかしら）
 瑠唯: （もし積もっていたら…… その時、私は何か感じるのかしら）
-(White cut)
+(White transition)
 (Background change)

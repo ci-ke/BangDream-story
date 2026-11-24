@@ -28,7 +28,7 @@ event334-03 第２話: 心に澱むもの
 瑠唯: ……そろそろ練習を再開しましょうか。 新曲からでいいかしら？
 七深・つくし・透子: はーい！
 ましろ: …………
-(Black cut)
+(Black transition)
 (Background change)
 
 [練習後]
@@ -76,5 +76,5 @@ event334-03 第２話: 心に澱むもの
 ましろ: うん……
 瑠唯: それは戸山さんのようになりたい、という意味なのかしら？
 ましろ: え……？
-(Black cut)
+(Black transition)
 (Background change)

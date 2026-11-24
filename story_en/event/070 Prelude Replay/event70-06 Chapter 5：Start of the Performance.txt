@@ -21,7 +21,7 @@ Yukina: The best we can do for her now is to have faith.
 Lisa: Yukina...
 Sayo: Minato-san is correct. All we need to do now is trust in Shirokane-san.
 Lisa: Yeah, you're right... You can do it, Rinko...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Waiting Room]
@@ -55,7 +55,7 @@ Ako: Rin-rin...
 Staff: Rinko Shirokane-san. Please begin to make your way to the stage.
 Ako: Ah! Your turn is coming up, Rin-rin! Go knock their socks off!
 Rinko: Okay... I'll show just what I can do...
-(Black cut)
+(Black transition)
 (Background change)
 Announcer: ... And now, a performance by Rinko Shirokane-san.
 Rinko: ...!
@@ -76,4 +76,4 @@ Lisa: (The size of the audience isn't fazing her one bit...! Way to go, Rinko...
 Rinko: (My surroundings... are slowly fading...)
 Rinko: (Exactly like they did... when Hikawa-san was teaching me archery...)
 Rinko: (Everything disappears... Only the piano and I exist... Nothing could be more exhilarating...)
-(White cut)
+(White transition)

@@ -32,7 +32,7 @@ Marina: Wow~, now that's a good quote~. Thanks, you guys!
 Marina: Alright, all that's left is-
 Aya: A video message for all the people who want to start playing music, right?! We heard all about it.
 Marina: Fufufu, then that saves us some time. Hold on a second, let me get the camera ready...
-(Black cut)
+(Black transition)
 Marina: And... Action!
 Aya: Hello, everyone! It's me, Aya Maruyama, the fluffy pink vocalist of Pastel＊Palettes♪
 Aya: If you're thinking of starting a band or instrument, this message is for you. Things may not go as planned at first, but just do your best and don't ever give up!
@@ -58,4 +58,4 @@ Aya: Whoa... Chisato-chan... You really are good at this...
 Eve: You even snuck in a promotion for our band...
 Maya: That's what you get with a true professional...
 Chisato: Fufufufu.
-(Black cut)
+(Black transition)

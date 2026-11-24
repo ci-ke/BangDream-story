@@ -42,7 +42,7 @@ event268-04 第３話: 埃をかぶった赤
 蘭: だ、だからそういうの恥ずかしいってば……！
 一同: ふふふっ
 蘭: ……ふふふっ
-(Black cut)
+(Black transition)
 (Background change)
 蘭: （……４人の、インストバンドか……）
 蘭: （どんな曲になるんだろう……？ ライブの雰囲気も、変わるのかな）
@@ -55,18 +55,14 @@ event268-04 第３話: 埃をかぶった赤
 蘭: （……書き出せば、どんどん言葉が溢れる。 みんなの顔、教室の温度、５人の帰り道……）
 蘭: …………
 蘭: （でも、なんでだろう…… 詞なんてたくさん書いてきたのに、全然違う……）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 モカ: はかどってますな〜
 蘭: まあね。朝焼け効果かな
 モカ: みんなで歌詞、作れてよかったね
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 蘭: あ……そっか……
 蘭: （この詞は、Afterglowの曲にはならない）
@@ -76,5 +72,5 @@ event268-04 第３話: 埃をかぶった赤
 蘭: （それが誰にも届かない。 ……大切な幼馴染に聴いてもらうことも、 音を重ねることもできない。……ただそれだけ）
 蘭: （でも、それを寂しがるのは違う。 ……全部、あたしが選んだことだから）
 蘭: ……あたし、こんなに欲張りだったっけ……
-(Black cut)
+(Black transition)
 (Background change)

@@ -48,5 +48,5 @@ event293-07 エンディング: 思い出は２人の中に
 透子: なになに？　なんか面白エピソードあるやつ！？
 七深・つくし: ……
 七深: ううん、やっぱり秘密！
-(White cut)
+(White transition)
 (Background change)

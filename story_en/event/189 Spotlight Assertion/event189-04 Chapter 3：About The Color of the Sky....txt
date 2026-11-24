@@ -4,7 +4,7 @@ The girls are overwhelmed by RAS's performance. CHU² has some harsh words.
 
 (Character: Ran Mitake, Moca Aoba, Himari Uehara, Tomoe Udagawa, Tsugumi Hazawa, Rokka Asahi, Chiyu Tamade)
 
-(Black cut)
+(Black transition)
 (Background change)
 Himari: That was incredible! Both the entire performance and LAYER's voice!
 Tomoe: Yeah! It was like they were taking swings at us with their music.
@@ -18,7 +18,7 @@ Himari: (I'll thank her for the ticket and tell her how great the concert was. I
 Himari: Like them...?
 Tsugumi: Himari-chan, what's wrong?
 Himari: I-it's nothing! C'mon, let's hurry to the dressing room!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]
@@ -45,7 +45,7 @@ CHU² (Chiyu): Music isn't so easy-going that you could all accomplish something
 Tsugumi: Why would you...
 Moca: ... Well, it'd be rude to overstay our visit~. So why don't we head home now~?
 Moca: Well then, RAS people, see ya again sometime~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]
@@ -65,4 +65,4 @@ Himari: ...
 Himari: Sorry, Tsugu. I know I promised to write the rest of the application at your place tomorrow, but can we do that some other time?
 Tsugumi: Huh? Of course. I don't mind, but... is something wrong?
 Himari: Thanks... I'm gonna go find out the reason.
-(Black cut)
+(Black transition)

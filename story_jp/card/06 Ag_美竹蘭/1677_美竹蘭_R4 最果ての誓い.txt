@@ -12,7 +12,7 @@ Gacha phrase: 今日ここで 決着をつけましょう
 蘭: （いない、か……）
 蘭: （……あたし何してるんだろ。わざわざ探しに来るとか……）
 蘭: ……屋上行こ
-(Black cut)
+(Black transition)
 (Background change)
 
 [羽丘女子学園 屋上]
@@ -68,20 +68,16 @@ Gacha phrase: 今日ここで 決着をつけましょう
 友希那: ……邪魔をしたわね。 私の用は済んだから、もう行くわ。それじゃ
 蘭: ……最後かもしれないって言ったわりに、 言いたいこと言ったら、さっさと帰っちゃうんだ…… まぁ、湊さんらしいけど
 蘭: ……最後、か……
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 友希那: 私たちはこれからもAfterglowが誇りに思えるような、 そんなバンドであり続けることを誓う
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 蘭: （Roseliaに恥じないバンドで居続ける…… これからのAfterglowが、 どういうバンドになりたいか……）
 蘭: ……あたしたちの、伝説を作るために 必要なことは…………
-(White cut)
+(White transition)
 
 
 <あたしたちだけの道>

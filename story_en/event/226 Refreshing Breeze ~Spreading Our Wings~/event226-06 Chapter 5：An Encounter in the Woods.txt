@@ -23,7 +23,7 @@ Maya: I'll try giving it a little more thought... Huh?
 Maya: Do you smell something good?
 Kaoru: ... Would this fragrance happen to be that of coffee? It would seem it is coming from the woods.
 Maya: Is there something there?
-(Black cut)
+(Black transition)
 (Background change)
 Maya: Ah, there's a tent here...!
 Kaoru: Indeed, there is. However, though we have only taken a single step from the courtyard, it feels like we have wandered into a forest...
@@ -60,11 +60,11 @@ Maya: ... Huh? Ah, I'm sorry. I was spacing out a little.
 Kaoru: Fufu. It would appear you have taken quite a liking to it.
 Maya: Huhehe, I'm sorry. It's just so comfortable...
 Maya: It's completely different from when I pitched a tent in my room.
-(Black cut)
+(Black transition)
 (Background change)
 Maya: Sitting still in the tent like this, I can hear the sound of the cluster of trees and people's voices off in the distance. It's hard to believe we're on the school campus.
 Maya: It feels like my thoughts from before just slipped away... I feel so calm and at peace...
-(Black cut)
+(Black transition)
 (Background change)
 Outdoor Society Member: Mhm. Time spent doing nothing is so nice.
 Maya: Yes... I love this time. It makes me want to stay like this forever...
@@ -73,4 +73,4 @@ Maya: Kaoru-san.
 Kaoru: What is it?
 Maya: I've made my decision...!
 Maya: Um, excuse me. I... would like to join the Outdoor Society.
-(Black cut)
+(Black transition)

@@ -8,7 +8,7 @@ Kokoro: Alright, where should we go next! ...Oh?
 Hagumi: I hear instruments playing!
 Kokoro: Yes, let’s go check it out!
 Misaki: Ah, Kokoro!
-(Black cut)
+(Black transition)
 (Background change)
 Kanon: This is...
 Light Music Club President: Oh, are you high schoolers here for the open campus?
@@ -32,7 +32,7 @@ Kaoru: That’s right. We are Hello, Happy World! The band that makes the world 
 Light Music Club President: I see, a band that makes the world smile, huh~... Then why don’t you join the outdoor live show too?
 Light Music Club President: Show us what kind of band you are through your performance.
 Kokoro: Yeah, of course we will!
-(Black cut)
+(Black transition)
 (Background change)
 Miki: (Kanon-chan messaged me saying, “We’re playing a live show, so come if you’d like,” But... a live show...?)
 Miki: !
@@ -70,5 +70,5 @@ High Schooler B: Yeah!
 Kokoro: Alright, onto the next song!
 Miki: Ah...
 Miki: ...Me too...!
-(White cut)
+(White transition)
 (Background change)

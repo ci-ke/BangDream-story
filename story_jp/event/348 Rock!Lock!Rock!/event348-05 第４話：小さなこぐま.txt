@@ -21,23 +21,19 @@ event348-05 第４話: 小さなこぐま
 アナウンス: それが、北極星です。 天の中心をひとり守るように、その星はけっして動きません
 レイヤ (レイ): ……
 ロック (六花): （綺麗……）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 レイヤ (レイ): みんな、次の曲いくよ
 レイヤ (レイ): 『RUNAWAY STAR』
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 ロック (六花): （あの時のレイヤさんみたい……）
 アナウンス: 北極星が属するのは、こぐま座。 小さなひしゃくの、柄の先端にあたる星です
 アナウンス: 大きな北斗七星に寄り添うように、 小さなこぐまが、北の空に丸くなっています――
 ロック (六花): …………
-(Black cut)
+(Black transition)
 (Background change)
 
 [ファミレス]

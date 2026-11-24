@@ -30,7 +30,7 @@ Tae: I can't wait to make some snow rabbits.
 Arisa: What's with all the fuss? It's just a bit of snow...
 Kasumi: All right~! Let's start practicing then! I hope we get lots of snow~.
 Arisa: Sigh~...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ichigaya Residence - Entrance]
@@ -93,7 +93,7 @@ Arisa: D-don't get the wrong idea! You were just in a good spot that made it eas
 Saya: Fufufu. Hey, since we've got two of us here already, why don't we make ones modeled after the rest of us
 Saya: We can even take some pictures once we're done!
 Kasumi: Nice idea, Saya! Time to make some snowmen!
-(Black cut)
+(Black transition)
 Kasumi: We did it~! A full set of Poppin'Party snowmen~!
 Tae: Yeah, our very own SnowPops!
 Saya: Let's take some pictures then!
@@ -106,7 +106,7 @@ Kasumi: Yay~! Bullseye!
 Arisa: ... That's it.
 Rimi: Arisa-chan...?
 Arisa: You are so getting it, Kasumi! Take this~!
-(Black cut)
+(Black transition)
 Rimi: Mmm~! We sure got to play in the snow a lot...!
 Tae: Time flies when you're having fun.
 Kasumi: I really enjoyed the snowball fight~! Let's have another round after practice!

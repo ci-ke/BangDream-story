@@ -21,18 +21,18 @@ Maya: (I want to play the drums for this song... And the others supported my des
 Maya: (Even now, their sounds are backing me up. And that's exactly why I can play the drums with everything I've got!)
 Maya: (The sound of my drums after she inspired me to start playing them, how I've developed since then... I want to convey all of that to her!)
 Maya: (Kana-san, please listen. This is my sound. This is the music of Pastel＊Palettes...)
-(White cut)
+(White transition)
 Maya: Huff... Huff... Huff...
 Kana: That was amazing! It really was a wonderful performance.
 Kana: My heart is still pounding... It's been so long since I've felt this way after hearing someone else's performance.
 Kana: Thank you for playing the song I created in such a cool way. Each and every one of your sounds... they all reached me.
 Maya: (... Ahh...)
-(White cut)
+(White transition)
 (Background change)
 Maya: U-um... Kana-san, I started playing the drums after seeing you perform! You were so very cool!
 Maya: I want to be able to play like you someday!
 Kana: Thanks. I'll be looking forward to it.
-(White cut)
+(White transition)
 (Background change)
 Eve: We did it, Maya-san! ... Maya-san?
 Maya: ... Sob...
@@ -49,13 +49,13 @@ Maya: ... Kana-san...
 Kana: That was the first time anyone had ever said something like that, so it became such a great encouragement. So you were the girl from back then.
 Kana: Fufufu. Maya-chan, you've become such a wonderful drummer.
 Maya: Sob~.
-(White cut)
+(White transition)
 Maya: ... N-no, I haven't yet. The more I play the drums, the more deeply I feel how amazing you are.
 Maya: But... someday I'll get there.
 Maya: That's why I'll practice even more. So that I can make that rimshot resound on the stage.
 Kana: Alright, I'll be looking forward to that day then.
 Maya: Please do.
-(White cut)
+(White transition)
 Chisato: That's wonderful, Maya-chan.
 Hina: Mm! That was so boppin'♪ You're so cool when you're fired up, and when you're emotional.
 Maya: Huhehe... I'm so embarrassed.
@@ -75,5 +75,5 @@ Maya: Right... It's been a while, so I'd also like to chat leisurely with all of
 Chisato: Oh dear... You all are hopeless.
 Eve: Well then, let's go right away! Come on, Maya-san...!
 Maya: Wh-whoa...! Eve-san, please don't push me~!
-(Black cut)
+(Black transition)
 (Background change)

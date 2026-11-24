@@ -10,24 +10,20 @@ Arisa: Sigh...
 Arisa: (This just isn’t working lately...)
 Arisa: (I need to focus on the festival, but I can’t concentrate at all...)
 Arisa: (That thought just keeps popping into my head...)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Arisa: (Why... Why can everyone else act like it’s no big deal...?!)
 Arisa: (If she goes abroad, we’ll be apart. Things won’t stay the same. Is everyone really okay with that...?!)
 Arisa: Am I the only one who still wants things to stay the same with Poppin'Party...?
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Arisa: Ughhh, come on! This is not the time to be worrying about that!
 Arisa: (Focus on the festival! Focus!)
 Arisa: (Everyone’s giving it their all for the festival, Kasumi, Saya, O-Tae, even Rimi!)
 Arisa: ...First, we need to make this festival a success. I’ll think about everything else after that.
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE Café]
@@ -58,7 +54,7 @@ Kasumi: Hey, Arisa, would you mind coming along to a store after this?
 Arisa: I don’t mind... But is there something we’re missing for the festival?
 Kasumi: It’s not that kind of store~ Just trust me, you’ll see!
 Arisa: ...Huh? What are you up to?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Main Staircase]
@@ -92,5 +88,5 @@ Arisa: No one else seemed to be thinking about that... I was the only one who wo
 Arisa: That really hurt...
 Arisa: Sorry. I should get back. There’s still preparation to do for the festival.
 Kasumi: Arisa...
-(Black cut)
+(Black transition)
 (Background change)

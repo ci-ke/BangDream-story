@@ -44,7 +44,7 @@ event153-02 第１話: うぇるかむニューカマー！
 はぐみ: だねっ！ あーちゃん、それじゃあまたね！
 有咲: あ、ちょ、ちょっと待って！
 有咲: 行っちゃった～……！
-(Black cut)
+(Black transition)
 (Background change)
 
 [弦巻家]

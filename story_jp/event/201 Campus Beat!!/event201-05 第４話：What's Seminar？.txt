@@ -22,7 +22,7 @@ event201-05 第４話: What's Seminar?
 沙綾: ふふ、じゃあ行ってみる？
 りみ: うん！
 香澄: よ～っし！　それじゃあみんなで行ってみよ～！ おじゃましま～す！
-(Black cut)
+(Black transition)
 (Background change)
 
 [ゼミ室]
@@ -40,7 +40,7 @@ event201-05 第４話: What's Seminar?
 りみ: パズルゲームですか……？
 ゼミ生: 学祭に向けてうちらが作ったゲームがあるんだ。 よかったらみんなでプレイしてほしいな！
 香澄: やりたいやりた～い！
-(Black cut)
+(Black transition)
 (Background change)
 
 [ゼミ室 廊下]

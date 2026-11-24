@@ -9,7 +9,7 @@ Saya and the others catch up to Moca and Kokoro. What lies before them when they
 Rimi: Huff... Huff... W-we finally caught them...
 Sayo: Aoba-san, Tsurumaki-san, why on earth did you run off like that...?!
 Saya: Seriously, I was so surprised... Huh? ... What?! This is...!
-(White cut)
+(White transition)
 (Background change)
 Saya: Wow... This is amazing...!
 Sayo: The blue sky and the cumulonimbus clouds... The sunlight dancing off the sea...
@@ -39,7 +39,7 @@ Saya: Those are some great smiles! Okay, here we go~!
 Moca: Hey, you should get in here too, Saya~. You've just been taking pictures of us. You haven't been in any yet, right?
 Saya: A-ahaha... Yeah, I guess so. I'll set the timer on the camera...
 Saya: Thanks for waiting! Here we go. Three. Two. One. Say cheese!
-(White cut)
+(White transition)
 (Background change)
 
 [Train]
@@ -75,9 +75,9 @@ Kokoro: ...? Is that... a music player?
 Moca: Give me a second. Umm... Here, put this earbud in your ear.
 Kokoro: Sure! This goes this way and... It's in!
 Moca: Okay~. Mine's in too. I'm gonna press play.
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 Kokoro: ...
 Kokoro: ... So this is what's important to you.
@@ -87,4 +87,4 @@ Kokoro: But... I don't have a music player. It's okay, though. I'll just sing!
 Kokoro: ...~♪
 Moca: ... So this is what's important to you.
 Moca: ... That's a nice song.
-(Black cut)
+(Black transition)

@@ -11,7 +11,7 @@ event297-03 第２話: 『幸せ』
 クラスメイトA: 睦ちゃん、今日も来てないね……
 クラスメイトB: Ave Mujica解散からずっと休んでるけど……
 そよ: …………
-(Black cut)
+(Black transition)
 (Background change)
 
 [羽丘女子学園 校門前]
@@ -23,27 +23,22 @@ event297-03 第２話: 『幸せ』
 愛音: 豊川グループって知らない？　おっきい会社っていうか……
 愛音: ほら、CMとかやってるじゃん！ と・が・わ、グループ♪
 燈: ……？
-(Black cut)
+(Black transition)
 (Background change)
 
 [高松家 燈の部屋]
 
 燈: …………
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 祥子: お幸せに
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 燈: ……祥ちゃんの、幸せ……
-(White cut)
-
-(Memory cut-in)
+(White transition)
+(Flashback in)
 
 [中学三年生]
 
@@ -52,12 +47,10 @@ event297-03 第２話: 『幸せ』
 祥子: この５人でCRYCHICをできることが、 本当に幸せで……
 燈: …………
 祥子: 私たちの歌を聞いてと、叫び出してしまいそう
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 燈: …………
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌日]
@@ -69,7 +62,7 @@ event297-03 第２話: 『幸せ』
 燈: ……うん
 　 (燈): 『祥ちゃんは幸せ？』
 燈: ……届くかな
-(Black cut)
+(Black transition)
 (Background change)
 
 [放課後]
@@ -94,7 +87,7 @@ event297-03 第２話: 『幸せ』
 愛音: あっち？ ……あ、祥子ちゃん……！
 愛音: 任せて！　私中学三年間、 クラスでアンカーだったから！
 愛音: 祥子ちゃん、ちょっと待って！
-(Black cut)
+(Black transition)
 祥子: …………
 愛音: 運転手さん！　私、友達です！ 一緒に乗ります！
 祥子: ……！
@@ -103,7 +96,7 @@ event297-03 第２話: 『幸せ』
 燈: 祥、ちゃん……！
 祥子: …………
 愛音: 車、出してください！
-(Black cut)
+(Black transition)
 (Background change)
 
 [豊川家 撞球室]
@@ -111,14 +104,10 @@ event297-03 第２話: 『幸せ』
 祥子: …………
 愛音: すっご……貴族じゃん……！
 燈: あ……ピアノ……！
-(White cut)
-
-(Memory cut-in)
-
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback in)
+(White transition)
+(Flashback out)
 燈: …………
 燈: ……祥ちゃん、バンドやろう
 祥子: ……！
@@ -131,5 +120,5 @@ event297-03 第２話: 『幸せ』
 燈: あ……
 祥子: 話は終わりです。 ……お帰りになって
 燈: …………
-(Black cut)
+(Black transition)
 (Background change)

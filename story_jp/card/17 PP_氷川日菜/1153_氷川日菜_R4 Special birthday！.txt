@@ -24,9 +24,9 @@ Gacha phrase: うん！　すーっごく、 るんっ♪　てしたよー！
 イヴ: 素敵です！ ヒナさんのお誕生日祝いと、モグちゃん再会記念です！
 日菜: モグちゃんもあたしもかわいく撮ってねー！
 彩: まかせて！　じゃあ、いくよ〜！ はいっ、チーズ！
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 
 

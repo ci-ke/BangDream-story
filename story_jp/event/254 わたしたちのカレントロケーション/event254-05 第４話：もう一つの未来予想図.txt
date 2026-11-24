@@ -68,5 +68,5 @@ event254-05 第４話: もう一つの未来予想図
 りみ: うん……もうちょっと考えてみる
 ゆり: うん、りみのこと応援してるからね
 りみ: ありがとうお姉ちゃん
-(Black cut)
+(Black transition)
 (Background change)

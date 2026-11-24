@@ -30,8 +30,8 @@ Himari: Ahh~, Moca made her cry~!
 Moca: Not my fault~.
 Ran: ... Moca... you idiot...!
 Moca: Me~? Why am I the idiot~?
-(White cut)
-(CG insert: card_normal_35)
+(White transition)
+(Illustration: card_normal_35)
 Tomoe: ... You really did it, huh Ran.
 Ran: ... I did... I did...! I mean... I was so worried, too...!
 Himari: I'm so glad we can still play together, Ran. Afterglow just wouldn't be the same without the five of us!
@@ -42,7 +42,7 @@ Himari: ... Ran...! We should be thanking you! It's your music that brings this 
 Tsugumi: Okay! ... Wow, look at that! A beautiful sunset!
 Moca: Ooh~, you're right. It's so bright~. Just like all our childhoods, huh~.
 Tomoe: ... What are you talking about?
-(White cut)
+(White transition)
 (Background change)
 Himari: Let's all make a wish on the sunset! I wish that our live show goes perfectly~!
 Himari: Hey, hey, hoh~!
@@ -56,7 +56,7 @@ Ran: Shut it, you.
 Tsugumi: Hahaha... It is a relief though. We're finally back to the same as always.
 Tomoe: Now all we need to do is get through Girl Jam. We'll put on the best performance we can. For Ran... no, for all five of us.
 Tsugumi: ... Yeah!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]
@@ -64,7 +64,7 @@ Tsugumi: ... Yeah!
 Himari: H-hey... do you think we should take a break? It's been a while since last practice, and... I-I'm getting kinda tired...
 Tomoe: She's right, we've been going quite a while. Let's rest for a minute.
 Himari: Y-yay~...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio Lobby]

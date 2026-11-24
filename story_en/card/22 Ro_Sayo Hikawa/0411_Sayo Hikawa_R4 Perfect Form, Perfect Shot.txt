@@ -25,7 +25,7 @@ Sayo: ... Oh, that's it. Imai-san, do you have a moment?
 Lisa: Huh? I mean, we're done with practice, so yeah, I guess... What's up?
 Sayo: No, we can't talk here... Can we maybe go somewhere else?
 Lisa: Now I know something's up. Hmm~, how about a nearby restaurant?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Restaurant]
@@ -34,7 +34,7 @@ Lisa: So? Did something happen? Is it about Hina?
 Sayo: N-no! Hina and I are fine now... I actually wanted to talk to you about Shirokane-san...
 Lisa: Rinko? What's going on with her?
 Sayo: Well...
-(Black cut)
+(Black transition)
 Lisa: I see. So you want to show your support for Rinko to help her become more proactive...
 Sayo: Yes. I just want to give her a push in the right direction, so to speak...
 Lisa: So more so than show your support... you actually want to lend her a hand.

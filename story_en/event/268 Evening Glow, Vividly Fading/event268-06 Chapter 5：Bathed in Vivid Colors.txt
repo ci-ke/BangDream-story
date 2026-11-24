@@ -11,14 +11,14 @@ Audience Member B: Sounds like a powerful name—wonder what kind of music they 
 Ran: ......
 Audience Member A: Let's move up front if they sound good after one song!
 Audience Member B: Totally~! Oh, they're here...!
-(Black cut)
+(Black transition)
 Himari: “Hello everyone! We are Aft... Ultra Violet!”
 Moca: Come on, I told you not to mess that up~.
 Tsugumi: You got this, Himari...!
 Tomoe: Hey, that was great for a first time!
 Himari: Y-Yeah... right! Okay!
 Himari: “We brought a brand-new, unnamed song today! Even as time passes, there are sights we want to hold dear forever. That’s what this song is about. Please listen!”
-(White cut)
+(White transition)
 Ran: (...Strange... It’s not an Afterglow song...)
 Ran: (But I know this sound.)
 Ran: (We’ve spent more than half our lives together as childhood friends. I know every smile, every tear, every silly moment. It’s all in the sound.)
@@ -42,7 +42,7 @@ Ran: (The sun rises and sets every day. We’ve always known how short a sunset 
 Ran: (Why did I forget something so obvious?)
 Ran: ...
 Ran: The sunset... it’s beautiful...
-(White cut)
+(White transition)
 (Background change)
 Himari: That was so much fun~! I didn’t expect the crowd to get that hyped!
 Moca: Master composer Moca-chan is thoroughly satisfied~.
@@ -61,7 +61,7 @@ Himari: No, I should be thanking you... really, thank you so much for playing wi
 Himari: To stand on stage again... to play together again... I’m just so...!
 Moca: Hii-chan, don’t cry yet~. Let’s go say hi to our special guest~.
 Himari: ...Yeah! Let’s go, everyone!
-(Black cut)
+(Black transition)
 (Background change)
 Tsugumi: Oh, there she is! Ran-chan~!
 Ran: Hey... great show, you all.
@@ -76,22 +76,18 @@ All: .........
 Himari: Did I mess up by inviting her...?
 Moca: She waited for us, didn’t she? I think it’s okay.
 Tsugumi: Yeah... you’re right.
-(Black cut)
+(Black transition)
 (Background change)
 Ran: ...Red... blazing... No, the brilliance of the sunset... so vivid...
 Ran: ...Forever unfading...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Ran's Father: But you should take care of your friends. You shouldn't take it for granted that you have a place you can always go back to.
 Ran's Father: Understand that and be grateful for it.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Ran: .........!
-(Black cut)
+(Black transition)
 (Background change)

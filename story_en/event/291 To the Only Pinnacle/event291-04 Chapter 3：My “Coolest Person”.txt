@@ -4,11 +4,10 @@ Ako and Rinko attend an Afterglow live. There, Ako encounters the “number one�
 
 (Character: Ako Udagawa, Rinko Shirokane)
 
-(Memory cut-in)
-
+(Flashback in)
 Holy Fallen Angel Princess Ako: Let’s go together to the next NFO collab event! We’ve never met offline before!
 RinRin: Yeah!(｀･ω･´)ゞ I can’t wait to meet youヽ(*゜∀゜*)ノ
-(Black cut)
+(Black transition)
 (Background change)
 Rinko: (...I just answered without thinking...)
 Rinko: (Even if we’ve always talked in online games... meeting them face to face like this—it’s so nerve-wracking...)
@@ -25,15 +24,14 @@ Rinko: ...... ..........
 Ako: ? What’s wrong?
 Rinko: N-nothing... no, wait...
 Rinko: It’s nothing... Ako-chan...
-(White cut)
+(White transition)
 (Background change)
 Rinko: (That day, Ako-chan spoke to me like we’d always been friends, playing together...)
 Rinko: (Like the days we spent in NFO just kept going...)
 Rinko: (Thanks to Ako-chan, we became close friends, online and offline...)
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-out)
+(Flashback out)
 
 [CiRCLE - Stage]
 
@@ -50,7 +48,7 @@ Audience Member B: This time they’ve got vocals too! Maybe they were on a brea
 Audience Member A: Maybe~? I guess every band goes through stuff.
 Ako: Ultra Violet, huh...
 Rinko: Ako-chan...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]

@@ -54,7 +54,7 @@ Skill name: 我先ダイブ
 ましろ: え？　え、ええ……？ 動画は……？
 透子: そんなの後回し後回しっ！ ほらほら、早くしないとかき氷買う時間なくなっちゃうよ！
 ましろ: と、透子ちゃん！　待ってよ～！
-(Black cut)
+(Black transition)
 (Background change)
 
 

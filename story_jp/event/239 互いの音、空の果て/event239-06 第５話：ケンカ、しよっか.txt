@@ -23,7 +23,7 @@ event239-06 第５話: ケンカ、しよっか
 モカ: どうなるかわからないけど…… あたしの音、全部ぶつけてみる
 蘭: モカ……
 蘭: ……わかった。思いきりやろう
-(White cut)
+(White transition)
 (Background change)
 蘭: すぅ……はぁ……
 モカ: …………
@@ -44,11 +44,11 @@ event239-06 第５話: ケンカ、しよっか
 蘭: ――♪
 モカ: （次の日が晴れでも雨でも、 あたしはAfterglowが大好きだよ）
 モカ: （みんなと一緒に見られるなら どんな色の夕焼けでも絶対に好きだって言える）
-(White cut)
+(White transition)
 (Background change)
 巴: 決まり！　アタシ達のバンド名は『Afterglow』だ！
 モカ: 『Afterglow』……あたし達の大事なもの、できたね
-(White cut)
+(White transition)
 (Background change)
 モカ: （……これからもずっと大事にするよ。 Afterglowでいられることが、何より大好きだから）
 蘭: ――♪
@@ -75,5 +75,5 @@ event239-06 第５話: ケンカ、しよっか
 蘭: （モカの本音が、痛いくらい刺さる）
 蘭: （もう甘えていられる時間は終わったんだ）
 蘭: （モカにも、みんなにも。 向き合う時が来たんだ）
-(Black cut)
+(Black transition)
 (Background change)

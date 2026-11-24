@@ -20,7 +20,7 @@ event169-01 オープニング: モカの音色
 モカ: はーい。 みんな、モカちゃんギターのエモさに泣いちゃうよ〜？
 蘭: はいはい、すぐ準備して
 巴: よーし、行くぞ！　１、２、３、４――
-(Black cut)
+(Black transition)
 (Background change)
 
 [商店街]
@@ -57,7 +57,7 @@ event169-01 オープニング: モカの音色
 蘭: 人のこと言う？　モカもでしょ。 今日の演奏聞いてれば、みんなわかるよ
 モカ: えへへー。バレた〜？
 ひまり: じゃあ主催の人に返事しとく！ 出演する他のバンドのこととかも調べてくるね
-(Black cut)
+(Black transition)
 (Background change)
 
 [美竹家 蘭の部屋]
@@ -65,9 +65,9 @@ event169-01 オープニング: モカの音色
 蘭: 新曲……どうしよっかな……
 蘭: （いくつかイメージが湧いてきたけど、 どれもギターメインになってる）
 蘭: （今日は特にモカのギターがよく耳に入ってきたから……）
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 蘭: モカのギター、か……
-(Black cut)
+(Black transition)

@@ -32,7 +32,7 @@ Tsugumi: Look, there's something inside this part here... A stone...? Wait, is t
 Moca: It smells like a mystical, faraway place~.
 Tomoe: Apparently, it's an Arabian incense. The shopkeeper told me all about it, and I thought it was pretty cool.
 Ran: Hmmm... Well, we might as well light it up.
-(Black cut)
+(Black transition)
 Tsugumi: Wow, it smells lovely...
 Ran: Yeah, it's not bad. Thanks, Tomoe.
 Tomoe: I'm glad you're getting a kick out of it.
@@ -61,8 +61,8 @@ Tomoe: If it were you, what would you do?
 Ran: Huh?
 Tomoe: If you were granted a wish.
 Ran: ...
-(White cut)
+(White transition)
 (Background change)
 Ran: If I was granted a wish...
 Ran: I would...
-(Black cut)
+(Black transition)

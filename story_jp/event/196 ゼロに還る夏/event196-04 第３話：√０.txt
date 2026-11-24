@@ -43,7 +43,7 @@ event196-04 第３話: √０
 薫: フフ、やはり、女神も私の表現を楽しみにしていたというわけか。 その期待に応えられるよう、 当日は表現にさらなる磨きをかけなければ……！
 花音: よかったね、薫さん！ 公演、私も観に行くね！
 薫: ああ、最高の舞台にしてみせるよ。楽しみにしておいておくれ
-(Black cut)
+(Black transition)
 (Background change)
 
 [夜]
@@ -51,56 +51,44 @@ event196-04 第３話: √０
 [松原家 花音の部屋]
 
 花音: えーっと、キーはEだから、この小節の音符は……
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 占い師: 君は…… そう遠くない未来に、とても大切なものを失う
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 花音: うう……集中、できない…… 良い曲、作らなきゃいけないのに……
 花音: イヴちゃんも薫さんも占い、当たってたし……
 花音: ……ちょっと休憩して、紅茶でも飲もうかな……
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 占い師: どうしても不安なときは、これを飲むといい。 心が穏やかになり、気分も晴れるはずさ
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 花音: ……そうだ、あの占い師さんからもらった紅茶……
 花音: ……ちょっとだけ、飲んでみようかな……
 花音: ふぅ……落ち着くなぁ。 なんだか、甘くて、不思議な香り……
 花音: …… ……本当に、当たっちゃうのかな、占い……
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 占い師: この未来を回避するには、 あったかもしれない未来と対峙するんだ
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 花音: どういう、意味だろう……？ ……私の、あったかもしれない、未来…………
 花音: ……眠くなって、きちゃった…… ……曲、つくらない、と……
-(Black cut)
+(Black transition)
 (Background change)
 花音: ……
-(Black cut)
+(Black transition)
 (Background change)
 花音: ……え、もうこんな時間……っ そっか、いつの間にか寝ちゃってて……
 花音: 今日、登校日……学校、行かなきゃ……！
-(Black cut)
+(Black transition)
 (Background change)
 
 [通学路]

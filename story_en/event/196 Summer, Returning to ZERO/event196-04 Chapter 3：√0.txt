@@ -43,7 +43,7 @@ Misaki: Whoa, that's actually incredible...
 Kaoru: Fufu, so, even the goddess of fate herself was looking forward to my exploits. Then I must continue to polish my performance so that I may live up to her expectations on the day of!
 Kanon: Good for you, Kaoru-san! I'll come see your show, okay?
 Kaoru: And I shall provide to you the utmost of entertainment on that day. Look forward to it.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Night]
@@ -51,56 +51,44 @@ Kaoru: And I shall provide to you the utmost of entertainment on that day. Look 
 [Matsubara Residence - Kanon's Room]
 
 Kanon: Hmmm... Since it's in the key of E, then this note should be...
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Fortune Teller: In the near future... You shall lose something very precious to you.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Kanon: Ugh... I can't focus... I've got to make this song good, though...
 Kanon: Eve-chan and Kaoru-san's fortunes turned out to be true...
 Kanon: ... I guess I'll take a break and relax with some tea...
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Fortune Teller: Whenever you become so unsure of yourself that it becomes hard to bear, drink the tea made from these leaves. It will calm the heart and raise your spirits.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Kanon: ... That's right, the fortuneteller gave me some tea...
 Kanon: ... Maybe I'll try some of that...
 Kanon: Phew... This is relaxing. It's sweet, but... there's a strange scent to it...
 Kanon: ... I wonder if... my fortune will really come true...
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Fortune Teller: Understand this: To avoid this future, you must confront a future that might have been.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Kanon: I wonder... what she meant... A future that... might have been...
 Kanon: ... I'm... so sleepy... but... the song...
-(Black cut)
+(Black transition)
 (Background change)
 Kanon: ...
-(Black cut)
+(Black transition)
 (Background change)
 Kanon: ... Huh? It's morning...? Oh, I must have fallen asleep...
 Kanon: Today... I've got school today. I have to get up...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [School Path]

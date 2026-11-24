@@ -37,7 +37,7 @@ Mashiro: She's so amazing. If I were in her place, I know I wouldn't be able to.
 Toko: Hey, hey! Don't you wanna know how she's doing?
 Tsukushi: I do, I do! I'm really curious!
 Toko: Looks like it's decided then! Let's invite Rui and go check out how she's doing~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Restaurant]
@@ -49,7 +49,7 @@ Lisa: Huh? Nanami?
 Arisa: That uniform... Are you working here?
 Nanami: Yes, I just started working part-time today!
 Nanami: Let me show you to your table. Please follow me~.
-(Black cut)
+(Black transition)
 Nanami: Have you decided what you would like to order?
 Arisa: Ohhh, you sound like a proper server.
 Nanami: Ehehe, thank you so much~.

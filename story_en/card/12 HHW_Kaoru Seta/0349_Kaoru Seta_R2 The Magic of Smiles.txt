@@ -31,7 +31,7 @@ Kaoru: Unfortunately, as we become more and more ambitious, it is unclear if we'
 Kaoru: What am I saying? How could I falter before even trying my hand? One cannot know their limits without even an attempt... Isn't that right?
 Kokoro: That reminds me. The suit people brought a lot of books having to do with magic. Would you like to take a look?
 Kaoru: Indeed. I was wondering what the mountain of books was. So it's a pile of spell books meant to help embellish our performance. Let us take a look.
-(Black cut)
+(Black transition)
 Kokoro: Instantaneous movement...! Underwater escapes...! Hmm~, I just wanna do all of them! What kind of magic is written in your book, Kaoru?
 Kaoru: It seems to be a book of knife-related spells. The ability to make them appear in an instant. Techniques for throwing them. There are detailed explanations on things of this nature.
 Kaoru: I understand that risky stunts will get their hearts racing, and I shall not deny that the crowd would be filled with excitement, however...
@@ -70,7 +70,7 @@ Kaoru: And as a token of that gratitude, maybe I can present to you, one of my t
 Kaoru: Splendid answer. Now, I would like for you to focus on my left hand. I shall make appear... a present for you.
 Kaoru: Haha, magnificent. I can see the expectation in your gaze.
 Kaoru: Alright, it's time to bring it out. Three, two, one...!!
-(White cut)
+(White transition)
 Kaoru: Well, here you go. This elegant flower is for you. Please, don't be shy. It is yours.
 Kaoru: Haha, no no. I wouldn't describe that as impressive in any sense of the word. However, if you are delighted, then that's all that matters.
 Kaoru: At this stage... flowers are the only thing I can make appear. But one day, I hope that I can do it with something truly fleeting.

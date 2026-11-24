@@ -8,7 +8,7 @@ Rei: It's so late already. We should probably get going... We got to sing a lot,
 Tae: Yeah, today was super fun too...! Hey...
 Rei: What is it? Aren't we going home?
 Tae: ... Do you want to sing one last song first, Rei?
-(White cut)
+(White transition)
 (Background change)
 Tae: Do you want to sing one last song first, Rei?
 LAYER (Rei): ... Fufu.
@@ -23,7 +23,7 @@ LAYER (Rei): Ohhh~, sounds like a good way to get fired up~! Maybe I'll do the s
 Tae: Hmm?
 LAYER (Rei): Let's have as much fun as we can tomorrow...!
 Tae: Absolutely! We'll show everyone what The Pink Bun Bun Empire can do!
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Day Of The Show]
@@ -53,7 +53,7 @@ Kasumi: It just sinks into you... Their song's making tears well up in my eyes..
 LOCK (Rokka): Yes... It's like there's this tightness deep in my chest~.
 MASKING (Masuki): LAYER's puttin' her heart into it, alright... Her emotions are overflowin' from her face.
 Arisa: Hmm? That look... I've seen it before...
-(White cut)
+(White transition)
 (Background change)
 Arisa: Hmm...? That looks like... What was her name...? Wakana-san, I think.
 Rei: ...
@@ -73,11 +73,11 @@ Tae: It's "Nakana iNa kanai." ... Is it weird?
 Rei: It's cute... I like it.
 Tae: Are you going already?
 Rei: Mm-hmm, I can't keep my family waiting. I'm sorry, Hana-chan...
-(White cut)
+(White transition)
 (Background change)
 Arisa: (I remember now... That was LAYER I spoke with...)
 Arisa: (And she was desperately holding back her tears while trying to move forward...)
 LAYER (Rei): (This feels amazing... I've never had so much fun in my life. I wish this moment could last forever...)
 LAYER (Rei): (But each note brings me closer to the end. Just one more phrase... and it'll all be over...)
 LAYER (Rei): (And now... I have to go. Because I want to see what lies ahead...!)
-(White cut)
+(White transition)

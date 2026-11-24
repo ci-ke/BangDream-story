@@ -19,7 +19,7 @@ Eve: A PR representative saw how skillful she was at making chocolates for "Tano
 Eve: I'm really looking forward to seeing Aya-san in action!
 Maya: Yes, me too! Let's watch it soon!
 Hina: Well, I'll play it right away, okay? Start ......!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Filming Studio]
@@ -64,7 +64,7 @@ Aya: Yes, ...... Oh! Maybe it's about time for the chocolate.
 Aya: Again, do not overheat. The tip for good taste is not to warm it in the hot water for too long!
 Aya: Then add the whipped cream to the chocolate. ...... Mix well and pour into a small rectangular vat!
 Aya: Once poured into the container, lightly tap it to release the air. Once flattened, chill in the fridge until firm.
-(Black cut)
+(Black transition)
 Aya: Yes, so I chilled it for about an hour! How does the chocolate look? I'm so excited!
 Aya: Wow, it's hardened beautifully! Cut them into squares and sprinkle with cocoa powder at the end. ......The cube truffles are ready!
 Aya: Now, let's try it right away! ...... Mmmm, delicious!
@@ -72,7 +72,7 @@ Aya: How about yours?  Did you all enjoy your truffles, too?
 Film Staff: They look cute too.  Aya-san, is there anyone you want to give this chocolate to?
 Aya: The person I'd like to give this chocolate to ......
 Aya: Yes, actually, I have already decided. And it's----
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -96,7 +96,7 @@ Film Staff: Thank you very much. I could really feel how close everyone in Paste
 Aya: Ehehehe...... I'm kind of embarrassed, but thank you very much!
 Aya: Well then, everyone! Try to give chocolates to your loved ones. If you put your heart and soul into it, I'm sure they'll understand!
 Aya: Thank you all for watching! This is Aya Maruyama from Pastel✽Palettes!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency]
@@ -143,5 +143,5 @@ Aya: I-it's good to be able to eat a lot!
 Eve: Yes! That's how much heart and effort you put into making it!
 Aya: Eve-chan......Thank you〜!
 Chisato: Oh, come on, Aya-chan…..Hehe.
-(Black cut)
+(Black transition)
 (Background change)

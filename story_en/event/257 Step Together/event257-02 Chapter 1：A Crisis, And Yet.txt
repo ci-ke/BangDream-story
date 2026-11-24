@@ -30,7 +30,7 @@ Chisato: Yeah, if it’s us, I know we can keep moving up!
 Aya: But first... let’s focus on the challenge right in front of us. We’ll figure this out together, no matter what!
 Hina, Maya, Eve & Chisato: Yeah! Right! Let’s do this!
 Nao: ...Everyone...
-(White cut)
+(White transition)
 (Background change)
 
 [During Marmalade’s active days—]
@@ -50,12 +50,12 @@ Miharu: Ahaha, sorry, sorry!
 Nao: Ayumi, Miharu... Thank you...!
 Miharu: We still haven’t seen that view from the Budokan yet! And after that, we’ll aim to become legendary idols...! Let’s go! Marmalade is—?
 Nao, Ayumi & Miharu: Always the strongest and unstoppable!
-(White cut)
+(White transition)
 (Background change)
 Maya: —Nao-san? Is something wrong?
 Nao: No... We’ll do whatever it takes. We still haven’t seen the view from the Budokan yet, right?
 Pastel＊Palettes: Right!
-(Black cut)
+(Black transition)
 Maya: So, to summarize... We’ll create multiple moments during the performance where everyone’s movements are perfectly in sync, and make those moments stand out with impactful choreography.
 Chisato: Instead of trying to pull off full-on dance routines, we’ll perform while playing our instruments... It’s a strategy that builds on what Pastel＊Palettes does best.
 Hina: But that means the ‘impactful choreography’ is going to be really important, huh?
@@ -85,5 +85,5 @@ Eve: Understood!
 Aya: It feels like everything’s finally moving forward, huh?
 Maya: Yeah... Let’s do everything we possibly can.
 Aya: Right...!
-(Black cut)
+(Black transition)
 (Background change)

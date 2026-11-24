@@ -16,7 +16,7 @@ Himari: Think nothing of it... There was no way I was going to leave you on your
 Himari: Something happened, didn't it? You've looked down ever since lunchtime.
 Himari: It's fine if you don't want to talk about it... But if something's wrong, you can tell me.
 Tsugumi: ...
-(White cut)
+(White transition)
 (Background change)
 Tsugumi: You're going to tell the others about this, aren't you...?
 Ran: I was thinking of doing it eventually... Honestly, I'm not sure when I should, but I can't imagine doing it right away.
@@ -24,7 +24,7 @@ Tsugumi: Right. I'm not sure now's a good time to talk about it either...
 Ran: ... Listen, you think can this wait until after the GBT?
 Ran: I know I'm being selfish, but I don't think I should do it now.
 Tsugumi: No, I think that's for the best too...
-(White cut)
+(White transition)
 (Background change)
 Tsugumi: ... I'm... alright now.
 Himari: ... Are you sure?
@@ -49,12 +49,12 @@ Himari: Ah, what are you doing, Tsugu?! We'll get wet if you close the umbrella!
 Tsugumi: It's not raining that much anymore, so we'll be alright~!
 Himari: I swear~! The "everything's alright" act has got to go~! Just you wait till I catch you~!
 Tsugumi: Ahahaha!
-(White cut)
+(White transition)
 (Background change)
 Tsugumi: (I wonder what kind of face Himari-chan will make the day she hears the band is breaking up.)
 Tsugumi: (When that day comes, I wonder what I'll be able to do for her, the person who said they weren't going to let me work hard by myself...)
 Tsugumi: (I was happy but sad, grateful but sorry. All I wanted to do was run for as long as I could.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [After Some Time]
@@ -89,4 +89,4 @@ Tsugumi: Fufu, Himari-chan said she wouldn't let me go home today.
 Himari: That's true! But, listen, Ran, Tsugu...
 Tsugumi: (Thank goodness... I can talk with Ran-chan like I always do.)
 Tsugumi: (This feeling, this is it. This is our same as always.)
-(Black cut)
+(Black transition)

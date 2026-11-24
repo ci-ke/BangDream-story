@@ -67,7 +67,7 @@ Marina: Phew, I'm beat~. I didn't think we'd have to go to the next town to find
 Marina: Are you tired too, {{userName}}-san? Let's relax over a nice cup of tea once we get back to CiRCLE. Come on, just a little more to go.
 ??? (Hagumi): Boing~! Boing boing~! Boi-yoing~!
 Marina: Huh? I know that voice...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Riverbed]

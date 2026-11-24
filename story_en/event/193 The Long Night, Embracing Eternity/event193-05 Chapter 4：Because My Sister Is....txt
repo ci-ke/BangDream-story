@@ -18,7 +18,7 @@ Rinko: Fufu... So are you, Hikawa-san...
 Ako: I bet it's 'cause none of us can wait to see the show! Let's just go straight to the live house~!
 Ako: ... Sayo-san, let's have a super good time, okay?
 Sayo: Of course.
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Stage]
@@ -38,7 +38,7 @@ Sayo: (Perhaps for her, her sister is...)
 Ran: ... We're Afterglow, and it's been a pleasure!
 Ako: Ah~! You're so cool, Sis~!
 Sayo: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]
@@ -72,5 +72,5 @@ Tomoe: Ahaha... Never mind, I don't think there's any convincing you.
 Tomoe: But yeah. You being the way you are is also what lets me be me.
 Sayo: ...
 Sayo: (Eternal... rivals...)
-(Black cut)
+(Black transition)
 (Background change)

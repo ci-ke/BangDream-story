@@ -37,14 +37,14 @@ Sayo: It's fine. Alright, I have stuff to do. I'll be in my room.
 Hina: ...
 Hina: But I really wanna go with her...
 Hina: Sigh...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Sayo's Room]
 
 Sayo: ...
 Sayo: (That face... I wonder if I was a little too harsh.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Weekend]
@@ -53,7 +53,7 @@ Sayo: (That face... I wonder if I was a little too harsh.)
 
 Hina: Sigh... Looks like she's really not gonna come...
 Hina: ... Maybe I can try one last time.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Sayo's Room]

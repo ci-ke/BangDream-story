@@ -41,7 +41,7 @@ Rana's Mom: Lucky you, Rana. But remember what I’ve told you—electric guitar
 Rana: .........
 Rana's Mom: When are you allowed to plug into the amp again?
 Rana: ...middle schooler.
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Following Spring]
@@ -53,10 +53,10 @@ Rana's Mom: Let’s see... Kaname... Kaname... Found it.
 Rana's Mom: Rana, look. You’re in Class A!
 Rana's Mom: ...Huh?
 Rana's Mom: Wait... Rana? Rana!?
-(Black cut)
+(Black transition)
 (Background change)
 Rana: Hah, hah, hah, hah...
-(Black cut)
+(Black transition)
 (Background change)
 Owner: Hey, Rana, what’s wrong?
 Rana: Give me the guitar!
@@ -64,12 +64,12 @@ Owner: Huh? What are you saying? That one’s for Utai and the others—hey! Hol
 Owner: What about your entrance ceremony!?
 Rana: Hah... hah...
 Rana: ...♪
-(White cut)
+(White transition)
 (Background change)
 Rana: .........
 Rana: (So cool.)
 Rana: (I want to do that too.)
-(White cut)
+(White transition)
 (Background change)
 Owner: That guitar’s off-limits. That was the first one I ever bought—
 Rana: I want this one.

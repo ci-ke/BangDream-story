@@ -55,7 +55,7 @@ Nanami: Yes~. Also I guess there must be few people there~? That way the whole b
 Toko: The whole beach…... Hmm, sounds not bad.
 Tsukushi: Okay, then we’ll just need to wear more and stay warm!
 Nanami: Hooray~! Let’s go~
-(Black cut)
+(Black transition)
 (Background change)
 
 [Train]
@@ -67,7 +67,7 @@ Mashiro: Winter sea…I wonder what it feels like to see it.
 Tsukushi: It would be great to come up with a good song, right, Mashiro-chan?
 Rui: … 15 more minutes before we reach.
 Nanami: Fufu, I can’t wait~
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -94,7 +94,7 @@ Tsukushi: …wait, what are you doing, Nanami-chan?
 Mashiro: Why are you taking off the shoes…?
 Nanami: I thought… since we're already here, why don’t we try to learn everything about the winter sea?
 Mashiro: Ah, Nanami-chan…!
-(White cut)
+(White transition)
 (Background change)
 Nanami: Ah, the sand is cold, but not as cold as I thought~. It feels weird~
 Nanami: Alright! Let’s walk to the edge of the water~!
@@ -107,7 +107,7 @@ Mashiro: To…Toko-chan?!
 Toko: You’re coming too, Shiro!
 Tsukushi: Wait… Everyone, wait up~! Rui-san, come with us! You cannot just stand there and watch!
 Rui: … Okay.
-(Black cut)
+(Black transition)
 (Background change)
 Tsukushi: I need some rest…
 Mashiro: Ngh… My feet are cold…
@@ -142,5 +142,5 @@ Nanami: (What would be the composition? It should be cold yet warm… It would b
 Nanami: Fufu
 Rui: …Hiromachi-san, is something funny?
 Nanami: Well, it's nothing!
-(Black cut)
+(Black transition)
 (Background change)

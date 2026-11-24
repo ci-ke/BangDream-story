@@ -15,7 +15,7 @@ band7-036 第１１話: あなたの番だよ
 マスキング (ますき): チュチュ、いるか～？
 ロック (六花): スタジオにいなかったので、こっちだと思うんですが……
 パレオ (令王那): そうしたらきっとあそこに……
-(Black cut)
+(Black transition)
 (Background change)
 パレオ (令王那): チュチュ様…… そこにいらっしゃいますか？
 チュチュ (ちゆ): なにしに来たの……？
@@ -67,9 +67,9 @@ band7-036 第１１話: あなたの番だよ
 ロック (六花): もっとこの五人で暴れましょう！
 パレオ (令王那): 今度はチュチュ様が御簾を上げる番です！
 マスキング (ますき): お前だけ御簾の内側になんて行かせねえぞ！！
-(White cut)
-(CG insert: card_normal_1374)
+(White transition)
+(Illustration: card_normal_1374)
 レイヤ (レイ): チュチュ！ 世界を変えるのはあなたの番だよ！！
 レイヤ (レイ): Change the world！！！！
-(White cut)
+(White transition)
 (Background change)

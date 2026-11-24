@@ -26,7 +26,7 @@ Harumi: Because your performances are so wonderful. Even if it's only one more p
 Yukina: ...
 Harumi: I want you to show them that you'll debut as professionals one day! So, please...!
 Yukina: Harumi-san...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -46,8 +46,8 @@ Yukina: That is why I did not reveal my true feelings to you all. As you saw our
 Yukina: Perhaps if I had spoken to you about it, things would not have turned out this way.
 Yukina: Perhaps then I would have found something for myself to accomplish under a major label...
 Ako: Yukina-san...
-(White cut)
-(CG insert: card_normal_1220)
+(White transition)
+(Illustration: card_normal_1220)
 Ako: You love singing now, right, Yukina-san?
 Yukina: Yes. Ever since that festival, I believe I have become more sincere with my feelings. Even small shows give me a sense of fulfillment.
 Ako: Then wouldn't it be super fun to sing your heart out on a huge stage?
@@ -61,10 +61,10 @@ Ako: But I think it's a really pure and straightforward reason!
 Ako: If you can sing well, you want people to see it!
 Ako: And if they're gonna watch you, it might as well be on a huge stage in front of a big crowd!
 Ako: Isn't that the reason most people even make bands anyway?
-(White cut)
+(White transition)
 (Background change)
 Yukina: If I can sing well...
-(White cut)
+(White transition)
 (Background change)
 Lisa: Sessions are so much fun! Your daddy is good at playing instruments too!
 Yukina's Dad: You think so? I could never be better than you two.
@@ -74,7 +74,7 @@ Yukina: Yes! I love them!
 Yukina's Dad: Haha, I see. If that's the case, you'll get better in no time.
 Lisa: Well, I love our sessions too! Does that mean I'll get better?
 Yukina's Dad: Of course. Don't forget this feeling you have now. And make sure to cherish it.
-(White cut)
+(White transition)
 (Background change)
 Yukina: ... Yes. I began music in a similar manner.
 Yukina: I am not sure if it is okay to make that my goal...
@@ -88,4 +88,4 @@ Rinko: Yes. Change does not mean the end. I'm sure of it...
 Yukina: ... Perhaps I was overthinking everything.
 Lisa: Can you see... a path of blue roses leading to your future now, Yukina?
 Yukina: Yes, I believe I can see a light at the end of this tunnel.
-(White cut)
+(White transition)

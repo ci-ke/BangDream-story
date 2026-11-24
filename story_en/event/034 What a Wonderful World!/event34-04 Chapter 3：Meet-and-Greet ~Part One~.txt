@@ -11,7 +11,7 @@ Eve: Hina-san, you seem even more boppin' than usual!
 Hina: That's because I am~! Think about all the people we get to meet! I'm so excited~!
 Staff: Girls, the event is about to begin. Get ready, please!
 All: Okay!!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Event Hall]
@@ -30,9 +30,9 @@ Hina: What~?! Wait, can you tell me what you mean by 'strange'?! ... I guess not
 Hina: Hey, the last fan just called me strange... Do you think that's true?
 Fan: What?! Uhm... Yeah, maybe...
 Hina: So you think so too, huh? What about me makes you say that? To me, hearing someone say that is even stranger~.
-(Black cut)
+(Black transition)
 Staff: And that concludes the first half of the meet-and-greet! Please make sure you have all your belongings, and exit through the door on the far side!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Intermission]

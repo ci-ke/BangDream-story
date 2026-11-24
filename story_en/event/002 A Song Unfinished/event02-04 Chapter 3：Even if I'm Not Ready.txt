@@ -18,7 +18,7 @@ Rinko: "Maybe Yukina-san's resolve needs to be really strong just to even sing i
 Ako: Her resolve...
 Ako: "Do you think there's anything we can do to help?"
 Rinko: "... I think the only thing we can do is give her space. Let's have faith in her and wait."
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hikawa Residence - Sayo's Room]
@@ -28,23 +28,19 @@ Sayo: ... It's no good. No matter what song comes last, there just isn't a good 
 Sayo: If we could perform that song Minato-san played us...
 Sayo: If we don't have the ability to play it, then all we need to do is persevere until we reach that level. It's simple...
 Sayo: What is it that Minato-san is so bothered by...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Minato Residence - Yukina's Room]
 
 Yukina: ...
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Rinko: I thought it was an amazing song that would go perfectly with your voice, Yukina-san...!
 Rinko: I like your voice, Yukina-san...! It's delicate but powerful... And there is a yearning restlessness in it because of your passion for music...
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 Yukina: ... I'll try listening to that song... one more time...
 Yukina: ... What feelings did my father pour into this song when he was singing it...?
@@ -62,16 +58,12 @@ Yukina: Even if I'm not ready...?
 Yukina's Dad: There's no such thing as a song that can't be played. And one more thing...  No matter how worried you may be about your mental readiness or your ability...
 Yukina's Dad: I think that feeling itself is pure, and that it's something special.
 Yukina: ...!
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Lisa: Those feelings you're painstakingly trying to come to terms with. I just don't want you to forget the whole reason you feel that way is because your passion towards music is so pure.
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 Yukina's Dad: ... I've talked your ears off, huh? I'll leave you to it.
 Yukina: ...

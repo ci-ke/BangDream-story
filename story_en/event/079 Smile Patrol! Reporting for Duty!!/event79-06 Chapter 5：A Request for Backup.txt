@@ -22,7 +22,7 @@ Hagumi: Alright! The Smile Patrol gets to chow down on these yummy-looking croqu
 Kokoro: Hagumi! Wait a moment!  We're still missing one of our members! We'll need to change locations if we want to share a meal with the entire Smile Patrol!
 Hagumi: Huh? We do? Where do we have to go?
 Kokoro: Fufufu. Follow me, everyone! Smile Patrol, move out!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Lobby]
@@ -36,7 +36,7 @@ Hagumi: Oh yeah~! Now that you mention it, we did invite her! I forgot all about
 Hagumi: I'm so sorry, Marina-san!
 Marina: I appreciate the apology, but I'm still kind of lost... What exactly is going on? Can anyone fill me in?
 Misaki: Well, I suppose that responsibility falls on myself and Kanon-san... Do you remember how we were picking up litter this morning? Not long after that...
-(Black cut)
+(Black transition)
 Marina: I see, so that's what happened. I think I get it now! Thanks for taking the time to include me, Kokoro-chan.
 Kokoro: But of course! You're a member of the Smile Patrol! Come and enjoy a croquette with us!
 Marina: Sure! Don't mind if I do! I wonder which one I should go with. How about-
@@ -50,7 +50,7 @@ Marina: Jeez, what a mess~... I'm not sure where we could find a replacement ban
 Marina: H-hey, my dear Smile Patrol... I have a favor to ask you... if you don't mind.
 Misaki: ... Huh? You don't mean...
 Kokoro: What is it? If it brings smiles to everyone, then we're all for it! Because we're the Smile Patrol!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Stage]

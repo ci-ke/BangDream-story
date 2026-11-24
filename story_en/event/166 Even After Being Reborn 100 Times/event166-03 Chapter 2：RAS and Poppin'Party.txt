@@ -30,7 +30,7 @@ PAREO (Reona): I am so happy for you, LAYER-san! I shall be wishing you well~♪
 LOCK (Rokka): You're so lucky you get to be in a duo with Tae-senpai~! No matter what happens, I'm absolutely, positively, totally going to go and see your concert!
 MASKING (Masuki): Yeah, I'm lookin' forward to it a ton too. Lemme know if you need a hand, alright?
 LAYER (Rei): Thanks, you guys.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -42,7 +42,7 @@ Lisa: Hmm? Did something good happen? Your pitch is higher than it usually is.
 LAYER (Rei): O-oh, it must've slipped out... This is awkward.
 Lisa: Ahaha, you're practically glowing with joy♪ So, what's the big secret~?
 LAYER (Rei): Well, you see...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ichigaya Residence - Basement]

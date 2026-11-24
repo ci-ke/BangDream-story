@@ -23,7 +23,7 @@ Gacha phrase: そんな、こと……ありません……
 ましろ: お、お手柔らかにお願いします……
 透子: よーし、じゃ！　さっそくしゅっぱーつ！
 つくし: ちょっと、透子ちゃん！ 待ってよ～！
-(Black cut)
+(Black transition)
 (Background change)
 
 [ファミレス]
@@ -70,7 +70,7 @@ Gacha phrase: そんな、こと……ありません……
 透子: どうせならもっとわかりやすいやつがよくね？ 例えば～……いっそ髪型おそろにしちゃうとか！？
 つくし: もう、透子ちゃん！ そういうことじゃないでしょ！
 ましろ: ……ふふ
-(Black cut)
+(Black transition)
 (Background change)
 
 

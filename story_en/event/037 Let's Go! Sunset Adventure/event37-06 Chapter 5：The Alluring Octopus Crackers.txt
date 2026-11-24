@@ -16,7 +16,7 @@ Himari: But my phone says we can get there by following this road too.
 Tsugumi: Doesn't that route look more complicated though? We wouldn't want to get lost on our way there...
 Moca: I can't say for sure, but~... can't we just follow everyone else? They all look like they're done with their sightseeing for the day.
 Tomoe: ... Good plan. Let's do that.
-(Black cut)
+(Black transition)
 Himari: Ah! There's a sign! Looks like we're headed the right way. Thank goodness~.
 Moca: Ah...!
 Tomoe: Moca, what's wrong?
@@ -31,7 +31,7 @@ Tomoe: We made the trip out here, so we should do everything we came here to do.
 Himari: That's a good point. Come on, Moca, let's go get some octopus crackers!
 Moca: Hii-chan, you wanted some too, didn't you~?
 Himari: E-ehehe... I figured it'd be nice to if we had time~.
-(Black cut)
+(Black transition)
 Moca: Sorry for the wait~.
 Ran: Whoa, they're huge!
 Tomoe: So octopus crackers are this monstrous, huh...? You can actually hide your face with it.
@@ -55,6 +55,6 @@ Ran: ... Too late now... We'll apologize to her together.
 Tomoe: I'm sorry, Tsugu...
 Tsugumi: No, it's my fault for forgetting... Forgive me, Eve-chan~!
 Moca: Ahaha~. I'm sure she heard you~.
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)

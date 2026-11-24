@@ -39,7 +39,7 @@ Misaki: Yeah, actually, I was trying to say that I'll be leav-
 Kokoro, Kaoru & Kanon: Happy! Lucky! Smile! Hooray!!
 Kokoro: Okay, guys. Let's get out there and make the whole world smile!
 Misaki: ... A-am I going to be stuck here forever...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]
@@ -47,7 +47,7 @@ Misaki: ... A-am I going to be stuck here forever...?
 Kokoro: Hello, everyone! We are Hello, Happy World! Come and smile along with us~~!!
 Kids: Ah! Kokoro-chan! It's Kokoro-chan~!! We love you, Kokoro-chan~~!!
 Michelle: How? How do these kids know her already?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]
@@ -57,7 +57,7 @@ Tomoe: Wow. They have their own DJ. Interesting.
 People: Hagumi-chan~~!!
 Kasumi: I hope we get to perform with them some day~!
 Michelle: Seeking new fans on Hagumi's home ground... Amazing...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - School Gate]
@@ -69,7 +69,7 @@ Kokoro: Look at this, Michelle! You should tell that friend of yours not to worr
 Michelle: (Wow. I mean... she really might have a point, actually.)
 Kokoro: Okay, everyone! Let's all sing together! ~~~♪
 Michelle: (... Still, though. I don't think the whole world is quite as kind as you think it might be, Kokoro...)
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -81,10 +81,10 @@ Kanon: ... Ah, I-I'm sorry... I've just been talking and talking! Have you got a
 Chisato: No, no. I was just thinking how much you've changed, Kanon. You always used to sit and listen to me talk... I've never heard you speak up like this. I love it.
 Kanon: I... I've changed...?
 Chisato: ... You have.
-(White cut)
-(CG insert: card_normal_55)
+(White transition)
+(Illustration: card_normal_55)
 Kanon: Hehehe... Really? It must all be thanks to the band, I suppose...! Happy! Lucky! Smile! Hooray!!
 Chisato: ... Happy... Lucky...?
 Kanon: It's our band chant. Do you want to try it with me? Happy! Lucky! Smile! Hooray!!
 Chisato: ... I think I'm fine, actually.
-(White cut)
+(White transition)

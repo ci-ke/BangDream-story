@@ -50,7 +50,7 @@ Soyo: Still think guitar practice would be more productive.
 Taki: Totally. You’re always skipping practice anyway.
 Rana: Wanna do it together?
 Anon: I said no already~!
-(Black cut)
+(Black transition)
 
 [A Few Days Later]
 
@@ -78,7 +78,7 @@ Soyo: Not listening...
 Anon: Yawn~... so sleepy...
 Anon: ...... Huh? Why am I up so early again?
 Anon: ...Oh right! Now I remember!
-(White cut)
+(White transition)
 (Background change)
 
 [The Day Before]
@@ -94,11 +94,11 @@ Anon: Ugh~, you're all so annoying~. I have to sleep early so I can wake up on t
 Tomori: Good luck with your new morning routine, Ano-chan.
 Soyo: Tomori-chan, you don’t have to support literally everything.
 Anon: Alrighty. Thanks to you, Tomorin, I’m fired up! Time to crush this morning routine~!
-(White cut)
+(White transition)
 (Background change)
 Anon: Alright, everything’s ready! Time to head to the cafe~!
 Anon: Fufu, I can’t wait~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Evening]
@@ -112,7 +112,7 @@ Anon: Oh, I know! Maybe I could try making it myself!
 Anon: Making stylish breakfast myself totally gives off “put-together girl” vibes! That might get a lot of attention...
 Anon: Alright, time to plan what to make. Let’s see... “easy stylish breakfast recipes”...
 Anon: Fufu, now I’m getting excited~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]

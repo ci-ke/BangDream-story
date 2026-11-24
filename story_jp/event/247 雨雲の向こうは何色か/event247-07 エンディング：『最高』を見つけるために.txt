@@ -9,30 +9,22 @@ Afterglowの話し合いが始まる。 まずは巴が口を開き……
 蘭: そろそろスタジオの時間、か。 ……準備しよう
 蘭: （みんなにちゃんと話さないと……）
 蘭: （『色褪せていくAfterglowを見たくない』 そんな見栄えのいい理由に隠してた本当の気持ちを――）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 ひまり: 蘭がバンドから離れたいのって 今よりも華道と向き合いたいからだよね？
 ひまり: それ、すごい覚悟だと思う
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 蘭: （ひまり、違うよ。あたしはバンドも 華道も両立できる自信がないだけなんだ）
 蘭: （ソレを巴の言葉で痛感した――）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 巴: 勝手に両立できないなんて言うなよ！ アタシたちが見る未来を決めつけるなよ……！
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 蘭: （華道家になりたい。その夢を思い出してから 今までより華道に向き合った）
 蘭: （その分、バンドに時間をかけるのが難しくなって…… 怖くなった）
@@ -42,7 +34,7 @@ Afterglowの話し合いが始まる。 まずは巴が口を開き……
 蘭: ……謝らないと
 蘭: （Afterglowを大切にしたい―― その気持ちは変わらない）
 蘭: （今のあたしには解散しか選べないけど…… 最後まで最高で最強であるために）
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE スタジオ]
@@ -111,5 +103,5 @@ Afterglowの話し合いが始まる。 まずは巴が口を開き……
 蘭: この先、どうなるかわからないけど…… 新しい最高で最強のAfterglowになるために
 蘭: G.B.T.でそれを証明しよう
 モカ・巴・ひまり・つぐみ: ああ うん
-(White cut)
+(White transition)
 (Background change)

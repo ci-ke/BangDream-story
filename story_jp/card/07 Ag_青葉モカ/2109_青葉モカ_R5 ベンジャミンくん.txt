@@ -18,16 +18,12 @@ Gacha phrase: それじゃあアンコールに お応えして～
 モカ: リサさんは何でもお見通しだな～
 モカ: そういえばリサさん、 お正月に神様にお願いしたことは叶いました？
 リサ: え？　……ああ、初詣の時のやつ？
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 リサ: （……モカの悩みが解決しますように、かな）
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 リサ: うん……たぶん叶ったんじゃないかな
 リサ: モカは？　絵馬は書かなかったけど 一緒にお参りはしたよね

@@ -52,7 +52,7 @@ Saya: So shouldn't we just do what we always do on the stage too?
 Kasumi: What we... always do?
 Saya: Look, we've already done it many times today. Fufufu♪
 Arisa: Is the power of the unusual... changing Saya...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Event Stage]
@@ -60,4 +60,4 @@ Arisa: Is the power of the unusual... changing Saya...?
 Kasumi: We are~...
 All: Poppin'Party!
 Kasumi: Ah, that's right! We're performing at CiRCLE next month. Please come along and watch us~! Happy Halloween!
-(Black cut)
+(Black transition)

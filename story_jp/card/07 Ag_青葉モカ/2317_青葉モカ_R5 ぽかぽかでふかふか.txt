@@ -16,7 +16,7 @@ Gacha phrase: プリンパン、いただきまーす
 モカ: ちなみにプリンくんは、何がお好き～？
 プリン: ぼくは、ママの作ったプリンが好き～！
 モカ: プリンかー。 そうだ、それなら一か所寄り道しちゃお～
-(Black cut)
+(Black transition)
 (Background change)
 
 [コンビニ]
@@ -33,7 +33,7 @@ Gacha phrase: プリンパン、いただきまーす
 プリン: リサちゃん！　はじめまして、ぼくプリン！
 リサ: は、はじめまして…… モカ、これってどういうこと……？
 モカ: 実は、ちょっといろいろありまして……
-(Black cut)
+(Black transition)
 モカ: ……というわけで、仲良くなって一緒に 花咲川に来たわけなのです
 リサ: そ、そっか…… 嘘みたいだけど、本当にいるんだもんね……
 モカ: そういうことでーす。 それで、ここに来た理由が……
@@ -51,16 +51,12 @@ Gacha phrase: プリンパン、いただきまーす
 モカ: おや～。 そうですかね～……？
 リサ: のんびり屋で、ふわふわしてて。 うん、やっぱ似てるよ
 モカ: …………
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
-(White cut)
+(Flashback in)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 モカ: ……小さい頃にもそんなこと言われました～
 モカ: 変わってない、ってことですかね～
 リサ: ふふ、そうかもね

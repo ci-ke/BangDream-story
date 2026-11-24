@@ -4,7 +4,7 @@ CiRCLEでのライブもいよいよ３回目。 ライブにも慣れてきた�
 
 (Character: 倉田ましろ, 桐ヶ谷透子, 広町七深, 二葉つくし, 八潮瑠唯)
 
-(White cut)
+(White transition)
 (Background change)
 透子: みんな、ありがとー！
 透子: あー、マジヤバい！ サイコー・オブ・サイコーって感じ！
@@ -23,7 +23,7 @@ CiRCLEでのライブもいよいよ３回目。 ライブにも慣れてきた�
 七深・つくし: …………
 瑠唯: MCの時間はここまでよ。 次の曲にいきましょう
 ましろ: う、うん。聴いてください。 『Daylight』――
-(Black cut)
+(Black transition)
 (Background change)
 
 [楽屋]
@@ -69,5 +69,5 @@ CiRCLEでのライブもいよいよ３回目。 ライブにも慣れてきた�
 瑠唯: 事実を言っただけよ。 話はこれぐらいにしましょう。先に失礼するわ
 つくし: え？　待って待って！
 七深: みんなでごはん食べて帰ろーよー
-(Black cut)
+(Black transition)
 (Background change)

@@ -18,7 +18,7 @@ Moca: Wow~, now the odds are even slimmer~.
 Sayo: ... What are you talking about?
 Tomoe: We actually got here a little early ourselves. We were just talking about going to the café to kill some time.
 Moca: Ah, would you like to join us, Sayo-san~?
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE Café]
@@ -72,7 +72,7 @@ Sayo: ... I will. Thank you.
 Tomoe: Oh, {{userName}}-san. Out shopping too?
 Tomoe: I'm on my way to the bookstore. I'm looking for something.
 Tomoe: What, you too?! Perfect timing! Wanna go together?!
-(Black cut)
+(Black transition)
 Tomoe: ... And so, we ended up making our own manga plot.
 Tomoe: We were planning on actually applying to the New Artist Award, but it turned out that the deadline had already passed.
 Tomoe: So we did all that brainstorming for nothing... Still, we had a blast doing it.
@@ -82,7 +82,7 @@ Tomoe: I mean, we've been friends since we were little. I guess it's just hard t
 Tomoe: It's as if being too close to something makes it so that you can't see certain stuff.
 Tomoe: But that's not really a bad thing either though... Right?
 Tomoe: ... Exactly! Even if we don't know everything about each other, it doesn't change the fact that we're friends!
-(Black cut)
+(Black transition)
 
 [Shopping Mall - Bookstore]
 

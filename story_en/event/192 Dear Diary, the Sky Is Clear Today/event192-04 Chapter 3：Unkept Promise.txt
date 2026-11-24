@@ -6,7 +6,7 @@ As the girls try to uncover the cause of the fight, Arisa remembers something...
 
 Arisa: "Today at music school, I got a Best Effort Award star for the first time."
 Arisa: "I won't become conceited. I'll keep doing my best."
-(White cut)
+(White transition)
 (Background change)
 Arisa: ... Here you go.
 Arisa's Grandma: Isn't this the star you received today...?
@@ -14,7 +14,7 @@ Arisa: Mhmm, and I'm giving it to you.
 Arisa's Grandma: Are you sure? These are very hard to get.
 Arisa: It's fine. I want to give it to you. Besides, I'm sure I'll get more.
 Arisa's Grandma: Thank you. You're such a kind child, Arisa.
-(White cut)
+(White transition)
 (Background change)
 
 [Ichigaya Residence - Basement]
@@ -30,7 +30,7 @@ Kasumi: In that case, we're up next!
 Arisa: No need to try too hard, okay? This is just about me anyway.
 Tae: It's okay, don't worry. Say, Kasumi, what's the plan for us?
 Kasumi: Strategy number two! If Arisa asking didn't work, then we'll go ask!
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Hi!
 Arisa's Grandma: Oh, my. Can I help you with something?
@@ -46,7 +46,7 @@ Kasumi: Say, what was little Arisa like?
 Rimi: Huh? Kasumi-chan...?!
 Arisa's Grandma: Oh, are you interested in hearing stories about her from those days?
 Kasumi, Saya, Tae & Rimi: Absolutely!
-(White cut)
+(White transition)
 (Background change)
 Arisa: ... There. That's kind of how it goes.
 Arisa's Grandma: That was terrific! Arisa, you're so good at the piano.
@@ -59,7 +59,7 @@ Arisa: I-I do...?
 Arisa's Grandma: Mhmm. Watching you have a good time is something I enjoy doing.
 Arisa: ... Oh. Then from now on, I'll try to have even more fun playing the piano.
 Arisa's Grandma: It'll take that as a promise, Arisa.
-(White cut)
+(White transition)
 (Background change)
 Arisa: ... I did make a promise like that, huh...?
 Arisa: (Ever since reading the diary, I'm starting to remember more about the past.)

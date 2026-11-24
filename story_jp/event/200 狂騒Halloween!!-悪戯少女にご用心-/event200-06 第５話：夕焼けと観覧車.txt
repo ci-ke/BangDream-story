@@ -45,15 +45,15 @@ event200-06 第５話: 夕焼けと観覧車
 巴: だろ？　『なんとなく』だよな！
 巴・モカ: ぷっ……あははっ
 巴: おっ！　モカ、見てみろよ。夕焼け、すっげーきれいだぞ
-(White cut)
+(White transition)
 (Background change)
 モカ: お〜……！　絶景ですな〜
 巴: てっぺんから見る夕焼けはまさに格別だな
 モカ: だね〜。 これ降りたらみんなにごめんなさいしよっか〜
 巴: ああ。 そんでそのあと、また観覧車に乗ってみんなで夕焼けを見よう
-(White cut)
+(White transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 
 [遊園地 コーヒーカップ]
@@ -72,4 +72,4 @@ event200-06 第５話: 夕焼けと観覧車
 つぐみ: あはは……そうかも
 巴: よ～し、いくぞ～～！ ソイソイソイソイソイソイヤ～～っ！！
 モカ: うぅ〜〜、もうイタズラはこりごりだよ〜〜
-(Black cut)
+(Black transition)

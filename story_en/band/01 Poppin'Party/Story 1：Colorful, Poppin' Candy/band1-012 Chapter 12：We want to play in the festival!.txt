@@ -34,7 +34,7 @@ Arisa: Actual living hell.
 Saya: If we're all here then, let's head downtown.
 Kasumi: Okay! To the battlefield!
 Tae: We fight.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]
@@ -59,14 +59,14 @@ Tae: The five of us are in a band.
 Rimi: W-we're Poppin'Party!
 Arisa: We want to perform at the festival. Would you please put it back on?
 People: Nothing would please us more. But I'm afraid it's simply not possible...
-(White cut)
-(CG insert: card_normal_11)
+(White transition)
+(Illustration: card_normal_11)
 Rimi: Please! If you say it's impossible, we'll have to give up!
 Saya: There are a lot of people looking forward to this festival. None of us want it to be canceled.
 Arisa: If you let us perform, we promise to make this year's festival the most amazing one yet.
 Tae: We'll give it 110%.
 Rimi: We won't let you down! Just, please, give us a chance...!
-(White cut)
+(White transition)
 (Background change)
 Kasumi: Everyone, please! Let us perform for you!
 Man: To be asked with such passion from young girls such as you.

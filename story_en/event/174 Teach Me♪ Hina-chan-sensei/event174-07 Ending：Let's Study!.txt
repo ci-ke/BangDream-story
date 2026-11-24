@@ -17,7 +17,7 @@ Hina & Hagumi: Ah...!
 Hagumi: Ehehe. Sounds like our bellies need fuel.
 Hina: Yeah. We've been so into studying that we haven't had a bite to eat since breakfast.
 Hagumi: I know! Since today's your last day as my tutor, I'm gonna take you somewhere nice to thank you!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tanuki Restaurant]
@@ -47,7 +47,7 @@ Hina: Ahaha! Good point! That sounds like something a squid might do!
 Hagumi: It so does! That's what I think, anyway!
 Hina: All right, then, what about this pickled ginger? Why do you think it's red?
 Hagumi: That's because~...
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -79,5 +79,5 @@ Hina: Fufufu~. That's an excellent question, Hagumi-chan! Why don't we go follow
 Hagumi: Yeah! Hey, everyone, let's follow that butterfly!
 Eve: That sounds nice. Let's go! Tsukushi-san, you too!
 Tsukushi: Wh-what?! Everyone, please wait! I still have five minutes before my shift is over~!
-(White cut)
+(White transition)
 (Background change)

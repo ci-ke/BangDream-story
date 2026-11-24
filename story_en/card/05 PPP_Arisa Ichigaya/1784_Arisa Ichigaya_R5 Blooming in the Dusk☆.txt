@@ -38,7 +38,7 @@ Rimi: Fufu, we're gonna run out of fireworks at this rate.
 Kasumi: Y-you're right...! Then let's buy even more fireworks!
 Arisa: Nope. We already bought two big packs. So, no!
 Kasumi: C'mon~, please~?!
-(Black cut)
+(Black transition)
 Kasumi: Arisa, your sparkler's still going...!
 Tae: Your hand isn't moving at all. Incredible.
 Arisa: Fufu, I'm gonna win this competition... Oh.
@@ -55,7 +55,7 @@ Arisa: There aren't! Come on. Help me clean up, will you?
 Kasumi: ... Oh! I found it! There's one left!
 Arisa: No way.
 Kasumi: Arisa! Let's use it together.
-(White cut)
+(White transition)
 (Background change)
 Arisa: Don't worry about me... Besides, there's only one left, right? You use it. I'll just watch.
 Kasumi: It's okay! We can play with it together. It'll be twice the fun, don't you think? If we hold it like this... See?
@@ -68,7 +68,7 @@ Kasumi: Oh, it's pink! How cute~! Hey, Arisa~. Let's draw a star together~♪
 Arisa: S-sure... We'll start from the right. Here we go...
 Kasumi: Popipa, pipopa...
 Arisa: ... Popipapa, pipopa...
-(White cut)
+(White transition)
 (Background change)
 Kasumi & Arisa: Fufu.
 Tae: Hey~, they're playing with a firework!
@@ -81,4 +81,4 @@ Arisa: ... I-I get it already! Then, umm... let's buy another pack.
 Kasumi & Tae: Hooray~!
 Kasumi: Thanks~! Arisa~!
 Arisa: Hey, stop hugging me. O-Tae too! Jeez... Fufu.
-(Black cut)
+(Black transition)

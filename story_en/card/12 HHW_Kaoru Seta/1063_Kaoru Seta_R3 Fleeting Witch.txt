@@ -17,7 +17,7 @@ Kaoru: ...? Were you perhaps searching for me?
 Himari: Ah... N-no! I'm just happy that I get to see you first thing in the morning~! Ahaha...!
 Himari: Everyone else will arrive soon, so I'm heading back to my classroom! See you...!
 Kaoru: Fufu, what a vibrant little kitten.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Recess]
@@ -42,7 +42,7 @@ Himari: Whoa, I forgot! I need to go and hand it in...!
 Himari: Excuse me, Kaoru-senpai! I have to go now!
 Moca: Hold on~. Where's my thank-you bread I get for telling you~?
 Kaoru: Fufu... You are quite the rambunctious little kittens.
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]
@@ -60,7 +60,7 @@ Kaoru: Actually, why don't you accompany me?
 Rimi: M-may I...?!
 Kaoru: Most certainly!
 Rimi: Th-then, erm... Let's go...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]

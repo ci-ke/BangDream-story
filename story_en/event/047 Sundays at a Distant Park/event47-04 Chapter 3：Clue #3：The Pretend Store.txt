@@ -28,7 +28,7 @@ Kasumi: Oh yeah, that's right! I'd be the customer, and you'd pretend to hit the
 Kasumi: ... Ah! This is kind of random, but... do you remember that one time we were playing make-believe and that weird kid came and talked to us?
 Hagumi: Huh? What weird kid? Did that really happen?
 Kasumi: Of course it did! I was pretending to be a customer when...
-(White cut)
+(White transition)
 (Background change)
 Hagumi: Welcome to the shop~! We're having a special on croquettes today~!
 Kasumi: Wow~, they look tasty~! Excuse me, I would like to buy some. How much are they~?
@@ -41,7 +41,7 @@ Kasumi: Pink, please~!
 Hagumi: Right away, miss~. Your total comes out to 15 yen!
 Girl: Hey~, does your shop have any point cards~?
 Hagumi: ... Huh? Point cards? What are those...?
-(White cut)
+(White transition)
 (Background change)
 Hagumi: Oh yeah...! I remember now! We asked her to play with us after that, right?
 Kasumi: Yeah! But then her friend showed up, so we never got to play together!

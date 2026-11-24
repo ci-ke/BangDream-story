@@ -15,7 +15,7 @@ Umiri: Oh, are you jealous?
 Taki: Huh... It's not like that.
 Umiri: It looks like your band has worked things out. If you ever need anything else, I'm always here.
 Taki: We don't need you anymore.
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG entrance]
@@ -36,10 +36,10 @@ Anon: Ahh... I played for a bit whenever I felt like it I guess~
 Taki: You're so bad at lying. Your fingers are covered with band-aids.
 Anon: Huh!? These are...!
 Taki: Well, of course you would, you're supposed to...
-(White cut)
+(White transition)
 (Background change)
 Taki: She said she didn't need you or Rana... She used you two to make sure Tomori and I joined!
-(White cut)
+(White transition)
 (Background change)
 Taki: ... Great job that you continued playing even after hearing all that...
 Anon: ... You're so bad at apologizing.
@@ -48,7 +48,7 @@ Ririko: Taki-chaaan!
 Taki: Oh, Ririko-san, is something wrong?
 Ririko: Sorry to interrupt your conversation~ Have you decided on the set list for the weekend live show?
 Taki & Anon: ... Eh?
-(Black cut)
+(Black transition)
 Taki: Tomori Takamatsu...  It's true, the stage is really booked under her name...
 Tomori: I forgot about it... I was going to perform until I got through to everyone...
 Ririko: Tomori-chan, you've been reserving as many live shows as you could.
@@ -91,5 +91,5 @@ Tomori: ... Okay.
 Anon: I'll make the costumes! I'll come up with a design tonight!
 Taki: Sigh... Just don't get in Tomori's way.
 Soyo: ...
-(Black cut)
+(Black transition)
 (Background change)

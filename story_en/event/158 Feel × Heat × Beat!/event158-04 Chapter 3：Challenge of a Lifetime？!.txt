@@ -38,7 +38,7 @@ LOCK (Rokka): Ahhh, not you too, PAREO-san...!
 LAYER (Rei): Looks like not riding isn't an option anymore...
 MASKING (Masuki): Don't worry. Once we get on the raft, it'll be over before you know it! Let's go before we get left behind!
 LOCK (Rokka): Eek~! Please at least let me prepare myself mentally~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Toconut Park - Water Slide]
@@ -65,7 +65,7 @@ LAYER (Rei): Ah! Th-the raft is shaking so much...!
 LOCK (Rokka): Eep, I'm getting dizzy~.
 MASKING (Masuki): Ahaha, this is awesome! Wonder if there's a way to make it go faster?
 CHU² (Chiyu): L-let me out of here~!
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): Huff, huff... Why did they make something so fast?! I don't get it!
 LAYER (Rei): Th-that was pretty scary~...

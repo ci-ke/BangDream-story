@@ -16,7 +16,7 @@ Gacha phrase: そうですっ、チサトさんは すーっごく努力して�
 千聖: ああ、イヴちゃん。今から帰り？
 イヴ: そうですっ。途中まで一緒に帰りませんか？
 千聖: いいわよ。行きましょうか
-(Black cut)
+(Black transition)
 (Background change)
 
 [帰り道]

@@ -20,7 +20,7 @@ Kokoro: Melon bun?! That's stupendous! I'm gonna get some too!
 Misaki: Really? You're going to go buy something from the school store for lunch? You don't usually do that.
 Kokoro: Hey, you're right. I'm getting really excited to go now! I better buy some quick!
 Misaki: Okay. You don't have to run. There are still some left. I'll see you at band practice.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Courtyard]
@@ -41,7 +41,7 @@ Kokoro: Yeah! I walked just like you. Whatever you did, I did the exact same thi
 Misaki: You're playing some weird games again... What are you up to?
 Kokoro: Well, the thing is, something fantast-erific happened during our last day off!
 Kokoro: Moca, a few others and I went with Saya to find a place she was looking for! And while we were looking...!
-(Black cut)
+(Black transition)
 Kokoro: That's when Moca told me how to become friends with a seagull! She said to try acting like the seagull and wait quietly!
 Kokoro: When I tried doing what she said, the seagull really took us to the spot we were looking for! Saya was so happy!
 Misaki: Hmm~. Some of that was a little hard to follow... Anyway, it sounds like everything went well in the end...
@@ -67,10 +67,10 @@ Misaki: ... You fell asleep?! That quickly?! Hey, Kokoro?
 Misaki: ... She's out like a light.
 Misaki: ... Oh well. It's just for lunchtime...
 Misaki: I guess I'll stay here and relax too...
-(White cut)
+(White transition)
 (Background change)
 Misaki & Kokoro: ...
-(Black cut)
+(Black transition)
 
 
 <The Secret to More Smiles>

@@ -73,7 +73,7 @@ Rimi: (A place to come home to, huh...)
 
 Marina: Hey, isn't that Rimi-chan talking to someone from the shopping district over there?
 Marina: ...Oh, looks like they're done talking. Want to go say hi?
-(Black cut)
+(Black transition)
 Rimi: Phew...
 Marina: Hi, Rimi-chan.
 Rimi: Marina-san, {{userName}}-san! Hello. Are you out shopping today?

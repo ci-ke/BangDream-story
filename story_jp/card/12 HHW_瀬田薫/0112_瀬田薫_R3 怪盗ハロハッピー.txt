@@ -17,7 +17,7 @@ Gacha phrase: 突然だが、この麗しいお姫様をさらわせてもらう
 薫: そういうことなら、先日のお詫びにご馳走させてもらうよ
 花音: お詫び……
 薫: 続きは中で話そう。 さあ、どうぞ、子猫ちゃん
-(Black cut)
+(Black transition)
 (Background change)
 
 [羽沢珈琲店]

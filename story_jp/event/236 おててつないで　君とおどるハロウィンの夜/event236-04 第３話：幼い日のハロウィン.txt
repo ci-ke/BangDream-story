@@ -22,13 +22,11 @@ event236-04 第３話: 幼い日のハロウィン
 ともえ: ダンスがおわったらくるって……
 ひまり: でも……あこちゃん、ダンスいっぱいれんしゅうしたのに……
 ひまり・ともえ: ……
-(Black cut)
+(Black transition)
 (Background change)
 あこ: ……
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 
 [羽丘女子学園 体育館]

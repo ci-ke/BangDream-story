@@ -39,7 +39,7 @@ PAREO (Reona): Yes, PAREO~!
 Rinko: Ah... They left...
 Arisa: That they did... Well, Team Old Hanasakigawa Student Council, shall we go...?
 Rinko: Fufufu... Yes, let's get started...
-(Black cut)
+(Black transition)
 
 [A Few Minutes Later]
 
@@ -60,15 +60,11 @@ Arisa: Th-that's a good point...!
 PAREO (Reona): Could it be that the way to escape this room is different for each group?
 Rinko: I think it's very likely... If so, the first clue is hidden in a place where the other groups can't accidentally find or hide it...
 Arisa: Where could that be...?
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 Hina: If you try to escape through the other gates, the spaceship will explode. So be careful to stay away from the floor of other groups...
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 Arisa: Ah...!
 PAREO (Reona): So that means there is something around this glowing floor...!
 PAREO (Reona): Ah! Part of the floor is coming up slightly, and I can hook my fingers under it! It looks like it might open with a little effort... Umph!

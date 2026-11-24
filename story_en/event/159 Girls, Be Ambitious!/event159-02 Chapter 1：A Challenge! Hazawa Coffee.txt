@@ -19,7 +19,7 @@ Tsugumi: So when it was decided you'd come work for us, she was really happy.
 Eve: Tsukushi-san, you have dispelled my uncertainty! I swear on my name as a warrior that I shall absolutely repay this favor!
 Tsukushi: A w-warrior...?
 Tsugumi: Ahaha... Now then, shall we begin? Tsukushi-chan, I'll explain the entire process.
-(Black cut)
+(Black transition)
 Tsugumi: Then, once you take an order, you relay it to the kitchen. When the order comes out, you carry it to the customer, and you're done.
 Tsukushi: Hmm, I see...
 Tsugumi: That was a rough explanation, but did you get it? If there was something you didn't understand, feel free to ask any questions.
@@ -70,5 +70,5 @@ Tsukushi: Hrm~... G-got it~!
 Tsukushi: Chisato-senpai, thank you for waiting! I'll refill the sugar now!
 Chisato: Y-yes, thank you.
 Chisato: (I suddenly feel so tired...)
-(Black cut)
+(Black transition)
 (Background change)

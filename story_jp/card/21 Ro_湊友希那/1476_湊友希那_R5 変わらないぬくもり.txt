@@ -18,7 +18,7 @@ Anime story
 友希那: 今日はマフラーを巻いていった方がよさそうね
 友希那: ……。 ……寒さを防げればいいのだから、これでいいわ
 友希那: あら？ リサったら、もう迎えに来たのね
-(Black cut)
+(Black transition)
 (Background change)
 
 [湊家 玄関]
@@ -41,7 +41,7 @@ Anime story
 リサ: ……うん、かわいくできた！
 友希那: ん……ありがとう
 リサ: これでオッケーっと♪ それじゃあ、練習に行きますかー☆
-(Black cut)
+(Black transition)
 (Background change)
 
 [住宅地]
@@ -69,10 +69,10 @@ Anime story
 友希那: ありがとう。いただくわ
 リサ: 舐めると体がぽかぽかしてきて、 今日みたいに寒い日にぴったりなんだ♪
 友希那: のどの乾燥も防げていいわね。 ……あら？
-(White cut)
+(White transition)
 (Background change)
 リサ: あっ！ また降ってきたね～
 リサ: ひどくならないうちに、急ごっか
 友希那: ええ。そうしましょう
-(White cut)
+(White transition)
 (Background change)

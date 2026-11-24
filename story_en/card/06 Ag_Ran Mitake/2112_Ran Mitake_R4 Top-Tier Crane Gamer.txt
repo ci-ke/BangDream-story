@@ -26,7 +26,7 @@ Tomoe: Then let’s go check it out!
 Tsugumi: Huh? We’re actually going?
 Ran: What’s with that reaction...? Is something up?
 Tomoe: Well, well, you’ll see when we get there.
-(Black cut)
+(Black transition)
 (Background change)
 Ran: Huh... it’s just a regular old candy shop.
 Himari: Ah, they still sell this~! So nostalgic~.
@@ -41,12 +41,12 @@ Ran: No, it’s not that...
 Candy Lady: Oh, are these your friends, Tomoe-chan?
 Himari: Yes! We’re childhood friends, and they brought us here today.
 Candy Lady: I see, I see. Tomoe-chan and Tsugumi-chan have been coming here since they were this small—
-(Black cut)
+(Black transition)
 Candy Lady: —And that’s how it was. All the stores around here do festivals and events for the kids’ smiles...
 Ran: I see... That’s really nice...
 Himari: (...I-Isn’t this going a little long...? It’s been like fifteen minutes already...!)
 Moca: (Candy lady’s totally locked on to Ran~. Hang in there, Ran~.)
-(Black cut)
+(Black transition)
 Ran: ...Uh-huh...
 Candy Lady: —And just then, who should pass by but a teacher of the Mitake school of flower arrangement.
 Ran: Wait, my dad...!?
@@ -59,7 +59,7 @@ Tomoe: Ah, right, right...!
 Tomoe: Hey candy lady, I’ll take this one. Everyone else is probably ready to check out too, right?
 Candy Lady: Oh yes, yes. Time to ring you up.
 Ran: (...Saved...)
-(Black cut)
+(Black transition)
 (Background change)
 Ran: So, uh... is that why candy lady’s so well-known...?
 Tomoe: Yeah, she just really loves to talk. She’s super kind, but kinda quirky too, you know?

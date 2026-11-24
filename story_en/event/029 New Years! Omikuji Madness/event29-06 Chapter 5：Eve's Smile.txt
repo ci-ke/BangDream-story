@@ -35,7 +35,7 @@ Tomoe: Sure thing. Okay then, would you mind following me? We'll go through here
 Misaki: Huh? That's the main hall of the shrine... Are we allowed to go through there?
 Tomoe: Normally only authorized people are allowed in here. It's the quickest way to get to the office, so I got permission for us on my way over.
 Ako: Oh, wow! You're so cool, sis!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shrine - Main Hall]
@@ -49,7 +49,7 @@ Ako: The dark power that dwells within me... umm... I think it's getting stronge
 Rinko: A-Ako-chan... this is a shrine, so... if anything, it's probably... holy power in here...
 Ako: Oh...! So this means I get dark power and holy power, right?! That's like a high-tier class!
 Rinko: A-Ako-chan... we should hurry... The others have already left...
-(Black cut)
+(Black transition)
 
 [Shrine - Office]
 

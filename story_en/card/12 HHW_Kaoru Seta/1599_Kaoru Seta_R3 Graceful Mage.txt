@@ -23,7 +23,7 @@ Chisato: So? What are you headed to the library for?
 Kaoru: I am presently struggling with an upcoming performance, you see... I was hoping that there might be something to be gained from a trip to such a place of learning.
 Chisato: Hm, so it's about theater, then... What sort of part are you playing?
 Kaoru: Oh, you would ask? Well you see...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Library]
@@ -40,7 +40,7 @@ Kaoru: Oh, you are correct. And I cannot help but wonder what sort of corner thi
 Chisato: There's an arrow here. Hm... This way...?
 Kaoru: It would seem to be pointing towards this doorway here, no? Shall we?
 Chisato: Sure. But was this doorway always here...?
-(Black cut)
+(Black transition)
 
 [Special Corner]
 

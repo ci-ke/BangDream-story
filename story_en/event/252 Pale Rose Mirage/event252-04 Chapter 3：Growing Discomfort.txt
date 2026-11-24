@@ -29,7 +29,7 @@ Yukina: No, he didn't say anything, but... why?
 Yukina's Father: No, I was just wondering. I guess that means he's changed a little too.
 Yukina's Father: Yukina, come down when you're done. I know you have a lot to do, but don't push yourself too hard.
 Yukina: Yes, thank you, Dad.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yotsuba Women's University - Campus]
@@ -62,7 +62,7 @@ Rinko: If I got it wrong, I'm sorry... But I kind of feel like ... you have diff
 Lisa: W-well, different feelings, huh... Hmmm...
 Lisa: ...You know, Rinko. Will you keep what I'm about to tell you a secret from everyone else...?
 Rinko: Y-yes... of course...
-(Black cut)
+(Black transition)
 Rinko: Roselia seem to be taking the professional world too lightly... Iikura-san said such a thing...?
 Lisa: Yes, I was surprised too... But I can't simply tell everyone about it, can I?
 Rinko: That's... right... If I'd been in the same position as Imai-san, I would've been very worried about it too...

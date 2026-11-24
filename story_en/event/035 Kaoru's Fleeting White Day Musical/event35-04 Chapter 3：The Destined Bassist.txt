@@ -27,7 +27,7 @@ Kaoru: It's awfully disappointing that we won't be able to stand on that stage t
 Kaoru: As such, you've no need to be concerned. Now is the time for you to think about healing that injury.
 Hagumi: Kaoru-kun... Okay, thanks! I'll get better as fast as I can!
 Kaoru: Yes, that's the spirit.
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -42,7 +42,7 @@ Lisa: Huh? H-hey~! What're you holding my hand for?!
 Hina: Ahaha, Lisa-chi! You look so surprised~!
 Lisa: Who wouldn't be surprised by that?! More importantly, hurry up and tell me what you're talking about, Kaoru~!
 Kaoru: Ah, please excuse my behavior. I was so overwhelmed with emotion, I simply couldn't contain myself. Allow me to explain.
-(Black cut)
+(Black transition)
 Lisa: ... Oh, okay. So that's what happened.
 Kaoru: Well, Lisa? Shall you assist in this endeavor?
 Lisa: I wish I could help you, I really do. But sorry, I don't think I can...
@@ -59,7 +59,7 @@ Tomoe: ... Uhm, Seta-senpai? What's up? Why the long face?
 Kaoru: We've suffered the loss of potential options for a bassist, and now I, too, am at a loss...
 Himari: A bassist?
 Kaoru: Yes. It turns out...
-(Black cut)
+(Black transition)
 Kaoru: ... And that is our current situation.
 Himari: Ohh... So Hagu can't be in it anymore...
 Himari: ... Okay. In that case, leave it to me. I'll play the bass!

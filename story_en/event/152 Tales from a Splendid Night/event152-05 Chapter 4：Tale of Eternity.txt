@@ -10,55 +10,49 @@ Tomoe: Okay, I'll find you in no time~! One, two, three...
 Moca: Yikes, let's hide~.
 Ran: Where should I go...? Ah...
 Ran: Maybe if I hide in here, she won't find me...
-(Black cut)
+(Black transition)
 (Background change)
 Ran: Fufu...
 Tomoe: Ready or not, here I come~.
 Ran: Ah... Come find me~!
 Ran: ...
 Ran: ... Yawn... I'm getting... kinda... sleepy...
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Tomoe: If it were you, what would you do?
 Ran: Huh?
 Tomoe: If you were granted a wish.
-(Black cut)
+(Black transition)
 (Background change)
 Ran: ... All I really want is for us to be together forever.
 Tsugumi: Ran-chan...!
 Moca: Oh~. That's so selfless of you, Ran~.
-(Black cut)
+(Black transition)
 (Background change)
 Ran: That's not true.
-(Black cut)
-
-(Memory cut-in)
-
+(Black transition)
+(Flashback in)
 (Background change)
 Tomoe: Then it's decided! That will be our band name!
 Tsugumi: Yeah!
 Moca: Afterglow... I think that makes things official.
 Tomoe: If we ever fight or argue... I get the sense that we'll be able to look at the sunset, remember today, and make things better.
 Himari: That's pretty cool, isn't it...? Looking at the sunset and thinking back...? Wait, we're not gonna fight! Because we're all such good friends!
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 Ran: Because the greediest person is...
-(Black cut)
+(Black transition)
 Ran: ... Yawn... Oh...?
-(White cut)
+(White transition)
 (Background change)
 Ran: (It's evening already...)
-(White cut)
+(White transition)
 Ran: Where is everyone...?
 Ran: (Maybe they couldn't find me... and went home...)
 Ran: ... Everyone...
-(Black cut)
+(Black transition)
 Tomoe: Ran~!
 Ran: Huh...?
 Himari: There you are~! We looked for you everywhere but couldn't find you!
@@ -75,7 +69,7 @@ Ran: Really...? Do you mean it...?
 Tomoe: Uh-huh, you bet. Together forever.
 Tomoe: Because that's what you wished for, right, Ran?
 Ran: Huh?
-(Black cut)
+(Black transition)
 (Background change)
 Ran: ...
 Ran: ... A dream...?
@@ -86,12 +80,12 @@ Ran: Nah, I was up already.
 Tomoe: I see.
 Tomoe: Well, seeing as you're awake, come check out the stars. They look pretty tonight.
 Ran: Okay.
-(White cut)
+(White transition)
 (Background change)
 Ran: You're right. They're beautiful...
 Ran: ...
 Ran: I had a weird dream just now.
-(White cut)
+(White transition)
 (Background change)
 Tomoe: Oh. What do you mean?
 Ran: Umm, I can't really explain it. It was just really weird.
@@ -102,10 +96,10 @@ Ran: Huh...?
 Ran: ... So this is all one big dream.
 Ran: If this is a dream, I wonder if we can fly.
 Tomoe: Probably. Hey, look over there...
-(White cut)
+(White transition)
 (Background change)
 Ran: Huh? Oh, there's something in the air...
 Ran: Is that a magic carpet...?
 Tomoe: I bet we can use it.
 Ran: ... Yeah. Then let's fly.
-(White cut)
+(White transition)

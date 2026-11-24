@@ -12,7 +12,7 @@ Hina: Whoa! Ahaha, it's Eve-chan's super-sized, special hug~! How are you?!
 Chisato: It's only been a few days, but it feels like it's been ages since we've seen each other.
 Aya: I know! I'm so glad we were all able to make it for practice today.
 Maya: Alright, everyone's here, so let's get started!
-(Black cut)
+(Black transition)
 
 [After Practice]
 
@@ -26,7 +26,7 @@ Aya: Not particularly, no.
 Chisato: I'm also done for today.
 Hina: Yahoo~! Then let's go somewhere for tea and coffee! I miss talking to you guys. I've been so bored~.
 Eve: That sounds fun! I want to talk with everyone too!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hazawa Coffee]
@@ -59,7 +59,7 @@ Aya: Y-yeah, of course I do. But I would like to get more solo work too.
 Hina: Hmm~...
 Hina: Whatever, I guess that's fine. You and I are different people. Same goes for Chisato-chan.
 Maya: Hina-san...
-(Black cut)
+(Black transition)
 (Background change)
 Chisato: Yes, this is Chisato Shirasagi speaking... Yes...
 Chisato: ... A movie offer...? For me...?

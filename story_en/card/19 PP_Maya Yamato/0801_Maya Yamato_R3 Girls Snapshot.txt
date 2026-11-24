@@ -13,7 +13,7 @@ Maya: Good morning... Huh? No one else here yet.
 Maya: I can't believe I'm the first one here... Normally, at least Aya-san would already be warming up...
 Maya: ...She really was amazing. Even while being filmed, she still looked so comfortable... Everything about her screamed, "This is what a real idol is!"
 Maya: She's a true role model...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency - Hallway]
@@ -23,7 +23,7 @@ Eve: Yes! It looks like we can fit in a little self-study as well! What shall we
 Aya: Hm... Well, there were some parts from our last show that I was a little worried about, so why don't we focus there firs- Huh?
 Eve: Ah, Maya-san! She is so early. Why is she gazing at that mirror so intensely...? I wonder if something happened.
 Aya: Hmm... Maybe she's worrying about something. Either that, or she's just really focused.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency - Rehearsal Studio]
@@ -38,14 +38,14 @@ Maya: Hey~! Forwards or backwards, it's the same no matter how you spin it! Ya-m
 Maya: Argh, no, that's not it! Aya-san is fluffier... O-one more time!
 Maya: Thanks for coming, everybody~! It's Maya~! Forwards or backwards, it's the same! Ya-ma-to Ma-ya! Let's have a good time, everyone~!
 Maya: Ooh! That was pretty close to Aya-san, if I do say so myself! Alright, let's keep going...
-(Black cut)
+(Black transition)
 (Background change)
 Aya: Um... Was that supposed to be me? Is that what I'm like during shows...?
 Eve: Yes! As expected of our Maya-san! She has fully grasped Aya-san's mannerisms!
 Aya: R-really...? Personally, I always thought I was a little more relaxed and composed. At least, that's what I'm going for...
 Eve: No, I think she is copying Aya-san very well! It must be because she is the drummer, so she can always observe you closely!
 Aya: I-is that so...?
-(Black cut)
+(Black transition)
 (Background change)
 Maya: I practiced as hard as I could so I could meet all of you here today! Everyone, can you get excited for me~?
 Maya: Good answer! Alright, then everyone, let's sching! Ah, I messed up, huhehe... Oh, I mean, ehehe...

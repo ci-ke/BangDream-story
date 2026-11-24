@@ -4,8 +4,7 @@ event291-05 第４話: 強くなりたい
 
 (Character: 宇田川あこ, 白金燐子)
 
-(Memory cut-in)
-
+(Flashback in)
 あこ: あ、りんりん！ こっちこっちー！
 燐子: あ、あこちゃん…… 待たせちゃって、ごめんね……
 あこ: ううん、全然だよ！ わあ～！　すごい、高校の制服だー！
@@ -20,20 +19,16 @@ event291-05 第４話: 強くなりたい
 あこ: それでね、きっと学校のことも、 大大大好きになると思うな！
 燐子: あこちゃん……
 燐子: ……うん…… わたし、頑張るね……
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 燐子: ………………
 燐子: （懐かしいこと…… 思い出しちゃった……）
 燐子: （あこちゃんは…… いつも、わたしの手を優しく、でも力強く引いてくれて……）
 燐子: （ずっと前のあの日も…… それに、最近だって……）
 燐子: ……あこちゃん……
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 あこ: はあ…… はあ……っ
 あこ: はあ……
@@ -67,14 +62,12 @@ event291-05 第４話: 強くなりたい
 あこ: りんりんも！？ じゃあ、絶対絶対、２人で最強になろうね！
 燐子: うん…… 一緒に……
 燐子: あこちゃんとなら…… きっと……
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 燐子: ……わたしも、もっと強くなりたい……
 燐子: ……あこちゃんと、一緒に……
 燐子: 見守るだけなんて…… できないから……
 燐子: だから…… わたしは……
-(White cut)
+(White transition)
 (Background change)

@@ -15,8 +15,8 @@ Hina: You guys were together practicing "Hanamaru◎Andante," right?
 Serina: Yes. We were studying Aya-san's footage so that we could put on a performance that all of you would approve of.
 Hina: That wouldn't work! Aya-chan's Aya-chan!
 Mio: Huh...?
-(White cut)
-(CG insert: card_normal_1083)
+(White transition)
+(Illustration: card_normal_1083)
 Maya: For example, let's take the short phrase from the chorus, "I'll be okay." You and Aya-san most likely wouldn't be directing it at the same people.
 Maya: As a result, the way you'll say the phrase and the things you'll be trying to convey will be different. You simply can't see what Aya-san sees.
 Maya: That's why what you need to do is sing a "Hanamaru◎Andante" that only you can sing!
@@ -28,12 +28,12 @@ Hina: See. It's totally different from Aya-chan.
 Mio: Umm, who do Aya-san and the rest of you think of when you're singing that part...?
 Maya: Us...?
 Maya: We're thinking of everyone who's chasing their dreams.
-(White cut)
+(White transition)
 (Background change)
 ViVidCanvas: ...?!
 Maya: Huhehe... That's the scale Aya-san thinks at.
 Hina: She's really interesting, isn't she~?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Maruyama Residence - Aya's Room]
@@ -57,18 +57,14 @@ Aya: Yeah, I thought so too... I was impressed by the work the editing crew did.
 Aya: (Even I couldn't tell... How was this person able to...? Hm? It looks like there's more...)
 Aya: You're someone who never gets discouraged, and you never give up. I'll always support you!
 Aya: ... How? These words...!
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Ayumi: You're the one who is going to continue to be an idol, so I want you to become a greater idol than I was.
 Ayumi: Don't worry. I know you can do it, Aya-chan. Do you know why...?
 Ayumi: Because you never get discouraged, and you never give up...
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Aya: ...!
 Eve: Wh-what is it?

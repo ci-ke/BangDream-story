@@ -36,7 +36,7 @@ Asuka: ... You always give it your all, don't you?
 Kasumi: Of course I give it my all~. It'd be a waste if I didn't! Whether it's a rehearsal or a show, I always give it my all!
 Kasumi: ... Ah, and even right now!
 Asuka: ... Sigh~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ichigaya Residence - Basement]
@@ -66,7 +66,7 @@ Arisa: Wh-why're you looking at me like that?!
 Saya: Fufu. Then let's go and give our next show our all!
 Kasumi: I'm kinda fired up~. Let's do this~. Ready?!
 All: Popipa! Pipopa! Popipapa! Pipopa!
-(Black cut)
+(Black transition)
 
 
 <Give It Your All! Part Two>
@@ -91,7 +91,7 @@ Kasumi: That's right!
 Saya: Kasumi, we're heading to the waiting room now.
 Kasumi: Ah! Sorry~. Thanks, Saya! Okay, Aa-chan, I'll see you again after the show!
 Asuka: Yeah, see you then.
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Stage]
@@ -105,10 +105,10 @@ Asuka: (... Is it because the people around me are trying hard to listen to thei
 Asuka: ...!
 Asuka: (I get it... Sis is trying to sing it so I can hear it properly.)
 Asuka: (And I... might be listening to her sing because I want to know why she is always giving it her all.)
-(White cut)
+(White transition)
 Kasumi: Pant... Pant... Did you all enjoy our performance?!
 Kasumi: Thank you very much for listening!
-(Black cut)
+(Black transition)
 (Background change)
 
 [After The Show]

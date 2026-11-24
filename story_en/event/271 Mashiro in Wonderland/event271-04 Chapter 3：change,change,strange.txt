@@ -14,9 +14,9 @@ Tae: Oh, Tsugumi. We're looking for a rabbit.
 Tsugumi: A rabbit...?
 Mashiro: Ah, it's for the word rally...!
 Tsugumi: Fufu, no need to stand around. Come on in.
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 Mashiro: —Huh?
 Tae: What is it, Mashiro?
@@ -24,7 +24,7 @@ Mashiro: Something feels... off... Maybe it's just my imagination...
 Tae: Off? Hmm, I wonder what it is.
 Tsugumi: More importantly, what were you two doing in front of the shop?
 Mashiro: Ah, well, we were...
-(Black cut)
+(Black transition)
 Tsugumi: —Oh, I see. So that’s why you were outside.
 Mashiro: Yes... But we couldn’t find marshmallow rabbit...
 Tae: I thought maybe coming here would give us a hint.
@@ -67,5 +67,5 @@ Mashiro: Ah, um, that’s...!
 Tsugumi: Yeah, I saw it too. You two will be just fine.
 Tsugumi: Once you finish your coffee, step outside. I'm sure you’ll find another hint waiting.
 Mashiro: Th-Thank you... very much...
-(Black cut)
+(Black transition)
 (Background change)

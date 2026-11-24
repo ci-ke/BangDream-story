@@ -16,7 +16,7 @@ event06-03 第２話: 蘭の居場所
 モカ: ごめん、先に行っててー。 ちょっと探しもの〜
 ひまり: おっけ！　私たちで適当にごまかしとくから、 早く来なよ〜
 モカ: ……さて。 探しものは見つかるかな〜
-(Black cut)
+(Black transition)
 (Background change)
 
 [廊下]
@@ -25,7 +25,7 @@ event06-03 第２話: 蘭の居場所
 モカ: （A組の教室にもいない…… 蘭、やっぱり授業、出てないっぽいな〜）
 モカ: うーん…… ……あれ？
 モカ: ……もくひょーを肉眼で確認。 これより尾行を開始する〜
-(Black cut)
+(Black transition)
 (Background change)
 
 [屋上]
@@ -47,7 +47,7 @@ event06-03 第２話: 蘭の居場所
 蘭: ……そっか
 モカ: ゆっくりしてこ〜っと。 隣、いーっすか？
 蘭: ……うん
-(Black cut)
+(Black transition)
 (Background change)
 
 [通学路]

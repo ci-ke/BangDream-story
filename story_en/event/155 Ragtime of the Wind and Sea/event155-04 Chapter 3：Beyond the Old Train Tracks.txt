@@ -34,7 +34,7 @@ Sayo: ... Yes, let's go.
 Saya: Ugh... We're really going in there, huh...?
 Rimi: I-I suppose it's dark and a little scary-looking, isn't it...?
 Saya: Rimi-rin, you say that, but you kind of want to go in, don't you...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Inside the Tunnel]
@@ -81,4 +81,4 @@ Sayo: C-calm down! It was just the sound of some rocks outside the tunnel!
 Moca: Huh? Where's my bun...?
 Rimi: S-Saya-chan, relax~...!
 Sayo: C-come on! Let's get to the exit quickly!
-(White cut)
+(White transition)

@@ -25,9 +25,9 @@ Gacha phrase: 大切な人達が、自分の中に……
 あこ: 今日は紗夜さんの特別な日なんですから！ ポテトと笑顔の紗夜さん、残したいです！
 紗夜: そういうものでしょうか…… 少し気恥ずかしいですが……
 リサ: 照れない、照れない☆ じゃあ撮るよー。はいっ、チーズ！
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 
 

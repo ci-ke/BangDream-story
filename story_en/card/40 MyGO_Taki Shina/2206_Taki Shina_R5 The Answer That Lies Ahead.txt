@@ -20,7 +20,7 @@ Taki: “You skipping today?” ...Huh? What’s that supposed to mean?
 Taki: Skipping? It’s not even that time yet...
 Taki: !?
 Taki: Dang it...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Class 1B]
@@ -42,7 +42,7 @@ Teacher: What is it, Yahata-san?
 Umiri: I’m not feeling well.
 Umiri: So, I’ll go to the nurse’s office.
 Teacher: Eh...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Courtyard]
@@ -56,7 +56,7 @@ Taki: (I could’ve taken it a bit easier on my way here...)
 Taki: Eh.
 Taki: No, you’re the one... Aren’t you supposed to be in class right now?
 Taki: Umiri.
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -95,7 +95,7 @@ Umiri: Cheers.
 Taki: ......
 Umiri: Cheers.
 Taki: Yeah yeah. Cheers cheers.
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG - Offstage]
@@ -113,7 +113,7 @@ Taki: (To be honest, even I don’t know for sure.)
 Taki: (The one thing I can say is...)
 Taki: (That we’ll keep going forward as MyGO!!!!!)
 Taki: Not fake, but real—
-(Black cut)
+(Black transition)
 (Background change)
 
 [Concert Hall - Dressing Room]
@@ -132,7 +132,7 @@ Umiri: (Doesn’t go smoothly, does it.)
 Umiri: (But... Ave Mujica is a band built on contracts.)
 Umiri: (And contracts always demand their price... don’t they?)
 Umiri: Not fake, but real—
-(White cut)
+(White transition)
 (Background change)
 Taki & Umiri: I know I can’t, but still. If I could, I’d want to be.
-(White cut)
+(White transition)

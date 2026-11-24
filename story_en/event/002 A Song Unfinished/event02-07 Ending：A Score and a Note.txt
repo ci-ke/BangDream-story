@@ -17,13 +17,13 @@ Ako: Yukina-san, that accessory is so cool! I've never seen you wear it!
 Yukina: This was...  a gift from someone important to me.
 Staff: Roselia, the stage is yours.
 Yukina: Thank you. It's time, everyone.
-(Black cut)
+(Black transition)
 (Background change)
 Yukina: ... That was our second song for today. Thank you for listening.
 Yukina: (The crowd is still with us. Now we just have to follow up with our last song.)
 Yukina: Our next song will be our final one for today. It's a cover of a song by... the musician that I respect most.
 Yukina: Here we go.
-(Black cut)
+(Black transition)
 Yukina: (The reason I keep singing...)
 Sayo: (This sensation... It's just like the first time we rehearsed... No, it's an even greater sense of unison than that...)
 Lisa: (Amazing... This is amazing! Yukina's voice is feeding off my bass...!)
@@ -33,7 +33,7 @@ Rinko: (Playing like this... with everyone... is so much fun... I don't want to 
 Yukina: (Someday, if I am truly able to say I love music and singing from the bottom of my heart...)
 Yukina: (When that day comes, I'll grow even more as a singer ...!)
 Yukina: ...♪
-(Black cut)
+(Black transition)
 (Background change)
 Ako: That was sooo much fun! The crowd was totally into it too!
 Rinko: I thought so too...!
@@ -42,7 +42,7 @@ Sayo: ...
 Lisa: What's the matter, Sayo? You're staring at your hands like there's something wrong with them.
 Sayo: ... No, it's just that today's performance felt so strangely natural...
 Yukina: True. It felt right for me today too.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]

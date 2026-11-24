@@ -15,7 +15,7 @@ Arisa: ... Right. I'd say that method suits us the most.
 Saya: Let's do this, guys!
 Rimi: Yes!
 Kasumi: Here we go!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]
@@ -24,7 +24,7 @@ Kasumi: Huff... huff... huff...
 Kasumi: How did we do... Owner...?
 Owner: ...
 Kasumi: How much of our performance were you able to feel?
-(Black cut)
+(Black transition)
 (Background change)
 Owner: ...
 Poppin'Party: Owner?
@@ -44,8 +44,8 @@ Arisa, Rimi, Saya & Tae: ...
 Arisa: Um... Owner... please...
 Arisa: Please give us one more chance! Please!
 Kasumi: Arisa...?
-(White cut)
-(CG insert: card_normal_1164)
+(White transition)
+(Illustration: card_normal_1164)
 Arisa: I know how unreasonable and childish this request is! But...
 Arisa: I don't want to give up yet!
 Arisa: Kasumi is... Kasumi is really amazing...
@@ -54,7 +54,7 @@ Arisa: She's always pulled off the impossible even when people have told her it 
 Arisa: We're here thanks to her. She's the reason Poppin'Party is here right now!
 Arisa: I can feel how close we are to figuring it out! I know she... Poppin'Party... can do it!
 Arisa: Please! Give us one more chance!
-(White cut)
+(White transition)
 (Background change)
 Saya: Owner! Please!
 Rimi: Please!

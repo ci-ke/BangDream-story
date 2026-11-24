@@ -15,7 +15,7 @@ Kokoro: That’s terrible! Everyone, let’s hurry!
 Hagumi: Yeah!
 Misaki: Just don’t do anything weird this time~...
 Kanon: Okay, let’s go our separate ways for now. Make sure to come back when it’s time, okay?
-(Black cut)
+(Black transition)
 Hagumi: Lacrosse Club, Kabaddi Club... wow, there are so many fun-sounding ones!
 Hagumi: They all look fun~. Which one should I try first?
 Misaki: So Hagumi, you’re interested in sports after all?
@@ -29,7 +29,7 @@ Misaki: This “Downtown Culture Research Club” could be close. I mean, croque
 Hagumi: That’s it, Mii-kun! I’m going right now!
 Misaki: Ah, Hagumi! Geez, she just ran off... and Kokoro’s gone too...
 Misaki: Oh well, guess I’ll check out some clubs that interest me.
-(Black cut)
+(Black transition)
 (Background change)
 
 [All Things Idols Club]
@@ -49,7 +49,7 @@ Hina: Ah, yeah, that’s right~. You know, there are all kinds of glow sticks be
 Kokoro: My, how fascinating! ...Oh, I know! If we made Michelle-shaped glow sticks, then at our concerts a whole bunch of Michelles would be shining—it would be so much fun!
 Hina: That sounds amazing~! Show me if you ever make them!
 Kokoro: Yeah, of course!
-(Black cut)
+(Black transition)
 (Background change)
 Misaki: Achoo! ...Weird, it’s not even cold...
 Misaki: (Whatever. Hagumi and Kokoro both wandered off, so I’ll quietly look around.)

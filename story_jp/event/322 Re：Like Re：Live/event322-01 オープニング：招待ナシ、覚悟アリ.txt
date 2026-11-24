@@ -6,13 +6,13 @@ Roseliaに届くオルフェス開催の知らせ。 前回とは違う、招待
 
 友希那: ……リサ、音楽はまだ好き？
 リサ: ……うん。好きだよ
-(White cut)
+(White transition)
 (Background change)
 　: じゃあ、ベースは好き？
 リサ: ………………
 リサ: アタシは……
 リサ: アタシは、ベースのこと……
-(White cut)
+(White transition)
 (Background change)
 
 [スタジオ]
@@ -41,13 +41,13 @@ Roseliaに届くオルフェス開催の知らせ。 前回とは違う、招待
 あこ: たくさんライブして練習して、 それにいろんなことがあったし！
 あこ: だから、今度のオルフェスでは、 きっとものすごいパワーを見せられると思うんだ！
 燐子: あこちゃん…… うん、そうだね……
-(White cut)
+(White transition)
 (Background change)
 燐子: あれから…… 本当にいろんなことがありました……
-(White cut)
+(White transition)
 (Background change)
 紗夜: ええ。ライブでも、それ以外でも
-(White cut)
+(White transition)
 (Background change)
 紗夜: おかげで、技術的にも精神的にも、 かなり鍛えられたと思います
 友希那: そうね。 今の私たちの音は、あのころとは違う

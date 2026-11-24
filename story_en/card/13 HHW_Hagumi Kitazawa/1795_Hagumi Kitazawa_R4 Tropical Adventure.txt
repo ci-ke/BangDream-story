@@ -70,7 +70,7 @@ Hagumi: Sob~, I'm so relieved...
 Kaoru: It is all thanks to you, Hagumi. What a dependable little kitten you are... No, you are like an older sister.
 Kaoru: Now, wipe those tears away. Let us greet them with our best smiles, shall we?
 Hagumi: Yeah! Hey~, Kokoron~!
-(Black cut)
+(Black transition)
 
 
 <Top Secret?>
@@ -110,4 +110,4 @@ Hagumi: Yep! I can't wait!
 Hagumi: Oh! It's almost time for the Hello, Happy World! meeting, so I'll go now! Marina-san, {{userName}}-san, thanks for listening to me!
 Marina: And thank you for chatting with us. See you soon.
 Hagumi: Mhm! Bye-bye!
-(Black cut)
+(Black transition)

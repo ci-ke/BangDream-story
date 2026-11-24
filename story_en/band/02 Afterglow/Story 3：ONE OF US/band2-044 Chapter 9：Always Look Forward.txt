@@ -37,15 +37,15 @@ Tomoe: Huh? Where'd that come from?
 Tsugumi: I've been doing nothing but mulling over things. I had no confidence in my feelings, unlike you...
 Tomoe: ...? Really? I think you and I are both thinking along the same lines.
 Yukina: Yes, I think they're both positive ways of thinking.
-(White cut)
-(CG insert: card_normal_1053)
+(White transition)
+(Illustration: card_normal_1053)
 Tsugumi: D-do you really think so?
 Yukina: You desire to overcome this setback and move forward as well, correct?
 Tomoe: That's right! That's what I mean!
 Tsugumi: Th-that's because all I can really do is work hard... So I want to do my best to not give up!
 Tsugumi: We can't be the same Afterglow as always if we can't perform...
 Tsugumi: I want to make it so that we can all enjoy being in this band again.
-(White cut)
+(White transition)
 (Background change)
 Tomoe & Yukina: ...
 Tsugumi: Wh-what is it?
@@ -56,4 +56,4 @@ Tomoe: Even in tough times, you always look towards the future. It totally inspi
 Tsugumi: Th-thank you...
 Tomoe: ... If only Himari could think the way you do, Tsugu, or have confidence like me.
 Tsugumi: Y-yes. Himari-chan seemed like she was pushing herself too hard...
-(Black cut)
+(Black transition)

@@ -19,7 +19,7 @@ LAYER (Rei): The outro, right? Sorry, I know I blew it just now...
 PAREO (Reona): Would you like me to increase the sound of the keyboard slightly? I believe that will be closer to what you envision, CHU²-sama!
 CHU² (Chiyu): Okay, try it out that way once.
 PAREO (Reona): Yes, PAREO~♪
-(Black cut)
+(Black transition)
 
 [Break]
 
@@ -50,7 +50,7 @@ PAREO (Reona): Unfortunately, I have not had the pleasure. I do not recall CHU²
 CHU² (Chiyu): I don't talk about her because there's no need to.
 LAYER (Rei): But since she's coming to our concert this weekend, it'd be nice to have some information at least.
 CHU² (Chiyu): ... Sigh. My mom's always been someone who does things at her own pace, and it was no different this time either. She just called out of the blue...
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): ... Huh...?
 CHU² (Chiyu): Mom...?
@@ -64,7 +64,7 @@ CHU²'s Mom: You said you have a band, right? I want to use this opportunity to 
 CHU²'s Mom: Just one ticket will do. I invited your dad, but he seems a bit busy.
 CHU² (Chiyu): U-um...
 CHU²'s Mom: I'll be bringing a bunch of presents, so I hope you're excited! Anyway, I can't wait to see you~!
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): (... You're going to be in for a real surprise, Mom...)
 CHU² (Chiyu): Alright, everyone! Break's over! Time to go back to the booth!

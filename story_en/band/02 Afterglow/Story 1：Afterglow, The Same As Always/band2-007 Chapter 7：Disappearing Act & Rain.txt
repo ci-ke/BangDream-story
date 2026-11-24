@@ -17,7 +17,7 @@ Tsugumi: You will. Thanks! I'm gonna go and ask for some extra time. See you all
 All: See you~!
 Tsugumi: ......
 Tsugumi: (I have to keep going... I have to catch up with everyone... I have to make this performance a success...!)
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -31,7 +31,7 @@ Tomoe: ... Whoa there! Stumbling around like that is "fine," is it? Have you got
 Tsugumi: Hehe... I'm sorry... Oh, I almost forgot. I have a student council meeting. I might be a little late for rehearsals today. I'd better get going...
 Tomoe: Wait, Tsugu...!
 Tomoe: ......
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]
@@ -47,7 +47,7 @@ Tomoe: ... She's got a student council meeting today. It's just she looked so si
 Himari: It does feel like she's been pushing herself a lot, lately. She keeps saying she's fine, but still...
 Tomoe: Right? I was hoping I might still catch her, tell her to just go home and get some sleep tonight... Will you come to the student council room with me, Himari?
 Himari: Of course!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]
@@ -60,7 +60,7 @@ Ran: What is it?
 Moca: That voodoo thing Himari made me, it's gone. I had it right here on my guitar case~.
 Ran: Voodoo thing...? You mean the lucky charm? Did it drop off out on the street or something?
 Moca: Mmm... I dunno where it went~...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Student Council Room]
@@ -80,7 +80,7 @@ Himari: ......
 Tomoe: Now!!
 Himari: ...! O-okay!
 Tomoe: Ran and the others must be at the studio. I have to call them...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]

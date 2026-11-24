@@ -19,7 +19,7 @@ Preschool Kid B: I can't do it~~! It's too hard~!
 Lisa: Then let's do it together. Try copying what I do.
 Preschool Kid A: Lisa, me too~!
 Lisa: Okay. Can everyone see? I'll go slow, all right?
-(Black cut)
+(Black transition)
 Lisa: Everyone made some really nice trees☆ Next is story time. Rimi, are you ready?
 Rimi: Y-yes...! Ugh, I think I might be getting a little nervous...
 Lisa: Are you sure you're okay? You look kinda pale...
@@ -49,7 +49,7 @@ Preschool Kid C: Hey, hey, hurry up, the rest, the rest~!
 Lisa: Okay, everyone, let's listen really closely to Rimi's story♪ Can you zip your lips~?
 Rimi: (They calmed down...! Lisa-san, thank you so much!)
 Rimi: Um... "The Santas were in a panic. At this rate, they won't be able to go see the children! So they hurried off to the carpenter's shop-"
-(Black cut)
+(Black transition)
 Rimi: "And so, the Santas were able to bring every child a wonderful Christmas memory. The Santas smiled at one another. The end."
 Preschool Kids: Woooow~!
 Kokoro: Mmm~, what a wonderful story! I had so much fun!
@@ -82,5 +82,5 @@ Rimi: Fufu, yeah.
 Toko: All right, let's start getting ready for the last surprise!
 Lisa: Yeah!
 Lisa: (For the kids' sake, too... I've gotta give it my all till the very end!)
-(White cut)
+(White transition)
 (Background change)

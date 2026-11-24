@@ -27,7 +27,7 @@ Fortune Teller: Don't worry. I'm quite confident you're capable of overcoming th
 Fortune Teller: Whenever you become so unsure of yourself that it becomes hard to bear, drink the tea made from these leaves. It will calm your heart and raise your spirits.
 Kanon: Th-thank you very much...!
 Fortune Teller: Fufu... I expect great things from you.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ruins]
@@ -41,7 +41,7 @@ Kanon: But... She got so much right about our pasts... So wouldn't she get the f
 Eve: Do not worry! Any sort of bad things that might happen to you, I will fight off! Like this, hiyah!
 Kanon: Ahaha... Thanks, Eve-chan. That makes me feel a little better.
 Kanon: (Hm... Worrying about it will make everyone else worry, too. I guess I'll just try not to think about it...)
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]

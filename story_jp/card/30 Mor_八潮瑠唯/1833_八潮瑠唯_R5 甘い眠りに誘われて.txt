@@ -34,7 +34,7 @@ Anime story
 瑠唯: ……なら、少しだけお借りします
 燐子: もちろん……どうぞ
 燐子: わたしも……隣で続きを読んでますので……
-(Black cut)
+(Black transition)
 
 [数十分後]
 
@@ -48,7 +48,7 @@ Anime story
 燐子: ふふ……寝ちゃってる…… そっとしておこう、かな……
 燐子: ……？　あっ……！
 燐子: 本が、落ち――
-(Black cut)
+(Black transition)
 瑠唯: …………
 瑠唯: ……？　今の音、は……
 (Background change)
@@ -58,7 +58,7 @@ Anime story
 瑠唯: （でも……外で眠ってしまうなんて……）
 瑠唯: 私らしくない……
 燐子: あ……！　起こしちゃいましたか……？
-(White cut)
+(White transition)
 (Background change)
 瑠唯: ……お気になさらず。 自分の不注意が原因なので
 瑠唯: 普段なら、こんなことはないのですが…… ありがとうございます
@@ -78,5 +78,5 @@ Anime story
 瑠唯: ？　どうかしましたか？
 燐子: い、いえ。なんでも…… そろそろ、行きましょうか
 瑠唯: ……？　わかりました
-(White cut)
+(White transition)
 (Background change)

@@ -9,7 +9,7 @@ Taki comes to a parking lot looking for Rana. There she finds a figure playing t
 Taki: The place I just saw should be around here...
 Taki: Ah. There she is...! Why is she in a parking lot...?
 Rana: Hmm, hmm...♪
-(White cut)
+(White transition)
 (Background change)
 Taki: ――Stray Cat.
 Rana: ...?
@@ -24,7 +24,7 @@ Rana: I play guitar here.
 Rana: It's as natural as breathing.
 Rana: Every day. Until my grandma locked the door behind me.
 Rana: That's how I used to play.
-(White cut)
+(White transition)
 (Background change)
 Taki: ... What are you talking about?
 Rana: This place, SPACE.
@@ -52,7 +52,7 @@ Rana: I enjoy performing with her.
 Rana: I can breathe as hard as I can.
 Taki: ... Ah--
 Taki: (I kind of understand... what that is.)
-(White cut)
+(White transition)
 (Background change)
 : I'll be me, that's all I can do.
 Taki: Yes, that's all I can do.
@@ -62,7 +62,7 @@ Taki: Why does this poem hit me so hard?
 Taki: Why do they scoop up the words inside me?
 Taki: Why do they save me?
 Taki: Tomori's song, on stage, next to her. Just for that moment, I could be me--
-(White cut)
+(White transition)
 (Background change)
 Taki: (... That's right.)
 Taki: (I… don't have the right to say anything about her.)
@@ -86,5 +86,5 @@ Taki: ...
 Taki: Hey, Rana.
 Rana: What?
 Taki: Make a deal with me.
-(Black cut)
+(Black transition)
 (Background change)

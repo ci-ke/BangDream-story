@@ -44,7 +44,7 @@ Ran: Who knows? Maybe she's just interested?
 Interviewer: My apologies for being late. You are Tomoe Udagawa, yes? I am here on behalf of Melody Musix...
 Tomoe: Ah, thank you for inviting me today!
 Interviewer: Thank you for agreeing to the interview. Now, let's head to the studio. This way.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]

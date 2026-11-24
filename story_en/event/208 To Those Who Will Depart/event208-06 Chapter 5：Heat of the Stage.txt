@@ -31,21 +31,21 @@ Kokoro: You're a Hello, Happy World! DJ all of your own!
 Misaki: Kokoro...
 Kokoro: Alright, time to start the show! Let's go, everyone!
 Kaoru & Hagumi & Kanon & Misaki: Okay!
-(Black cut)
+(Black transition)
 (Background change)
 Misaki: Today, I'm taking Michelle's place... No.
 Misaki: Today, I'm going to do what I can as myself. As Misaki.
 Misaki: For me. For Kaoru-san. For Nicolina-san's smile.
 Misaki: That's alright with you, isn't it? Michelle.
 : 
-(White cut)
+(White transition)
 (Background change)
 Misaki: (... Was it always this hot on stage?)
 Misaki: (The lights are burning, everyone's voices are so heated... I feel like I'm going to melt.)
 Misaki: (But I can't let myself lose focus.)
 Misaki: (There's something I have to do here.)
 Misaki: (For me. For everyone here. For all the people looking forward to our concert. For Nicolina-san!)
-(White cut)
+(White transition)
 (Background change)
 Hagumi: (... Wow, Mii-kun's so good at DJing! I've gotta step up my game, too!)
 Kaoru: (Fufu. Wonderful, Misaki. There isn't a soul in the world who would not jump at the opportunity to match your fleeting beat!)
@@ -63,7 +63,7 @@ Misaki: ...
 Kokoro: Now then, everyone! Let's all have fun and smile until the very end, together!
 Kokoro: Are you ready?!
 Nicolina: ... Yes!
-(Black cut)
+(Black transition)
 Nicolina: What a wonderful concert! You had not just me, but all the audience beaming...!
 Kokoro: I know! And we all had lots of fun, too!
 Hagumi: Mii-kun, your DJing was awesome! When did you get so good?!

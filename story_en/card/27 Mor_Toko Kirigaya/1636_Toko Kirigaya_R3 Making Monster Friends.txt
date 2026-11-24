@@ -22,7 +22,7 @@ Toko: You don't say~? That is weird. Maybe it's some kinda event?
 Tsukushi: Hmm, it didn't seem like it... I wonder what's going on...
 Mashiro: We were thinking about telling Rui-san about this too. Would you come with us...?
 Toko: Okay. Ah, mind if we drop by the shop on the way?
-(Black cut)
+(Black transition)
 Tsukushi: There don't seem to be any goblins here like the one we saw earlier...
 Mashiro: Y-yeah... Ah, but look. Over there is...
 Goblin: ...
@@ -43,7 +43,7 @@ Toko: I bet the goblins are just like that too!
 Mashiro: I-I wonder...
 Toko: But if I take my eyes off them for a bit, they get all tired like this goblin just was~.
 Toko: Ah, speaking of that, there were more tired goblins, weren't there? Okay, just you wait! I'm coming to give you an energy boost~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]

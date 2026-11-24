@@ -25,7 +25,7 @@ Marina: Anytime. It's been a while since I've had this many people on it though.
 Marina: Ah, I just had an idea! Since we've come all the way out here, I wanna take you girls to a special place~.
 Himari: What kind of a place do you have in mind?
 Marina: Let's just say it's a bit of a famous spot among bands...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Rest Area]
@@ -42,7 +42,7 @@ Tomoe: Yeah! I'm getting real stoked!
 Marina: Fufu, I'm glad you like it.
 Marina: Anyhow, why don't we take a short break? After all, if you wanna perform your best, you need to enjoy the journey... Or something like that!
 Himari: Gladly! We know how to have a good time!
-(Black cut)
+(Black transition)
 Moca: I know what you said, but it's so hard to decide what stores to check out. There are just so many to choose from~.
 Himari: Yeah~. And since we're practically broke, we need to be really picky... Oh no!
 Tomoe: What are you freaking out for, Himari?
@@ -70,4 +70,4 @@ Himari: You're not thinking straight because you're so excited...!
 Tsugumi: A-are you sure you're okay, Tomoe-chan...?
 Moca: I say you could use a few strict words to bring you back to earth~. So, take it away~, Ran~... Uh, Ran?
 Moca: Tsugu, any idea where Ran went off to~?
-(Black cut)
+(Black transition)

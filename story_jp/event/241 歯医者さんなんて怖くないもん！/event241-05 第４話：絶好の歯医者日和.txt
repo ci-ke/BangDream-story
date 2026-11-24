@@ -39,7 +39,7 @@ event241-05 第４話: 絶好の歯医者日和
 たえ: ありがとう。でも、やっぱり私…… ……っ
 香澄: あ、おたえ、待って……！
 有咲: ちょ、おまえらどこ行くんだよ！？
-(Black cut)
+(Black transition)
 (Background change)
 
 [公園]
@@ -87,5 +87,5 @@ event241-05 第４話: 絶好の歯医者日和
 沙綾: おーい、おたえ～、香澄～
 香澄: あ、みんな来た！ それじゃ、行こう！
 たえ: うんっ！
-(White cut)
+(White transition)
 (Background change)

@@ -52,19 +52,15 @@ band2-013 第１３話: 仲直りの先に
 モカ: ……！
 蘭: ……っ
 ひまり: 蘭が落ち着いたらまた、活動再開させようよ。 ……ね？
-(White cut)
-(CG insert: card_normal_27)
-
-(Memory cut-in)
-
+(White transition)
+(Illustration: card_normal_27)
+(Flashback in)
 蘭: ……また、みんなで夕焼け、見たいな……
 モカ: ……蘭
 蘭: ……見られる、かな？
 モカ: うん。見られるよ
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 蘭: …………っ
 蘭: ……やだ

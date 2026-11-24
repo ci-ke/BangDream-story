@@ -30,7 +30,7 @@ PAREO (Reona): CHU²-sama...!
 CHU² (Chiyu): Ugh, fine! I get it!
 CHU² (Chiyu): But only if you make something that's fit to be seen in public and doesn't ruin RAS's image. Got it?
 PAREO (Reona): Yes, PAREO~! I'll gladly design the best, strongest Halloween costumes♪
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]
@@ -44,7 +44,7 @@ Toko: Yo~!
 PAREO (Reona): Nana-chan, Toko-san! Hello!
 Nanami: Fancy running into you here~ We were just on our way back from a cafe, but what about you?
 PAREO (Reona): Yeah, actually...
-(Black cut)
+(Black transition)
 Nanami: Ooh, Halloween costumes, huh~
 PAREO (Reona): Since it's the Halloween I've dreamed of, I want to design the best costume possible, but there are so many things I want to do that I can't decide...
 PAREO (Reona): Oh, right! You two handle Morfonica's outfits and accessories, right? If you don't mind, could you give me some advice?
@@ -79,7 +79,7 @@ PAREO (Reona): Yes! Once the designs are done, I'll send them over, so please ta
 
 PAREO (Reona): ...
 Marina: Hey, isn't that PAREO-chan over by that sewing shop? Should we say hi?
-(Black cut)
+(Black transition)
 Marina: Hi, PAREO-chan!
 PAREO (Reona): Hello, Marina-san, {{userName}}-san! Are you shopping for CiRCLE?
 Marina: Yeah, we came to pick up some supplies we're missing. What about you?

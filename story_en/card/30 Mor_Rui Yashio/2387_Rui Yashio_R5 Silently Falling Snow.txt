@@ -56,7 +56,7 @@ Tsukushi: Ah, no! We've got a class switch next!
 Toko: Crap! I haven't even eaten yet!
 Nanami: Ahaha, hurry up, everyone~!
 Rui: ..........
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -84,7 +84,7 @@ Rui: ...Is that how it is?
 Toko: You're not getting it at all! Well, it's Rui, so I guess it can't be helped.
 Tsukushi: All right, everyone~ It's about time we start practicing!
 Nanami: Okaaay. Let's do our best today, too~
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -98,22 +98,22 @@ Rui: (Practice went smoothly today, too. The fact that Kirigaya-san's playing ha
 Rui: (If we can keep up this pace, then the next show will...)
 Rui: (...Huh? Just now, from above...)
 Rui: ...Ah.
-(White cut)
+(White transition)
 (Background change)
 Rui: (Snow...)
 Rui: ...
 Mashiro: Um... When the snow piles up, it turns the school, stores, houses... everything completely white, right?)
 Mashiro: At night, there’s less sound and less light... it’s like the whole world turns monochrome.
 Mashiro: And that scenery feels so... dreamlike to me.
-(White cut)
+(White transition)
 (Background change)
 Rui: "It's started snowing."
 Rui: (...No, anyone would notice that right away. It's not worth messaging about.)
 Rui: (...Besides... why did I even think about that just now?)
-(White cut)
+(White transition)
 (Background change)
 Toko: Mmm... I dunno. When something fun happens, you kinda want to share it with someone, right?!
-(White cut)
+(White transition)
 (Background change)
 Rui: ..........
 Toko: "It's snowing!"
@@ -124,5 +124,5 @@ Rui: "Sounds like it."
 Rui: ..........
 Rui: (...Tomorrow morning... I wonder if it'll have piled up.)
 Rui: (...If it has... I wonder what I'll feel then.)
-(White cut)
+(White transition)
 (Background change)

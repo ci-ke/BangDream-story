@@ -35,7 +35,7 @@ Tomori, Anon, Taki & Soyo: !!
 Mortis: Mutsumi-chan doesn’t understand anything!
 Mutsumi: Please... let me see Saki...
 Soyo: H-hey, where are you going...!
-(Black cut)
+(Black transition)
 (Background change)
 Mortis: I said no!
 Mutsumi: I want to talk to Saki...
@@ -57,7 +57,7 @@ Soyo: ...!
 Soyo: Please don’t film!
 Mutsumi: ...
 Soyo: It’s okay, it’s okay...
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -80,7 +80,7 @@ Sakiko: I have no idea what you’re talking about.
 Sakiko: CRYCHIC? Ave Mujica? I don’t know anything of the sort.
 Sakiko: I don’t know about... Mutsumi.
 Tomori & Anon: Eh...
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Certain Apartment]
@@ -92,19 +92,15 @@ Soyo: ...I need to talk to Saki-chan.
 Sakiko's Father: ...Sakiko, you came home?
 Sakiko's Father: ...Sakiko?
 Soyo: !?
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Sakiko: You’re just a student. Do you think you can handle carrying someone else’s life?
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Soyo: ...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG - Studio]

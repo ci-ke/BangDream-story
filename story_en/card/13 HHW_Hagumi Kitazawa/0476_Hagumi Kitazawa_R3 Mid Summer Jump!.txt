@@ -18,7 +18,7 @@ Kasumi: You've gone through all this trouble to plan a trip, so at least get som
 Hagumi: B-but going out and buying a new swimsuit... That's embarrassing, y'know...
 Kasumi: How about I go with you?! It's always less embarrassing when you're not alone, right?!
 Hagumi: You'll go with me?! Thanks so much, Kaa-kun!
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]
@@ -44,7 +44,7 @@ Hagumi: Hmm... I hope you're right...
 Hagumi: ... Kaa-kun, you're the best! Thanks for giving me the courage to do this!
 Hagumi: ... Alright! Gonna go change now. Back in a jiffy!
 Kasumi: Okay! Let me know when you're done.
-(Black cut)
+(Black transition)
 
 [10 Minutes Later]
 

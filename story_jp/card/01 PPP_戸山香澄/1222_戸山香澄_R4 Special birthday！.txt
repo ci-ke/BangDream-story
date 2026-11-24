@@ -26,9 +26,9 @@ Gacha phrase: ありがとー！　嬉しい～！
 沙綾: ふふ、喜んでもらえてよかった。 ほら、香澄、写真撮るからこっち向いて
 香澄: はーい！
 沙綾: うんうん、いい笑顔♪ じゃあ、撮るよ……はい、チーズ♪
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 
 

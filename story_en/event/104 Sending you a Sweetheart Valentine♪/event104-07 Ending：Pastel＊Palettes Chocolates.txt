@@ -22,7 +22,7 @@ Hina: It's this one here in the middle, right?
 Eve: Yes, that is it...!
 Hina: This heart-shaped box is so fancy. And it's really big! I'm even more excited to open this one.
 Hina: I'm gonna open it now! ... Here I go!
-(White cut)
+(White transition)
 (Background change)
 Hina: ... Whoa...
 Maya: Wh-what do you think?
@@ -30,7 +30,7 @@ Hina: The gingerbread men on top of these chocolates, are they...?
 Eve: They are us! I drew everyone's faces with white chocolate!
 Aya: You said before that it feels special when all of us are together, right?
 Chisato: So we made Pastel＊Palettes chocolates to express how we want to keep this special feeling going forever.
-(White cut)
+(White transition)
 (Background change)
 Hina: ...
 Maya: Hina-san, are these... boppidy bop boppin'...?
@@ -53,7 +53,7 @@ Aya: O-of course I am~...
 Chisato: You'll ruin your makeup! Here, use this handkerchief.
 Maya: Anyhow, the staff prepared a table over there, so why don't we get Hina-san to sit there and try our chocolates?
 Hina: You've done all this work, so let's eat them together. That'll be more fun, anyway! Come on, let's do it.
-(Black cut)
+(Black transition)
 
 [All Fun and Games TV - Tasting Time]
 
@@ -74,4 +74,4 @@ Hina: Okay. Ready? Here I go! ... Hm.
 Maya: How are they, Hina-san?
 Hina: ... Do you even have to ask?
 Hina: They are super-duper boppidy boppidy bop bop boppin'♪
-(Black cut)
+(Black transition)

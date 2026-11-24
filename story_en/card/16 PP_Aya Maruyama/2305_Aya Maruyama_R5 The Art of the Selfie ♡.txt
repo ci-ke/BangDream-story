@@ -18,7 +18,7 @@ Eve: No, I'm just heading home.
 Aya: Then why don't we make a quick stop somewhere? We hardly ever get the chance to be together like this.
 Aya: How about that arcade by the station we all went to before?
 Eve: An arcade...! Yes! I'd love to go with you!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Arcade]
@@ -71,7 +71,7 @@ Eve: Wanting to look better... and cuter... is essential for an idol. You never 
 Aya: Eve-chan... Thank you! If you're gonna say that, then we've gotta take the cutest photo booth pictures ever!
 Eve: Yes! I'm counting on you!
 Aya: Today's shoot was for all our fans, but let's make these pictures a memory that's just for the two of us♪
-(Black cut)
+(Black transition)
 (Background change)
 
 

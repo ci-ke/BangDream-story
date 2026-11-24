@@ -49,7 +49,7 @@ RiNGの客D: お仕事中だし、迷惑だったかもね……
 凛々子: ただ私、今ちょっと手が離せなくて、 CiRCLEまで行けそうにないんだ……うん、うん……あっ
 凛々子: ちょっと待ってね。何とかなるかも！
 立希: ……え？
-(Black cut)
+(Black transition)
 (Background change)
 
 [住宅地]
@@ -57,20 +57,16 @@ RiNGの客D: お仕事中だし、迷惑だったかもね……
 立希: なんで私が……
 立希: （……まあ、あのままキッチンに戻れないよりマシだけど）
 立希: （ずっとホールには興味ない、って言ってるんだけどな）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 愛音: えー。りっきーお客さんに興味なさすぎじゃない？ あと普通に愛想悪すぎ～！
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 立希: …………
 立希: ちゃんと仕事はしてるし…… 別に、必要ないでしょ
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE ロビー]
@@ -79,5 +75,5 @@ RiNGの客D: お仕事中だし、迷惑だったかもね……
 立希: いえ……それじゃ、私はこれで
 ？？？: あれ……そこにいるのって……
 立希: ……っ！？
-(Black cut)
+(Black transition)
 (Background change)

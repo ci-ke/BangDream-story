@@ -11,7 +11,7 @@ Ran: Toko and I will meet to settle on the details, but I figured I'd report in 
 Ran's Dad: I was wondering what this could be about when you told me you wanted to talk... Hm. My answer isn't going to change, Ran. I'm leaving this to you. You're free to handle it however you want.
 Ran's Dad: It's about time I get to bed. Don't stay up too late, okay?
 Ran: I know... Good night.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Several Days Later]
@@ -58,7 +58,7 @@ Ran: Yeah, but that doesn't mean they want the outfit to distract people from lo
 Toko: Sure, but I don't wanna go boring with this either. I wanna make sure the moment everyone sees you is a moment they're never gonna forget. You know what I mean?
 Ran: How many times do I- Ugh, whatever... I'm not wearing any of these kimonos, got it? I'll be back next week, so try to come up with some other outfits.
 Ran: ... Sigh.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Night]

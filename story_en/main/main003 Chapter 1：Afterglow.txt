@@ -13,7 +13,7 @@ Marina: Saya-chan's right, we should continue scouting. I thought we could try a
 Marina: They're in the same studio they always use. You should go and pay them a visit. That means you too, of course, {{userName}}-san!
 Kasumi: I wonder what they're like. I can't wait to meet them! Let's go, Saya!
 Saya: Ah, Kasumi...! That girl, really... Come on, {{userName}}-san. Let's go after her.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]
@@ -32,7 +32,7 @@ Tomoe: Yeah, it is. Why do you ask?
 Kasumi: Lucky break!! Hey, do you guys wanna join a live event?!
 Saya: Kasumi! That's a little sudden!
 Ran: A live event? Tell us more.
-(Black cut)
+(Black transition)
 Tomoe: Hmm... It does sound interesting. What do you all think?
 Himari: I like it! It sounds like fun! I say we join. What about you, Tsugu?
 Tsugumi: I want to take part, too! Let's do it!
@@ -51,7 +51,7 @@ Moca: Wow, Ran, that sounded really cool. Really cool~.
 Tomoe: Good point. Better that you accept us for our music, than just because we know each other. Sound fair?
 Himari: Of course! Let's give them a show to remember!
 Tsugumi: Yeah!
-(Black cut)
+(Black transition)
 Saya: That was amazing, Tomoe! So incredibly cool!
 Kasumi: Amazing, amazing! Just really amazing!
 Tomoe: Hahaha, thanks. What did you think of our performance, {{userName}}-san?

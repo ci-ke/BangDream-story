@@ -19,7 +19,7 @@ Sayo: Maruyama-san. How rare to see you in the library after school hours.
 Aya: I thought I'd do some review, so I came to borrow the material I needed.
 Aya: How about you, Sayo-chan? It looks like something is bothering you.
 Sayo: Indeed. The truth is...
-(Black cut)
+(Black transition)
 (Background change)
 
 [One Hour Ago]
@@ -41,7 +41,7 @@ Sayo: In addition to your usual student council duties, the number of rehearsals
 Sayo: Placing additional responsibilities on top of your already busy schedule isn't going to be too much, is it?
 Rinko: I will... t-try my best...!
 Sayo: Unfortunately, what worries me the most is that "try my best" attitude of yours... Sigh. I suppose I have no choice...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Library]

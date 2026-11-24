@@ -15,12 +15,12 @@ Tsukushi: Shouldn't we make decisions like that a little more carefully? We have
 Toko: But the dragon said we should have fun exploring, right? So we'll be fine! I saaay... we keep going~!
 Tsukushi: Argh~, you're always doing whatever you want~.
 Mashiro: Ah! Wait for me~...
-(Black cut)
+(Black transition)
 Mashiro: I-I got separated from the others. What am I going to do...?
 Mashiro: They said they'd slow down for me, but... Ohh, I hate this body so much~.
 ???: Attention, you can transform from a slime into a humanoid. Would you like to execute that command?
 Mashiro: Execute...?
-(White cut)
+(White transition)
 Mashiro: Wow! I really transformed...
 Great Nanny: Attention, I am a skill called the "Great Nanny." Skills are special abilities that the beings of this world possess.
 Great Nanny: My function is to support you.
@@ -28,7 +28,7 @@ Mashiro: I didn't know about that... So, does that mean you'll help me?
 Great Nanny: Attention, I can guide you to your friends. Would you like to execute that command?
 Mashiro: Wow, you can do that too?! Okay, I guess I'll ask for your help.
 Great Nanny: Attention, initiating guidance. Begin by proceeding north...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Desolate Village]
@@ -61,7 +61,7 @@ Mashiro: Huh? I have...?
 Mashiro: (I've been doing what the Great Nanny tells me, but maybe the others can't hear it.)
 Great Nanny: Attention, please consume the meat using Picky Eater.
 Mashiro: Ah, okay. I'll touch the meat like this...
-(White cut)
+(White transition)
 Great Nanny: Attention, as a result of using Picky Eater, you have acquired the skills that the snake and bat monster possessed.
 Mashiro: Snake and bat... A-are you talking about the meat I just ate?!
 Mashiro: You should've said that sooner! Ewww, I put weird meat in my mouth~...

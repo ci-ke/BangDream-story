@@ -7,7 +7,7 @@ CHU² regrets her argument with LAYER. Whilst hiding in the closet, she remember
 [CHU²'s Penthouse - Living Room]
 
 CHU² (Chiyu): Argh~! What was that all about~?! This day can't get any worse...
-(White cut)
+(White transition)
 (Background change)
 CHU² (Chiyu): Get over yourself! Wasn't it you who said you'd follow my orders?! Don't go throwing your weight around when you don't even have thoughts of your own!
 LAYER (Rei): ...!
@@ -19,17 +19,17 @@ PAREO (Reona): Understood~♪ I will text everyone tomorrow's rehearsal schedule
 LOCK (Rokka): Ah, um... CHU²-san...!
 MASKING (Masuki): Forget it. Let's go, LOCK... You too, Rei.
 LAYER (Rei): Oh, okay. Sure...
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): ... Ugh~! Why am I the one who has to walk on pins and needles?! How did it come to this...?! Everything was going so well...!
 CHU² (Chiyu): ...! ... No, it wasn't.
 CHU² (Chiyu): It wasn't going well at all... That's how we ended up where we were...
-(White cut)
+(White transition)
 (Background change)
 PAREO (Reona): Um, CHU²-sama... No matter what... I... I will always be here for you. I promise.
 CHU² (Chiyu): Shut up! You're no use to me alone!
 PAREO (Reona): Huh...?
-(White cut)
+(White transition)
 (Background change)
 CHU² (Chiyu): I don't want to think about that anymore...
 PAREO (Reona): CHU²-sama, are you hiding in the closet? Shall we have lunch together?
@@ -38,7 +38,7 @@ PAREO (Reona): Awww, please don't say that~. I made an extra special jerky bowl 
 CHU² (Chiyu): J-jerky...?! I-I don't want any...!
 PAREO (Reona): I packed it full of mouth-watering love and affection~. Come on, CHU²-sama~.
 CHU² (Chiyu): Alright already! You sure are persistent!
-(Black cut)
+(Black transition)
 (Background change)
 PAREO (Reona): Fufu, you finally came out of hiding~♪
 PAREO (Reona): Now, let's eat! A full stomach should put a smile back on that face♪

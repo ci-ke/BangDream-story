@@ -16,7 +16,7 @@ Himari: I-I'm sorry!
 Kanon: Fue~, I'm the one who should be apologizing... A-are you alright?
 Himari: Ah, Kanon-san?
 Kanon: Himari-chan...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Restaurant]
@@ -33,7 +33,7 @@ Himari: My bandmates and I have been friends since we were little, right? I gues
 Himari: Moca just thinks of Valentine's Day as a day she gets to eat a lot of candy.
 Kanon: Fufu, that sounds so laid-back and relaxing... I think that sounds perfect for Afterglow, don't you?
 Himari: Hmm~, yeah, I suppose~.  But you see, yesterday...
-(White cut)
+(White transition)
 (Background change)
 
 [Haneoka Girls' Academy - Roof]
@@ -59,7 +59,7 @@ Himari: ... Alright. I'm going to get you guys the most perfect chocolate ever. 
 Himari: Whatever I bring is going to be super exciting, so get ready to have your minds blown!
 Moca: And with that, Hii-chan began her journey...
 Himari: Argh~, Moca~! Quit narrating me~!
-(White cut)
+(White transition)
 (Background change)
 Himari: ... And that's what happened.
 Kanon: Fufu, so that's why you're trying so hard to find the right gift.

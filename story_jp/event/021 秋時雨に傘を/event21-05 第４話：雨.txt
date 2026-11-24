@@ -15,29 +15,25 @@ event21-05 第４話: 雨
 燐子: そう……ですね……
 友希那: ……練習をはじめましょう。 私達だけでも、できることはあるはずよ
 友希那: （だから紗夜……あなたは、あなたのやるべき事をして）
-(Black cut)
+(Black transition)
 (Background change)
 
 [商店街]
 
 紗夜: ……
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 友希那: でも、この苦しみと逃げずに向き合うことこそが何よりも大切で、 とても尊いことなのだと、わかってほしい
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 紗夜: （向き合うべき相手はわかっている。 わかっているけど、でも……）
 紗夜: （今の私には、そんな勇気……）
-(Black cut)
+(Black transition)
 (Background change)
 紗夜: あ……雨……？
-(Black cut)
+(Black transition)
 (Background change)
 
 [スタジオ]
@@ -53,7 +49,7 @@ event21-05 第４話: 雨
 友希那: 紗夜のこと、頼んだわよ
 日菜: ……？　う、うん……じゃ、あたしその辺探してくるから！
 友希那: ……
-(Black cut)
+(Black transition)
 (Background change)
 
 [商店街]

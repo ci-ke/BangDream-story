@@ -23,7 +23,7 @@ Aya: Is that really something she can't do...? I get the feeling that even Hina-
 Sayo: That's a good question. Ever since that girl joined Pastel＊Palettes, she's been changing day by day. Maybe someday she'll find her own dream.
 Aya: Yeah. That'd be great... Wait, you said we have class somewhere else next, right? We have to hurry! Let's run!
 Sayo: Huh?! Maruyama-san, running in the halls is prohibited!
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]
@@ -60,8 +60,8 @@ Hina: Hey~! That's not very nice~!
 Maya: S-sorry! But... I appreciate it. I may not know what it is now, but one day...
 Maya: I want to find the answer with everyone in Pastel＊Palettes.
 Hina: Perfect♪ You're always teaching me stuff, Maya-chan. Consider this a thank you!
-(White cut)
-(CG insert: card_normal_456)
+(White transition)
+(Illustration: card_normal_456)
 Maya: Oh~, Hina-san~!!
 Hina: Ahaha!! Looks like someone's getting emotional!
-(White cut)
+(White transition)

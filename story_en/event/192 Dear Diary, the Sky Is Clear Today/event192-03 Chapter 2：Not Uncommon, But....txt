@@ -6,7 +6,7 @@ Arisa can't recall the reason for her fight with her grandmother...
 
 Arisa: "I practiced cooking today. I made tamagoyaki and grilled fish."
 Arisa: "The fish was a salted and grilled Pacific saury. The tamagoyaki was Grandma's recipe."
-(White cut)
+(White transition)
 (Background change)
 Arisa's Grandma: Arisa, be careful not to burn yourself.
 Arisa: I'll be okay. Don't worry so much about me. I can make this much by myself.
@@ -16,7 +16,7 @@ Arisa's Grandma: You did very well, Arisa. Now would you let Grandma eat the tam
 Arisa: Huh? But it's all burnt. It'll taste yucky.
 Arisa's Grandma: If it's something made by you, it's a treat for me. Arisa, go on and eat the one I made.
 Arisa: Th-thanks... So yummy...
-(White cut)
+(White transition)
 (Background change)
 
 [After School]
@@ -24,7 +24,7 @@ Arisa: Th-thanks... So yummy...
 [Hanasakigawa Girls' Academy - Class 2A]
 
 Arisa: ... Sigh...
-(Black cut)
+(Black transition)
 (Background change)
 Tae: Arisa's mind seems to be elsewhere...
 Kasumi: Even during class, she sighed a bunch of times! I wonder if she's still thinking about the diary...
@@ -32,7 +32,7 @@ Saya: But even if we ask her directly, I'm sure she'll just say everything's fin
 Kasumi: Hmm...
 Rimi: ... Hey!
 Rimi: I'll go talk to Arisa-chan. I want to give her this, anyway...
-(Black cut)
+(Black transition)
 (Background change)
 Arisa: Sigh...
 Rimi: A-Arisa-chan.

@@ -22,15 +22,15 @@ Chisato: I know. Why don't we give you a different hairstyle from normal while w
 Hina: Ah, great idea! You always have your hair in pigtails, so I kinda wanna see you with a different hairdo!
 Eve: In that case, please leave it to me! I shall give you a wonderful hairstyle!
 Aya: Fufu, well then, I guess I'll leave it in your hands!
-(Black cut)
+(Black transition)
 Eve: It is done! Aya-san, it suits you so very well!
 Maya: Yes, it's very cute! You always look lovely, but this hairstyle makes you seem more mature!
 Hina: That's true! It feels kinda refreshing!
 Aya: Really?! Hey, someone take a picture! I have to post about it later~!
 Chisato: Fufu, I can take it for you. Now then, smile...
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 
 
@@ -55,7 +55,7 @@ Nanami: Ahh, umm, well, you know~. I can use the photo you showed me as a refere
 Aya: Th-that's a good point...!
 Nanami: Yeah, exactly~. Well then, there's a nice, big changing room over that way, but would you mind if I did your hair in there?
 Aya: Huh? Really? Thanks, Nanami-chan.
-(Black cut)
+(Black transition)
 (Background change)
 Nanami: Well then, I'll get started right away~... Let me see...
 Nanami: ... Is this okay?
@@ -63,7 +63,7 @@ Aya: ... Huh?! Wow, are you done already?
 Nanami: Well, you know, your hair is just so easy to handle~. It's so smooth~.
 Aya: Y-you think so? ... I've got an idea! Hey, could you undo my hair for me?
 Nanami: Huh? Sure, I can... Okay, here you go~.
-(Black cut)
+(Black transition)
 (Background change)
 Aya: Thanks! Where's my phone...? Here it is!
 Nanami: What are you doing, Aya-senpai?

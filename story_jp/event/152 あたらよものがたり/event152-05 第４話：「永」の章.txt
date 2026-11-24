@@ -10,55 +10,49 @@ event152-05 第４話: 「永」の章
 モカ: わー、かくれろー
 らん: どこにしよう…… ……あっ
 らん: この中なら、みつからないかも……
-(Black cut)
+(Black transition)
 (Background change)
 らん: ふふ……
 ともえ: もーいーかーい
 らん: あ…… もーいーよー！
 らん: ………………
 らん: ……ふわぁ…… …………なんか……ねむたく……なって……
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 巴: 蘭なら、どうする？
 蘭: え？
 巴: 願い。叶うなら
-(Black cut)
+(Black transition)
 (Background change)
 蘭: ……別にあたしは、 みんなでずっと一緒にいられたらそれでいいから
 つぐみ: 蘭ちゃん……！
 モカ: おお～。 蘭は欲がないね～
-(Black cut)
+(Black transition)
 (Background change)
 蘭: そんなことない
-(Black cut)
-
-(Memory cut-in)
-
+(Black transition)
+(Flashback in)
 (Background change)
 巴: 決まり！　アタシ達のバンド名は『Afterglow』だ！
 つぐみ: うんっ！
 モカ: 『Afterglow』……あたし達の大事なもの、できたね
 巴: もし、アタシ達がケンカしたとしても…… きっと、夕焼けを見て、今日のことを思い出したら 仲直りできるような気がする
 ひまり: 夕日をみれば思い出す……なんかカッコよくない？ ……っていうか、私たちはケンカなんかしないって！ だって、こーーんなに仲良しなんだもん！
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 蘭: だって、一番欲張りなのは
-(Black cut)
+(Black transition)
 らん: …………ふぁ…… ……………………あれ……？
-(White cut)
+(White transition)
 (Background change)
 らん: （もう夕方だ……）
-(White cut)
+(White transition)
 らん: みんな、どこ……？
 らん: （もしかして、あたしのこと見つけられなくて…… もう、かえっちゃって…………）
 らん: …………みんな……
-(Black cut)
+(Black transition)
 ともえ: らーん！
 らん: え……
 ひまり: やっと見つけた～！ みんなでさがしたのに、ぜんぜん見つかんないんだもん！
@@ -75,7 +69,7 @@ event152-05 第４話: 「永」の章
 ともえ: ああ、あたりまえだよ。 あたしたちは、ずっといっしょ
 巴: ――だって、蘭がそれを願ったんだろ？
 蘭: え？
-(Black cut)
+(Black transition)
 (Background change)
 蘭: …………………… …………………………………………
 蘭: ……夢……？
@@ -86,12 +80,12 @@ event152-05 第４話: 「永」の章
 巴: そっか
 巴: 目が覚めたなら、ちょっと来てみ。 星、きれいだぞ
 蘭: うん
-(White cut)
+(White transition)
 (Background change)
 蘭: 本当だ、きれい……
 蘭: …………
 蘭: さっき、変な夢見た
-(White cut)
+(White transition)
 (Background change)
 巴: へえ。 変なってどんなだ？
 蘭: えっと、上手く説明できない。 とにかく変な夢
@@ -102,10 +96,10 @@ event152-05 第４話: 「永」の章
 蘭: ……そっか、夢なんだ
 蘭: 夢なら、空とか飛べるかな
 巴: たぶんな。 だって、あそこにほら……
-(White cut)
+(White transition)
 (Background change)
 蘭: え？ あれ、なんか飛んで……
 蘭: これ、魔法の絨毯……？
 巴: 飛べるってことみたいだな
 蘭: ……うん。 じゃあ、飛ぼうよ
-(White cut)
+(White transition)

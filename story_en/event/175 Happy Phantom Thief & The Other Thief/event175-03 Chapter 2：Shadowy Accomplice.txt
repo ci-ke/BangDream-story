@@ -38,12 +38,12 @@ Kaoru: Therefore, I spared no effort preparing for today's show. That is all the
 Misaki: Huh... You really are a total fiend when it comes to doing stuff for other people...
 Misaki: So, what do you want me to do now?
 Kaoru: Hmm, I believe it would be best to have you...
-(Black cut)
+(Black transition)
 Misaki: ... Alright, I've got a pretty good idea what I've gotta do. Can't promise I'll be able to pull it off, but I'll see what I can do.
 Kaoru: You have my thanks. I could not ask for a better ally. Anyhow, we should rejoin the others.
 Misaki: Yeah, good idea. They might start suspecting something if we take too long.
 Kaoru: Fufu, now then... Let us raise the curtain on this fleeting swashbuckling adventure.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Castle Vollmond - Large Room]
@@ -55,12 +55,12 @@ Misaki: Uh, well~... Yeah, no luck on my end either.
 Kanon: You too...? Oh, we also didn't come across anything that looks like it could be the precious object mentioned in the challenge.
 Hagumi: Yeah, there are tons of nice-looking paintings and sculptures, but any of them could be the treasure. We haven't been able to figure out which one.
 Misaki: I see... Speaking of painting, that one over there's pretty impressive too. Huh... the title's Full Moon.
-(Black cut)
+(Black transition)
 (Background change)
 Kanon: Ah, you also noticed, Misaki-chan? There are lots of other bigger paintings, but I found myself drawn to it when we first entered the room.
 Hagumi: I noticed it too! Looking at it makes you feel like you're in the middle of a starry sky, doesn't it?
 Kokoro: Whoever drew it must really like the moon. It's a very nice painting. Hey, Kaoru, what do you...
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: Oh, she's not back yet. Maybe she's lost.
 Misaki: Er, um... I bumped into her earlier. She said she had an idea what the Happy Thief might be after, so she went to check it out on her own.
@@ -79,7 +79,7 @@ Misaki: (C'mon, Kaoru-san... If you don't do something quick, everyone's expecta
 Kanon: Eek!
 Hagumi: The lights went out...!
 Misaki: C-calm down, guys. I'm sure they'll be back on any moment now...
-(Black cut)
+(Black transition)
 (Background change)
 Hagumi: Ah, they're back.
 Kanon: Ah...

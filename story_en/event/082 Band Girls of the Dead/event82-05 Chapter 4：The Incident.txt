@@ -15,7 +15,7 @@ Rimi: Yeah, I know... Ehehe.
 Kasumi: Sigh~. I hope this movie won't be scary... Maybe the zombies are super nice in this one~.
 Misaki: Uh, I sincerely doubt that...
 Rimi: Alright, let's go!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall]
@@ -36,7 +36,7 @@ Kasumi: What about you, Chisato-senpai? Are you here shopping?
 Chisato: No, I just had something I need to do. More importantly...
 Chisato: I'll get right to the point... If you're going to see that movie... you should definitely head straight home after you watch it.
 Rimi: Huh...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall - Movie Theater]
@@ -47,7 +47,7 @@ Misaki: Does that mean... she doesn't want us to loiter? Is Shirasagi-senpai the
 Rimi & Kasumi: Hmmm...
 Kokoro: Why do you guys look so confused? It looks like they're letting people in!
 Rimi: R-right. There's nothing we can do about it now. Shall we go in?
-(Black cut)
+(Black transition)
 
 [After The Movie]
 
@@ -58,14 +58,14 @@ Kokoro: Zombies sure are awesome! They can surprised people just by appearing! T
 Rimi: Fufu, looks like everyone had a good time~. Oh, Kasumi-chan, can you watch my stuff for a second?
 Kasumi: Yeah, sure!
 Misaki: Ah, mine, too. I'll be back.
-(Black cut)
+(Black transition)
 Rimi: Misaki-chan, thanks for waiting.
 Misaki: Now let's head back to where everyone else is...
 Rimi: Wh-what's happening?!
 Announcer: Attention, everyone. There has been an emergency in the theater. For your safety, we ask that you evacuate the premises immediately.
 Misaki: Evacuate...? Everything looks normal to me.
 Rimi: Yeah... Maybe we should head back to where Kasumi-chan and Kokoro-chan are...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall - Movie Theater]

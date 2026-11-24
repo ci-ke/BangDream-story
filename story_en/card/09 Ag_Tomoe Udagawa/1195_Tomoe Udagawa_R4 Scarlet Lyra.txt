@@ -28,7 +28,7 @@ Tomoe: Then why don't we just take a look instead?
 Himari: ... You mean like window shopping?
 Tomoe: Yeah. There's nothing wrong with browsing, right? Besides, it has a lively and welcoming vibe.
 Himari: I-I guess so. There's no harm in looking for a little bit...! Just a quick look... A very quick look, okay...?
-(Black cut)
+(Black transition)
 (Background change)
 Himari: Oh my gosh! This skirt is adorable~!
 Himari: Not to mention, the color of this hair scrunchie is just my style... And this corsage is lovely too...! Oh, nobody could resist these accessories~!
@@ -69,7 +69,7 @@ Flea Market Shopkeeper: Thank you for your business. I hope all your dreams come
 Tomoe: Thank you very much! Okay, I'm counting on the powers of this scent to guard Afterglow~.
 Himari: Tomoe~!  We finally decided what we're gonna buy~!
 Tomoe: Oh! Coming!
-(Black cut)
+(Black transition)
 
 
 <The Color of Tomorrow's Sunset>

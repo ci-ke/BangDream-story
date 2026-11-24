@@ -21,16 +21,12 @@ event34-07 エンディング: みんながいっちばん面白い！
 日菜: なあに？
 千聖: 日菜ちゃんは、自分を理解する人がいないことって 寂しくはないの？
 日菜: さみしい……？
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 千聖: 私……前にみんなから『なんでもできる』と思われていて、 本来の自分を理解されていなかったことに対して怒ったでしょ？
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 千聖: あれは、私自身が心を閉ざしていたから起きた ことだし、自業自得だって自覚はあるんだけど…… あの時、怒りと同時に寂しさも感じたの
 千聖: 誰も、私のことをわかってる人がいないんだって。 だから……

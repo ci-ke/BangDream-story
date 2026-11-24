@@ -25,11 +25,11 @@ event142-06 第５話: 焦がれた景色
 ロック (六花): え……
 マスキング (ますき): バイク出すから、後ろに乗れ
 ロック (六花): ま、待ってください、ますきさん～！
-(Black cut)
+(Black transition)
 (Background change)
 ロック (六花): ここって……
 マスキング (ますき): もう降りていいぞ。 柵の向こう、見てみろよ
-(Black cut)
+(Black transition)
 (Background change)
 ロック (六花): うわぁ、すごい……！
 マスキング (ますき): いいところだろ

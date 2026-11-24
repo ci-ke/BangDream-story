@@ -61,5 +61,5 @@ event336-07 エンディング: 戦うための制服を脱ぐ前に
 蘭: うわ、懐かし……ホント、ちゃんと準備したい
 巴: 今からなら余裕だろ！　明日から作戦会議だ！
 一同: お～っ！
-(White cut)
+(White transition)
 (Background change)

@@ -28,7 +28,7 @@ Saya: Great! The first event is the running race, right? I think it's... Arisa a
 Hagumi: ... Y-yeah.
 Arisa: Ahh, that's right, I'm running first...
 Eve: In that case, you should get going! Good luck, Arisa-san!
-(Black cut)
+(Black transition)
 Arisa: *huff*... *puff*...
 Eve: Good race, Arisa-san. You... did your best.
 Arisa: Th-this is why I hate Sports Day! I looked so lame...!
@@ -44,7 +44,7 @@ Saya: Hagumi! Go get that first place!
 Aya: Good luck, Hagumi-chan! Heave-ho! Heave-ho!
 Arisa: U-um, Aya-senpai... Heave-ho is what you say during tug of war...
 Hagumi: A-ahaha... Okay, I'm off.
-(Black cut)
+(Black transition)
 
 [Hanasakigawa Sports Field - Starting Line]
 
@@ -53,7 +53,7 @@ Hagumi: Ah, Kaa-kun! Are you running next? I guess... we're in the same race, hu
 Kasumi: Yeah! Which means you've gotta take me on! No doing easy on me, Hagu! I wanna race you for real!
 Hagumi: No going easy... O-okay, you're on!
 Track Judge: Runners, please go to the starting line. On your marks, ready...
-(Black cut)
+(Black transition)
 
 [Hanasakigawa Sports Field - Red Team Area]
 

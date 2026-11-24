@@ -66,5 +66,5 @@ event239-04 第３話: 同じ夕焼けの下で
 モカ: （蘭も、あたしも、みんなも Afterglowが大好き）
 モカ: （あたしから見えてるAfterglowも みんなから見えてるAfterglowも、大切なもの）
 モカ: 今はそれがわかってれば、いいんだよね〜……
-(White cut)
+(White transition)
 (Background change)

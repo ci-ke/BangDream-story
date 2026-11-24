@@ -41,11 +41,11 @@ event03-06 第５話: 怪盗がほしかったもの
 花音: え……？
 こころ: ようやく離したわね！ 花音、こっちへいらっしゃい！
 怪盗ハロハッピー (薫): それでは良い旅を！ またどこかで会えることを楽しみにしているよ
-(White cut)
+(White transition)
 (Background change)
 はぐみ: うわ、な、なにこの煙……！ なんにも見えないよ～！
 美咲 (ミッシェル): ここまで凝った演出するとは思わなかった……
-(White cut)
+(White transition)
 (Background change)
 
 [２分後]

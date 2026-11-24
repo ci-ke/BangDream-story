@@ -14,7 +14,7 @@ event214-06 第５話: From Roselia
 紗夜・リサ: …………
 あこ: …………
 友希那: （今日の私たちがすることは、決まっている。 会場にあるすべての音に、声に、集中すること）
-(Black cut)
+(Black transition)
 (Background change)
 燐子: 最後に、このアクセサリーをつけて…… うん。できたよ……
 あこ: ありがとうっ、りんりん！
@@ -35,7 +35,7 @@ event214-06 第５話: From Roselia
 あこ: ――きなさん……友希那さんっ！
 あこ: 時間ですよ。 さあ、行きましょうっ！
 友希那: ……ええ
-(Black cut)
+(Black transition)
 (Background change)
 スタッフ: Roseliaさん、全員揃いました！
 スタッフ: こちらの準備もオッケーです！ 皆さん、今日もよろしくお願いします！
@@ -51,7 +51,7 @@ event214-06 第５話: From Roselia
 友希那: 今日のRoseliaがすることは……みんなわかっているわね
 一同: はい！ うんっ
 友希那: ……行くわよ
-(White cut)
+(White transition)
 (Background change)
 友希那: こんばんは。Roseliaです
 友希那: 今日は必ず、特別な夜になる。 あなたたちも共に、行くわよ

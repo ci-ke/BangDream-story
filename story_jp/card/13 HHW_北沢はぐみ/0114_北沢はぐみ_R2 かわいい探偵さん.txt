@@ -20,7 +20,7 @@ Skill name: はぐみ、探偵だからね！
 はぐみ: はぐみも見たい！ 本屋さんついて行っていい？
 花音: もちろん。 それじゃあ、駅前の本屋さんへ行こう
 はぐみ: うんうん！ 行こう！！
-(Black cut)
+(Black transition)
 (Background change)
 
 [通学路]

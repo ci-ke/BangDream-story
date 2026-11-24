@@ -20,7 +20,7 @@ event136-01 オープニング: 熱、いまだ冷めず
 モカ: あたしも異議なーし
 つぐみ: そしたら『ONE OF US』が終わったら休憩にしよっか
 巴: ああ、そうしよう！ いくぞ、１、２、３――！
-(Black cut)
+(Black transition)
 (Background change)
 
 [休憩中]

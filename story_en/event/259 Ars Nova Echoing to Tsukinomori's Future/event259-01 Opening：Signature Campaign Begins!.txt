@@ -35,7 +35,7 @@ Toko: Alright, we’re good to go!
 Rui: Well then, we’ll get back to collecting signatures now.
 Toko: Watch us—we’re going to gather a ton of them!
 Chairwoman: ............
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsukinomori Girls' Academy Class 2-B]
@@ -63,7 +63,7 @@ Nanami: Come on, we just handed them out. There’s no way they’ve been filled
 Toko: No, no, I bet they’re overflowing by now! Wanna go check it out?
 Toko: Rui’s probably done with her work by now too, so we can meet up with her on the way! Alright then—let’s go!
 Tsukushi: Sigh... Seriously, you’re all as unpredictable as ever.
-(Black cut)
+(Black transition)
 (Background change)
 
 [In front of the Student Council Office_x_COMMA_x_ Tsukinomori Girls' Academy]
@@ -76,5 +76,5 @@ Nanami: Well, let’s check again after school, okay? For now, if Rui’s done w
 Tsukinomori Student A: Um... you’re the ones handing these out, right? Yashio-san and Kirigaya-san? I actually wanted to return this...
 Mashiro: Huh? Is this... the signature sheet...?
 Tsukinomori Student B: ...Sorry, but we can’t sign it.
-(Black cut)
+(Black transition)
 (Background change)

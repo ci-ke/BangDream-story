@@ -20,7 +20,7 @@ Kasumi: We sure are! Let us know if you need help with anything!
 Student from Another School: Very well, I will take you up on that offer and explain as I stave off this overwhelming sadness. I have lost a tin badge that is very precious to me...
 Kasumi: What~?! That's awful~! Wait here! I'll go see if I can find it!
 Arisa: Huh? Hold up, Kasumi~!
-(Black cut)
+(Black transition)
 
 [10 Minutes Later]
 
@@ -71,4 +71,4 @@ Saya: I've heard that if something has already happened twice, it's bound to hap
 Arisa: I really don't think that's possible...
 Kasumi: Huh? Over there, is that...?
 Arisa: No way, that's not possible~. Huh...? It can't be, right...?
-(Black cut)
+(Black transition)

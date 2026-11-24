@@ -18,7 +18,7 @@ Kanon: You've been doing a lot of sighing. Is something bothering you...?
 Tsugumi: W-well... not really...
 Eve: Tsugumi-san! Please tell us if something is wrong! I would like to be of assistance!
 Tsugumi: Uhm, it's just... Okay, I suppose now is a good time since there aren't too many customers. So...
-(Black cut)
+(Black transition)
 Chisato: Alright... so you don't understand the lyrics Ran-chan wrote. She said she comes up with them by taking what you all have felt and putting that into words, correct?
 Kanon: Which means you've become unable to understand what Ran-chan is thinking, right...? I can see why you would feel uneasy about that.
 Tsugumi: Exactly. And that's what started this whole thing. Ever since, nothing seems to be going right. In fact, they're only getting worse...
@@ -52,7 +52,7 @@ Eve: Stay strong, Tsugumi-san!
 Tsugumi: Mhm! I'll try! Thank you, Eve-chan!
 Tsugumi: (Ran-chan, I'm almost there! Just a little further... and we may be looking at the same sky, once again.)
 Tsugumi: (Please... Give me a little more time!)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]
@@ -64,7 +64,7 @@ Hina: Look who it is! Hello~, Ran-chan~!
 Ran: H-Hina-san?!
 Hina: Whatcha doin'? Oh, are these new lyrics? Lemme see~!
 Ran: Ah, h-hey...!
-(Black cut)
+(Black transition)
 Hina: Hmm~... So, uhhh, what does it mean?
 Ran: Huh...?
 Hina: I don't get it. They seem cool, sure, but that's about all I'm getting from them.

@@ -12,7 +12,7 @@ Sayo: From Hina...? It hasn't even been that long since she left the house.
 Hina: "I recorded that doggie show♪ Let's watch it together sometime!"
 Sayo: Just look at her getting all excited over something that's not even of any real interest to her...
 Sayo: ... Oops, I should probably head to the agency now.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -23,7 +23,7 @@ Sayo: (A guitar-only street performance... Look at all the sweat. I wonder how l
 Sayo: (... Their fingers are having a bit of trouble keeping up with the notes, and each note isn't being played precisely either. It feels like they're still getting used to things...)
 Sayo: And yet... they have a sound that's so carefree and full of joy...
 Sayo: (I want to keep listening... Just for a little more.)
-(White cut)
+(White transition)
 (Background change)
 
 [Music Agency - Meeting Room]
@@ -60,7 +60,7 @@ Lisa: All that's been settled on is the concept really. So that means our first 
 Yukina: A set list. We need to start by figuring out what we want the foundation of our shows to be...
 Tour Organizer: So for today, let's focus on that while also trying to work out how to showcase Roselia in a way that demonstrates the tour concept as much as possible.
 Roselia: Okay.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -84,5 +84,5 @@ Yukina: Although their inexperience still shows at times, each note calls out to
 Sayo: I agree... Maybe it's their desire to improve.
 Yukina: It could be. The drive to grow is giving them the strength to expand the possibilities of what they can express through the guitar. That's how it feels to me, at least.
 Sayo: ... The drive... to grow.
-(Black cut)
+(Black transition)
 (Background change)

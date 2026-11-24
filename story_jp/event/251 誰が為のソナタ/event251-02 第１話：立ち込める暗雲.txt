@@ -47,7 +47,7 @@ event251-02 第１話: 立ち込める暗雲
 七深: 普通だよ～。友達だもん
 瑠唯: そう…… 行きましょう。これ以上練習に遅れたくないわ
 七深: うん
-(Black cut)
+(Black transition)
 (Background change)
 
 [数日後]
@@ -72,18 +72,14 @@ event251-02 第１話: 立ち込める暗雲
 ましろ: ……どうして……
 ましろ: こんなの……ひどすぎるよ…………ぅ……ぅぅ……
 透子: シロ……
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 ましろ: 私は月ノ森が好き…… 私が自信を持てるきっかけをくれたこの場所が好き
 ましろ: だから―― 月ノ森に恩返しがしたい
 ましろ: 月ノ森音楽祭で元気がない月ノ森を 盛り上げられるようなライブがしたい……！
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
-(Black cut)
+(Flashback out)
+(Black transition)
 (Background change)

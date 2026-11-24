@@ -33,8 +33,8 @@ Toko: Laugh? No way! You know I'd never do something like that!
 Tsukushi: You're the first person who would normally...
 Nanami: Fufu, you've got this, Shiro-chan~.
 Mashiro: O-okay...
-(White cut)
-(CG insert: card_normal_1310)
+(White transition)
+(Illustration: card_normal_1310)
 Mashiro: ... I'm so thankful to have been able to meet everyone in Morfonica.
 Mashiro: This band has changed my life. If the five of us could see the world sparkle together, that would make me really happy.
 Mashiro: Before Morfonica, I thought there was nothing special about me. That I had no talent...
@@ -44,7 +44,7 @@ Mashiro: I bet in the future, I'll remember these times over and over again. Whe
 Mashiro: I'll think back to the times that made me want to pat myself on the back... That made me want to tell myself I did well...
 Mashiro: Because of Morfonica, I found my spark... and learned to love myself.
 Mashiro: U-um... The end...
-(White cut)
+(White transition)
 (Background change)
 Nanami & Toko: ...
 Tsukushi: Hey, you two! Where's the applause? That was an amazing speech, wasn't it?
@@ -70,7 +70,7 @@ Toko: Why? It's fine, isn't it? C'mon!
 Nanami: You wrote an awesome speech. It'd be a shame not to let others hear it, too~.
 Mashiro: Toko-chan, Nanami-chan... Okay. If you all say so... I guess I could give it a try...
 Tsukushi: Then it's settled. Now let's iron out the details, shall we?
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]

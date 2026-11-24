@@ -8,7 +8,7 @@ Despite falling into a trap, the remaining members of Afterglow continue on ahea
 
 Himari: ... Ah! Scarlet, look at that door! It's the only one without sensors.
 Ran: You're right! Something's up with that room... Let's check it out.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsurumaki Residence - The Blue In-Between]
@@ -16,7 +16,7 @@ Ran: You're right! Something's up with that room... Let's check it out.
 Ran: What is this place?
 Moca: One piano... Very blue... Ah... A butterfly.
 Himari: This is kinda scary! I don't think we have to bother with this room. Let's look for another one.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsurumaki Residence - Hallway]
@@ -25,7 +25,7 @@ Himari: All of these rooms are so weird~! What are we supposed to do~?!
 Moca: Yeah~, blue behind every door~.
 Ran: I hope this next one is the right one...
 Himari: Alright, let's check it out...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Control Room]

@@ -39,11 +39,11 @@ Saya: Yeah, you're right. I'll have to make sure Kokoro doesn't move next time.
 Saya: Mind if I take some more pictures of the sea? I'd like to have some of this bank since it was in the photo book.
 Moca: Of course~. I'm just gonna enjoy this view of the sea a little longer~.
 Rimi: I'll go along the beach over to where Kokoro-chan ran off to.
-(White cut)
+(White transition)
 (Background change)
 Moca: Mmm...
 Moca: Ah~... Summer~...
-(White cut)
+(White transition)
 (Background change)
 Kokoro: Moca! Look~! Rimi and I found these pretty shells in the sand over there!
 Moca: Wow~, you did. They're light pink and very pretty~.
@@ -52,7 +52,7 @@ Moca: Hmm~, I think I'll hang back here a little more~.
 Kokoro: Oh? You've got the whole sea right in front of you, and you're just gonna stare at it?
 Moca: I like standing here in the breeze, looking at the sea. Doesn't it make you feel young~?
 Kokoro: I don't know about feeling young, but if it's fun to do, then I wanna do it too!
-(Black cut)
+(Black transition)
 Kokoro: Mmm~, that was super-duper fun!
 Moca: It hasn't even been five minutes. You sure you wanna stop~?
 Kokoro: I like looking at the sea, but when it's right there in front of me, I gotta get closer to it! Ah! I just saw a fish jump out of the water!
@@ -62,11 +62,11 @@ Moca: Oh well, everyone has their own way of enjoying themselves~... Mmm, cream 
 Sayo: Aoba-san, you always do your own thing, don't you? No matter where you are, you're very laid-back...
 Moca: Yeah~, that's just how I am~. Want one? These cream buns are mighty tasty~.
 Sayo: No... I'm fine.
-(White cut)
+(White transition)
 (Background change)
 Sayo: ... I've been extremely busy with the archery club and band practice lately... so maybe it's good to take a break like this and just relax sometimes.
 Moca: True, true~. It's not good to push yourself too hard~.
-(White cut)
+(White transition)
 (Background change)
 Moca: Oh, yeah~. Looking at the sea reminded me of something. Are there any old train tracks or stations that aren't in use anymore around here~?
 Sayo: ... Yes. If you walk south along the coast, I'm pretty sure there are...
@@ -75,4 +75,4 @@ Moca: There was a picture of something like that in the photo book with the sunf
 Moca: I was thinking that the sunflowers could be somewhere near there~.
 Sayo: ... That's quite the deduction you've made. Let's tell the others and head there now.
 Moca: Okay~. But first, I'm gonna eat this cream bun.
-(Black cut)
+(Black transition)

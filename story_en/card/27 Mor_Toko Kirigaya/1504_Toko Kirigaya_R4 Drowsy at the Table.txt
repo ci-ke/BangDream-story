@@ -65,7 +65,7 @@ Nanami: I've got my part-time job, so I can't go either. Sorry, Toko-chan.
 Mashiro: Me neither... I made plans with Ako-chan and LOCK-chan...
 Toko: Seriously~...? Ah well. I'll invite you to some other event next time!
 Mashiro: Okay. Ah, but when you do, make sure you send an actual sentence, okay...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Kirigaya Residence - Toko's Room]
@@ -74,7 +74,7 @@ Toko: Aw man. I thought I'd get to go to this event with the others~.
 Toko: Oh well, no biggie, I guess.
 Toko: ... Oh, what's this event? It looks totally pumping! I bet it'd be a blast to go with everyone!
 Toko: ... Wait, this one might be fun! Ahh, but there's this one too...
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -128,12 +128,12 @@ Toko: What is this? ... Ah, was I the one who sent this?
 Rui: Sigh... Did I not warn you? It is futile to think about it.
 Rui: I can only imagine that she was simply half asleep.
 Toko: Was I...? Ah!
-(White cut)
+(White transition)
 (Background change)
 Toko: ... Yawn~... So sleepy...
 Toko: ... Umm... I've gotta message the others about that event...
 Toko: ... It's no use. I'm so tired. I've gotta eat first...
-(White cut)
+(White transition)
 (Background change)
 Toko: I left my phone screen as is, so I might've accidentally sent something weird without realizing it...
 Nanami: Ahaha. So that's all it was~. My deduction was completely off~.
@@ -152,5 +152,5 @@ Rui: But your messaging style does need to be improved. I cannot see you making 
 Toko: C'mon, this was more like an accident! If I'd been completely awake, something like this wouldn't have-
 Tsukushi: You're affected way too easily! At least be sorry about it!
 Toko: Oh, come on~!
-(Black cut)
+(Black transition)
 (Background change)

@@ -44,7 +44,7 @@ Rimi: Does going to bed early... have anything to do with that...?
 Saya: I-I dunno...? It doesn’t feel like a bad thing, at least...
 Arisa: ..........
 Kasumi: ..........
-(Black cut)
+(Black transition)
 (Background change)
 
 [One Week Later]
@@ -55,7 +55,7 @@ Kasumi: ...Um, Arisa, we’ve got a class change coming up. Wanna go togeth-
 Arisa: Sorry. I’m gonna stop by the school store.
 Kasumi: Ah... Yeah... ...
 Saya: ...Hmmm. I’m kinda worried about this.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Behind The School]
@@ -82,5 +82,5 @@ Tae: A situation where the two of them can talk properly, just the two of them..
 Rimi: Oh, then...
 Tae: Rimi, did you think of something?
 Rimi: Um, like... what about something like this...?
-(Black cut)
+(Black transition)
 (Background change)

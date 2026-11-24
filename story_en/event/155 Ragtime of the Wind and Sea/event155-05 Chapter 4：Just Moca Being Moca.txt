@@ -22,7 +22,7 @@ Saya: Why don't we have lunch here? Everybody should be getting hungry about now
 Moca: I second the motion~. Let's have lunch in that little open spot over there~.
 Saya: Moca, you've been eating bread ever since we came here. How are you still hungry...?
 Moca: My stomach opens up into a different dimension. Ah~, I can't wait to eat the buns you made~.
-(Black cut)
+(Black transition)
 (Background change)
 Moca: Ah~, I ate good. Nothing beats Saya's melon buns~.
 Rimi: The chocolate cornets were really good too~♪ Sigh... I wonder why eating outside makes everything tastes so much better~.
@@ -35,7 +35,7 @@ Saya: She said she was going to look around here for the sunflower field, right?
 Moca: I just saw her running that way. I'll go get her~.
 Saya: Ah, thanks, Moca. I appreciate it.
 Moca: Be back soon~.
-(Black cut)
+(Black transition)
 (Background change)
 Moca: Kokoro-chan~, it's time to go~... Hm? Wow, what are you doing up in that tall tree?
 Kokoro: Moca! I was looking for the sunflower field from here! I'll come down now!
@@ -79,4 +79,4 @@ Moca: Maybe the photographer really was like me...
 Kokoro: Awesome! As soon as I started taking it easy like you, I was able to see something I couldn't when I first got here!
 Moca: Ehehe~. You have learned the secret of being chill, Young Grasshopper~. Now let's get the girls and move out~.
 Kokoro: Yeah! We're one step closer to finding the sunflower field!
-(Black cut)
+(Black transition)

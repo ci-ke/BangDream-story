@@ -21,7 +21,7 @@ Chisato: Hina-chan, if too many of us go outside, we may get discovered by our f
 Chisato: If you send me a message with what you want, I will buy it for you.
 Hina: Really? Okay, let's go with that! Thanks!
 Chisato: Of course. Now then, shall we, Maya-chan?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -47,7 +47,7 @@ Chisato: ... I see. If it was just a misunderstanding on my part, then it's fine
 Maya: I'm sorry... To think you thought that about me is so embarrassing...!
 Chisato: But if that's the case, why are you trying so hard?
 Maya: U-umm... I kind of felt like I couldn't neglect the trainees.
-(Black cut)
+(Black transition)
 (Background change)
 Maya: When I first saw the trainees' performance, all I thought about was how they could improve it.
 Maya: But after their performance ended and we switched places, I happened to catch a glimpse of them.
@@ -57,7 +57,7 @@ Maya: I felt like I understood just how serious they were, as well as what obsta
 Maya: And that's when I remembered the moment we were told that we would be their senior idols.
 Maya: When I joined Pastel＊Palettes, everyone helped me out… And thanks to that, I found my own way to be an idol.
 Maya: I decided that I wouldn't put myself down anymore... So I figured there has to be something that I can do.
-(Black cut)
+(Black transition)
 (Background change)
 Chisato: So... That was the reason.
 Maya: I wonder if I seemed like I was trying to sound cool or something. I'm not all that great when it comes to talking about myself...
@@ -74,6 +74,6 @@ Chisato: Fufu. One does not always see their own radiance. Our leader is the sam
 Maya: ... You have a point. Thank you, Chisato-san. Thanks to you, I feel like I can do a bit better.
 Chisato: You are quite welcome. Now then, we have taken quite a bit of time. Let's hurry to the convenience store.
 Maya: Right. We're losing out on practice time!
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)

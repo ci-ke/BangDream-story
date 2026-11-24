@@ -70,5 +70,5 @@ event157-06 第５話: やっぱり怖くて
 七深: それ、秘密って言わないよ～
 透子: それな～
 七深: ふふふ……
-(Black cut)
+(Black transition)
 (Background change)

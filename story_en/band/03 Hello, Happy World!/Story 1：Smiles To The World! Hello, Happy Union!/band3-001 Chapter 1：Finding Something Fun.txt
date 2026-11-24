@@ -16,7 +16,7 @@ Kokoro: Time's up! No answer, huh? Oh well. I'll just try asking someone else. T
 Kokoro: ... Ah! Of course! I know exactly where to go! Gotta run, gotta run!
 Hanasakigawa Student 1: She just ran off... Odd girl... I wonder what she's doing this for...
 Hanasakigawa Student 2: Who knows? I doubt anyone really understands what goes on in her head...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -37,7 +37,7 @@ Kokoro: Sell it? Why? If you sell it, you won't be able to jam with me, will you
 Kanon: Th-that's not... I wasn't... I-I have to go, now...
 Kokoro: Aww, come on! You wanna put smiles on everyone's faces too, don't you?
 Kanon: I-I don't even understand what you mean...!
-(Black cut)
+(Black transition)
 (Background change)
 Misaki: Strange. I'm sure this is the right time. The job listing did look pretty suspicious... Maybe I should just call it off...?
 Misaki: Huh. It's the manager calling. Hello, Misaki Okusawa speaking.
@@ -45,7 +45,7 @@ Manager: "Hey, you're one of the applicants, right? Look, I'm really sorry but I
 Misaki: Sure, but... Do you think you could tell me more about this job? There weren't any details at all on the site...
 Manager: Oh, sure! So, it'll be really warm in winter, but you'll probably melt a little in summer. Ah - don't worry, there's nothing suspicious about the job! Honest!
 Misaki: I'll... melt...? What...?
-(Black cut)
+(Black transition)
 (Background change)
 Crazed Fan 1: Kya~~!! Kaoru-sama! Please, shake my hand!
 Kaoru: Fufu. Of course, little kitten... I just worry I might harm your beautiful, delicate skin with even my slender touch... Be careful, okay...?
@@ -58,7 +58,7 @@ Kanon: Ahh~, I can't do this any more~...
 Misaki: Ah... Kokoro Tsurumaki...
 Misaki: (The famed free-spirit of Hanasakigawa. We've been classmates for some time now, but it still blows my mind that she does this kind of thing in public...)
 Misaki: There must be something in the air today...
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: What's the matter Kanon? Are you nervous? We're putting on a show out here!
 Kanon: O-of course I'm... I'm nervous... I can't even play that well at home... L-let alone in front of... a-all these people...!
@@ -71,7 +71,7 @@ Kokoro: I'm having so much fun singing out here! But I bet it'll be a million ti
 Kokoro: And maybe, just maybe, you'll enjoy yourself too! And when you're smiling bright like me, you won't even care if you're playing well or not!
 Kanon: If... If I just smile...
 Kokoro: Exactly! There's no point if it's not fun! And that's why I need you, Kanon! Come on, come on!
-(Black cut)
+(Black transition)
 Manager: Hi there, Okusawa-san? Are you here for the job position?
 Misaki: Oh, yes, that's me. Nice to meet you.
 Kanon: Th-this is still... really very embarrassing...

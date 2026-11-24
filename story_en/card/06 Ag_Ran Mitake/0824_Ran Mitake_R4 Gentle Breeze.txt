@@ -22,7 +22,7 @@ Ako: Besides, I know a game that you'll probably like, Ran-chan!
 Ran: Hmmm, what kind of game?
 Ako: Ohohoho, you'll find out soon enough. Come on, let's go!
 Ran: Ah! Wait, Ako! No running inside!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall - Arcade]
@@ -43,11 +43,11 @@ Ako: Ohhh! Ran-chan, you're a natural~! But the pace is going to pick up from he
 Ran: Huh? Ah... Shoot. I tried playing like there were real strings...!
 Ako: Uh-oh! Ran-chan, keep your eyes on the screen~!
 Ran: Ah, wait...! Aaah... My fingers are...
-(Black cut)
+(Black transition)
 Ran: I lost to a drummer... But I think I picked up a thing or two from playing.
 Ran: Let's go again.
 Ako: Oh, that's the spirit, Ran-chan~! But don't expect me to go easy on you~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]

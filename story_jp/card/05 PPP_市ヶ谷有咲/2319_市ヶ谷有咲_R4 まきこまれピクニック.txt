@@ -24,7 +24,7 @@ Skill name: ぐでたま係
 ぐでたま: 喋るのもダルいけどね。 口の筋肉使うのも運動ってこと
 美咲 (ミッシェル): え…… ええ……！？
 有咲: あ～、これは……
-(Black cut)
+(Black transition)
 美咲 (ミッシェル): ……キティちゃんやぐでたまたちと、ピクニック……
 有咲: 信じられない気持ちはわかる、でも……
 美咲 (ミッシェル): いや、市ヶ谷さんが言うなら信じるよ。 こうしてぐでたまもいるわけだしね
@@ -55,7 +55,7 @@ Skill name: ぐでたま係
 ぐでたま: え～
 有咲: CiRCLEまでの運賃だ。 ほら、行くぞ
 ぐでたま: 無力なぐでたまは運ばれていく……
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -75,15 +75,11 @@ Skill name: ぐでたま係
 有咲: お前なぁ……ったく
 有咲: 私、なんでぐでたまのこと好きだったんだろうな。 あ、そうだ、確か……
 有咲: この気の抜けた感じがおもしろくて…… それと、なんとなく放っとけなくて……
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
-(White cut)
-
-(Memory cut-out)
-
+(Flashback in)
+(White transition)
+(Flashback out)
 (Background change)
 有咲: なんか、あいつに似てるな
 ぐでたま: 誰のこと～？

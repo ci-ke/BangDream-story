@@ -28,9 +28,9 @@ Moca: Good idea~. Get your cute poses ready~.
 Tsugumi: U-um... H-how's this?
 Ran: Yeah, looks good to me.
 Himari: Okay, leave the camerawork to me! Say cheese~!
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 
 
@@ -57,4 +57,4 @@ Hina: Oh, I get it~. You mean it's like Afterglow's flavor, so it's only boppin'
 Tsugumi: Afterglow's flavor...? Fufu, that must be it!
 Hina: Right~. Well, thanks! It still tasted good all the same!
 Tsugumi: No, I should be thanking you. Thanks, Hina-senpai.
-(Black cut)
+(Black transition)

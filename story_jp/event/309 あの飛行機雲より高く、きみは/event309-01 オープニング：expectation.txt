@@ -61,5 +61,5 @@ event309-01 オープニング: expectation
 有咲: なら、そろそろ練習始めるか。 みんな揃ったし
 香澄: うんうん！　それじゃあ、張り切って練習しよ～！
 沙綾・たえ・有咲・りみ: お～！
-(Black cut)
+(Black transition)
 (Background change)

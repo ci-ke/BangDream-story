@@ -16,7 +16,7 @@ Tsukushi: You are! Then Toko-chan, just you calm down!
 Toko: Why am I getting singled out?! This is so unfair!
 Mashiro: Wh-what happened...?
 Toko: Well you see, we stopped by a café on the way here~...
-(White cut)
+(White transition)
 (Background change)
 
 [Café]
@@ -33,14 +33,14 @@ Rui: ... Could you hurry up?
 Toko: Hm? Rui?
 Rui: Excuse me. I will pay for her order as well as mine.
 Toko: What? What do you think you're-...?!
-(White cut)
+(White transition)
 (Background change)
 Toko: ... So that's what happened.
 Nanami & Mashiro: ... Huh?
 Nanami: So Rui-rui paid for you, and everything worked out in the end, right?
 Tsukushi: Why would you be mad at her? You should be thanking her, shouldn't you...?
-(White cut)
-(CG insert: card_normal_1312)
+(White transition)
+(Illustration: card_normal_1312)
 Toko: Because now I owe Rui something, duh!
 Toko: This seriously sucks... I've lived my whole life trying not to ever owe anything to her...
 Rui: You really worry over the most pointless things.
@@ -48,7 +48,7 @@ Rui: I simply did not wish to waste precious time. Any time you would have spent
 Toko: I'm definitely paying you back, got it?!
 Rui: There is no need. It was not particularly expensive.
 Toko: Whaaat?! Then I'm just gonna be stuck owing you something!
-(White cut)
+(White transition)
 (Background change)
 Tsukushi: Ohhh! Just quit it, you two!
 Tsukushi: Toko-chan, give Rui-san 450 yen! Then it'll all be settled, right?
@@ -73,7 +73,7 @@ Rui: I will confirm each of your parts with you. Kurata-san, please take this op
 Mashiro: O-okay. I'll do my best to come up with good lyrics.
 Toko: Alright, then! Time for a new song, everyone! Let's get to it~!
 Nanami & Tsukushi: Yeah~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yashio Residence - Rui's Room]
@@ -82,5 +82,5 @@ Rui: (Just as I predicted. Outside of Hiromachi-san, no one else was able to per
 Rui: (Still, after hearing everyone play together, I did manage to find a few spots I think could use some adjustments.)
 Rui: (Especially the prelude... This chord progression still has room for improvement. Taking into consideration the general atmosphere of this song...)
 Rui: (And this guitar phrase... With Kirigaya-san's current skills, perhaps we could try...)
-(Black cut)
+(Black transition)
 (Background change)

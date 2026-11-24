@@ -57,18 +57,14 @@ MASKING (Masuki): And if you think you can't do it alone, rely on your friends!
 Rui: ... My friends.
 MASKING (Masuki): Just like a band.
 MASKING (Masuki): You know how you can't play a phrase by yourself, but when you play it with your friends... you get so excited that you can play it.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Nanami: Ruirui. I want to help you this time.
 Nanami: So, if there is anything I can do to help you, please tell me.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Rui: ... Yes, that's right. That was helpful.
 MASKING (Masuki): Yeah, give it a try. It'll definitely work!
 Rui: I don't know if it'll definitely work or not, but I originally thought of the option of relying on my friends.
@@ -90,7 +86,7 @@ Rui: So, I would like to thank you for now.
 MASKING (Masuki): ... Haha, "for now" is unnecessary.
 Rui: Now, if you'll excuse me. Please take care not to catch a cold.
 MASKING (Masuki): You too! I don't really understand, but try to do your best!
-(Black cut)
+(Black transition)
 (Background change)
 
 

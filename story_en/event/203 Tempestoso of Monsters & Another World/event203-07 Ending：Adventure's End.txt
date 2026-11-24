@@ -20,7 +20,7 @@ Rui: But none of our skills have any effect, right?
 Toko: Don't worry! We'll find a way!
 Mashiro: Ohh~... Guys~...
 Tsukushi: Hey~, no hugging-
-(White cut)
+(White transition)
 Toko & Nanami: Fusuke disappeared! Tsu-chan is gone!
 Nanami: Sh-Shiro-chan, what did you do...?
 Mashiro: I-I think I absorbed her using Picky Eater... I activated all my skills a moment ago and forgot to stop them...
@@ -39,8 +39,8 @@ Toko: Well, I feel like that might be true... But if we don't try, we're gonna l
 Rui: Right. I think that is our best option here.
 Nanami: Shiro-chan, we're lending you our power~.
 Mashiro: G-guys... Okay, thank you. Well, let's give this a shot...
-(White cut)
-(White cut)
+(White transition)
+(White transition)
 Mashiro: Umm... Ah, I think I kind of feel... stronger.
 Great Nanny: Attention, by absorbing Tsukushi, Toko, Nanami, and Rui, I have detected an enormous increase in your magic power.
 Great Nanny: In addition, due to the transformative properties of Nanami's Extreme Spicery skill, the creation of a new skill is now possible.
@@ -54,11 +54,11 @@ Mashiro: It's getting bigger and bigger... Wh-what should I do~?!
 Demon Lord: Impossible... You're nothing but a slime. How can you have that much magic...? S-stop! Stay away!
 Great Nanny: Attention, you will experience damage if you continue this way. Point your hand toward the Demon Lord.
 Mashiro: A-ahhh~!
-(White cut)
+(White transition)
 Mashiro: H-hrm? The Demon Lord is gone...?
 Great Nanny: Attention, the Demon Lord has been vanquished by the effects of Dark Flame.
 Mashiro: So does that mean... we won?
-(White cut)
+(White transition)
 Toko: Shiro, you did it!
 Mashiro: ...! Guys!
 Great Nanny: Attention, your body decided that it could not endure the enormous increase in magic power. It has rejected it and regurgitated what was ingested.
@@ -82,7 +82,7 @@ Game Announcement: This is the end of the demo. Please purchase the full version
 Toko: Whaaat? That's it? What about our party?
 Rui: If you would like to do that, then you will need to purchase the full version. We should return.
 Mashiro: Yeah, I guess we should.
-(Black cut)
+(Black transition)
 (Background change)
 Toko: Sigh~, that was fun! Great work, guys~.
 Nanami: You seem pretty satisfied. I can tell even through the headphones~.
@@ -95,5 +95,5 @@ Mashiro: I think I can write now. Probably...
 Tsukushi: Oh. Then, I'm excited for tomorrow's practice!
 Nanami: Well, I guess we should end the voice chat now, huh?
 Mashiro: Okay. See you tomorrow.
-(White cut)
+(White transition)
 (Background change)

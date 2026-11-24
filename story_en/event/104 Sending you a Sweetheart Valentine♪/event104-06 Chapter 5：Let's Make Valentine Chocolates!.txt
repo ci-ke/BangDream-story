@@ -18,7 +18,7 @@ Hina: Yeah, yeah, don't worry about little things like that~.
 Eve: I feel like Hina-san is somehow in higher spirits than usual.
 Maya: I'm sure she's just looking forward to our chocolates.
 Hina: Alright, here we go! Valentine's Day chocolate making starts... now!
-(Black cut)
+(Black transition)
 
 [Valentine's Day Chocolate-Making Time]
 
@@ -57,7 +57,7 @@ Maya: B-boomin'?
 Hina: Yeah. You guys are making me all sorts of chocolates since I said eating lots of different things makes me happy, right?
 Hina: Which means you're trying to make boomin' chocolates, right? I'm so excited♪ Anyway, I'm going back to my seat!
 Maya, Chisato, Aya & Eve: ...
-(Black cut)
+(Black transition)
 
 [Intermission]
 
@@ -66,17 +66,13 @@ Maya: It's like when we were thinking about "boppidy bop boppin'." We got too hu
 Eve: Wh-what should we do...? What should we make...?
 Aya: Hina-chan was really looking forward to this... W-we have to come up with something! If we put our heads together, I'm sure we'll come up with a good idea!
 Maya: Hm? 'Together', huh?
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Hina: That's why this is so boppin'♪ Having everyone in the band do something together makes it feel special!
 Maya: Hina-san... Huhehe... You're making me blush. But I'm also happy that we're all finally spending time together!
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Maya: Yeah! Didn't Hina-san say before that having all of us do something together makes things feel special?!
 Chisato: ... I believe she did say something along those lines.

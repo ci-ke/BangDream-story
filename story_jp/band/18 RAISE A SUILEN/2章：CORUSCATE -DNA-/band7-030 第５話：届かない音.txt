@@ -31,7 +31,7 @@ band7-030 第５話: 届かない音
 レイヤ (レイ): だね！　円陣組もう！
 レイヤ (レイ): 私達らしく行くよ！ We are――
 一同: RAISE A SUILEN！！！！！
-(Black cut)
+(Black transition)
 (Background change)
 
 [dub ステージ]
@@ -43,7 +43,7 @@ band7-030 第５話: 届かない音
 チュチュ (ちゆ): （フン……やっと来たわね、Mom……）
 チュチュ (ちゆ): （これがワタシのバンド、RAISE A SUILEN！ その目に刻みつけてあげるわ……っ！）
 レイヤ (レイ): 『R·I·O·T』 客席！　暴れろ！！！！！
-(White cut)
+(White transition)
 (Background change)
 チュチュ (ちゆ): Sweet！　Excellent！　Unstoppable！ 最高のライブだったわ！
 マスキング (ますき): はぁ～、はぁ～…… 膝がやべえ……ガックガクになってるし

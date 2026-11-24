@@ -35,7 +35,7 @@ event329-07 エンディング: 心を決めて
 レイヤ (レイ): ん～………… ねっ
 ロック (六花): ねっ、ってなんですかぁ～～～～～っ！
 RAISE A SUILEN: あははっ……
-(Black cut)
+(Black transition)
 
 [数週間後]
 
@@ -51,5 +51,5 @@ RAISE A SUILEN: あははっ……
 チュチュ (ちゆ): これならきっと、海を越えたって十分戦える……！
 チュチュ (ちゆ): いくわよ！　ワタシたちの音楽で、世界を変えに！
 一同: おうっ！ はいっ！ うん
-(Black cut)
+(Black transition)
 (Background change)

@@ -25,7 +25,7 @@ Aya: In that case, let's make sure we give an outstanding performance for this e
 All: Yeah!
 Maya: Ah, looks like we're up soon. Should we go on standby?
 Wedding Emcee: ... And what do we have here?! What a surprise! It's a video message from some special guests!
-(White cut)
+(White transition)
 (Background change)
 Aya: Ladies and gentlemen, esteemed guests of this wedding party, we are-
 Pastel＊Palettes: Pastel＊Palettes!
@@ -36,13 +36,13 @@ Eve: Not only are you dedicated to your work, but you are also incredibly kind. 
 Aya: Because of this, a video message is not enough for us to express our gratitude and celebrate this wonderful occasion!
 Aya: And so... we're here to congratulate you in person~♪
 Guest A: Huh? No way...! ？
-(White cut)
+(White transition)
 (Background change)
 Aya: Hello again, everyone!
 Pastel＊Palettes: We're Pastel＊Palettes!
 Guest B: Wow! They're really here~! It's Pastel＊Palettes~!
 Aya: This song's for you, Sasazuka-san! Congratulations on your wedding day~♪
-(White cut)
+(White transition)
 (Background change)
 
 [A Few Minutes Later]

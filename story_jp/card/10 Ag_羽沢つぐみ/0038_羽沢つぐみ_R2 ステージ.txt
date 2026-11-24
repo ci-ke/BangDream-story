@@ -21,7 +21,7 @@ Skill name: 練習の成果
 つぐみ: で、でも……！
 モカ: いーからいーから。 ほらほら行くよー
 つぐみ: え、ちょっ…… 待ってよモカちゃん！
-(Black cut)
+(Black transition)
 (Background change)
 
 [商店街]

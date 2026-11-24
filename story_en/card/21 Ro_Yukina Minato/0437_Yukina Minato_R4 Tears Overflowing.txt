@@ -17,7 +17,7 @@ Sayo: This would be too big. We should make them a little smaller... Like this.
 Yukina: Looks pretty much the same to me.
 Sayo: Slight differences like this are very important when making sweets.
 Yukina: Really...? You know, I was thinking this last time we baked together with Roselia, but this is quite tough.
-(Black cut)
+(Black transition)
 Sayo: Mix the sugar, eggs, and flour into the whipped butter, in that order. Don't worry about measurements. I've already done that part.
 Yukina: Understood.
 Yukina: (Beat the butter, add the sugar, and then beat some more to mix them together... You have to be a lot more careful about how you stir things than I thought.)
@@ -30,7 +30,7 @@ Yukina: Got it. Thank you, Sayo. After that, we have... the flour, correct?
 Sayo: That's right.
 Yukina: Into the bowl... It's powder, but it's quite heavy... My arms are shaking...
 Sayo: M-Minato-san! You have to keep the bowl steady... H-hold on. Put that down for a second! I'll hold the bowl, so you can- Ahh...!
-(Black cut)
+(Black transition)
 Sayo: W-we managed... somehow.
 Yukina: Yeah, 'somehow' is the right word for it.
 Sayo: Indeed... I was so surprised when you came to me and said you wanted to make cookies though. Are you making them for Imai-san?
@@ -49,7 +49,7 @@ Yukina: Yeah. I appreciate all your help today. Alright, I'll be off.
 Sayo: Okay. See you at rehearsal.
 Sayo: ... Now, I need to clean up and get back to my room before Hina gets here. I already know what she'll say if she sees me.
 Sayo: Sis, you look so happy~! Something good happened to you, didn't it~?! ... Fufu.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]

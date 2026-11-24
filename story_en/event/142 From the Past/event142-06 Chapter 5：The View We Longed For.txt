@@ -25,11 +25,11 @@ MASKING (Masuki): Nah, it's nothin' like that... There's a place I want to go...
 LOCK (Rokka): Hm...?
 MASKING (Masuki): I'll go grab the bike, so you get on.
 LOCK (Rokka): W-wait, Masuki-san~!
-(Black cut)
+(Black transition)
 (Background change)
 LOCK (Rokka): This place...
 MASKING (Masuki): You can get off now. Look over there beyond the fence.
-(Black cut)
+(Black transition)
 (Background change)
 LOCK (Rokka): Wow, this is so incredible...!
 MASKING (Masuki): Right?

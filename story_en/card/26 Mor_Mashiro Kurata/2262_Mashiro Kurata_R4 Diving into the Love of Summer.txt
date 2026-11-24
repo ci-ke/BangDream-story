@@ -22,7 +22,7 @@ Mashiro: They said that for a little while, Michelle-san will be at the Wave Str
 Ako: I see, then we have to go for sure!
 LOCK (Rokka): Y-yeah...! I’ve made up my mind too...! Let’s go, Mashiro-chan!
 Mashiro: Thank you, Ako-chan, LOCK-chan...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Toconut Park - Water Slide]
@@ -64,10 +64,10 @@ LOCK (Rokka): Mashiro-chan...!
 Ako: Are you really okay?
 Mashiro: I’m fine! Michelle-san gave me courage...!
 Michelle (Misaki): Alrighty, off you go~.
-(Black cut)
+(Black transition)
 (Background change)
 Mashiro: Nooooo~~~~~!! I knew it—this is way too scary~~~~~!!!
-(Black cut)
+(Black transition)
 
 
 <A Memory That Lasts>

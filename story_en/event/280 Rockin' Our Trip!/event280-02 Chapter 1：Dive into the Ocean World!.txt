@@ -18,7 +18,7 @@ LAYER (Rei): Want to trade?
 MASKING (Masuki): You serious!?
 CHU² (Chiyu): You two, save it for once we’re inside. It’s getting way too cold...!
 PAREO (Reona): That’s not good! CHU²-sama can’t catch a cold! Let’s hurry up and get inside the aquarium!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Aquarium]
@@ -53,7 +53,7 @@ CHU² (Chiyu): I-I’m fine! PAREO, go take yours first... Wait—hey! PAREO--!!
 LAYER (Rei): By the way, how long until the dolphin show starts again?
 LOCK (Rokka): Let’s see~... If we take CHU²-sama’s picture and head over, the timing should be just right!
 MASKING (Masuki): Then let’s do that. I’ve been looking forward to the dolphin show!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Aquarium - Dolphin Show Area]
@@ -71,7 +71,7 @@ MASKING (Masuki): You didn’t catch that, LOCK? The splash hit the row right in
 LOCK (Rokka): Th-Then I should probably stash anything I can’t get wet. My phone, my drink... oh, and my glasses! My glasses!
 MASKING (Masuki): LOCK, hurry! A huge jump’s coming!
 LOCK (Rokka): Eek~~~! Dolphin, please wait--!
-(Black cut)
+(Black transition)
 MASKING (Masuki): Ahaha! That was such a fun dolphin show!
 LOCK (Rokka): Jeez, Masuki-san! I didn’t get wet at all in the end~!
 MASKING (Masuki): Yeah yeah, I said I was sorry. Anyway, we’re grabbing that fizzy drink at the café here, then doing some snacking after that, right?

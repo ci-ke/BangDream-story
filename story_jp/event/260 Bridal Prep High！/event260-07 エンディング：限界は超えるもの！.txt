@@ -58,5 +58,5 @@ event260-07 エンディング: 限界は超えるもの！
 七深: ……ふふ、大丈夫だよ。しろちゃん
 ましろ: ？
 七深: ……努力と根性があればなんだってできるから！
-(White cut)
+(White transition)
 (Background change)

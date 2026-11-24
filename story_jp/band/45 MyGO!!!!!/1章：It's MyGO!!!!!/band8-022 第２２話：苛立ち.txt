@@ -19,7 +19,7 @@ band8-022 第２２話: 苛立ち
 祥子: ……他の案はありませんの？
 睦: そよたちのライブの日なら会えると思う
 祥子: ……いつですの？
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG スタジオ]
@@ -50,7 +50,7 @@ band8-022 第２２話: 苛立ち
 立希: 私は、祥子みたいにはできないんだよ！！
 そよ・愛音・燈: ……！？
 立希: …………
-(Black cut)
+(Black transition)
 (Background change)
 
 [１時間後]
@@ -64,5 +64,5 @@ band8-022 第２２話: 苛立ち
 愛音: まあ……私もちょっと言いすぎたかも。 色々任せちゃってたのは確かだし……
 燈: ……立希ちゃん、 明日来てくれるかな……？
 そよ・愛音: …………
-(Black cut)
+(Black transition)
 (Background change)

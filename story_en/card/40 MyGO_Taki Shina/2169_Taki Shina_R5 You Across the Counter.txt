@@ -23,7 +23,7 @@ Tomori: Ah... yeah, that sounds nice.
 Taki: The counter’s free, so take a seat. What’ll you have, Tomori?
 Tomori: Then... I’ll have a hot milk tea.
 Taki: Got it.
-(Black cut)
+(Black transition)
 Taki: Here you go, hot milk tea. Careful, it’s hot.
 Tomori: Thanks. Blow... blow...
 Tomori: ...Mm. It’s delicious...
@@ -36,7 +36,7 @@ Taki: Ah, I see.
 Tomori: Would it be okay if I did it here...?
 Taki: Of course. Go ahead and make yourself comfortable.
 Tomori: Thanks...
-(Black cut)
+(Black transition)
 (Background change)
 Tomori: .........
 Taki: .........
@@ -48,7 +48,7 @@ Taki: ...Where do you usually buy those patterned bandages?
 Tomori: Umm... mostly at general stores...
 Tomori: But they also sell them at convenience stores and stationery shops... a lot of different places.
 Taki: They sell them in places like that? I had no idea.
-(Black cut)
+(Black transition)
 (Background change)
 Taki: The ones you’re sorting now—they’re cat-themed?
 Tomori: Yeah... I just thought they looked kind of similar.
@@ -125,7 +125,7 @@ Tomori: Do you like it...?
 Taki: Yeah, I really do. I’ll get this sunset one for myself.
 Tomori: I see... I’m glad you found one you liked...
 Taki: Alright, I’ll go pay for this along with the other one from earlier.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shina Residence - Taki's Room]

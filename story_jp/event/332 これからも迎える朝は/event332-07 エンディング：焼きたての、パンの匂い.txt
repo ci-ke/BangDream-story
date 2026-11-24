@@ -65,8 +65,8 @@ event332-07 エンディング: 焼きたての、パンの匂い
 沙綾: （甘くてやさしい、幸せな香り……）
 沙綾: （いつか私が大人になって、大切な誰かができたら、 このぬくもりを教えてあげよう）
 沙綾: （それまでに、たくさんの幸せを見つけよう。 大切な友達と一緒に）
-(White cut)
+(White transition)
 (Background change)
 沙綾: （空に広がる星のように、それはきっと無限にあるから）
-(White cut)
+(White transition)
 (Background change)

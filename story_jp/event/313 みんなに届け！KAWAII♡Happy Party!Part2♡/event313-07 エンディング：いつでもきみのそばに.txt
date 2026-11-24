@@ -19,7 +19,7 @@ event313-07 エンディング: いつでもきみのそばに
 香澄: ふふ、かわい～。 キティちゃんって、見てるだけで幸せになっちゃう
 香澄の母: 香澄ー！　朝ごはん食べないのー？
 香澄: わ、もうこんな時間！？ 食べるーーっ！！
-(Black cut)
+(Black transition)
 (Background change)
 
 [倉田家 ましろの部屋]
@@ -27,23 +27,19 @@ event313-07 エンディング: いつでもきみのそばに
 ましろ: …………
 ましろ: シナモンくんのペン…… いつの間に入れたんだろう？
 ましろ: ライブは夢……だったんだよね……？
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 シナモン: ましろちゃん、一緒にがんばろう♪
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 ましろ: ……夢でもいいか
 ましろ: シナモンくんと一緒なら、 私、きっとまたがんばれるよ
 ましろ: （来週の発表はやっぱり憂鬱だけど…… 今日はシナモンくんのペンを使って勉強しよう）
 ましろ: （発表内容をちゃんとまとめて…… うん、やれそう……！）
 ましろ: よし……学校に行こうっ
-(Black cut)
+(Black transition)
 (Background change)
 ましろ: いってきます…… 傘？　ちゃんと持ったよ
 ましろ: 忘れ物もないってば。大丈夫っ
@@ -55,5 +51,5 @@ event313-07 エンディング: いつでもきみのそばに
 ましろ: なんてね……ふふふっ
 (Background change)
 ましろ: いってきまーす！
-(White cut)
+(White transition)
 (Background change)

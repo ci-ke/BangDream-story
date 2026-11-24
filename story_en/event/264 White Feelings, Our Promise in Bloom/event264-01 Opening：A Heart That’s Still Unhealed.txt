@@ -13,7 +13,7 @@ Yukina: (Just thinking about it makes my chest tremble. Is this nerves... or som
 Yukina: A message... it's from Lisa.
 Lisa: "Hey, I've got something to do at university today, so I’ll head straight to the office after that. I’ll make sure I’m not late."
 Yukina: ...This will be my first time seeing everyone since that day.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Music Agency - Meeting Room]
@@ -64,5 +64,5 @@ Yukina: ...Lisa?
 Lisa: About that...
 Lisa: Can we maybe forget about the lyric writing thing altogether...?
 All: ...!?
-(Black cut)
+(Black transition)
 (Background change)

@@ -13,16 +13,12 @@ CRYCHICを復活させたい。 そんな祥子の提案を知った立希は―
 立希: （祥子が睦のために、CRYCHICやりたがってるって……）
 立希: （どういうこと……？）
 立希: …………
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 海鈴: Ave Mujica、やり直すつもりです
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 立希: （……聞いてみるしかないか）
 立希: 海鈴
@@ -30,7 +26,7 @@ CRYCHICを復活させたい。 そんな祥子の提案を知った立希は―
 立希: ちょっと来て
 海鈴: ……構いませんが
 初華: …………
-(Black cut)
+(Black transition)
 (Background change)
 
 [花咲川女子学園 中庭]
@@ -48,7 +44,7 @@ CRYCHICを復活させたい。 そんな祥子の提案を知った立希は―
 立希: ？
 海鈴: ……あなた、何かしたんですか？
 立希: は？
-(Black cut)
+(Black transition)
 (Background change)
 
 [数日後]
@@ -60,14 +56,14 @@ CRYCHICを復活させたい。 そんな祥子の提案を知った立希は―
 燈: ……？　あっ
 (Background change)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 燈: 睦ちゃん……！
 燈: はぁ、はぁ……
 睦: …………
 燈: …………
 燈: 星……一緒に見る？
-(Black cut)
+(Black transition)
 (Background change)
 
 [大階段]

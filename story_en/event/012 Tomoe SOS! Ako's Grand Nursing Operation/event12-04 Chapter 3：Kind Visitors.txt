@@ -7,7 +7,7 @@ The bell rings at the Udagawa residence. Ako opens the door to find three unexpe
 [Udagawa Residence - Tomoe's Room]
 
 Tomoe: Zzz... Zzz... Zzz...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Living Room]
@@ -15,7 +15,7 @@ Tomoe: Zzz... Zzz... Zzz...
 Ako: Great... She's fast asleep. That means she'll be better in no time.
 Ako: Hm? Who's that...? Uhh, intercom, intercom...
 Ako: Huh?!
-(Black cut)
+(Black transition)
 Saya: Hey.
 Hagumi: Ta-da~, it's Hagumi!
 Tsugumi: Sorry to bother you.
@@ -51,5 +51,5 @@ Saya: Okay, we're gonna get going.
 Tsugumi: Tell Tomoe-chan we said hi.
 Hagumi: See ya, Ako-chin! Make sure you take good care of Tomo-chin! Bye-bye~!
 Ako: Thanks for coming, guys! Bye-bye~!
-(Black cut)
+(Black transition)
 Ako: Everyone's hoping Sis gets well soon... I'm gonna do everything I can!

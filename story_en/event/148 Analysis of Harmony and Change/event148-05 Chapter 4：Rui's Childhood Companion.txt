@@ -36,7 +36,7 @@ Tsukushi: No, but we want to celebrate all together. So we'll stay behind until 
 Rui: ...
 Rui: Very well. But you had better not interfere with my work.
 Tsukushi: Of course!
-(Black cut)
+(Black transition)
 
 [Ten Minutes Later]
 
@@ -73,14 +73,14 @@ Tsukushi: But now I can see why you said she was really skilled! Rinko-senpai is
 Toko: Yeah, she's won a bunch of piano competitions, hasn't she?!
 Nanami: Is that so? You sure do know a lot about her, Toko-chan.
 Toko: Sayo-san told me!
-(White cut)
+(White transition)
 (Background change)
 Rui: It is just as Kirigaya-san said. Ever since we were children, Shirokane-san has won a number of piano competitions, and she has been praised highly for her skills.
 Tsukushi: And now she plays the keyboard for Roselia. That's amazing~.
 Nanami: Yeah~. But our Rui-rui is pretty impressive too~.
 Tsukushi: Yeah! You're just as good as Rinko-senpai!
 Rui: I wonder. I have never won a competition before... That is the big difference between us.
-(White cut)
+(White transition)
 (Background change)
 Toko: Does that really matter?
 Rui: ... Winning is everything. Failing to do so means that I was lacking something needed for standing at the top.
@@ -97,5 +97,5 @@ Mashiro: ... Rui-san...
 Nanami: You don't have to be so serious all the time~.
 Toko: Why don't you chill out a little?
 Rui: This is simply my way of doing things... I am afraid I have talked for too long. I must return to my work.
-(Black cut)
+(Black transition)
 (Background change)

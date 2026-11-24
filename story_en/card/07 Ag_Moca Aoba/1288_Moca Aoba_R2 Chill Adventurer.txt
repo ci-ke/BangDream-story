@@ -19,7 +19,7 @@ Himari: You and your stomach, Moca~. But now that you mention it, I am a bit hun
 Tomoe: Same here. I say we grab some food. What about you, Ran?
 Ran: ... I'm kinda hungry too.
 Marina: Fufu, it's not every day that you get to go to a rest area. Why don't we go check it out?
-(Black cut)
+(Black transition)
 Tsugumi: Wow... This rest area has even more stores than the other one we stopped by on the way.
 Himari: I can't believe this! Just look at how much food there is to choose from!
 Moca: Hey~, guys~. Over there. Doesn't that look great~?
@@ -46,7 +46,7 @@ Himari: Ah, I'm all for sharing too! I wonder what I should get~.
 Tomoe: Watch where you're going, Himari. You might trip.
 Ran: They're always making so much noise... Should we go too, Marina-san?
 Marina: Mm-hmm, let's.
-(Black cut)
+(Black transition)
 Ran: ... C'mon, Moca. Leave some of the ochazuke for me.
 Moca: Aww~, but it's so yummy~. Well, time to help myself to some of that chikuwa curry then...
 Tomoe: You're welcome to, but that means I'm taking a bite out of your burger.
@@ -55,7 +55,7 @@ Tsugumi: This rainbow udon is really nice. Here, Himari-chan. You haven't tried 
 Himari: Yay~, thanks! Have some of my rice ball cake then!
 Marina: ... Fufu.
 Marina: ... I'm so happy for you girls.
-(Black cut)
+(Black transition)
 
 
 <A Shonen Manga Journey>

@@ -23,7 +23,7 @@ Moca: K-Kokoro-chan?
 Kokoro: Let's go, Moca!
 Moca: Wha- Ahhh!
 Saya: H-hey, you two! Where are you going?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Forest]
@@ -60,7 +60,7 @@ Moca: And I think seagulls have their own way of doing things too. The seagull i
 Kokoro: We could wait...! That's amazing, Moca! I never would've thought of that plan!
 Moca: Something tells me you're not too good at waiting~.
 Kokoro: Alright! We're gonna try your plan!
-(Black cut)
+(Black transition)
 Kokoro: ...
 Kokoro: I think we've waited pretty long. We should see it again soon, right?
 Moca: Kokoro-chan, it hasn't even been thirty seconds yet~.
@@ -71,7 +71,7 @@ Kokoro: ... Ah, the seagull! I saw it poke its head out from that branch!
 Moca: Wait just a little longer... There, it flew off~.
 Moca: It went that way. Let's go~.
 Kokoro: Gotcha!
-(Black cut)
+(Black transition)
 Moca: ... Hmm~? This smell of the sea in the air, the sound of waves... Are we...
 Moca & Kokoro: Ah...!
-(White cut)
+(White transition)

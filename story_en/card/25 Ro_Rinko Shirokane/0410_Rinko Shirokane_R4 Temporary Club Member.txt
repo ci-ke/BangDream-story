@@ -30,7 +30,7 @@ Rinko: N-no... That was thanks to all of you... Thank you... so much.
 Eve: You know what? I want to hear more about you and your adventures! How about we go to a café and talk?
 Rinko: Huh?! A c-café...?! Uhm... O-okay... Let's go...!
 Eve: Alright! Hazawa Coffee, here we come♪
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hazawa Coffee]
@@ -41,7 +41,7 @@ Rinko: H-hello... Nice to... see you!
 Tsugumi: What will you have today, Rinko-san?
 Rinko: Ah, th-that's right... I-I need to order... Uhm... I'll have a c-coffee... p-please...
 Tsugumi: Okay! One moment!
-(Black cut)
+(Black transition)
 Eve: Now that I think about it... This is the first time the three of us have ever sat down to chat, isn't it?
 Tsugumi: You're right. We see each other often enough, but it's rare for it to be just the three of us.
 Rinko: Ah... And what's more...

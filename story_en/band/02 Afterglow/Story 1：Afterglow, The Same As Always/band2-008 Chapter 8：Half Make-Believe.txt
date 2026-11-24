@@ -16,7 +16,7 @@ Moca: ......
 Ran: ......
 Moca: Let's go home.
 Ran: ... Yeah.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hospital]
@@ -38,7 +38,7 @@ Tomoe: Haha, sorry, sorry. I just don't want you looking all sad like that.
 Himari: You'd rather see me angry~?!
 Tomoe: I mean, at least you look funny when you're angry...
 Himari: Hmph~! Stupid Tomoe~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walk Home]
@@ -53,7 +53,7 @@ Moca: Umm...
 Ran: This is me.
 Moca: ... Okay. See you~.
 Moca: ... *sigh*
-(Black cut)
+(Black transition)
 (Background change)
 
 [Mitake Residence - Living Room]
@@ -68,18 +68,14 @@ Ran: This is not some "fantasy," and you have no right to say that to me! I am n
 Ran's Dad: Oh you're just being rebellious. Where is this band going to take you? What about your flower arranging? You need to think more about reality, Ran.
 Ran: ... I have nothing more to say to you.
 Ran's Dad: ... That girl.
-(Black cut)
+(Black transition)
 (Background change)
 Ran: ......
 Ran: (How dare he call it just some fantasy...! But still...)
-(Black cut)
-
-(Memory cut-in)
-
+(Black transition)
+(Flashback in)
 Ran's Dad: Oh you're just being rebellious. You need to think more about reality, Ran.
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 Ran: (Just being rebellious... Maybe he's right...)
 Ran: ......

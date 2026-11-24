@@ -27,7 +27,7 @@ event252-05 第４話: 衝撃と覚悟
 燐子: あっ、うん……っ
 リサ: …………
 リサ: （大丈夫、緊張するな。友希那が言ったとおり、 やれることは全部やった……Roseliaはプロとして、 オルフェスのステージに立つんだ……！）
-(Black cut)
+(Black transition)
 (Background change)
 
 [AMF 会場]
@@ -65,24 +65,20 @@ event252-05 第４話: 衝撃と覚悟
 ミラ: 本番までにはもう少しリラックスしといたほうがいいと思うよ。 それじゃ、オルフェス楽しんで～
 紗夜: はい、また終演後に……
 友希那: ……そろそろ楽屋に戻りましょうか
-(Black cut)
+(Black transition)
 (Background change)
 
 [AMF 楽屋]
 
 一同: …………
 リサ: （楽屋入りしたときの空気感が嘘みたい…… みんな、さっき観たステージに 心を置いてきちゃったような顔してる……）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 飯倉: Roseliaはまだプロの世界というものを舐めている。 そんな状態でAMFの大きなステージに上がったら――
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 リサ: （そんなことない……っ。 Roseliaは……アタシたちは……っ！）
 リサ: ……あっ、あのさ、みんな……！
 紗夜: ……今井さん？

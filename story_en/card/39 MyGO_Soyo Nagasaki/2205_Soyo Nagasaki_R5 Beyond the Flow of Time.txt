@@ -17,7 +17,7 @@ Soyo: (She went and posted something weird on the MyGO!!!!! account again... Wha
 Soyo: (Geez...)
 Soyo: ...
 Soyo: (A photo, huh...)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Karaoke]
@@ -31,7 +31,7 @@ Sakiko: (...No, such things are trivial. Now that I’ve become a god, I must th
 Sakiko: (First the script for the next Masquerade play, then the new song production...)
 Sakiko: !
 Sakiko: ...Time is the one thing that’s fair to everyone.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping District]
@@ -93,7 +93,7 @@ Soyo: ...
 Soyo: (I could take a picture now...?)
 Soyo: (No. Better not.)
 Soyo: (Even without saving it... right now is always...)
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG - Stage]
@@ -114,7 +114,7 @@ Soyo: (I still don’t think I can.)
 Tomori: With this song, I hope it reaches you.
 Soyo: (Because she laid it all bare like that.)
 Soyo: My bare self—
-(Black cut)
+(Black transition)
 (Background change)
 
 [Onstage]
@@ -129,7 +129,7 @@ Oblivionis: (This is my miniature garden.)
 Oblivionis: (The flow of time can never be reversed.)
 Oblivionis: (Since I’ve decided to live and die here.)
 Sakiko: My bare self—
-(White cut)
+(White transition)
 (Background change)
 Soyo & Sakiko: I have to accept it all. I will conceal it all.
-(White cut)
+(White transition)

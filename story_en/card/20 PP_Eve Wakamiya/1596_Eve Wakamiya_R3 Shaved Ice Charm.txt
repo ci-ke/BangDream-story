@@ -30,7 +30,7 @@ Eve: We ate really good shaved ice there. I thought it would be nice to have som
 Hagumi: Wow~! Thanks, Eve-chin!
 Tae: I'm ready to eat some shaved ice!
 Eve: Please wait one moment. I will get it ready now!
-(Black cut)
+(Black transition)
 Eve: Thank you for waiting! Let's start making shaved ice!
 Tae & Hagumi: Okay~! Okay!
 Eve: Let's begin! We turn this lever...
@@ -47,7 +47,7 @@ Tae: ... There! A huge mountain of shaved ice!
 Hagumi: Wow~, that's so cool! I'm going next~!
 Eve: Please use this bowl!
 Hagumi: Okay! Here I go~! Scritch scratch~♪
-(Black cut)
+(Black transition)
 Tae: Three bowls of shaved ice ready to go~
 Hagumi: I wanna eat it so bad~!
 Eve: I have strawberry, melon, and Blue Hawaiian syrup. Please have whichever one you like.

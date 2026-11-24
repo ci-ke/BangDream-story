@@ -22,7 +22,7 @@ Tomoe: My gut tells me that... she hasn't said a word to Ran.
 Tomoe: Moca is working today, right? I'll stop by her job and check on her.
 Tsugumi: Thank you, Tomoe-chan. Text us if you find out anything.
 Himari: We're counting on you, Tomoe! Good luck!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Convenience Store]
@@ -32,7 +32,7 @@ Tomoe: Yo! Well, I... you know~...
 Moca: Ah~...
 Moca: I'm going on my break now, so come keep me company~. Pretty please, Tomo-chin~.
 Tomoe: Huh...? Y-yeah! Alright! Can't say no to you, Moca!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Break Time]

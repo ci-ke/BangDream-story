@@ -62,7 +62,7 @@ Mashiro: "Oh, and... at the end, I’d like to sing 'Serenade of gratitude sound
 Nanami: Oh, that’s great!
 Tsukushi: It looks like it’s going to be a really fun setlist.
 Mashiro: Yeah... Haha, I can’t wait to perform live...
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -77,7 +77,7 @@ Mashiro: Yeah... Haha, I can’t wait to perform live...
 All: Huff, huff...
 Mashiro: Everyone... Thank you so much for today...!
 Mashiro: ......
-(Black cut)
+(Black transition)
 (Background change)
 Toko: That～～～～～～～......
 Toko: That was soooo much fun!!!
@@ -102,26 +102,22 @@ Fan: Yes...! There was a time when I lacked confidence in myself and felt lost. 
 Fan: And, well... recently, I started a band too. I’m still nowhere near as good as all of you in Morfonica, but every day has been so much fun...
 Mashiro: ......！
 Fan: That’s why... please keep doing your best!
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Mashiro: It's not just the glow sticks either... The band's music itself is shining!
 Mashiro: So this... is what a band is like...!
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
-(White cut)
+(Flashback out)
+(White transition)
 (Background change)
 Mashiro: Thank you so much... I’m so happy...!
 Toko, Tsukushi, Rui & Nanami: ......
 Toko: By the way, you’ve been watching us for a while, haven’t you? Feel free to come talk to us more often!
 Nanami: Yeah, yeah. And if you’d like, we’d be really happy if you came to our next live too~
 Fan: Yes! Thank you so much! Well, I’ll be going now!
-(White cut)
+(White transition)
 (Background change)
 Tsukushi: That was a bit surprising, but it makes me happy when people talk to us like that.
 Rui: Yeah. It could mean that the number of people watching us has grown.
@@ -141,5 +137,5 @@ Mashiro: Uh, that’s a bit... I’m kind of tired...
 Rui: Yeah, we should just keep it to a quick reflection meeting today and get some rest.
 Toko: Then let’s have a party! Let’s go, everyone~!
 Mashiro: Wait up, Toko-chan~
-(White cut)
+(White transition)
 (Background change)

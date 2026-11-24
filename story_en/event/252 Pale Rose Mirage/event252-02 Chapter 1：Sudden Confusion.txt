@@ -26,7 +26,7 @@ Lisa: It's an important decision for Roselia... I'll look into All Music Fes. in
 Lisa: Huh...?
 Rinko: Imai-san, is something wrong...?
 Lisa: No, when I opened my bag, I didn't find my score in it... Did I leave it at the agency? Sorry, I'll hurry and get it, just wait a minute!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Music Agency - Staff Room]
@@ -38,7 +38,7 @@ Harumi: That's why ...!
 Lisa: T-There seems to be some sort of argument going on...? It doesn't sound like a good atmosphere to butt in, so I'll sneak back out before anyone notices...
 Iikura: ...Why did you tell them about AMF?
 Lisa: ...Eh?
-(Black cut)
+(Black transition)
 (Background change)
 Iikura: Shouldn't you have been a bit more careful about asking them to appear?
 Harumi: I understand your point of view, Iikura-san. But as I have told you many times, our agency sees this as a great opportunity.
@@ -53,10 +53,10 @@ Lisa: (What...!?)
 Harumi: I-Iikura-san...!
 Iikura: Roselia still seems to be taking the professional world too lightly. If they are to take the big stage at AMF in that state--.
 Iikura: They will surely fail.
-(Black cut)
+(Black transition)
 (Background change)
 Lisa: ...gasp!
-(Black cut)
+(Black transition)
 (Background change)
 Lisa: Huff, puff...
 Lisa: (What was that story about Harumi-san and Iikura-san? ... Roselia take the professional world too lightly...)
@@ -72,7 +72,7 @@ Lisa: ...
 Rinko: ...Is something wrong, Imai-san?
 Lisa: ...Naw, it's nothing! Well then, let's go home.
 Rinko: Imai-san...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Imai Residence - Lisa's Room]
@@ -80,17 +80,13 @@ Rinko: Imai-san...?
 Lisa: Huh... I heard a disgusting story... I wonder why Iikura-san said that...
 Lisa: I thought he recognized Roselia a little. Maybe I should talk to everyone else about it once...
 Lisa: No, it's still no good. Finally, everyone accepts Iikura-san, and we're moving in the right direction.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Iikura: Roselia still seem to be taking the professional world too lightly.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Lisa: We don't take it too lightly... Since we became professionals, we've been working hard in our own way, Didn't Iikura-san recognize that, too?
 Lisa: ...Or maybe our skills aren't yet at a level where we can perform at All Music Fes.? But we've been asked to perform anyway...
 Lisa: Ughhh, I'm bewildered...! I wonder how I can make them understand that we are serious about it...

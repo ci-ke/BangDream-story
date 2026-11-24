@@ -19,7 +19,7 @@ event319-07 エンディング: Raise A
 レイヤ (レイ): いいね。それじゃあ――
 レイヤ (レイ): 私たちらしくいくよ！　We are……
 RAS一同: RAISE A SUILEN！！！
-(Black cut)
+(Black transition)
 (Background change)
 レイヤ (レイ): こんにちは、RAISE A SUILENです。 今日はオープニングアクトを務めさせていただき、光栄です
 レイヤ (レイ): （まだ会場が集中してない…… まるで私たちに興味がないみたい）
@@ -42,11 +42,11 @@ RAS一同: RAISE A SUILEN！！！
 パレオ (令王那): （これがあのレイヤさんの演奏……！ 北極星みたいに居場所を示してくれた、レイヤさんの……！）
 マスキング (ますき): （お前ってやつは、本当に……！！）
 レイヤ (レイ): ――――♪
-(White cut)
+(White transition)
 レイヤ (レイ): はぁ、はぁ、はぁ……
 マスキング (ますき): レイ……
 チュチュ (ちゆ): アナタ……一体何になろうとしているの……？
 レイヤ (レイ): みんな、次の曲いくよ
 レイヤ (レイ): 『RUNAWAY STAR』
-(White cut)
+(White transition)
 (Background change)

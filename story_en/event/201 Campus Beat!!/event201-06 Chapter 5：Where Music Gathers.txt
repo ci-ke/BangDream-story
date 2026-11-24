@@ -14,7 +14,7 @@ Pres: Ah! It's Kasumi-chan and friends~! Well you see, we've got an amp here tha
 Tae: Whoa, this amp's vintage! Wow! You use rare stuff like this?
 Pres: Fufu, we've got more where this baby comes from too~. Our club room's inside this building, actually. Want to check it out?
 Kasumi: Yaaay~! Let's go, everyone!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Light Music Club - Clubroom]
@@ -56,7 +56,7 @@ Kasumi: We'll do anything! I'm really good at handing out flyers!
 Tae: I can handle bringing in more people to watch if that's what you need!
 Pres: Oh, then how's this for an idea? Mumble mumble...
 Poppin'Party: ... What~?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Light Music Club - Outdoor Stage]

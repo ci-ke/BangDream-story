@@ -21,7 +21,7 @@ Eve: Not at all! I think they came over because they were drawn to your graceful
 Tsugumi: Hehe... Oh, the bus is here.
 Tsukushi: Let’s see... yeah, it’s the right one! Let’s get on!
 Kanon: Okay~.
-(Black cut)
+(Black transition)
 (Background change)
 Kanon: Eve-chan, would you like a drink?
 Eve: Thank you! I’d love one!
@@ -49,7 +49,7 @@ Eve: W-Wait, does that mean our master-apprentice relationship is...?
 Kanon: Well, I still feel a little shy about being called your master, but... I’d like to keep it going.
 Kanon: Even though I’ve graduated, you’ll always be my dear apprentice... and my precious student.
 Eve: Yes! I may still have a lot to learn, but I look forward to everything to come!
-(White cut)
+(White transition)
 (Background change)
 Eve: Kanon-san! I’m counting on your guidance again today!
 Kanon: Yes, and I’ll be counting on you too.
@@ -57,5 +57,5 @@ Tea Ceremony Club Member B: You two are really close. You look like a real maste
 Kanon: S-Senpai, I’m really not her master or anything...
 Eve: But I’d be so happy if you continued to teach me all sorts of things, Kanon-san!
 Kanon: Oh, Eve-chan... Hehehe!
-(White cut)
+(White transition)
 (Background change)

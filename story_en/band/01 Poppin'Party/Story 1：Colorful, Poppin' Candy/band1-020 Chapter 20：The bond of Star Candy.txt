@@ -18,7 +18,7 @@ Kasumi: ... Ah! The candy stall! Our star candy!
 Saya: That's right! We got so caught up in all the trouble, we completely forgot. We've got to hurry!
 Kasumi: She's right! Come on!
 Tae: Let's go.
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Mmm... Just a little... more...
 Arisa: Hey, hold on, you're all bent over that side. It's starting to look more scar than star.
@@ -53,7 +53,7 @@ Tae: And it sounds like the city will be paying for it, too.
 Kasumi: Hooray! Oh, I'm so happy~! Thank you so much, everyone~!
 Arisa: Blegh, get off me, will you?! It's crowded enough here as it is.
 Saya: There are still a lot of people around, huh... How about we take our star candies somewhere a little more relaxed?
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Tada~! Poppin'Party star candies~!
 Tae: One for each of us.

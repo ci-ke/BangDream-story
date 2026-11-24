@@ -24,7 +24,7 @@ None
 あこ: おねーちゃんに勝てる人……おねーちゃんに勝てる人……
 巴: あこ、どうしたんだ？
 あこ: うーん……
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌日]

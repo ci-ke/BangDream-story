@@ -40,7 +40,7 @@ remakestory-13 第１３話: まだ名前のない私達
 香澄: ？　さーや、どうかした？
 沙綾: あ、ううん、えーと、 がんばってるなーと思って……
 沙綾: 文化祭ライブ、楽しみにしてるね
-(Black cut)
+(Black transition)
 (Background change)
 
 [数日後]

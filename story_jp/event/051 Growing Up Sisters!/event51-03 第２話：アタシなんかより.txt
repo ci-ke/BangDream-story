@@ -9,17 +9,13 @@ event51-03 第２話: アタシなんかより
 巴: ただいまー。 ……って、今日はアタシ一人か
 巴: ……あこの演奏、すごかったな
 巴: それに……
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 あこ: あれねー、あこが一人で考えたんだよっ
 あこ: あこがフレーズを考えたあとに、友希那さんとか紗夜さんとか、 みんなに見てもらって――
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 巴: あこ、いつもライブ前にはアタシに相談にきてたのに。 今回はそれがなくて……
 巴: でも、あこはしっかり Roseliaのメンバーとして演奏してて……

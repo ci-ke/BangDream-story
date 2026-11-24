@@ -17,7 +17,7 @@ Nanami: Just finishing something a teacher asked me to do. You’re doing studen
 Rui: Yes, I just finished and was heading home.
 Nanami: Then let’s walk home together~.
 Rui: I don’t mind.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -80,7 +80,7 @@ Marina: You looked like you were deep in thought—did something happen?
 Marina: If you’re okay with it, we can listen.
 Rui: ...Thank you. Then... may I talk to you for a moment?
 Marina: Wow...!
-(Black cut)
+(Black transition)
 Marina: I see... It really does take courage to keep moving forward when you can’t see what’s ahead.
 Rui: Before I joined Morfonica... I couldn’t see any value in acting when the outcome was uncertain.
 Rui: But through band activities and various experiences at school... I’ve come to realize that’s not necessarily the case.

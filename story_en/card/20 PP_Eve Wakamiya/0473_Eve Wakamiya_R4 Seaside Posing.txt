@@ -81,7 +81,7 @@ Eve: Ah, {{userName}}-san! Good evening!
 Eve: Are you also on your way home, perhaps?
 Eve: Why, yes! I have just finished my photo shoot, so I, too, am returning home!
 Eve: If you do not mind, please feel free to accompany me!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Riverside]

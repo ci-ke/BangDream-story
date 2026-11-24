@@ -33,7 +33,7 @@ Lisa: Ah, this one! Look, don’t those sandwiches look super stylish?
 Yukina: They really do. So colorful and appetizing. Let’s go with that one.
 Lisa: Yay♪ It’s decided. And they have sakura-flavored drinks too. And also...
 Yukina: ...Fufufu.
-(Black cut)
+(Black transition)
 (Background change)
 Lisa: Wow~, it’s in full bloom...!
 Yukina: Yeah, it’s really beautiful...
@@ -110,14 +110,14 @@ Lisa: Really…?
 Yukina: Lisa, is that a pond over there? That sign says “Boat Rentals.”
 Lisa: Huh? Oh yeah, you’re right. You can ride while viewing the cherry blossoms! Want to try?
 Yukina: Sure, let’s do it.
-(Black cut)
+(Black transition)
 (Background change)
 Lisa: —Ahaha, Yukina, that’s not how you move the boat.
 Lisa: You have to pull the oar toward yourself like this.
 Yukina: ...Like this?
 Lisa: Yes, yes! Look, we’re moving now!
 Yukina: Fufu...
-(White cut)
+(White transition)
 (Background change)
 Lisa: Sigh~... I feel like I’m way more excited than usual today.
 Yukina: You're easy to read when you're like this, Lisa.
@@ -133,7 +133,7 @@ Lisa: I mean, I figured there was a reason you wanted to come see the cherry blo
 Lisa: Still... I see. So that’s what it was... fufu.
 Yukina: Lisa?
 Lisa: No, it’s nothing. I’m just saying—you’re sneaky, Yukina!
-(Black cut)
+(Black transition)
 (Background change)
 Lisa: ...Here, I sent you the photos we took today.
 Yukina: Thanks. I’ll look through them later when I get home.
@@ -144,5 +144,5 @@ Lisa: ...Thanks for inviting me, Yukina.
 Yukina: I’m glad I got to see the cherry blossoms with you too.
 Lisa: If my face pops into your mind again like that... I’d love for you to invite me again, just like today.
 Yukina: Of course—I will.
-(White cut)
+(White transition)
 (Background change)

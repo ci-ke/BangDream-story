@@ -29,7 +29,7 @@ Chisato: Even if there's a camera rolling, we're still here for you. Don't worry
 Aya: Chisato-chan... Everyone... Thank you~!
 Chisato: Fufu. Now then, shall we continue the shoot?
 All: Yeah!
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -45,7 +45,7 @@ Maya: Actually, we've been recording this whole time.
 Aya: Huh!? This whole time!? Say that sooner~.
 Maya: It's just like Chisato-san said before, we're here for you. Today, I'll be by your side the whole time, so just be yourself and you'll be fine.
 Aya: Okay... I'll do my best to act like I always do! Ah, the shoot's starting. Let's go!
-(Black cut)
+(Black transition)
 
 [After the Photo Shoot]
 
@@ -54,7 +54,7 @@ Aya: I-I don't know~... More importantly, I didn't do anything weird, did I?
 Maya: No, but that's what I wanted to ask you. Did you notice anything about my performance today that I should work on?
 Aya: Huh? Did I notice anything...? No, I don't think so...
 Maya: Ah, looks like we can check the photos over there. Why don't we take a look?
-(Black cut)
+(Black transition)
 Maya: Ooh~! Yep, no matter which one you look at, these photos are gorgeous. That's our Aya-san for you!
 Maya: Wow, you've got such a mature expression in this one! Oh, this one's nice too. How should I put this...? It's such an innocent smile...
 Aya: Ehehe, really? Well, I'm happy to hear that.
@@ -71,4 +71,4 @@ Aya: Wh-what do you mean "that makes sense!?"
 Maya: Ah, no, I didn't mean anything by that!
 Maya: But seriously, I think the fans are gonna love what you just said! It's not every day you get to hear stuff like this!
 Aya: ... Ah! That's right! We were recording this whole time! Uh, if my teacher is watching, I was kidding just now! I love English~!
-(Black cut)
+(Black transition)

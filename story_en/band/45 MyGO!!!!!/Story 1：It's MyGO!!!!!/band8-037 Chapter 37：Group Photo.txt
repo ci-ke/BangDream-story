@@ -18,7 +18,7 @@ Anon: ? Delicious?... ? Huh? What are you eating, Rana-chan!?
 Rana: Soba noodles. I bought it at a convenience store.
 Anon: You're already having dinner!?
 Soyo: ... What are you all doing? You're supposed to be working on a new song, right?
-(Black cut)
+(Black transition)
 (Background change)
 
 [A few hours later]
@@ -55,12 +55,12 @@ Anon: That's it! Let's take a picture together! I made a social networking accou
 Taki: What...? You went ahead and made one without consulting us?
 Anon: It's fine, enough about that! Hurry up and get in position! Soyorin too!
 Soyo: ... I'm not Soyorin.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Nagasaki Residence - Balcony]
 
-(White cut)
+(White transition)
 Tomori: Uu... My eyes are closed...
 Anon: Let's see~... Crap, what's this? I'm the only one who's posing properly!
 Tomori: Ah... Rana-chan's eyes are glowing...
@@ -75,5 +75,5 @@ Taki: So I'm the worst as well.
 Soyo: Taki-chan...
 Taki: ... That's all.
 Soyo: ...
-(Black cut)
+(Black transition)
 (Background change)

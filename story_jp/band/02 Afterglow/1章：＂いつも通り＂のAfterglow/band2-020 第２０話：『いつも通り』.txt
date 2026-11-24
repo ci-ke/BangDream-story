@@ -20,7 +20,7 @@ band2-020 第２０話: 『いつも通り』
 モカ: えへへ
 ひまり: 二人共ー！　行くよー！
 モカ: はーい
-(Black cut)
+(Black transition)
 (Background change)
 
 [帰り道]
@@ -28,7 +28,7 @@ band2-020 第２０話: 『いつも通り』
 つぐみ: あっ、この公園……なつかしいね
 ひまり: なつかしーっ！　小さいころ、よくここで遊んでたっけ。 ね、ちょっと寄ってみない？
 巴: いいな。せっかくだしちょっと一息ついてこう
-(Black cut)
+(Black transition)
 (Background change)
 
 [公園]

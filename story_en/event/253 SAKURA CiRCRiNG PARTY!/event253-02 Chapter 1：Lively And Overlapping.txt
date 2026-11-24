@@ -58,7 +58,7 @@ Marina: Fufu, you said you were going to do something fun, so I'm here to help. 
 Kasumi: Wow, thank you very much! Does it look like everyone's ready to go? ... ahem!
 Kasumi: Hey everyone! Today is the sakura party hosted by RiNG, so let's enjoy it as much as we can! Cheers!
 All: Cheers!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]
@@ -86,8 +86,8 @@ Aya: Yes, yes, you're good at it! Ehehe, Chisato-chan, she said it's cute~!
 Chisato: Oh, yeah... Good for you, Aya-chan.
 Kanon: Fufufu! Let's do it together, Chisato-chan. Always vibrant with shining color♪.
 Chisato: Even Kanon... It's just for today, okay?
-(White cut)
-(Black cut)
+(White transition)
+(Black transition)
 (Background change)
 Tomori: What should I do...? Ano-chan disappeared so quickly...
 Taki: Tomori, there's an empty space at the end of the sheet over there, let's go!

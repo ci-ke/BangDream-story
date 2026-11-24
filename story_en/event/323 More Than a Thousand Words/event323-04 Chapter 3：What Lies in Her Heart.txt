@@ -39,7 +39,7 @@ Eve: N-no, I didn't do anything...!
 Chisato: Yes, you did. You always help me realize what's truly important, Eve-chan.
 Eve: Y-you think so...? But I'm happy if I was able to help!
 Chisato: (...Thanks to her, I finally know what I really need to face...)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home That Evening]
@@ -48,31 +48,23 @@ Chisato: (...Thanks to her, I finally know what I really need to face...)
 
 Chisato: Phew...
 Chisato: ...
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Eve: Because putting "gratitude to all our fans" into lyrics means laying everything in your heart bare!
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Chisato: (After what Eve-chan said, it finally clicked why I couldn't write anything...)
 Chisato: (I... didn't want to expose my true self.)
 Chisato: The reason is... painfully obvious.
 Chisato: (I've been in show business since I was little, and there were countless times I had to keep my true feelings hidden.)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 Chisato: Sometimes I'd think, "What if the sadness disappears?" and it scared me, too...
 Chisato: But those feelings, and even feelings I'd never experienced before... I could express them all through acting. There's nothing to be afraid of.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 Chisato: (I don't think responding to what's expected of me as a professional was wrong. But...)
 Chisato: (That's exactly why... I'm scared... Exposing that soft, vulnerable part deep in my heart...)
 Chisato: (...All this time, I've been playing the "Chisato Shirasagi" the fans want.)

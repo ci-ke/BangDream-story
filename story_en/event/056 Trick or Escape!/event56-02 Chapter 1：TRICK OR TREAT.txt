@@ -10,7 +10,7 @@ Aya: This must be the first room... right?
 Chisato: It's also decorated in a Halloween theme. We're supposed to be looking for our first golden jack-o'-lantern in here... Correct?
 Hina: Oh, over there! There's a treasure chest right in the middle of the room! My guess is that it's in there!
 Maya: You might be right... I'll go check it out!
-(Black cut)
+(Black transition)
 Eve: The chest is locked. I see. We have to find a way to open it!
 Aya: What's this? There's another message card beneath the chest...
 Hina: Oh! Nice going, Aya-chan! That's probably where the riddle is, right? I'm sure if we solve it, we'll be able to open the chest.
@@ -41,7 +41,7 @@ Hina: Ohh? Is that so? You seem like you'd be good at them...
 Maya: Aha, hahaha...
 Chisato: ... Anyway, in order to spell out "TRICK OR TREAT" on the plate...  We have to find the rest of the alphabet candies?
 Aya: I guess so! Alright, everyone! Let's start searching!
-(Black cut)
+(Black transition)
 
 [10 Minutes Later]
 

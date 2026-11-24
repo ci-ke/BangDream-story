@@ -27,69 +27,61 @@ Tomori: ... Come on!
 Soyo: Hey... Hey! Let go of me!
 Tomori: ...!
 Soyo: Don't get me wrong...! I'm here to end this!
-(Black cut)
+(Black transition)
 Soyo: Why am I on stage...?
 Rana: Here you go, your bass.
 Soyo: Hey! Even if you hand this to me, I won't...!
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
-(White cut)
+(Flashback in)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 Tomori: ... *ragged breathing*
 Anon: ... Thank you all for coming!
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG Stage Wings]
@@ -107,5 +99,5 @@ Tomori: Even so... We're doing this, for life!
 Soyo: ...
 Soyo: For life... That's so stupid...
 Rana: For life...
-(Black cut)
+(Black transition)
 (Background change)

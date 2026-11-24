@@ -46,7 +46,7 @@ Eve: Tea with Chisato-san? Yay~, sounds like fun~!
 Maya: To apologize...? You don't have to do that.
 Chisato: It just won't feel right if I don't. Besides, I wanted to take the time to actually sit and talk with you all.
 Aya: Oh. Alright, guys. If she insists, let's go have some tea!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hazawa Coffee]
@@ -79,7 +79,7 @@ Hina: You've never been so open before. Not holding back today though, are you?
 Eve: Yeah! We haven't heard much about your personal life. I hope we can do this more often!
 Hina: Hey~! My sister loves dogs too. I think you guys would get along great!
 Chisato: Oh, Sayo-chan does? I had no idea. Maybe I'll talk to her about it next time at school.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shirasagi Residence - Chisato's Room]

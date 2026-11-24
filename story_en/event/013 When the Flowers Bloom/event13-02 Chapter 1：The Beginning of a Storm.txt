@@ -13,7 +13,7 @@ Miyagawa: Oh, Shirasagi-kun. Thanks. I'm looking forward to some intense, dramat
 Chisato: I'll do my best.
 Miyagawa: We'll start with a reading of the script. From there, we'll go straight into the acting, so keep that in mind.
 Chisato: Okay!
-(Black cut)
+(Black transition)
 Miyagawa: First, we'll do the scene where Bell is taking care of her younger sister, Marie. I want you to imagine a small room with nothing save a bed.
 Chisato: Okay.
 Chisato: "Cough, cough... I'm sorry you have to deal with this. All you've been doing lately is taking care of me, Bell..."
@@ -28,7 +28,7 @@ Miyagawa: Where are the emotions?! I can't feel anything from you! Let's see som
 Chisato: (No emotions...? No way... I did it exactly how I prepared.)
 Miyagawa: One more time from the top!
 Chisato: O-okay.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency]
@@ -44,7 +44,7 @@ Eve: Yeah. Maybe like bite-sized chocolates... This is my first time going to th
 Aya: I'm sure it'll be lots of fun! I've seen a number of shows, and they're always so moving.
 Agency Staff: Alright then. Here's the map to the studio. I hope to see everyone there. It'll be a great learning experience, so make sure to pay close attention.
 All: Okay!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Theater Area]

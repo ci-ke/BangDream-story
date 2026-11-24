@@ -12,10 +12,10 @@ Tomoe: Ohh, Ako... You're home. Hey.
 Ako: Don't "hey" me! Are you alright? You're still wearing your school uniform!
 Tomoe: Ako, you're gonna get sick. You shouldn't get too close.
 Ako: We have more important things to worry about! First, we have to get you changed, okay? I'll get your pajamas!
-(Black cut)
+(Black transition)
 (Background change)
 Ako: Let's see. Pajamas, pajamas... Got it!
-(Black cut)
+(Black transition)
 (Background change)
 Ako: I bought some medicine, so I'm gonna get that and some water! In the meantime, you put these on!
 Tomoe: ... Okay, okay. Thank you.
@@ -24,14 +24,14 @@ Tomoe: Ako... I'm sorry.
 Ako: Why are you apologizing? You weirdo.
 Ako: Alright, I'll be back in just~ a sec'! I won't be long. Everything's A-OK. Don't you worry about a thing.
 Tomoe: ... Haha. Mhm. I'll be waiting for you.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Living Room]
 
 Ako: Uhm, got the water, and... medicine! That's right. And then... Oh yeah! I bought that sports drink!
 Ako: And I'll need a towel for wiping sweat! Go, go, go~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tomoe's Room]
@@ -43,10 +43,9 @@ Tomoe: Wow, ya got quite a lot of stuff there.
 Ako: I brought a bunch of things from the freezer. Here! Put this on your forehead. It'll feel nice and cool! Oh, and... I'll go get you some fruits or something...!
 Tomoe: Cool, thanks.
 Tomoe: (It wasn't even that long ago when I was the one looking after her...)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
+(Flashback in)
 
 [A Few Months Earlier]
 
@@ -55,7 +54,7 @@ Tomoe: (It wasn't even that long ago when I was the one looking after her...)
 Tomoe: Ako, that's probably enough drum practice for one day, don't you think?
 Ako: I can't stop! I really want to be a part of Yukina-san's band!
 Tomoe: Ako...
-(White cut)
+(White transition)
 Ako: Sis, my wrist hurts~...
 Tomoe: Hitting the drums for too long, right? Let me see.
 Tomoe: ... Yep. We can wrap it up for now, but if it's still hurting tomorrow, you gotta go to the doctor's, okay?
@@ -65,15 +64,13 @@ Ako: Thanks, Sis!
 Ako: A-actually... My shoulders kinda hurt too...
 Tomoe: Haha. Alright, alright. Turn around. I'll give you a massage.
 Ako: Yay~, thanks~♪
-(White cut)
+(White transition)
 Ako: Sis, Sis!!
 Tomoe: Ako, what's up? What's with all the excitement...?
 Ako: I got into Yukina's band! And I couldn't have done it without you fixing my wrist!
 Tomoe: Whoa, nicely done! Congrats, Ako
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 
 [Present Day]

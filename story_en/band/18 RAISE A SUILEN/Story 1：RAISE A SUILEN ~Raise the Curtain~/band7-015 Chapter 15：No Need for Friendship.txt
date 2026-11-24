@@ -16,7 +16,7 @@ PAREO (Reona): Now? I believe everyone has plans today...
 CHU² (Chiyu): Plans?
 PAREO (Reona): They're helping out with Poppin'Party's show at Galaxy.
 CHU² (Chiyu): Again with Poppin'Party...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Galaxy - Dressing Room]
@@ -44,7 +44,7 @@ MASKING (Masuki): Well, LOCK? How's RAS doin'?
 LOCK (Rokka): Let's see... Ah...
 Kasumi: What's wrong, LOCK?
 LAYER (Rei): RAS... has fallen to second place.
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Studio]
@@ -76,7 +76,7 @@ All: ...
 MASKING (Masuki): Got it...
 LOCK (Rokka): M-Masuki-san?!
 CHU² (Chiyu): ...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Living Room]

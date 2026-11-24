@@ -38,13 +38,13 @@ Tae: Look who I ran into on the way here.
 Hagumi: Ta-da~! Thanks for waiting everyone! Mii-kun's with me too!
 Misaki: Good morning. I'm not the type to show up and say "ta-da!", so I'll just greet everyone normally.
 Kasumi: Umm... I think that's everyone... Yeah! Okay then, let's go to Kokoron's house!
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: I wanna have our sakura party right here~! I can't wait any longer~!
 Hagumi: What are you talking about Kaa-kun? Kokoron's place is so much better than this.
 Kasumi: So much better...? Is that possible?
 Hagumi: C'mon, just wait and see!
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: ... Hagu, are we there yet? We've been walking down this street for ages... I'm getting kinda sleepy...
 Hagumi: Okay! The long wait is over! We're finally here! This is Kokoron's house!
@@ -55,7 +55,7 @@ Arisa: S-so this is really the Tsurumaki residence...?
 Hagumi: What did I just tell you? This is Kokoron's house~!
 Saya: I never would've imagined Kokoro was a member of that Tsurumaki family...
 Kokoro: Thanks for coming, everyone! Come inside!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Tsurumaki Residence]

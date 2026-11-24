@@ -31,7 +31,7 @@ Tsugumi: Ah, no! I was just thinking how amazing it is that you're so thoughtful
 Sayo: ... Amazing? I think it's only natural that I do what I can to help us improve...
 Tsugumi: But still, it's impressive that you can actually put those thoughts into action!
 Sayo: Y-you think so...? Well, I'm still new to baking, so whether or not I can actually do it well is a different story...
-(Black cut)
+(Black transition)
 Sayo: Uhm, Hazawa-san. Today we're making iced cookies... What does that mean? They seem to be more complicated than regular cookies...
 Tsugumi: They're not. It just means that we'll use sugar and egg whites to color and decorate regular cookies!
 Tsugumi: So basically, we'll just bake some cookies, and then we'll dress them up a bit. Nothing too complicated really.
@@ -40,7 +40,7 @@ Tsugumi: No need to worry! It'll be fine!
 Tsugumi: All you have to do is mix the flour, butter and sugar, knead it and make the cookie dough.
 Tsugumi: My mom is about to explain in detail while she demonstrates, so watch her closely.
 Tsugumi: If there's something you don't understand, feel free to ask about it!
-(Black cut)
+(Black transition)
 
 [10 Minutes Later]
 

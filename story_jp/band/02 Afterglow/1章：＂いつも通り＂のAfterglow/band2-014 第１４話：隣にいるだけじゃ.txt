@@ -12,17 +12,13 @@ band2-014 第１４話: 隣にいるだけじゃ
 蘭: ……っ
 巴: 蘭……っ！
 モカ: 蘭……
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 リサ: 蘭のことが本当に大切なら、隣にいるだけじゃダメ
 リサ: 蘭を大切に思ってるなら、 蘭が間違った方向にいかないように導くのも 友達……ううん、親友の役目だよ
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 モカ: 蘭……！！！
 蘭: 離して……！

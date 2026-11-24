@@ -37,7 +37,7 @@ Eve: Ah! Hina-san!
 Eve: Hina-san’s gone too...
 Eve: (Wh-What do I do... No, I can’t let myself panic!)
 Eve: (I’ll just talk and keep things going myself...!)
-(Black cut)
+(Black transition)
 (Background change)
 Eve: Huh?
 Eve: E-Everyone! Is everything okay!?
@@ -52,7 +52,7 @@ Eve: It’s beautiful...
 Eve: Is this... could it be... for me?
 Hina: Merry Christmas, Eve-chan.
 Eve: ! Hina-san! And everyone else too!
-(Black cut)
+(Black transition)
 (Background change)
 Chisato: Sorry for surprising you. We just really wanted to give you a present today.
 Maya: Actually, we had the staff hand everyone a letter when they entered the venue.

@@ -59,7 +59,7 @@ Ran: I'm only thinking about it. After hearing all of you play, I think I've fou
 Moca: Oooh~! Ran, you're shining so bright right now~!
 Himari: What kind of song? Just tell me a little bit about it! Just the general feel, that's enough!
 Ran: Haha. Let's save that for another time.
-(White cut)
+(White transition)
 (Background change)
 
 
@@ -70,7 +70,7 @@ Ran: Haha. Let's save that for another time.
 [CiRCLE Café]
 
 Marina: Hey there. Looks like things have settled down for the moment. How about we take a break while we can?
-(Black cut)
+(Black transition)
 Marina: I could really go for a drink right now... Oh, over there... is that...?
 Ran: ... Oh, Marina-san and {{userName}}-san. Hello.
 Marina: Hey, Ran-chan. Having a tea break before practice?
@@ -95,5 +95,5 @@ Marina: Fufu. Now that I've heard what you have to say about it, I'm even more c
 Marina: Play it at CiRCLE next time, okay?
 Ran: Of course. Look forward to it.
 Ran: Okay, then. I'll see you later, Marina-san. {{userName}}-san.
-(Black cut)
+(Black transition)
 (Background change)

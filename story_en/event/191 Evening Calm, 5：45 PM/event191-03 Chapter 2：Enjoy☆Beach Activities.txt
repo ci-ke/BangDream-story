@@ -20,7 +20,7 @@ Lisa: ... That reminds me. You and I came to the beach once as kids. We had a re
 Yukina: Of course, I do. You cried at the end of the day because you didn't want to go home.
 Lisa: What...?! I-I'd forgotten about that...
 Yukina: You have a very selective memory.
-(Black cut)
+(Black transition)
 Moca: Whoa~, this is coming along nicely... I see~, so Castle Moca-chan will go right here.
 Ran: Castle Moca-chan...?
 Tomoe: Hey, this ain't your castle, Moca! It belongs to all of us!
@@ -40,7 +40,7 @@ Tsugumi: Yes! I will go fetch the water!
 Sayo: Thank you.
 Moca: Ahahaha~, excellent~. Castle Moca-chan will be invincible~.
 Tomoe: For the last time, it's not your castle!
-(Black cut)
+(Black transition)
 Lisa: I'm glad everyone's having a good time~. I knew coming to the beach was a good idea!
 Yukina: Yes, I agree.
 Lisa: Let's have as much fun as humanly possible today. I don't wanna leave with any regrets☆
@@ -63,7 +63,7 @@ Yukina: ...
 Yukina: ... You two... I need a word.
 Ako & Lisa: ...
 Ako & Lisa: ... Sorry...
-(Black cut)
+(Black transition)
 Himari: Phew~, that was fun~. Let's have a quick break and get back out there!
 Rinko: Yes... I believe... Ako-chan is waiting for us.
 Himari: Speaking of which, the last time we came here, Rinko-san, you didn't really go into the ocean much.

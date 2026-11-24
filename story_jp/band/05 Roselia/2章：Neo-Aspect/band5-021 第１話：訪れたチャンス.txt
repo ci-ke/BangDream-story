@@ -17,7 +17,7 @@ Roseliaメンバーで練習していると、 思いもよらない話が舞い
 紗夜: 少しなら……
 燐子: わたしも……大丈夫です
 リサ: やった！　じゃ、早く片付けちゃお！
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE カフェテリア]
@@ -25,18 +25,18 @@ Roseliaメンバーで練習していると、 思いもよらない話が舞い
 あこ: 今日の練習も楽しかったーっ！　ね、りんりん！
 燐子: うん……いい練習ができたね……
 リサ: そういえば紗夜、来週一緒に クッキー作るって話してた件だけどさ……
-(White cut)
-(CG insert: card_normal_441)
+(White transition)
+(Illustration: card_normal_441)
 あこ: えっ！　紗夜さんとリサ姉、一緒にクッキー作るの！？
 紗夜: い、今井さん……！　その話はあまり大きな声でしてほしくないと 言ったはずです！
 リサ: あれ、そうだっけ……ゴメンゴメン。 けど、もうバレちゃったしいーじゃん？
 友希那: あなた達の作るクッキーには Roseliaの練習パフォーマンスをアップする効果がある 気がするの。楽しみにしているわ
 リサ: 任せといてっ！
-(White cut)
+(White transition)
 (Background change)
 ？？？: すみません、Roseliaの皆さんですか？
 友希那: はい、そうですが……
-(Black cut)
+(Black transition)
 (Background change)
 
 [帰り道]
@@ -45,20 +45,16 @@ Roseliaメンバーで練習していると、 思いもよらない話が舞い
 リサ: SWEET MUSIC SHOWER……って言ったっけ。 どんなイベントか軽く調べてたんだけど、 すごい大きいイベントなんだね……
 友希那: FUTURE WORLD FES.に出たことがあるバンドも 多く出演しているイベントよ
 燐子: そ……そんなすごいイベントに…… 直接声をかけていただけるなんて……
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 ？？？: すみません、Roseliaの皆さんですか？
 友希那: はい、そうですが……
 運営スタッフ: 私、SWEET MUSIC SHOWERという 音楽イベントの運営事務局の者です
 運営スタッフ: 今日はみなさんに、このイベントに出演していただきたく、 こちらにうかがいました
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 あこ: やっぱりやっぱり、Roseliaって超カッコイイもん！ だから声をかけてもらえたってことですよね？
 紗夜: ジュニア枠……プロのバンドの前座とは言え、 FUTURE WORLD FES.に匹敵する規模の会場。 気を引き締めなくては
 友希那: そうね。FUTURE WORLD FES.に 繋げられるような演奏をしましょう

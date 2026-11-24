@@ -26,7 +26,7 @@ Hina: I think it's coming from that way! Let's go!
 Sayo: N-no, we have to go home.
 Hina: Just for a bit! It'll just be for a bit~!
 Sayo: Ahh, don't pull me...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Fast Food Store]
@@ -67,7 +67,7 @@ Sayo: ... Here, take this money. Now we can pay for the fries.
 Hina: Wow... How do you have money...?
 Sayo: I brought my allowance. Just a little bit though.
 Hina: Ooh... You're so amazing! Thanks!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]
@@ -79,7 +79,7 @@ Hina: But they're so good! Don't you like them?
 Sayo: I do... but...
 Sayo: H-Hina-chan, don't tell Mom about the fries, okay?
 Hina: Hehehe... Okay! It'll be our little shecret!
-(White cut)
+(White transition)
 
 
 <A "Happy" Christmas>

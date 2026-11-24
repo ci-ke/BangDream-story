@@ -22,7 +22,7 @@ Tsugumi: I-I don't think so... The place was really popular, after all...
 Moca: Hmm~, which means... they might have moved?
 Tsugumi: Yeah, maybe! Moca-chan, let's try to find it!
 Moca: Okay~. Let's do it~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area]
@@ -32,7 +32,7 @@ Moca: ... Ah, look at that, Tsugu~. What an interesting place to have batting ca
 Tsugumi: Huh? Batting cages?! I can't believe they'd have those around here...
 Moca: Now I really wanna know what's going on inside. Let's stop by for a bit~.
 Tsugumi: What?! Uh, yeah. I guess I do kind of wanna know...
-(Black cut)
+(Black transition)
 (Background change)
 
 [An Hour Later]
@@ -46,7 +46,7 @@ Tsugumi: Ngh... It's hard to say no, but I feel like this isn't the time to be t
 Moca: Aww~, c'mon~. It'll be fine~. Check it out. You can even borrow towels and stuff.
 Tsugumi: Mmm~...! O-only for a little while!
 Moca: Okay~. Right this way, ma'am~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [An Hour Later]

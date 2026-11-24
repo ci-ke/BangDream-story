@@ -14,7 +14,7 @@ Gacha phrase: お餅って、つくと本当に ペッタンっていうんで�
 イヴ: いえ、特にないですよ！
 麻弥: じゃあ一緒に帰りましょうか
 イヴ: はい！
-(Black cut)
+(Black transition)
 (Background change)
 
 [帰り道]

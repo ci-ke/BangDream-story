@@ -14,7 +14,7 @@ Tomoe: Yeah, let’s go all in on practice once everyone’s free!
 Himari: Yup. Until then, we’ll be cheering Ran on!
 Tsugumi: Yeah...
 Tsugumi: ...Hey. Speaking of support, it reminded me of something. During today’s class while we were changing rooms—
-(Black cut)
+(Black transition)
 (Background change)
 Tsugumi: —So yeah, I really wanted to say “Good luck on the exam,” but... I just couldn’t get the words out.
 Tomoe: I see... That’s kinda rare for you.
@@ -43,7 +43,7 @@ Tomoe: Hmm... She’s super positive, so I guess she’s not the best at facing 
 Himari: And she still says “I’m fine” right away, like always. It’s been her catchphrase for better or worse.
 Tomoe: Well, for now, all we can do is watch over her. If anything happens, we’ll be right there to help.
 Himari: Yeah... you’re right.
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Morning]
@@ -74,5 +74,5 @@ Ran: Even if hearing Tsugumi’s true feelings hurts, that’s something I broug
 Ran: This time, I’ll really listen to what she has to say.
 Moca: Very good~. Since you’re being such a good girl, Mitake-kun, I’ll give you half of the bread~.
 Ran: Yeah yeah, thanks.
-(Black cut)
+(Black transition)
 (Background change)

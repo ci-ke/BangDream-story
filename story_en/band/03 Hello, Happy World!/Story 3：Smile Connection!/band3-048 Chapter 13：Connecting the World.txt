@@ -26,8 +26,8 @@ Kokoro: Why do you think it's impossible? You won't know until you try!
 Nicolina: I know that, but I know myself even better. I do not think it is something you would be able to understand...
 Kanon: ... I understand.
 Nicolina: Huh...?
-(White cut)
-(CG insert: card_normal_1115)
+(White transition)
+(Illustration: card_normal_1115)
 Kanon: I understand how you feel, Nicolina-san. Because I am the same as you.
 Kanon: I am a coward, and I don't have much confidence. I also used to think the world was full of things I could not handle.
 Kanon: But the world changed once I met Kokoro-chan and the others.
@@ -36,7 +36,7 @@ Kanon: I feel like I was slowly able to become the person I wanted to be.
 Nicolina: Kanon-san...
 Kanon: That's why I would be so happy if meeting us became a sort of turning point for you too.
 Kanon: I hope we've been able to give you many things, just like Hello, Happy World! has given me.
-(White cut)
+(White transition)
 (Background change)
 Nicolina: ... You have already given me so much. I feel as if my world has truly changed over these last few days.
 Nicolina: But do you think that I will be able to properly make friends...?

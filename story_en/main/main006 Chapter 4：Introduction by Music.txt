@@ -26,7 +26,7 @@ All: Nice to meet you, too!
 Marina: Whoa... I've never had so many people greet me at once...! I like it.
 Marina: Oh, this person here also works here at CiRCLE. If you have any questions or anything, be sure to let us know.
 Marina: First things first... Let's start with some introductions, shall we? Starting with you, Kasumi-chan.
-(Black cut)
+(Black transition)
 Yukina: ... Yukina Minato. Vocalist for Roselia. In this short time I'll be assessing all of your abilities. I hope you show me something good.
 Ran: Assessing us...? What do you mean?
 Yukina: We do not perform on any stage we feel is beneath us. We have come to see if you all play at the level that we expect.
@@ -35,14 +35,14 @@ Sayo: Yes, that's right.
 Tomoe: Huh... Interesting. You guys must really be something yourselves then, huh.
 Saya: Okay, Tomoe, let's all just calm down...
 Saya: We are bands, after all. Why don't we introduce ourselves through our music? Let's play one song each, so we can understand each other best.
-(Black cut)
+(Black transition)
 Sayo: Every band thinks they have good skills. To the point where they all end up sounding the same, if anything.
 Yukina: That's true. It makes me think perhaps we shouldn't-
 Kasumi: We're up! It's time for Poppin'Party to put on a show!!
 Yukina: ......
 Ako: Wow...! They really look like they're having fun up there! It's like my body wants to dance along all by itself!
 Lisa: Yeah, this song is so much fun! I really want to sing along to it!
-(Black cut)
+(Black transition)
 Kasumi: So? Did you like our song?!
 Sayo: Every band thinks they have good skills, but...
 Yukina: You do not meet the level that we expect.

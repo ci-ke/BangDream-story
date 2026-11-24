@@ -22,7 +22,7 @@ Maya: (Why is she moving her fingers... as if she's playing the keyboard? Wait, 
 Maya: (Fufu, Eve-san sure is a hard worker.)
 Eve: ... Ah, Maya-san! Is the photoshoot over?
 Maya: Yes. Let's go back to the dressing room.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]
@@ -57,7 +57,7 @@ Eve: Nonetheless, I was impressed by you in that moment, Chisato-san!
 Chisato: I see. That day certainly was challenging, but I'm happy to hear that, Eve-chan.
 Aya: Listening to Eve-chan's story is giving me even more motivation~! I've got to practice even harder!
 Eve: Yes! Let us all do our best!
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -65,7 +65,7 @@ Eve: Yes! Let us all do our best!
 [Talent Agency - Hallway]
 
 Eve: (We have forty-five minutes... until we have to leave the agency. I cannot waste this precious practice time...!)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Rehearsal Studio]
@@ -79,7 +79,7 @@ Chisato: Fufu, it seems we were all thinking the same thing.
 Eve: We were...!
 Maya: Well then, shall we play the CiRCLE THANKS PARTY! song?
 Eve: Yes! Let us push ourselves to the limit!
-(Black cut)
+(Black transition)
 (Background change)
 
 

@@ -17,7 +17,7 @@ Tae: Let's go.
 Saya: Huh? Go? Go where...?
 Tae: I'm borrowing Saya for a bit.
 Saya: But I still need to help Dad get ready to open the bakery... O-Tae?! W-wait...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy -  Sports Field]
@@ -35,7 +35,7 @@ Tae: Ready?
 Tae: ...♪
 Saya: (... Wow. The morning air's being filled with the sound of her guitar...)
 Tae: Ah, look. The sun's coming up.
-(White cut)
+(White transition)
 Saya: It's... beautiful...
 Tae: It is, isn't it? Just look at how everything's being lit up and how sparkly and bright the light is.
 Tae: Ah...! I can feel it coming...!
@@ -45,7 +45,7 @@ Saya: (The only sound there is is the sound of her guitar. With nothing to hold 
 Saya: (... This is all so breathtaking.)
 Saya: (The school building and the trees by the gate I've seen a million times look so bright now...)
 Saya: (It's as if what's everyday for me is being melted away...)
-(White cut)
+(White transition)
 (Background change)
 Tae: ... Phew, how did that sound? It was a good phrase, wasn't it?
 Saya: Very. I've never heard music like it before. It was so free and sparkling brightly.

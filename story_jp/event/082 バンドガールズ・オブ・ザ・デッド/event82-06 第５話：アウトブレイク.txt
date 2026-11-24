@@ -14,7 +14,7 @@ event82-06 第５話: アウトブレイク
 彩: Ahhhhh！
 美咲 (ミッシェル): そんなバカな……！ り、りみ……とにかく、逃げよう！
 りみ: う、うんっ……！
-(Black cut)
+(Black transition)
 (Background change)
 
 [ショッピングモール]
@@ -25,7 +25,7 @@ event82-06 第５話: アウトブレイク
 美咲 (ミッシェル): 多分……ちょっと顔色悪すぎたけど……
 彩: Gaaaaa！
 美咲 (ミッシェル): き、来たっ！ えっと……あっちに逃げよう！
-(Black cut)
+(Black transition)
 (Background change)
 
 [ショッピングモール ゲームコーナー]
@@ -42,7 +42,7 @@ event82-06 第５話: アウトブレイク
 りみ: ……！　服がひっかかって……！
 彩: Ahhhh！
 美咲 (ミッシェル): りみ、こっち！！
-(Black cut)
+(Black transition)
 (Background change)
 
 [ショッピングモール フードコート]
@@ -56,7 +56,7 @@ event82-06 第５話: アウトブレイク
 美咲 (ミッシェル): 行った、かな……？
 彩: GyaAAAaaaarrr！
 りみ・美咲: わぁーーーっ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [ショッピングモール 雑貨店]
@@ -74,4 +74,4 @@ event82-06 第５話: アウトブレイク
 美咲 (ミッシェル): 無茶だよ……！
 彩: GWAAAAA！
 りみ: 彩先輩……ごめんなさいっ！
-(White cut)
+(White transition)

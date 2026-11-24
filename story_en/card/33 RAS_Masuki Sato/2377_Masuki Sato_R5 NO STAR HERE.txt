@@ -14,7 +14,7 @@ Reception Staff: Hello! Do you have your ticket?
 MASKING (Masuki): Oh, sorry. I'm Sato. Udagawa Tomoe from Afterglow invited me.
 Reception Staff: Sato... Yes, we've got you down! Please head on in!
 MASKING (Masuki): Thanks.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Live House - Stage]
@@ -25,7 +25,7 @@ MASKING (Masuki): (Afterglow's up first, right...? Oh, there they are!)
 Himari: Hello! We're Afterglow!
 Tomoe: We're gonna go all out from start to finish, so don't let it blow you away!
 Ran: All right, here we go. Our first song is-
-(Black cut)
+(Black transition)
 (Background change)
 MASKING (Masuki): (That was insane...! And Tomoe especially, she was totally fired up.)
 Tomoe: Hey, Masuki!
@@ -48,7 +48,7 @@ MASKING (Masuki): Nah, I'll pass today.
 MASKING (Masuki): Watching you play made me wanna go home and hit the drums.
 Tomoe: Ha ha, gotcha. Then I'll tell the rest of my band that Masuki was praising us. Let's talk more next time.
 MASKING (Masuki): Yeah, see ya!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]

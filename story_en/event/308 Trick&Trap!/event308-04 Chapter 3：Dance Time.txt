@@ -29,12 +29,12 @@ MASKING (Masuki): C'mon, you don't get it. The polite thing to do is go all out 
 Onboard announcement: -Attention all passengers. We will now begin "A Waltz with Halloween Monsters." Please join us.
 LOCK (Rokka): That's the show you mentioned, right, PAREO-san? Where's it happening?
 PAREO (Reona): Ah, about that-
-(Black cut)
+(Black transition)
 (Background change)
 MASKING (Masuki): ?! W-what was that?!
 LAYER (Rei): A blackout?
 Onboard announcement: -This is the captain's room! Passengers, can you hear me? Dammit... The ship's been taken over!
-(Black cut)
+(Black transition)
 (Background change)
 Onboard announcement: ...Those monsters are gonna eat you aaaaaaaall~~~!!!
 Monster: GYAAAAAAA!!!

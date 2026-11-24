@@ -16,13 +16,13 @@ Sayo: Ah, the one in the commercials. Why don't we have it for lunch today?
 Hina: Yay~! I had a feeling you'd say that... Ta-dah! That's why I already got some for us~!
 Sayo: Hina... Next time, I do hope you will ask me before making a purchase.
 Hina: Will do~! Alright, let's eat~!
-(Black cut)
+(Black transition)
 Hina: Mmm~, that was delicious! The limited-time fries were good too. I think I'm gonna buy them again~!
 Sayo: By the way, Hina. How did the matter we discussed before go?
 Hina: Huh? What are you talking about?
 Sayo: You mentioned that you were bothered by a Pastel＊Palettes song being sung by another group, remember?
 Hina: Ohh~! That thing!
-(Black cut)
+(Black transition)
 Hina: Yeah, so ViVidCanvas' "Hanamaru◎Andante" was really good~!
 Hina: Aya-chan's version makes me feel boppin', but ViVidCanvas' makes me feel tingly~♪
 Sayo: That does not tell me what the differences are.
@@ -51,7 +51,7 @@ Sayo: ... You most likely will not arrive at the same answer as me.
 Sayo: But regardless, any answer you do come up with on your own will be correct in its own way.
 Sayo: That is why I look forward to whatever answer you arrive at...
 Hina: Yeah! And until then, you'll just have to wait and see!
-(Black cut)
+(Black transition)
 (Background change)
 
 

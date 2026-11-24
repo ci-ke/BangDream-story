@@ -21,7 +21,7 @@ Tsugumi: Ah, I just remembered! My mom asked me to run some errands for her! I'l
 Ran, Moca, Himari & Tomoe: ...
 Moca: Her emotions seemed a little all over the place, didn't they~?
 Himari: They sure did... I wonder what's going on with her...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]
@@ -29,10 +29,10 @@ Himari: They sure did... I wonder what's going on with her...
 Tsugumi: Sigh...
 Tsugumi: (I ran away again...)
 Tsugumi: (I don't want to, but I can't stop thinking about... what Ran-chan said earlier...)
-(White cut)
+(White transition)
 (Background change)
 Ran: ... I think we'll end the band.
-(White cut)
+(White transition)
 (Background change)
 Tsugumi: (... Just the thought of it makes my heart start racing. I'm so... scared...)
 Tsugumi: (I wonder why Ran-chan is thinking about that...)
@@ -54,7 +54,7 @@ Saya: Huh? Wh-what's wrong? Why are you crying?
 Tsugumi: Ah, haha... I'm sorry, I'm sorry... I'm just...
 Saya: You don't need to apologize. You don't have to hold back the tears either.
 Tsugumi: Sob~...
-(Black cut)
+(Black transition)
 Tsugumi: Sniff... Sigh... Saya-chan, I'm really sorry for bursting into tears like that.
 Saya: It's okay. Are you feeling a little better now?
 Tsugumi: Yes... Thank you. I'm alright.
@@ -81,4 +81,4 @@ Tsugumi: ... I don't want to give up either.
 Saya: Good... I'm rooting for you. You'll be alright. I know you will.
 Tsugumi: Thank you... When you say I'm going to be alright, it's filled with so much kindness.
 Tsugumi: (I'll talk to Ran-chan. No matter what happens in the end, the first thing I need to do is face this.)
-(Black cut)
+(Black transition)

@@ -10,12 +10,12 @@ Lisa: Whew, what a day~.
 Hina: We somehow made it out of that crowd of people. I had no idea what was going on toward the end.
 Kokoro: Oh? Looks like they're doing something over there! I can see some shiny lights.
 Hina: You're right~. Why don't we go check it out?
-(Black cut)
+(Black transition)
 Lisa: A lantern festival?
 Kokoro: So you write a wish, attach it to a lantern, then you send it into the sky... Amazing! That sounds like a lot of fun!
 Lisa: Interesting~. That's pretty romantic. And it'd make for a nice breather. Let's try it out.
 Hina: Okay~. I'll go sign us up~.
-(Black cut)
+(Black transition)
 Misaki: A wish... A wish... Hmmm~... Did you come up with something, Aoba-san?
 Moca: Hmm...
 Misaki: ... Aoba-san?
@@ -61,7 +61,7 @@ Moca: You know it~.
 Kokoro: Just say the word!
 Lisa: Alrighty. We'll send them up on three! Ready~? One... Two...
 All: Three!
-(White cut)
+(White transition)
 Misaki: Wow... That's amazing. Look at all those lanterns floating through the air...
 Kokoro: It's very pretty!
 Hina: Yep! By the way, what did you guys write for your wish?
@@ -71,4 +71,4 @@ Hina: Aww~, c'mon~! What about you, Lisa-chi?
 Lisa: I didn't write a wish. I wrote a message to you all.
 Lisa: Thanks for such a fun day. We should all hang out again sometime!
 Kokoro: "Yeah! I'd love to, Lisa! Ohhh! I already can't wait!"
-(Black cut)
+(Black transition)

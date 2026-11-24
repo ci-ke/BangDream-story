@@ -24,7 +24,7 @@ Rimi: Th-thank you. I want this part to sound cool, so I've been practicing a lo
 Rinko: (Everyone... is doing so well... I need to do my part too... as the upperclassman...)
 Rinko: A-alright, then... I say we take it from the top... and then focus on any tricks parts as they come along...
 Arisa: Understood.
-(Black cut)
+(Black transition)
 Arisa: Phew... H-how was that?
 Rinko: G-good... The sound... come through nicely... It was a beautiful performance, in my opinion...
 Arisa: Sigh... That's a relief...
@@ -32,7 +32,7 @@ Rinko: However... there were some areas... that could use improvement... Try to 
 Arisa: Oh... O-okay... I know what you're referring to... Sorry...
 Rinko: Ah, there's no need... to apologize... Let's take it... one step at a time...
 Arisa: Alright...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Riverside]
@@ -56,7 +56,7 @@ Rinko: What I can gain... for playing...
 Sayo: Exactly. That is what is important for you... No, what is important for Roselia. If there is nothing to be gained, then we should put an end to these joint rehearsals.
 Lisa: Hold on, Sayo...
 Rinko: It's fine... I will... think things over...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]
@@ -117,7 +117,7 @@ Rinko: I... suppose you're right... Fufu... I can't... really see it, either...
 Arisa: Then again, it'd be just as weird if I ended up being like Kasumi.
 Rinko: Fufufu... Very true.
 Arisa: Hahaha. No doubt.
-(Black cut)
+(Black transition)
 
 [Joint Rehearsal]
 

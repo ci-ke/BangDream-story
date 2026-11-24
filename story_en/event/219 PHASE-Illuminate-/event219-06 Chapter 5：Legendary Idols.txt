@@ -10,7 +10,7 @@ Hina: Ahaha, you were the one who said we'd walk, but you're the most tired!
 Eve: I will carry you if you would like!
 Nao: ... Nah. As a grown woman, and your producer, I'll have to pass. Having a high school student carry me around would be bad for my image.
 Nao: Besides, look there. You can see it now.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Budokan - Stage]
@@ -52,10 +52,10 @@ Pastel＊Palettes: ...
 Nao: The audience is cheering like crazy.
 Nao: The spotlight is so hot it singes your skin.
 Nao: Now, it's time for you to take the stage.
-(White cut)
+(White transition)
 (Background change)
 Nao: ... Everyone, the whole world has been waiting for Pastel＊Palettes.
-(White cut)
+(White transition)
 (Background change)
 Aya: ...!
 Aya: Deep breath... Everyone in the arena section~! Can you see us~?!
@@ -91,5 +91,5 @@ Maya: You're right! We can do it! Because an idol's journey is one where they co
 Eve: We will do our best to conquer all!
 Aya: Everybody ready? TIS, here we come~! Pastel＊Palettes~!
 Chisato, Maya, Hina & Eve: Yeah~!
-(Black cut)
+(Black transition)
 (Background change)

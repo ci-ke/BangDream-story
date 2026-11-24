@@ -20,7 +20,7 @@ Tae: ?
 Arisa: Well, technically you’re my senpai at this job, so I figured it’d be better to use polite speech...
 Tae: You don’t have to worry about that. It actually feels kinda weird when you talk to me so formally.
 Arisa: R-Really? Okay, then I’ll just talk like I usually do.
-(Black cut)
+(Black transition)
 Tae: That’s about it for stocking and register work. Once you get used to it, just check around the store and restock anything that looks low from the back.
 Arisa: O-Okay!
 Arisa: ...Stocking... how to work the register... Ask O-Tae until I’ve got it down... Then after that...
@@ -48,13 +48,13 @@ Arisa: Don’t worry about me. I just handled the register, so I should be fine.
 Tae: You sure? Then I’ll leave you in charge for a bit.
 Arisa: Got it.
 Arisa: (...I just need to stay calm. Just like always... stay calm...)
-(Black cut)
+(Black transition)
 Tae: Boss, all done.
 Manager: Thanks so much! Seriously, I’m always so grateful for you, Tae-chan.
 Tae: ? Really? I feel like I’m just doing what I always do...
 Manager: Not just your work—you even brought a friend to help out. Ichigaya-san catches on fast and seems like a really sweet girl!
 Tae: Our Arisa’s got what it takes.
-(Black cut)
+(Black transition)
 Arisa: (...All right. I think I’ve got everything I’ve learned so far down.)
 Arisa: (Oh, there’s O-Tae. I guess the boss is done now?)
 Arisa: (Seeing O-Tae actually working... feels kind of unexpected.)
@@ -70,7 +70,7 @@ Tae: I’m sorry, but the guitar strings you’re looking for are currently sold
 Arisa: O-O-Tae...
 Tae: We’ll check our stock for you, so please wait just a moment. Arisa, could you take a look in the back?
 Arisa: G-Got it!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]

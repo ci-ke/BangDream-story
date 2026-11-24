@@ -31,7 +31,7 @@ Anime story
 千聖: だって、花音の顔にそう書いてあるもの
 花音: そ、そうなんだ……なんだか恥ずかしい……
 花音: じゃあ、ちょっとだけ……いいかな……？
-(Black cut)
+(Black transition)
 (Background change)
 
 [川沿いの道]
@@ -45,11 +45,11 @@ Anime story
 千聖: へえ……賑わっているわね
 花音: 何だろう……あ、ホットチョコレートだって！ ねえ、行ってみようよ！
 千聖: えっ、ちょっと、花音っ？
-(Black cut)
+(Black transition)
 花音: はい、千聖ちゃんの分だよ
 千聖: え、ええ……ありがとう
 花音: あっ、あのベンチが空いてるね。 あそこで飲もっか
-(White cut)
+(White transition)
 (Background change)
 花音: ……わ、千聖ちゃんっ。 ほら、座って見てもすごいよ
 千聖: ……きれいね
@@ -58,7 +58,7 @@ Anime story
 千聖: もう、急いで飲むから……
 花音: えへへ……ふー……ふー…………
 花音: …………
-(White cut)
+(White transition)
 (Background change)
 千聖: ……花音？　飲まないの？
 花音: あっ、ごめんね…… やっぱり、雲みたいだなあって

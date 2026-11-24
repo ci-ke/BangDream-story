@@ -9,7 +9,7 @@ The girls finally arrive at their destination. What kind of view awaits them whe
 Himari: Okay... Ready? No one's looked yet, right?
 Moca: I can't see a thing~.
 Himari: Alright, when I count to three, open your eyes! One... two... three!
-(Black cut)
+(Black transition)
 (Background change)
 Tomoe: ...!
 Tsugumi: This sunset... It's amazing...
@@ -61,4 +61,4 @@ Tomoe: Dunno. I suddenly got the urge to say that. Maybe it's because we've got 
 Himari: Yeah, another one for the books...! And speaking of, how about we take one final picture together?
 Moca: Uhm, but it's already dark out, so won't it be kinda pointless?
 Himari: Huh?! W-we just have to try...! Please, you guys~!
-(Black cut)
+(Black transition)

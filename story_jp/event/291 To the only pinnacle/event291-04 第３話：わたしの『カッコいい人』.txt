@@ -4,11 +4,10 @@ Afterglowのライブに来たあこと燐子。 そこにはあこの、『世�
 
 (Character: 宇田川あこ, 白金燐子)
 
-(Memory cut-in)
-
+(Flashback in)
 聖堕天使あこ姫: 今度のNFOのコラボイベント、一緒に行こう！ これまでオフで会ったことなかったし！
 RinRin: うん！(｀･ω･´)ゞ　 会えるの楽しみだねヽ(*゜∀゜*)ノ
-(Black cut)
+(Black transition)
 (Background change)
 燐子: （……って、思わず答えちゃったけど……）
 燐子: （ずっと、ネトゲで話してたとはいえ…… 初めての人と、こうして会うなんて……）
@@ -25,15 +24,14 @@ RinRin: うん！(｀･ω･´)ゞ　 会えるの楽しみだねヽ(*゜∀゜
 あこ: ？ どうしたの？
 燐子: な、なんでもないです…… ……ううん
 燐子: なんでもないよ…… ……あこちゃん……
-(White cut)
+(White transition)
 (Background change)
 燐子: （あの日、あこちゃんは…… ずっと一緒に遊んでた友達みたいに声をかけてくれた……）
 燐子: （まるで…… NFOで遊んでいた日々の続きみたいに……）
 燐子: （あこちゃんのおかげで、わたしたちは…… オンでもオフでも仲良しの、友達になれたんだよ……）
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-out)
+(Flashback out)
 
 [CiRCLE ステージ]
 
@@ -50,7 +48,7 @@ RinRin: うん！(｀･ω･´)ゞ　 会えるの楽しみだねヽ(*゜∀゜
 観客Ａ: かな～？ どのバンドも、いろいろあるんだろうねぇ
 あこ: ウルトラヴァイオレット、かぁ……
 燐子: あこちゃん……？
-(Black cut)
+(Black transition)
 (Background change)
 
 [帰り道]

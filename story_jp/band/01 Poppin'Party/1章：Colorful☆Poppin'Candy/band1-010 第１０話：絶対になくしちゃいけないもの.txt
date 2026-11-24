@@ -39,7 +39,7 @@ band1-010 第１０話: 絶対になくしちゃいけないもの
 たえ: ちゃんといい案が出れば問題ない
 沙綾: とにかく、頑張って考えないとね
 香澄: みんな、放課後に向けて頑張ろー！！
-(Black cut)
+(Black transition)
 (Background change)
 
 [放課後]
@@ -58,14 +58,14 @@ band1-010 第１０話: 絶対になくしちゃいけないもの
 沙綾: ふうー。どうにかならないものかな
 たえ: モヤモヤする。ギター弾こう
 香澄: なんかおたえのギター聴いてたら、歌いたくなってきちゃった！
-(White cut)
-(CG insert: card_normal_7)
+(White transition)
+(Illustration: card_normal_7)
 香澄: き、ら、き、ら
 沙綾: ひ、か、る
 りみ: お、そ、ら、の
 有咲: ……ほしよ
 たえ: いいね。私ももっと弾こうっと
-(White cut)
+(White transition)
 (Background change)
 有咲: ……ったく
 香澄: あはっ。みんなでキラキラ星♪

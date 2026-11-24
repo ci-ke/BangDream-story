@@ -37,7 +37,7 @@ Rana: What?
 Taki: Matcha parfait after practice... how about it?
 Rana: Hm. I'm going.
 Taki: ... Sigh. Seriously, I won't allow it again.
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG - Studio]
@@ -74,5 +74,5 @@ Taki: ...!
 Taki: Enough already. Get your guitar ready.
 Anon: Yeees.
 Soyo: ...
-(Black cut)
+(Black transition)
 (Background change)

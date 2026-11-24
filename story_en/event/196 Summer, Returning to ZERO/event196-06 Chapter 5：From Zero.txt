@@ -24,7 +24,7 @@ Chisato: ... Goodbye, Kanon.
 Kanon: ... Bye bye.
 Kanon: ...
 Kanon: ... Let's go. My last day of club...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Tea Room]
@@ -32,7 +32,7 @@ Kanon: ... Let's go. My last day of club...
 Eve: Alright, the tatami mats have been cleaned, so all that is left is the tea preparation tools...
 Eve: Oh! Matsubara-senpai!
 Kanon: Hi, Eve-chan.
-(Black cut)
+(Black transition)
 Eve: What do you think of the tea I prepared?
 Kanon: It was really good. I'm glad I got to drink your tea on my last day.
 Eve: That makes me very happy to hear, Matsubara-senpai!

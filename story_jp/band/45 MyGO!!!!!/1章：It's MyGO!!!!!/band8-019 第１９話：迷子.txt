@@ -26,7 +26,7 @@ band8-019 第１９話: 迷子
 愛音: と、燈ちゃん……？
 燈: ……来て！
 愛音: え……！？ ちょ、燈ちゃん……！？ どこ行くのっ……？
-(Black cut)
+(Black transition)
 (Background change)
 
 [水族館 館内]
@@ -87,5 +87,5 @@ band8-019 第１９話: 迷子
 愛音: じゃあさ～、一緒に進む？
 燈: え……？
 愛音: 迷子のままで、私たち
-(Black cut)
+(Black transition)
 (Background change)

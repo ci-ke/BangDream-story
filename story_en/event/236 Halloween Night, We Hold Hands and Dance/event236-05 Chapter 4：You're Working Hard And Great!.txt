@@ -24,7 +24,7 @@ Ako: But you're better than yesterday! Ako's with you, so you'll be definitely f
 Mika: Ako-senpai...
 Ako: Let's take a break after one more round of dancing, shall we? Ako's a little tired too. Right!
 Mika: Y-yes.
-(Black cut)
+(Black transition)
 Ako: One, two, three, four... Mika-chan, you're looking good!
 Ako: (You look a little tired so there are some questionable parts, but you're dancing without any noticeable mistakes. Mika-chan, you're really improving after all!)
 Ako: (Next is the turn you've always said you weren't good at, but you didn't make a single mistake today, so I'm sure you'll be fine!)
@@ -63,7 +63,7 @@ Himari: But if you don't try your best, nothing will happen! I'm sure Ako-chan's
 Ako: Hii-chan...
 Himari: ... Ako-chan, do you remember? when we participated in the downtown Halloween event together a long time ago.
 Ako: The downtown Halloween...?
-(White cut)
+(White transition)
 (Background change)
 
 [Park]
@@ -87,5 +87,5 @@ Ako: So Ako's going to practice dancing a lot, and go to Halloween!
 Himari: I also want to go to Halloween with you, Ako-chan!
 Himari: We'll definitely learn to dance well! It's our promise together!
 Ako: Yup!
-(White cut)
+(White transition)
 (Background change)

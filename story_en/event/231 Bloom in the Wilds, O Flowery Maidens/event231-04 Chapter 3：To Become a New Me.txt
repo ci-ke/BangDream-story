@@ -28,7 +28,7 @@ Hina: Huh, I had no idea you knew about the TIS~!
 LAYER (Rei): Of course I do. It's a very high-profile show in the industry, and besides, PAREO enthusiastically talks about Pastel＊Palettes all the time.
 LAYER (Rei): By the way, where's everyone else...? Is it just the two of you practicing today?
 Aya: Well... about that...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Restaurant]
@@ -72,5 +72,5 @@ Aya: Doing something for the first time ever, huh? I probably will have to do so
 Hina: Extreme, huh~...
 Hina & Aya: Hmm...
 LAYER (Rei): Um... How about...
-(Black cut)
+(Black transition)
 (Background change)

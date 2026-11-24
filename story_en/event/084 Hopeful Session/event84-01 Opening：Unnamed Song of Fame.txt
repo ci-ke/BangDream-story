@@ -10,7 +10,7 @@ Maya: Huhehe... I still can't believe I found such a great deal... Flea markets 
 Maya: I'm fairly certain this CD player was made twenty-five years ago. Depending on the shop, it could go for a really high price.
 Maya: It may seem like junk to some, but from what I can tell, it's in good condition. All I need to do is mess with the wiring a little... Uhm, just take off this cover and-
 Maya: Hm...? What's this...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day - After School]
@@ -30,7 +30,7 @@ Tsugumi: Who were you listening to? It must be a good song if you're getting so 
 Maya: Ah, well... Actually, I don't know the artist.
 Tsugumi: Huh? What do you mean?
 Maya: Well, you see...
-(Black cut)
+(Black transition)
 Maya: ... And that's what happened.
 Tsugumi: I see... So you bought a CD player at a flea market, and this CD just happened to be inside.
 Maya: Yes, exactly. And since there's nothing written on the CD, I don't think it's something available in stores.
@@ -55,7 +55,7 @@ Maya: Oh, that sounds good to me!
 Yukina: That works for me as well. I still have time before practice.
 Tsugumi: Okay. I just need to patrol a few more places. I'll be back soon!
 Maya: Sounds good!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hazawa Coffee]

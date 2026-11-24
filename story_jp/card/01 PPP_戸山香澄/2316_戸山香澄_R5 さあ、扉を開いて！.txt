@@ -67,17 +67,13 @@ Gacha phrase: 楽しみだね、キティちゃん！
 キティ: ええ！　たくさんの人に声をかけたり ピクニックでもみんなと仲良くしてたでしょう
 キティ: 香澄ちゃんもみんなもとっても楽しそうで。 きっとみんな、素敵なお友だちなのね
 香澄: うん！ バンドのおかげで出会えたんだよ！
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 園児A: ――あっ！ バッグにつけてるぬいぐるみ、キティちゃんだ！
 園児B: かわいい～！ あたしもキティちゃんすきなんだ！
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 香澄: ……あの頃は、キティちゃんのおかげでたくさんの 友達ができたんだ
 香澄: それで今は代わりに、 このギターがいろんな仲間と出会わせてくれたんだよ

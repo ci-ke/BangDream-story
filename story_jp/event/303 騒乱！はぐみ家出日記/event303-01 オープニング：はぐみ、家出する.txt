@@ -5,7 +5,7 @@ event303-01 オープニング: はぐみ、家出する
 (Character: 弦巻こころ, 瀬田薫, 北沢はぐみ, 松原花音, ミッシェル)
 
 はぐみ: とーちゃんの…… バカー！！！！！
-(Black cut)
+(Black transition)
 (Background change)
 
 [弦巻家]
@@ -52,12 +52,12 @@ event303-01 オープニング: はぐみ、家出する
 こころ: ええ、そうね！ はぐみは一人暮らしがしたいのよね！
 こころ: なら、うちの中で一人暮らしすればいいのよ！
 はぐみ: こころんの家の中で一人暮らし……？ それって、どういうこと……？
-(Black cut)
+(Black transition)
 (Background change)
 
 [数時間後]
 
-(White cut)
+(White transition)
 (Background change)
 こころ: はぐみ、あっちも見てみましょう！
 はぐみ: うん！ こころん、待ってー！

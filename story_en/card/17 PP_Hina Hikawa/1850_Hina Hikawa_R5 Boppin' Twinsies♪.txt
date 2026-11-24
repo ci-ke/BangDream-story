@@ -45,7 +45,7 @@ Sayo: That's not- I am only explaining the most efficient way to spend our time.
 Hina: Same thing~!
 Hina: But in that case, let's go look at clothing first! Come on, Sis. Hurry up!
 Sayo: Ah- Wait, Hina...! You don't need to pull me so-
-(Black cut)
+(Black transition)
 
 [Shopping Mall - Clothing Shop]
 
@@ -68,7 +68,7 @@ Hina: A sub-theme, huh~? ... Like, "clothes you could wear to a café"?
 Sayo: Yes. Alright, how about we look a little more... What do you think of this?
 Hina: Wow, what a cute cardigan! I'm getting this~!
 Sayo: This is going to take some time...
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -86,7 +86,7 @@ Hina: But before that, let's look at the back! I saw one of the workers setting 
 Sayo: You did? But we wouldn't want to get in the way-
 Hina: Okay, then I'll go ask if we can take a look!
 Sayo: Ah, wait, Hina...! Gosh...!
-(Black cut)
+(Black transition)
 Hina: Excuse me! Is it okay if we take a look at these clothes here too?
 Clerk: Ah, welcome! Please, do!
 Clerk: Just excuse me while I finish unpacking the stock. It was supposed to arrive last night, but something went wrong, so it only just arrived now.
@@ -107,9 +107,9 @@ Hina: Twin looks! Let's get them!
 Sayo: Like I said, we're not here to buy for me-
 Hina: It's fine, it's fine! Excuse me, could we please try these on?
 Sayo: Ugh. You really are persistent...
-(Black cut)
+(Black transition)
 Hina: Okay, reveal on "go"! Ready, go...!
-(White cut)
+(White transition)
 (Background change)
 Hina: I knew it! You look so cute~! It's perfect for you!
 Sayo: Th-thank you... But, more importantly, what about you?
@@ -118,7 +118,7 @@ Hina: Anyway, come closer! I'll take a photo to send to Pastel＊Palettes~!
 Sayo: W-wait... We haven't even bought them. Wouldn't taking a photo now be rude to the staff?
 Hina: We're definitely buying these, so it's fine! They're giving us the thumbs up, anyway!
 Hina: Here, look at the camera! Cheese~!
-(White cut)
+(White transition)
 Hina: Yep, perfect! What next~? ... Hey, hey! Can we wear these clothes now?
 Sayo: Hina, you're getting ahead of-
 Hina: You wanted me to enjoy today to the fullest, didn't you? Well I want the same for you, too!
@@ -129,7 +129,7 @@ Hina: Woohoo~! I love you, Sis!
 Clerk: Fufu... Alright then, let me just remove the tags. I will put the clothes you were wearing into a bag.
 Sayo: Thank you for that.
 Hina: Ehehe, twinsies with you♪ Twinsies with you♪
-(Black cut)
+(Black transition)
 (Background change)
 
 [Later That Night]
@@ -151,5 +151,5 @@ Sayo: ... Sure.
 Hina: Ehehe. I have one suggestion though... Why don't we sleep together tonight, after all?
 Sayo: No. We have to get up early tomorrow, so go back and sleep in your own room.
 Hina: What~? But it'll be fine! Just for tonight~! Come on, pleeease!
-(Black cut)
+(Black transition)
 (Background change)

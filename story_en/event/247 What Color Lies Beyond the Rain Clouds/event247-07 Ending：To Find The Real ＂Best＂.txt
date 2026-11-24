@@ -9,30 +9,22 @@ The discussion about Afterglow begins. First to speak is Tomoe...
 Ran: It's about time for the studio, huh? ... I'll get ready.
 Ran: (I have to tell them all properly...)
 Ran: ("I don't want to see our Afterglow fade away" The true feelings that were hidden behind such a nice-looking reason--)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Himari: Ran, you want to leave the band because you want to focus more on flower arrangement, right?
 Himari: I think that's a great determination.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Ran: （Himari, that's not true. I'm just not confident that I can manage both the band and flower arrangement.)
 Ran: （Tomoe's words made me realize that --.)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Tomoe: Don't say you can't have it both ways on your own! Don't assume the future we'll see...!
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Ran: (I want to become a flower arrangement artist. I've been more focused on flower arrangement than ever before.)
 Ran: (That made it harder for me to spend time on the band...and I got scared.)
@@ -42,7 +34,7 @@ Ran: (I just turned my eyes away from my own weakness. And I tried to apply that
 Ran: ... I have to apologize.
 Ran: （I want to take care of Afterglow. --That feeling will never change.)
 Ran: （Right now, the only choice I have is to disband... to be the best and the strongest until the end.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Studio]
@@ -111,5 +103,5 @@ Ran: Let's do it. I want to sing as much as I can. After that, let's find our "b
 Ran: I don't know what will happen next... to become the new best and strongest Afterglow.
 Ran: Let's prove it at GBT.
 Tomoe, Himari, Moca & Tsugumi: Yeah.
-(White cut)
+(White transition)
 (Background change)

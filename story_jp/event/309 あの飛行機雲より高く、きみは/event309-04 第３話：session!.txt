@@ -52,5 +52,5 @@ event309-04 第３話: session!
 たえ: ……あれ、りみ？
 たえ: おーい、りみー。 これから一緒に帰……
 たえ: ……？　 どこに行くんだろう……？
-(Black cut)
+(Black transition)
 (Background change)

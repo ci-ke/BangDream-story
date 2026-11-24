@@ -21,7 +21,7 @@ LAYER (Rei): Oh, but... you're letting me use Galaxy. I'd feel bad.
 MASKING (Masuki): Don't worry about it. I play the drums here all the time when nobody else is usin' the place.
 MASKING (Masuki): Let's go. I know a nice, relaxin' café nearby.
 LAYER (Rei): Ah! Wait for me!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hazawa Coffee]

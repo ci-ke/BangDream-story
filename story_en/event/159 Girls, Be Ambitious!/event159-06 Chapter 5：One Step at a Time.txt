@@ -15,7 +15,7 @@ Tsukushi: ... Sigh.
 Tsugumi: Tsukushi-chan, do you have time to talk a little after this?
 Tsukushi: Yes, that's not a problem...
 Tsugumi: Thank goodness. In that case, how about we clean up quickly?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hazawa Coffee - Kitchen]
@@ -42,7 +42,7 @@ Tsugumi: So I think it's cool that you make sure to believe in yourself.
 Tsukushi: Th-thank you very much. You're right... I do want to believe in myself.
 Tsukushi: I want to be someone that shines as they proudly state what they can do.
 Tsugumi: What do you mean?
-(White cut)
+(White transition)
 (Background change)
 Tsukushi: I'm surrounded by nothing but amazing people. Everyone is just so sparkly and has some skill that they can take pride in.
 Tsukushi: The sight of them is just so cool... So that's why I push myself.
@@ -50,7 +50,7 @@ Tsugumi: I know how you feel~. I'm surrounded by amazing people too.
 Tsugumi: I'm always so desperate to keep up with them.
 Tsukushi: Really? ... That's kind of unexpected. I thought that you always managed things with ease.
 Tsugumi: Not at all~. There are times where I push myself too much and end up failing.
-(White cut)
+(White transition)
 (Background change)
 Tsugumi: But once I started thinking about what that I can and can't do right now, I feel like I've gotten closer to the me I want to be. I've still got a ways to go though.
 Tsukushi: What do you mean...?

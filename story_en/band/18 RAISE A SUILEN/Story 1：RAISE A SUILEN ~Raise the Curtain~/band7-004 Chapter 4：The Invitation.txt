@@ -7,10 +7,10 @@ Rokka has been invited to RAS's one-man concert. Chu², the MC, shares some impo
 [Asahi Bathhouse]
 
 LOCK (Rokka): Sigh~...
-(White cut)
+(White transition)
 (Background change)
 Kasumi: Join us as we aim for the Budokan, LOCK!
-(White cut)
+(White transition)
 (Background change)
 LOCK (Rokka): (Poppin'Party is so nice... I really do love them...)
 LOCK (Rokka): (When will I find my own band...?)
@@ -26,7 +26,7 @@ LOCK (Rokka): Huh? An invitation...?
 PAREO (Reona): We wish to show you a brand new stage. Poppin'Party will be there too, so we hope to see you there♪
 PAREO (Reona): Now then, if you'll excuse me.
 LOCK (Rokka): What's this invitation for...? A RAS solo concert?
-(Black cut)
+(Black transition)
 (Background change)
 
 [dub - Lobby]
@@ -45,7 +45,7 @@ Kasumi: Wow~, LOCK's here~!
 LOCK (Rokka): Tae-senpai helped me just as I was getting lost in the crowd. I wasn't sure about coming to this event, but I was invited, so...
 Kasumi & Arisa: You too?
 Yukina: That girl... What is she thinking...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [dub - Stage]
@@ -59,8 +59,8 @@ LOCK (Rokka): It really was incredible...
 LOCK (Rokka): Masuki-san is the daughter of the owner of Galaxy. She's been attending the private school Shirayuki Academy since she was in kindergarten.
 Arisa: Huh?! Shirayuki?! Isn't that a super fancy all-girls' school?!
 Kasumi: Ah, check out the stage! CHU² is coming out! It looks like she has something to say...!
-(White cut)
-(CG insert: card_normal_967)
+(White transition)
+(Illustration: card_normal_967)
 CHU²: Hello, everyone! I have some sweet news for you before the encore!
 CHU²: My band, RAISE A SUILEN will be participating in the BanG Dream! Girls Band Challenge!
 CHU²: And more importantly... At the Girls Band Challenge, we will take on Roselia...

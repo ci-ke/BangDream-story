@@ -26,14 +26,14 @@ Rinko: Ako-chan... I believe in you...
 Ako: Yeah! Leave it to me, Rin-rin! I'll definitely get the right door, just you watch!
 Ako: Hoo~... Haa~...
 Ako: Awaken, Dark Abyssal Eye that slumbers within... The time has come, unleash your gaze and reveal unto me the truth, so that... uh... something something... Big bang... Gimme the right door~!!
-(Black cut)
+(Black transition)
 (Background change)
 Ako: (Sis, lend me your power...!!)
 Ako: ...!
-(White cut)
+(White transition)
 (Background change)
 Ako: There! It's this one! Soi-yaaa!
-(White cut)
+(White transition)
 (Background change)
 
 [Mansion - Reception Room]
@@ -64,7 +64,7 @@ Lisa: Okay!
 Yukina: Um, Lisa? What should I do?
 Lisa: Well... How about you check the table?
 Yukina: Understood.
-(Black cut)
+(Black transition)
 
 [5 Minutes Later]
 
@@ -82,4 +82,4 @@ Yukina: This tableware...? It doesn't seem particularly out of the ordinary... O
 Lisa: What!? What is it, Yukina!?
 Yukina: The tableware... It's all... cracked.
 All: ...!
-(Black cut)
+(Black transition)

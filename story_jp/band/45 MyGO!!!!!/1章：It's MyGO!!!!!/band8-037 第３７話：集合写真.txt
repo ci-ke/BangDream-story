@@ -18,7 +18,7 @@ band8-037 第３７話: 集合写真
 楽奈: お蕎麦。 コンビニで買ってきた
 愛音: 今からもうごはん！？
 そよ: ……何やってるの？ 新曲作るんだよね？
-(Black cut)
+(Black transition)
 (Background change)
 
 [数時間後]
@@ -55,12 +55,12 @@ band8-037 第３７話: 集合写真
 立希: は……？　勝手に作ったの？
 愛音: いいからいいから！ 早く並んで！　そよりんも早く！
 そよ: ……そよりんじゃないし
-(Black cut)
+(Black transition)
 (Background change)
 
 [長崎家 バルコニー]
 
-(White cut)
+(White transition)
 燈: う……目、つぶった……
 愛音: どれどれ～……やばっ、何これ？ ちゃんとキメてるの私だけじゃん！
 燈: あ……楽奈ちゃんの目、光ってる……
@@ -75,5 +75,5 @@ band8-037 第３７話: 集合写真
 そよ: 立希ちゃん……
 立希: ……それだけ
 そよ: …………
-(Black cut)
+(Black transition)
 (Background change)

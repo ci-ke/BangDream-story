@@ -34,7 +34,7 @@ event328-03 第２話: 充実感の陰に
 ひまり: それじゃあ、たぬき屋に出発～！
 モカ: お～っ
 蘭: もう、みんなは元気すぎ
-(Black cut)
+(Black transition)
 (Background change)
 
 [たぬき屋]

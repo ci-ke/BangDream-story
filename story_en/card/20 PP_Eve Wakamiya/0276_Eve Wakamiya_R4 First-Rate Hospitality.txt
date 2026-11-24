@@ -33,7 +33,7 @@ Lisa: We're not going to sever anything. C'mon, hold the knife like this. Use yo
 Eve: O-okay. A claw... like this?
 Lisa: Yeah, now remove the stem and cut the cucumber in half. After that slice each half longways. Be careful not to make it too thin.
 Eve: I-I understand! I'll do my best!
-(Black cut)
+(Black transition)
 Eve: ... Phew. Lisa-san, I've finished the preparations!
 Lisa: Nice, that does it for the ingredients. Now, the rice... yeah, seems just right. We have the nori, too. Good job, you're ready to roll some sushi now.
 Eve: Yes! I'm glad we could get it done!
@@ -41,7 +41,7 @@ Eve: Next is the miso soup. I've prepared tofu, wakame, and deep-fried tofu piec
 Lisa: This should be too hard. All we have to do is prepare the ingredients and boil everything.
 Lisa: Well, let's cut everything up like we did with the other vegetables.
 Eve: Sure!
-(Black cut)
+(Black transition)
 Eve: ... Okay. All that is left is to add the miso to the water once it boils, right?
 Lisa: Yeah, at this point there's nothing else to worry about.
 Eve: I was only able to do all this because of the advice you gave me, Lisa-san!
@@ -79,7 +79,7 @@ Eve: Oh? {{userName}}-san, hello. Are you taking a break?
 Eve: I just finished my part-time job!
 Eve: Do you mind if I join you?
 Eve: Thank you! I'll go get something for us!
-(Black cut)
+(Black transition)
 Eve: Thanks for waiting, here's your coffee!
 Eve: Speaking of coffee, the people in Finland drink so much of it.
 Eve: Everyone drinks coffee at home and when they're at work.

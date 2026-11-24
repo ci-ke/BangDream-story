@@ -62,7 +62,7 @@ Aya: Ah, and the photos too! Nothing's changed. The live show is still what matt
 Eve: It's okay! I can really feel your spirit, Aya-san!
 Maya: Me too... Tomorrow, I'll give the best performance I can and do my best to help push Hina-san forward!
 Hina: You guys... thanks!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Later That Night]
@@ -70,20 +70,16 @@ Hina: You guys... thanks!
 Sayo: Um... my pick case, and... I have my spare strings too.
 Sayo: (All right, that's everything. Now all that's left is getting onstage tomorrow...)
 Sayo: ...
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Hina: Well, I figured you'd say you were in... but I wanted to hear it from you, Sis~!
-(Black cut)
+(Black transition)
 (Background change)
 Hina: Hey, Sis, what'd you think after listening to my sound today?
 Hina: I just want to hear it in your own words!
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 Sayo: ...You're right.
 Sayo: (I decided to stop overthinking my relationship with Hina. But there is something I need to tell her.)
 Sayo: (Everything about me up to now... everything about you. Us...)

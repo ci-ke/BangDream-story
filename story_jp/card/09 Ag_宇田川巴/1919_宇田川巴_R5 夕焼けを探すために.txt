@@ -49,18 +49,14 @@ Gacha phrase: アタシたち、今まで いろんな空を見てきたよな
 巴: そして…… アタシたちなりの答えも絶対に見つける
 モカ: 眩しく輝いて見えてた、特別な空を見失わないために？
 巴: あー、そんなこと言ったな
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 巴: 空には、晴れの日も雨の日も曇りの日も風が強い日もあって…… 夕焼けもその中の１つの空なんだ
 巴: だから、あんなに特別で 眩しく輝いて見えてたってことにようやく気づいたよ
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 巴: けど、今はちょっと違うかな
 モカ: ？　どういうこと？
 巴: たしかに夕焼けはたくさんある空の１つだ
@@ -77,7 +73,7 @@ Gacha phrase: アタシたち、今まで いろんな空を見てきたよな
 モカ: この前断ったんだから、今日は付き合ってよ～
 巴: あはは、ったく仕方ないな～。 よーし、行くか！
 モカ: やった～。トモちん、カッコいい～
-(White cut)
+(White transition)
 (Background change)
 
 

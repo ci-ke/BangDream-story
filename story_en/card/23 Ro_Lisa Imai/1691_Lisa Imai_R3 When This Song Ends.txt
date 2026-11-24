@@ -37,7 +37,7 @@ Ako: Ooh, ooh! I wanna eat this first! The king-sized Matcha, Strawberry, Chocol
 Yukina: I can't imagine how that would taste...
 Rinko: How many people... is the king size meant for...?
 Lisa: Umm~... Ah, it says it serves five people exactly! Alrighty~, let's order this♪ Excuse me!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall - Arcade]
@@ -68,14 +68,14 @@ Sayo: Yes, as do I...
 Lisa: Okay~! Then let's take it before you all change your minds! C'mon, c'mon. Everybody get in the photo space!
 Sayo: Whoa! Imai-san, I understand, so please do not push me like that...!
 Lisa: No way~! It'd be a problem if you had a change of heart because I was taking my sweet time!
-(Black cut)
+(Black transition)
 (Background change)
 Yukina: This space is fairly cramped. Where am I supposed to stand?
 Ako: Hey, Lisa-nee. Which photo mode should we use~?
 Sayo: Um... It would seem that a countdown has started...
 Lisa: What? You're kidding me! You guys, make a pose! Hurry, hurry!
 Lisa: C'mon, here it comes! Three, two, one...!
-(White cut)
+(White transition)
 
 
 <Echoing Voices Where It Started>

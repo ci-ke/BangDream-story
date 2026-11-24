@@ -15,7 +15,7 @@ Chisato: If that happens, I'll just subtly jump in and help her get back on trac
 Chisato: ... Okay. With this, we should be alright no matter what happens.
 Chisato: Oh, right. It looks like it's going to be really hot again tomorrow. I'll bring some folding fans. And some bandages in case the geta straps hurt our feet...
 Chisato: Fufu. How unlike me it is to be this excited.
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Day Of Filming]
@@ -43,7 +43,7 @@ Eve: Yes! We will be careful!
 Maya: Chisato-san, you're always so helpful.
 Aya: Yeah, I always feel better when you're around~.
 Chisato: Let's do a good job today.
-(Black cut)
+(Black transition)
 
 [The Start Of Filming]
 
@@ -70,5 +70,5 @@ Head Organizer: Yes! I'll start with our main attraction...
 Maya: (Wow, the interview is back on script...!)
 Hina: (Whoa! Nice job, Aya-chan!)
 Chisato: (I can't believe Aya-chan was able to handle that so smoothly...)
-(Black cut)
+(Black transition)
 (Background change)

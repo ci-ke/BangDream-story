@@ -12,7 +12,7 @@ Arisa: Ran-chan, this is no time to be saying stuff like that! Kasumi and the ot
 Ran: You're right, sorry. Now's not the time to be embarrassed.
 Arisa: Alright, got the float! Let’s go, Ran-chan!
 Ran: Yeah...!
-(Black cut)
+(Black transition)
 (Background change)
 Ran: How’s it going, Arisa? Is the float inflating?
 Arisa: We’re at about 30% now!
@@ -26,16 +26,16 @@ Arisa: Nngh... ngh... Okay, yeah... this is... definitely tough...!
 Ran: You can do it, Arisa! Time to put all that band and student council stamina to work!
 Arisa: Ugh... I know...!
 Arisa: Kasumi and the others... they’re counting on us...!
-(Black cut)
+(Black transition)
 Ran: Alright... this should be enough...
 Arisa: I’m wiped... but let’s go, Ran-chan! Time to save those three!
 Ran: Yeah...!
-(White cut)
+(White transition)
 (Background change)
 Ran & Arisa: Uwoooooaaaahhhhhh!!!
 Arisa: Everyone... we’re coming...!
 Ran: Himari... please be safe...!
-(White cut)
+(White transition)
 (Background change)
 
 [Remote Island]
@@ -57,7 +57,7 @@ Ran: So we thought we had to rush over and save you...!
 Himari: ...? Our float’s right here though?
 Ran & Arisa: Huh...?
 Ran & Arisa: Ehhhhh~~~!?
-(Black cut)
+(Black transition)
 Himari: ...So you thought we were stuck and couldn’t get back, and came all the way here to rescue us!?
 Ran: ...Well, yeah. Pretty much...
 Kasumi: Arisa~! Sorry for worrying you~!

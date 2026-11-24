@@ -15,16 +15,12 @@ Nanami: That's right. The four of us don't get together like this often, but it'
 PAREO (Reona): No, no, you all have come today because I asked you to, so please let me thank you properly!
 Arisa: You really gave me a shock, though. I was just leaving school when I saw you standing at the front gate holding a box of sweets...
 Nanami: Ahaha, the same sort of thing happened to me too~.
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 PAREO (Reona): I know it is extremely forward of me to ask this of you, but I absolutely must take a picture with Hina-chan! Please help me!
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Nanami: ... Is what you said.
 Arisa: You just kept going on and on about it. I didn't know what to do, and people nearby were starting to stare...
@@ -45,13 +41,13 @@ Arisa: Are you really a third-year junior high school student..?
 Rinko: Huh...? PAREO-san, you're still... in junior high school...?
 PAREO (Reona): Yes! I still have much to learn, but I hope you will lend me your strength today!
 Arisa & Nanami & Rinko: You're so responsible...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Escape Room]
 
 Staff: I've confirmed your tickets for the four o'clock game session. You're the third group to arrive, so please enter through this gate and wait to begin.
-(Black cut)
+(Black transition)
 (Background change)
 Arisa: Whoa...! I heard the area was big, but this is about the size of a gym. The spaceship-looking set is so well made.
 Nanami: Since it's an escape room game, I thought we'd be playing in a much smaller space.
@@ -59,10 +55,10 @@ Rinko: There are other players a little further apart from us...
 PAREO (Reona): It seems like each game can have three groups of players, so that makes twelve people including us.
 Nanami: I see. So, out of the three groups, the first group to win gets to take a picture with Hina-senpai, right?
 PAREO (Reona): That is right!
-(Black cut)
+(Black transition)
 (Background change)
 ???: ... Can anyone hear me? Am I getting through...? If you can hear me, please respond...
-(Black cut)
+(Black transition)
 (Background change)
 PAREO (Reona): Huh? Is this voice Hina-chan?! Wh-where could it be coming from...?!
 Rinko: Ah... Isn't it coming from that monitor on the wall...?
@@ -91,5 +87,5 @@ Arisa: Explode? She sure dropped that scary little tidbit on us out of nowhere.
 Nanami: It won't really explode, though, right~?
 Rinko: I-I think we'll be okay... Probably...
 Hina: Ah...! I think my signal is about to fade out...! Everyone, I'm begging you, please save me...!
-(Black cut)
+(Black transition)
 (Background change)

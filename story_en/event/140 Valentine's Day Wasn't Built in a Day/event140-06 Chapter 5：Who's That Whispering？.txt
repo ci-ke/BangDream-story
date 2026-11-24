@@ -18,7 +18,7 @@ Rimi: (What on earth should I do...?)
 Rimi?: I think you should eat it.
 Rimi: Huh?
 Rimi?: You held off for this long. It's your reward.
-(Black cut)
+(Black transition)
 (Background change)
 Rimi: Who are you...?
 Another Rimi: I'm you. Another version of me.
@@ -35,18 +35,14 @@ Rimi: Err... So that I can eat the ultimate chocolate...
 Yuri?: Exactly. But not just by yourself, right? The others are here too.
 Yuri?: You made it this far in order to eat the ultimate chocolate together with everyone.
 Rimi: ... Ah.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Tae: It's difficult giving up candy, but anything can be fun if we do it together.
 Tae: I love looking back and talking about all the interesting stuff we've done!
 Tae: I'm sure tomorrow's Valentine's Day party will be another event we'll reminisce about someday with smiles on our faces.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Rimi: That's right. I feel the same way...
 Another Rimi: What's the matter? Come on, let's go and eat that chocolate soft-serve cornet.
@@ -57,7 +53,7 @@ Yuri?: Well done, Rimi.
 Rimi: Sis... Thank you.
 Yuri?: Now, everyone's calling for you. Hurry back to them.
 Rimi: What do you mean~?
-(White cut)
+(White transition)
 (Background change)
 ???: ...!
 Rimi: Oh? Where am I...?

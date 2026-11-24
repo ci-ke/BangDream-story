@@ -25,7 +25,7 @@ event348-07 エンディング: 最強のファイブマンセル
 パレオ (令王那): あら？
 レイヤ (レイ): ふふ…… 行こう、ロック
 ロック (六花): はいっ！
-(Black cut)
+(Black transition)
 (Background change)
 レイヤ (レイ): すぅ、すぅ……
 レイヤ (レイ): ん……
@@ -49,8 +49,8 @@ event348-07 エンディング: 最強のファイブマンセル
 レイヤ (レイ): ……！
 レイヤ (レイ): ふふ……本当に、ロックにはかなわないなあ……
 レイヤ (レイ): 待ってるよ。 私も走り続けながらだけど……ちゃんと待ってる
-(White cut)
+(White transition)
 (Background change)
 レイヤ (レイ): ありがとう、ロック――
-(White cut)
+(White transition)
 (Background change)

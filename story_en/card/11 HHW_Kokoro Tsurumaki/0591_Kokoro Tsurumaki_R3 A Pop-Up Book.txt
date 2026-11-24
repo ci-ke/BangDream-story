@@ -17,7 +17,7 @@ Kokoro: I want to go to the mall and do some shopping, silly!
 Misaki: That's fine and all, but... What does that have to do with me? Why am I here?
 Kokoro: Forget about that! Come on, let's go! If we don't hurry, the shops might close!
 Misaki: Ah, okay, okay. You don't have to rush. None of the stores are going to close this early.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall]

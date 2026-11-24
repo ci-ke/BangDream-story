@@ -12,7 +12,7 @@ Gacha phrase: That’s gonna be insanely fun!
 MASKING (Masuki): Agh~~, I'm starving~!
 LOCK (Rokka): It's almost lunchtime. CHU²-san said today’s practice would be a long one, so I thought I’d grab something for everyone.
 MASKING (Masuki): Oh, nice! Let’s grab some bread or something.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yamabuki Bakery]

@@ -7,7 +7,7 @@ Hina enters Sayo's room to ask about her Christmas Eve plans.
 Sayo: ... I have finally learned to like the sounds that I create.
 Sayo: Although I have lost many things over the course of my long detour, some things have remained firmly in my grasp.
 Sayo: Using the sensation of what is in my hand as my guide, I continue moving forward with diligence and dedication...
-(White cut)
+(White transition)
 (Background change)
 
 [Hikawa Residence - Sayo's Room]
@@ -19,7 +19,7 @@ Sayo: ...! W-wait. My... room is in a bit of a mess right now...!
 Hina's Voice: Aww. But it's still cleaner than mine, right?
 Sayo: A-anyway, just give me a moment, okay?
 Hina's Voice: Fine~... Ah, okay, you have thirty seconds! Then I'm coming in~.
-(Black cut)
+(Black transition)
 Hina's Voice: ... Twenty-nine~, thirty~!
 Hina: Can I come in now~?
 Sayo: Y-yes.

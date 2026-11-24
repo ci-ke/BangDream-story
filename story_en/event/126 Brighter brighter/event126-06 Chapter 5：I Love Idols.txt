@@ -15,7 +15,7 @@ Hina: Alright, where should we start? Since we've got the chance, want to show t
 Maya: Ooh, sounds good! We've got it finished to a good point, so I'm all for it!
 Chisato: Well then, let's do that. Is everyone ready?
 Maya: ... Okay, let's go!
-(Black cut)
+(Black transition)
 Hina: Mmm! This song is definitely boppin'♪ I can't wait to perform it at the show!
 Maya: Yeah, me either! ... So, now that you've seen one of our songs, what did you all think?
 Trainee A: Umm... Was the song just now your new song?
@@ -56,7 +56,7 @@ Aya: I thought so! You dreamed of being idols and did your best to practice the 
 Aya: It's because you like them that you were able to get this far without giving up. Those feelings are connected to having fun, so you'll definitely be okay!
 Aya: The moment when you stand on stage, illuminated by the spotlight... That's when your new dream will begin!
 Trainee B: ...! Okay, we'll try our best!
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Hours Later]

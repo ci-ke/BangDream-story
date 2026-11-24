@@ -10,17 +10,13 @@ event348-02 第１話: 手放したもの
 ロック (六花): って、もうこんな時間！？ 学校の宿題もしんと……！
 ロック (六花): はぁ～……
 ロック (六花): （――シンガポールライブは上手くいった。 きっと、今のRASはちゃんとまとまってる）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 ロック (六花): （まとまってる、でいいんだっけ……）
 ロック (六花): ん……？　あ、パト！
@@ -30,12 +26,12 @@ event348-02 第１話: 手放したもの
 トリコ: シンガポールライブお疲れ様～
 ロック (六花): みんなおる！ ライブ、観てくれたんや
 パト: うん。それで～……じゃーん！
-(Black cut)
+(Black transition)
 (Background change)
 ロック (六花): うそ、スタジオや！
 パト: あはは、ロックの演奏聴いてたら久しぶりに みんなで楽器触りたくなっちゃって
 トリコ: RASのコピーもしたけど、難しいね～
-(Black cut)
+(Black transition)
 (Background change)
 ロック (六花): えー！　そんなん呼んでよー！
 パト: ダメダメ、今のロックの演奏に追いつけるわけないもん！
@@ -44,20 +40,16 @@ event348-02 第１話: 手放したもの
 ロック (六花): も～、やめてよ～！
 一同: あははははっ
 ロック (六花): ……
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 六花: ねえ、週末はバンド練――
 パト: ねー、みんな受験対策ってもうしてる？
 トリコ: 私塾行き始めた～
 ベリー: え～！　私も行こうかな～
 六花: …………
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 パト: ――ロック？　お～い
 ロック (六花): あっ！　ごめん、ぼーっとしてまって
@@ -70,20 +62,16 @@ event348-02 第１話: 手放したもの
 ロック (六花): （懐かしいな、みんなとバンドやってた頃…… ただ音を合わせるだけで楽しくて…… そんな日がずっと続くと思ってた）
 ロック (六花): （でも……）
 ロック (六花): （バンドを続けるのって、どうして難しいんだろう）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 マキ: でも、ミラドリは解散しようと思う
 マキ: フラジャム楽しかったよ。  ミラドリのサポートありがとね
 ロック (六花): こちらこそ、ありがとうございますっ……！
 ロック (六花): 私、これからもたくさん練習して、練習して、  もっといいギタリストになって、  やりたい音楽、全部やります……っ！
 ロック (六花): マキさんに言われたことも守ります……！ RASのこと、絶対大切にして、絶対一生離しませんっ！
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 ロック (六花): ……私に、やれることってないのかな
 ロック (六花): 今、RASのために私ができること……っ

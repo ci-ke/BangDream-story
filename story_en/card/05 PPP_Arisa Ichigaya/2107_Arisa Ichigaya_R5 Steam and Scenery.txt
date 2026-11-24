@@ -19,7 +19,7 @@ Arisa's Grandmother: Would you mind giving some advice if you’re free?
 Arisa: S-sure, okay. Uh, I’m not sure how much help I can be, though...
 Arisa's Grandmother's Friend: Thank you, that really helps. You see, my husband’s treasured bonsai hasn’t been doing well...
 Arisa: Um, okay then... What exactly do you mean by “not doing well”? Like, are the branches sparse, or are the leaves discolored...?
-(Black cut)
+(Black transition)
 Arisa's Grandmother's Friend: Thanks, I’ll give that a try! My husband’s been down too because of it, so we were getting worried~.
 Arisa: I’m glad I could help... If it doesn’t get better with that, feel free to ask again.
 Arisa's Grandmother's Friend: You’ve been such a help~. I don’t know a thing about bonsai myself...
@@ -27,7 +27,7 @@ Arisa's Grandmother's Friend: Oh. If you don’t mind, please take this... It’
 Arisa: Huh, this is... a free hot spring pass!? I didn’t do anything to deserve this...!
 Arisa's Grandmother's Friend: Don’t worry about it. I’ve got plans and won’t be able to use it before it expires... I’d be happy if you took it.
 Arisa: If you put it that way... Thank you very much...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ichigaya Residence - Basement]
@@ -100,7 +100,7 @@ Kasumi: If we walk around a lot first, we’ll enjoy the hot springs even more, 
 Arisa: I see. So we work up an appetite to eat more later.
 Kasumi: Ugh...! That’s true, but... that’s not what I meant!
 Arisa: Alright, alright. We're getting off at the next stop, so don't forget anything~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hot Spring District]
@@ -123,12 +123,12 @@ Tae: Hey, you two. Want to check out that souvenir shop over there?
 Saya: Sounds good! Oh, local keychains! Maybe I’ll buy some for Jun and Sana.
 Arisa: Ah, hey. Wait a sec...!
 Arisa: ...Dang it. Everyone’s having so much fun.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hot Spring]
 
-(White cut)
+(White transition)
 (Background change)
 Arisa: Whew... this feels so good...
 Saya: Mmm... it really soaks into my tired body...
@@ -140,7 +140,7 @@ Kasumi: Nice! And then maybe~...
 Arisa: .........
 Arisa: (Things have been so hectic lately, but this was a great refresh...)
 Arisa: ...I’m really glad I came here with everyone.
-(White cut)
+(White transition)
 (Background change)
 
 [Hot Spring District]

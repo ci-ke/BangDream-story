@@ -15,7 +15,7 @@ CHU² (Chiyu): ... Hmm? It sounds like visitors.
 MASKING (Masuki): You there, CHU²~?
 LOCK (Rokka): She wasn't in the studio, so I think she should be somewhere here...
 PAREO (Reona): If that is the case, I believe I know where...
-(Black cut)
+(Black transition)
 (Background change)
 PAREO (Reona): CHU²-sama... Are you inside?
 CHU² (Chiyu): What do you want...?
@@ -67,9 +67,9 @@ MASKING, LOCK & PAREO: CHU²! CHU²-san! CHU²-sama!
 LOCK (Rokka): Let's keep going wild together!
 PAREO (Reona): It is your turn this time to raise the curtain, CHU²-sama!
 MASKING (Masuki): We ain't gonna let you stay all alone on the other side of that curtain!
-(White cut)
-(CG insert: card_normal_1374)
+(White transition)
+(Illustration: card_normal_1374)
 LAYER (Rei): CHU²! It's your turn now!
 LAYER (Rei): Change the world!!
-(White cut)
+(White transition)
 (Background change)

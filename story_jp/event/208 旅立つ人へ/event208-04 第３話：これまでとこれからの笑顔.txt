@@ -29,7 +29,7 @@ event208-04 第３話: これまでとこれからの笑顔
 花音: ……ううん、私１人で聞いてみるよ。 こころちゃんとはぐみちゃんは、ライブに集中してほしいな
 はぐみ: かのちゃん先輩、大丈夫？
 花音: 大丈夫だよ。 私も……それに、美咲ちゃんも
-(Black cut)
+(Black transition)
 (Background change)
 はぐみ: あ、みーくんとニコリンも降りてきた！
 薫: おかえり。 素晴らしい景色、堪能できたかい？
@@ -56,21 +56,17 @@ event208-04 第３話: これまでとこれからの笑顔
 こころ・はぐみ・薫・美咲・花音: ……………………
 ニコリーナ: ごめんなさい、ライブ会場に行くところでしたね！ 皆さんの最高のライブ、楽しみにしています！
 こころ: ええ！ ニコリーナを、更に笑顔にするためのライブよ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [花咲川スマイル遊園地 スタッフ控え室]
 
 美咲 (ミッシェル): （ニコリーナさんのためにもライブがんばらないと……）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 ニコリーナ: あの日、ハロハピの皆さんにいただいた勇気を…… 美咲さんに、お返しします
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 美咲 (ミッシェル): （……あたしも、このライブが終わったら……）

@@ -25,7 +25,7 @@ Kitten: ... Mew.
 CHU² (Chiyu): I-I'm telling you, I can't! Don't look at me with those eyes!
 Kitten: Mew...
 CHU² (Chiyu): ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Morning]
@@ -45,7 +45,7 @@ PAREO (Reona): ...?! Awww~♪ Why is there a kitty here~?!
 CHU² (Chiyu): Ngh... Shut up...
 PAREO (Reona): Ahh, good morning, master! What is going on with this cute kitty~?!
 CHU² (Chiyu): PAREO...?! A-alright already. Calm down a little...!
-(Black cut)
+(Black transition)
 PAREO (Reona): So, you took it in on your way home from yesterday's concert?!
 CHU² (Chiyu): I-I had no other choice...! It kept following after me, and the rain was coming down hard, so I couldn't just leave it!
 PAREO (Reona): I see... Would that mean it is responsible for this disorderly living room...?
@@ -104,7 +104,7 @@ CHU² (Chiyu): ... Here. Drink this and behave.
 Kitten: Mew! Mew~, mew~.
 CHU² (Chiyu): Is it that good? You're in a rush to drink too much... You got it all over your mouth.
 PAREO (Reona): ... Fufu.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -125,7 +125,7 @@ CHU² (Chiyu): ... This is just like when we first met. You were being pelted by
 CHU² (Chiyu): The time I spent with you was short, but it wasn't bad.
 CHU² (Chiyu): When you get to your new owner's place, keep your mischief to a minimum. And...
 CHU² (Chiyu): ... And take care.
-(White cut)
+(White transition)
 (Background change)
 
 [CHU²'s Penthouse - Studio]

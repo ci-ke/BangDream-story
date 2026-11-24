@@ -48,7 +48,7 @@ Himari: Needles!
 Moca: No problem~.
 Tsugumi: Outer space!
 Moca: ... Huh?
-(Black cut)
+(Black transition)
 Himari: Hrm~... Maybe Moca's just not afraid of anything. We've listed so many things.
 Moca: I guess so... Actually, as long as I have you guys, scary things stop being scary...!
 Moca: I love you guys~♪
@@ -110,7 +110,7 @@ Moca: Time to begin the Moca-chan quiz! Try to guess what Moca-chan likes!
 Moca: Will {{userName}}-san get the right answer~? The color blue...? Hmm, I guess I do like it. Ten points!
 Moca: What else? Come on~.
 Moca: Runners? Yeah, I guess so~.
-(Black cut)
+(Black transition)
 Moca: Well, you now have 60 points, {{userName}}-san~. Can you find anything else I like~?
 Moca: Hm? Oh, the thing I have on my guitar?
 Moca: This is a lucky charm.

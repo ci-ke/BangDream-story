@@ -21,13 +21,13 @@ Hina: Ah~. She's totally not listening.
 Maya: This isn't time for us to be hanging out here in the hallway~! People are coming out of the other rooms!
 Eve: We should retreat! This is becoming more and more of a commotion!
 Hina: Ah! Hey, this door is open. It looks like it's empty, too! Let's hide here!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hotel - Guest Room]
 
 Maya: Phew... We should be fine, at least for a little while.
-(White cut)
+(White transition)
 (Background change)
 ???: ... Who are you? You think you can just waltz into my room without knocking...? This is my remote office.
 Chisato: We're so sorry. W-we'll leave!

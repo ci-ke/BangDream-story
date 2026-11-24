@@ -33,7 +33,7 @@ Mashiro: Saya-san is amazing... She's only one year older than me, but she's so 
 Mashiro: Not just Saya-san—Rimi-san, Arisa-san, Tae-san... and Kasumi-san too, they're all incredible...
 Mashiro: ...I want to be like them someday too...
 Mashiro: Oh right, the word rally... I need to find the next keyword...!
-(Black cut)
+(Black transition)
 Mashiro: Ughhh...
 Mashiro: I'm just one keyword away... but what does the last hint even mean...?
 Mashiro: "Find the rabbit"... They can't mean marshmallow rabbit, right?
@@ -50,7 +50,7 @@ Mashiro: If she likes rabbits, maybe she likes marshmallow rabbit too and is par
 Mashiro: But maybe not...
 Mashiro: But still... ......
 Mashiro: Tae-san~! Please wait~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]
@@ -71,5 +71,5 @@ Tae: A rabbit? What do you mean chasing a rabbit?
 Mashiro: Hah... Hah... It's just... um...
 Tae: I want to chase a rabbit too!
 Mashiro: Ehh~...
-(Black cut)
+(Black transition)
 (Background change)

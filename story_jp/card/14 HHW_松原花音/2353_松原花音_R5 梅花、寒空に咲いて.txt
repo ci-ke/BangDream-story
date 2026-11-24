@@ -38,7 +38,7 @@ Gacha phrase: あそこ、ちょっとだけ 梅の花が咲いてるなって
 花音: ２人で気になったほうに、 のんびり歩いてみるのもいいかなって
 千聖: ふふ、そういうのも悪くないわね
 花音: えへへ、良かった
-(Black cut)
+(Black transition)
 (Background change)
 
 [公園]
@@ -67,7 +67,7 @@ Gacha phrase: あそこ、ちょっとだけ 梅の花が咲いてるなって
 花音: ……あっ
 千聖: あら、早速何か見つけたの？
 花音: あのねっ、あっちに……
-(White cut)
+(White transition)
 (Background change)
 
 

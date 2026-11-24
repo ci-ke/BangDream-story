@@ -24,7 +24,7 @@ Lisa: I don't know if I have a sense for it... but I can't ignore a request from
 Himari: Yay~!
 Lisa: Well, how about we take photos as we go around?!
 Himari: Okay! Thank you so much for your help!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Café]
@@ -36,7 +36,7 @@ Lisa: Ahaha, I'm happy to hear that☆ ... Gasp! Himari, look, look! The limited
 Himari: Whoa, you're right! The strawberries are cut like flowers!
 Lisa: Don't you think they'd look great in a photo? Let's take photos of them to post online♪
 Himari: Yes~! Okay, let's take our photos and eat a bunch~! Excuse me~! We'd like two of these parfaits please~!
-(Black cut)
+(Black transition)
 Lisa: ... Ah, Himari! Our parfaits are here!
 Himari: Yay~! I've been waiting!
 Lisa: Is this cookie shaped like a cat? It's super cute~☆ This'll totally look great online~.
@@ -61,7 +61,7 @@ Lisa: More importantly, if you're able to take a photo like this, there's no nee
 Himari: That's not true~! Please keep teaching me~! Lisa-senpai~!
 Lisa: Oh, okay~☆ We can talk about it after we finish these parfaits, so...
 Lisa & Himari: ... Let's dig in~♪
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -100,5 +100,5 @@ Marina: That's amazing! You're even looking into food shops?
 Himari: Well, if you're gonna go flower-viewing, you'd want to enjoy it with some good food, right~?!
 Marina: Fufu, it sounds like you're thinking more about the food than the flowers.
 Himari: Ohh~, even you're saying that, Marina-san?! Moca said the same thing~!
-(Black cut)
+(Black transition)
 (Background change)

@@ -29,7 +29,7 @@ event32-05 第４話: 斬新な友チョコ
 つぐみ: 今、駅前にいるそうです！
 有咲: 駅前！？ それじゃあ私、先に行きますっ！
 リサ: あ、有咲！？ アタシ達も行こう！
-(Black cut)
+(Black transition)
 (Background change)
 
 [駅前]

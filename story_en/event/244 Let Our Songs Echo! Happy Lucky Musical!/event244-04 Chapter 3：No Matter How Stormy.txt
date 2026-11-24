@@ -6,7 +6,7 @@ It's the day of the Festival of Lights, and the girls are in high spirits...
 
 [Some Time Passes...]
 
-(Black cut)
+(Black transition)
 (Background change)
 
 [Festival Of Lights - Event Venue]
@@ -39,7 +39,7 @@ Kanon: N-no, it's not your fault, Charlotte-chan.
 Hagumi: It's a big event, after all. Getting stuff mixed up was bound to happen anyway.
 Kokoro: Hey, Charley. Do you know where our things could be?
 Charlotte: Yes. They should be over there...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Festival Of Lights - Storage Area]
@@ -66,5 +66,5 @@ Kokoro: Why don't we draw one again together?
 Misaki: Nope, we don't have time for that...
 Kaoru: ...
 Kaoru: ... What a tumultuous predicament this is. Our performance shall be an amusing one.
-(Black cut)
+(Black transition)
 (Background change)

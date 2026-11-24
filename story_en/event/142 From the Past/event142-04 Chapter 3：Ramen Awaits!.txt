@@ -17,7 +17,7 @@ MASKING (Masuki): Sigh... And I just told her she can take it easy.
 Shopkeeper: She's a good kid.
 MASKING (Masuki): Right?
 LOCK (Rokka): Masuki-san, I got the bowl! Next is, umm... Ah, orders! I'll go get the orders.
-(Black cut)
+(Black transition)
 MASKING (Masuki): Phew... Looks like we finally managed to get through all the customers.
 LOCK (Rokka): We did?! You're right, nobody's here...! I was so preoccupied, I didn't even notice...
 MASKING (Masuki): Just when you think you can relax, the place will start fillin' up, though...
@@ -61,7 +61,7 @@ LOCK (Rokka): It's alright. Work isn't over yet...
 MASKING (Masuki): You should take a short break, at least. You don't mind, do you, boss?
 Shopkeeper: Go right ahead, but could you dry the dishes that have been washed first?
 LOCK (Rokka): Th-thank you very much. I'll get right to it!
-(Black cut)
+(Black transition)
 MASKING (Masuki): Despite all the complaining, CHU² ate all of her fried rice.
 LOCK (Rokka): She did seem to enjoy it.
 MASKING (Masuki): ... Well, not that I'd consider it real fried rice since it had no green onions.

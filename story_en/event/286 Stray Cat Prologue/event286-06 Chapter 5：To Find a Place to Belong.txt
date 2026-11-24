@@ -19,7 +19,7 @@ Rana: ............
 Owner: Listen.
 Owner: Someone else will create your next place to belong. You need to go find that person yourself.
 Rana: ............
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Following Winter]
@@ -34,7 +34,7 @@ Student A: Maybe something happened to get her down?
 Rana: ............
 Rana: (That’s where I wanted to be.)
 Rana: (That was the place I really wanted.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Following Spring]
@@ -73,14 +73,14 @@ Rana: ............
 Rana: (It probably won’t reach anyone.)
 Rana: (I know that.)
 Rana: (...But still.)
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
-(Black cut)
-(White cut)
+(Black transition)
+(White transition)
 (Background change)
 Rana: (I want to be in a band.)
 Rana: (So—)
-(White cut)
+(White transition)
 (Background change)

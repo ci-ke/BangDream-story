@@ -7,11 +7,11 @@ With everything over, Rimi and the others return to their normal lives. That is,
 [Shopping Mall - General Goods Store]
 
 Rimi: Aya-senpai... I'm so sorry!
-(White cut)
+(White transition)
 (Background change)
 Aya & Chisato: You've been pranked!
 Rimi & Misaki: ... Huh?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall]
@@ -47,7 +47,7 @@ Rimi: You said you didn't want me to turn into a zombie, so I fought tooth and n
 Kasumi: Awww, Rimi-rin~... I'm so glad you're safe~! Hugs!
 Misaki: Haha... I'm just relieved it was all a prank. Anyway, should we head ho- Wait. Where's Kokoro?
 Kasumi: Uhm... About that...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -65,4 +65,4 @@ Misaki: Hey, Kokoro.... Are you pretending to be a zombie? The prank's over. The
 Kasumi: Eek...!
 Kokoro: ... Graaahh!
 Rimi, Misaki & Kasumi: Ahhh~!
-(Black cut)
+(Black transition)

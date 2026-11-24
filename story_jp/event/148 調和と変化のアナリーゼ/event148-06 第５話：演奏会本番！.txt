@@ -30,7 +30,7 @@ event148-06 第５話: 演奏会本番！
 ましろ: そ、それはイメージっていうか……
 つくし: ふふっ、ましろちゃんってホント面白いこと言うね。 でも、なんかわかるかも！
 透子: あ、ステージに誰か出てきた！ 演奏会、始まるんじゃね？
-(Black cut)
+(Black transition)
 (Background change)
 
 [演奏会 控室]
@@ -45,7 +45,7 @@ event148-06 第５話: 演奏会本番！
 瑠唯: 面識があるから、でしょうか？
 橘先輩: そんな理由で自分のパートナーを選ばないわ。 答えはステージの後に、ね。行きましょう
 瑠唯: ……わかりました
-(Black cut)
+(Black transition)
 (Background change)
 
 [月ノ森女子学園 講堂]
@@ -59,7 +59,7 @@ event148-06 第５話: 演奏会本番！
 瑠唯: 始めましょう。 準備はいいですか？
 橘先輩: もちろん。いつでも
 瑠唯: ――――
-(Black cut)
+(Black transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)

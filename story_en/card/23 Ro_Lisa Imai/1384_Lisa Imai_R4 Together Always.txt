@@ -33,7 +33,7 @@ Lisa: Ahaha, I'm just teasing you☆
 Lisa: Now that I think about it, there was that time when we came here as kids~! Do you remember?
 Yukina: ... I don't seem to recall.
 Lisa: We played in the park till the afternoon... I think it was your father who brought us here!
-(White cut)
+(White transition)
 (Background change)
 Yukina: I want to have more "sessions" with Lisa-chan and dad!
 Lisa: Me too!
@@ -57,7 +57,7 @@ Yukina's Dad: Thanks, Lisa-chan. Yukina, what do you say?
 Yukina: Th-thanks.
 Lisa: We can use these toys during the session later! So, sing for me, okay?
 Yukina: Okay!
-(White cut)
+(White transition)
 (Background change)
 Yukina: Did something like that happen? I don't really remember.
 Lisa: There you go again~.
@@ -67,7 +67,7 @@ Yukina: ... Lisa?
 Lisa: I'm gonna go get a drink from the drink dispensers! Do you want anything, Yukina?
 Yukina: I'm... fine. Thank you.
 Yukina: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -84,7 +84,7 @@ Yukina: You mean today?
 Lisa: Hmm, today too. But I also meant back then.
 Yukina: ... I don't really understand.
 Lisa: Ahaha, I knew you'd say that.
-(White cut)
+(White transition)
 (Background change)
 Lisa: Compared to when we were eating those kids' lunches, we sure have grown up a lot. But I guess that's just normal.
 Lisa: It kinda made me wonder if times like these would become fewer and fewer.
@@ -95,7 +95,7 @@ Lisa: You know, I really love the time we spend here.
 Lisa: I know it's just a standard restaurant, not an amusement park or anything. But when I come here with everyone, it's just so much fun...
 Yukina: You do always seem like you're having a good time.
 Lisa: So, I do appear that way, huh...? Geez, now I feel all embarrassed!
-(White cut)
+(White transition)
 (Background change)
 Ako: See, I told you they'd be here~!
 Lisa: Hm? Ako?
@@ -111,7 +111,7 @@ Lisa: I see. "Kaboom and super cool," huh? Do you mean you want it to be explosi
 Ako: I want to show the world even more how super cool Roselia is~. Like... a mage who keeps constantly casting spells or summoning creatures without stopping!
 Sayo: What Udagawa-san is referring to as "kaboom and super cool" this time is similar to a boss fight in NFO.
 Ako: Yeah! Sayo-san, that's exactly it! And, and...
-(Black cut)
+(Black transition)
 Ako: I'm so glad we got to talk about this song I've been thinking about! This is gonna make Roselia a million, billion times cooler~!
 Rinko: And I have developed... a solid image of the costumes... I can't wait... to draft up the designs...
 Lisa: Yup, yup. This is looking very promising♪ If we do a show with these elements, it's gonna be hype~!

@@ -33,7 +33,7 @@ band7-021 第２１話: Beautiful Birthday
 マスキング (ますき): ……っ。だなっ
 パレオ (令王那): あ……おふたりとも泣いて――？
 マスキング・チュチュ: 泣いてねぇっ！ 泣いてないわよっ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [市ヶ谷家 蔵]
@@ -60,7 +60,7 @@ band7-021 第２１話: Beautiful Birthday
 ロック (六花): これから戻って練習です！
 マスキング (ますき): ……あ、その前に、ちょっと寄りたいとこがあるんだ！
 チュチュ (ちゆ): What……？
-(Black cut)
+(Black transition)
 (Background change)
 
 [旭湯]

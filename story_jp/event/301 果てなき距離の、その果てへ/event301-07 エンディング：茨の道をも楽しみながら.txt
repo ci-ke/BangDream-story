@@ -75,5 +75,5 @@ event301-07 エンディング: 茨の道をも楽しみながら
 友希那: ！　ふふ……そうね
 紗夜: ……信じていますよ、湊さん
 友希那: ええ、任せてちょうだい
-(White cut)
+(White transition)
 (Background change)

@@ -5,11 +5,11 @@ Kaoru and Maya are struggling to come up with the theater club's script when the
 (Character: Kaoru Seta, Maya Yamato, Rokka Asahi)
 
 Interviewer: What does the word "dramatic" mean to you?
-(Black cut)
+(Black transition)
 Kaoru: What a most vexing question. But I shall dare to answer. For you see, my entire being is "dramatic."
 Interviewer: What exactly do you mean by that?
 Kaoru: It is-
-(White cut)
+(White transition)
 (Background change)
 Kaoru: I, Kaoru Seta, rise early. Long before my alarm, I awaken to the sweet song of birds.
 Kaoru: "Ahh, my little birds. To think that you have opened my heavy eyelids with your pleasant song... What a dramatic awakening."
@@ -17,7 +17,7 @@ Kaoru: I have coffee and a croissant for a warm, fragrant breakfast.
 Kaoru: My path to school shimmers brightly in the morning light.
 Kaoru: I take a moment to exchange greetings with my little kittens.
 Kaoru: Pure, white chalk dust settles on my wrist as I write upon the blackboard. Yes... every aspect of school life makes my heart flutter. For it is all so dramatic and fleeting...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Hallway]
@@ -74,5 +74,5 @@ Maya: Ah, you're right. Wait, no~!
 Kaoru: If this were the stage... It would be at the end of Act One Scene One, and followed by a moment of darkness, I suppose.
 Maya: Ugh~, this is not the time to be talking about that~!
 Kaoru: Now, let the scene fade to black.
-(Black cut)
+(Black transition)
 (Background change)

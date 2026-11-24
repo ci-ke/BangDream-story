@@ -11,7 +11,7 @@ Sayo: Hina-chan, stop swinging my arm...!
 Hina: But I'm so happy~! ... Ooh, look!
 Hina: A leaf! There's a leaf floating down the river~! I'm gonna race it~!
 Sayo: Ahh...!
-(Black cut)
+(Black transition)
 Sayo: H-Hina-chan! Stop it! No more racing!
 Sayo: Let go of my hand, already!
 Hina: Okay~! So? What do you wanna do next?
@@ -23,7 +23,7 @@ Sayo: This... our shopping list.
 Hina: A list? What for?
 Sayo: What do you mean...? We need it so that we'll know what to get.
 Hina: But I know what Mom wants us to get. Umm, there's milk, potatoes...
-(Black cut)
+(Black transition)
 Hina: ... And roux for the stew!
 Sayo: ... That's everything on the list...! How did you do that...?
 Hina: Hm? Don't you just remember stuff after hearing it once?
@@ -33,7 +33,7 @@ Sayo: ...
 Sayo: I'm supposed to be the older one, so why can't I-...
 Hina: Ah! A birdie! Ahaha, time for another race~!
 Sayo: ... Huh?! Wait, Hina-chan!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -46,7 +46,7 @@ Sayo: I should've done better... as her big sister...
 Sayo: Sniff... Hina-chan... Hina-chan!
 Sayo: ... Sniff.
 Sayo: She must be scared... I need to find her... fast!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Residential Area - Back Alley]
@@ -61,7 +61,7 @@ Hina: ... Ah. Sis...? Sis! Sis~!
 Sayo: H-Hina-chan! I'm so glad you're okay...!
 Hina: Wow, you're amazing! You came to get me!
 Hina: Thanks so much, Sis!
-(White cut)
+(White transition)
 (Background change)
 Sayo: ... She looked like nothing had happened. I'm sure she had no idea how worried I even was...
 Tomoe: Haha... Well, I'm glad you managed to find her. By the way, was that big Christmas tree the same one that's at the end of the alley?

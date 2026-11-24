@@ -9,7 +9,7 @@ In another part of town, Hina and Kokoro talk of plans to find a new star and mo
 Hina: Ah, Kokoro-chan! You came!
 Kokoro: Yep! I wouldn't miss a day with the astronomy club!
 Hina: Okay. Why don't we get started then?
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE Café]
@@ -18,10 +18,8 @@ Hina: Phew, thank goodness you're a part of the astronomy club. I would've have 
 Kokoro: Yeah, there's only one person in the club at both of our schools.
 Hina: Mhm. They call it "The Sweethearts Club" at my school, so no one ever wants to stop by.
 Kokoro: We didn't even have an astronomy club. But then...
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Roof]
@@ -36,10 +34,8 @@ Teacher: (... Normally, this might call for disciplinary action, but... If I pun
 Teacher: T-Tsurumaki-san... You're in the astronomy club, that's right! S-sorry to bother you. Wow, you work so late, admirable!
 Kokoro: Astronomy club? I'm not in the astronomy club!
 Teacher: O-oh, really? Are you sure? Alright, then we'll just have to make one!! Hah, hahaha~!!
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Kokoro: So sensei created the club for me. Isn't that sweet?
 Hina: Hahaha. That would only happen to you! That reminds me, didn't they find a new star recently? I'd love to find one for myself~

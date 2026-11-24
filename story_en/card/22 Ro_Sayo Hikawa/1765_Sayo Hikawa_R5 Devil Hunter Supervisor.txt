@@ -30,7 +30,7 @@ Sayo: In any case, stay alert. If you see anything unusual, report it immediatel
 Toko: You're skipping out on patrolling again~?! How's that fair? Maybe I'll try to get myself promoted.
 Sayo: I have business that I must attend to. Rui, I am stepping out for a while. I will leave the rest to you.
 Rui: Understood.
-(Black cut)
+(Black transition)
 (Background change)
 Toko: Something just isn't right about this~! Every freaking single day, all we do is go out on patrol.
 Ran: Are you still complaining? You should just accept it.
@@ -59,7 +59,7 @@ Ran: It's not like that's a good thing... Hrm?
 Rimi: Ah, it's a message from Sayo-san!
 Rui: Emergency meeting. Cease patrolling at once and proceed to the following location,... is what she wrote.
 Toko: It's finally time~! Goodbye patrolling! Welcome devils!
-(Black cut)
+(Black transition)
 
 
 <Devil Hunters' Party Pt. 2>
@@ -103,7 +103,7 @@ Toko: The hot plate is an open playing field! It's got no borders! I'm gonna swi
 Rimi: Ahhh~! I put extra special care into cooking that meat!
 Rimi: Toko-san... please step outside.
 Sayo: Do not get so worked up, you three. There is still more meat than we can eat.
-(Black cut)
+(Black transition)
 Toko: Phew~, what a meal~.
 Ran: I wonder how long it's been since I've eaten like this...
 Rimi: Ohh... It was so incredibly yummy... I will never forget the taste of the fat on grade-A meat...!
@@ -117,4 +117,4 @@ Ran: If you hadn't been stealing everybody's meat, we would've been able to rela
 Rimi: That's right. It's proper etiquette to slowly savor high-quality meat. But we couldn't, thanks to you, Toko...
 Sayo: Fufu... It's as if these girls...
 Sayo: Are meat devouring devils.
-(Black cut)
+(Black transition)

@@ -22,7 +22,7 @@ Sayo: Do not worry about me. I have intended to spend most of my time today over
 Tsugumi: Sayo-san... In that case, I'd love to go!
 Sayo: Fufu, then let us do so.
 Tsugumi: Okay!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Beach]
@@ -57,7 +57,7 @@ Sayo: Understood... Will this do?
 Tsugumi: Um... Maybe a little closer... I can't get both of us to fit.
 Sayo: O-okay... How about this?
 Tsugumi: Perfect! I'm taking the picture. Say cheese!
-(White cut)
+(White transition)
 (Background change)
 
 
@@ -97,5 +97,5 @@ Sayo: Has it...? If it has, I certainly will not complain.
 Marina: Well, I hope you and Tsugumi-chan get to keep spending time together and going places.
 Sayo: I do as well. But a proper balance of work and play is necessary, so I will dedicate myself to practice today.
 Marina: All right, good luck!
-(Black cut)
+(Black transition)
 (Background change)

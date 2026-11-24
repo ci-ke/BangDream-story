@@ -24,8 +24,8 @@ Rimi: I-I completely understand why! Ngh... Himari-chan! Do you think I could ma
 Himari: You really are such a genius...! Yeah! We should practice first!
 Rimi: Thank you...! That'll be a super big help...!
 Rimi: (Okay, so, um... I have to imagine that Himari-chan is Kaoru-san...)
-(White cut)
-(White cut)
+(White transition)
+(White transition)
 Rimi: (Ahh, I can't do it...! I'm shaking so hard that the words aren't coming out...!)
 Himari: Are you okay...?
 Rimi: Y-yes... I'll try my best...
@@ -53,7 +53,7 @@ Himari: Oh no! I-it's about to start!
 Rimi: Ah, you're right! We have to hurry...!
 Himari: I know thinking about the letter is stressful... but we have a play to enjoy first!
 Rimi: Mm-hmm! Let's make sure we engrave Kaoru-san... into our memory!
-(Black cut)
+(Black transition)
 
 
 <Baton Pass of Kindness>
@@ -80,4 +80,4 @@ Rimi: Ah, I'm sorry. I just realized it's just been me rambling this whole time.
 Rimi: You've probably been very cold. Are you okay...? Achoo.
 Rimi: I-I'm sorry, I'm fine! Maybe I'm just a little cold... I should probably go home now.
 Rimi: Thank you so much for listening. See you!
-(Black cut)
+(Black transition)

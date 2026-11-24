@@ -25,7 +25,7 @@ Sayo: ...Shall we head to the studio? Our reservation time is approaching.
 Ako: Y-Yeah! Lisa-nee, come on!
 Lisa: Y-Yeah...
 Yukina: (Lisa...)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]
@@ -65,7 +65,7 @@ Rinko: ......
 Rinko: I think... Imai-san feels responsible for all of this...
 Yukina: ...Rinko, do you know something?
 Rinko: Actually...
-(Black cut)
+(Black transition)
 Sayo: ...I see. So she blames herself for encouraging us to participate in All Music Fes.
 Ako: No way... But it’s not Lisa-nee’s fault...!
 Sayo: Exactly. Even if she was the one who spoke up, it was still a decision we all made together.
@@ -74,5 +74,5 @@ Rinko: But... I think there’s still a part of her that can’t come to terms w
 Yukina: Thank you, Rinko... I’ll go speak with Lisa myself.
 Yukina: We said it was a break, but let’s end practice here for today.
 Yukina: We all need time to heal our wounds.
-(Black cut)
+(Black transition)
 (Background change)

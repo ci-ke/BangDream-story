@@ -10,7 +10,7 @@ event219-06 第５話: アイドルの神話
 イヴ: ナオさんさえよろしければ、私おんぶしますっ！
 ナオ: ……いや、さすがに大人としてもプロデューサーとしても 女子高生におんぶしてもらうのはマズいから遠慮しとく
 ナオ: それにほら。もう見えてきたしね
-(Black cut)
+(Black transition)
 (Background change)
 
 [武道館 ステージ]
@@ -52,10 +52,10 @@ Pastel＊Palettes: …………
 ナオ: 割れんばかりの大歓声
 ナオ: 肌がやけるほど熱いスポットライト
 ナオ: さぁ、出番だ
-(White cut)
+(White transition)
 (Background change)
 ナオ: ――みんなが、世界がパスパレを待ってるよ
-(White cut)
+(White transition)
 (Background change)
 彩: …………！
 彩: すぅーーーっ…… アリーナー！！　見えてますかー！　
@@ -91,5 +91,5 @@ Pastel＊Palettes: …………！
 イヴ: 天下トーイツ目指して、がんばりましょう！
 彩: それじゃいくよっ。TIS、やるぞーーー！　 パスパレーー！
 千聖・麻弥・日菜・イヴ: おーーっ！！！
-(Black cut)
+(Black transition)
 (Background change)

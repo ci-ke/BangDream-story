@@ -10,7 +10,7 @@ Kanon: Sorry to keep you waiting, Chisato-chan! Have you been here long?
 Chisato: No, I just got here too, actually. Sorry to call you out here so suddenly. I ordered your favorite cake and tea.
 Kanon: Thank you! But forget about that. Is everything okay? I figured something must have happened if you were calling... I got here as soon as I could.
 Chisato: Thanks, Kanon. So...
-(Black cut)
+(Black transition)
 Chisato: ... And that's what happened today.
 Kanon: Sounds like you had a hard day.
 Chisato: I was doing everything I could, but he just kept telling me I was doing it all wrong... I was so frustrated and had no idea what to do.
@@ -35,22 +35,18 @@ Chisato: ... Yeah.
 Chisato: (I feel calm now that I've talked to Kanon... Like I can think straight again.)
 Chisato: (... I've never talked to the band like I talk to Kanon. I've been thinking of them as co-workers. They've probably never seen the real me...)
 Chisato: (Maybe without realizing, I was putting up a wall, and that kept me from being open with them...)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Aya: You've been doing this for a long time. You're a pro too, so I'm sure you can get through this!
-(White cut)
+(White transition)
 Maya: That's right. I'm sure that he's being really hard on you because he knows that you're so talented. Try not to let it get to you.
-(White cut)
+(White transition)
 Hina: Hmm... Uhm, Chisato-chan. You're not acting like your normal self. Is everything okay? Are you feeling sick?
-(White cut)
+(White transition)
 Eve: I think so too! Show them your fighting spirit!
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Chisato: (Everyone was genuinely showing me their support, and I couldn't even see that...)
 Chisato: (I should apologize...)

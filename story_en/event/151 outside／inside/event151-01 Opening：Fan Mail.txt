@@ -11,7 +11,7 @@ LAYER (Rei): Math assignment... I probably won't have time even if I bring it wi
 LAYER (Rei): Hm? A message... Masuki's already at the station?!
 LAYER (Rei): She can be strangely overeager about some things... Let's see... I have my keys... I've got my score for the new song...
 LAYER (Rei): Good... Time to get going.
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Studio]
@@ -56,7 +56,7 @@ LAYER (Rei): ...!
 PAREO (Reona): Ah! CHU²-sama, we should begin the meeting now, or else I am afraid we will have insufficient time for everyone's makeup.
 CHU² (Chiyu): Oh, I hadn't noticed the time. Okay, let me explain the schedule. First...
 LAYER (Rei): (How my fans want me to be...)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Photo Studio]
@@ -67,7 +67,7 @@ Photo Crew Member: You look a bit too gentle, so could you try looking towards t
 LAYER (Rei): O-okay. Um, coldly... Like this?
 Photo Crew Member: Nice, very nice~. For the next one, could you give me that cool, aggressive look that you have during your performances?
 LAYER (Rei): (Now that I think about it... what kind of face do I always make...?)
-(Black cut)
+(Black transition)
 Photo Crew Member: Thank you. CHU²-san, could you please get up in front of the camera now!
 CHU² (Chiyu): Alright.
 LAYER (Rei): Phew... Thank goodness it's over and everything went okay...

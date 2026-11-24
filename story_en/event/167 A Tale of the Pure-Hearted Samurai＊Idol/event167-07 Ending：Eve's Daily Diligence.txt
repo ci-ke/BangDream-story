@@ -18,7 +18,7 @@ Hina: Yeah! After doing the "Bang!" with some pizazz, I can go straight into the
 Aya: What does that even mean?
 Chisato: I vaguely understand what she is saying...
 Maya: Ahaha... Ah, listen. Eve-san's started reading the emails from her listeners.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Radio Booth]
@@ -31,7 +31,7 @@ Eve: How was that? Do you feel motivated?
 Eve: "Kumapon"-san, if you have worked diligently in your band, then your friends should know many of your good points.
 Eve: So do not be afraid, and please believe in your friends and your past self.
 Eve: I am certain all of your friends are waiting for you!
-(Black cut)
+(Black transition)
 (Background change)
 Chisato: Eve-chan...!
 Aya: Sigh~... I totally get how "Kumapon"-san feels~.
@@ -68,7 +68,7 @@ Aya: Eve-chan, you're raising the bar too high...!
 Maya: I'm certain she is genuinely looking forward to it and simply wants to share those feelings with her listeners...
 Hina: Ahaha, Eve-chan really is interesting♪
 Chisato: Sigh... I suppose I should try speaking with her again tomorrow...
-(White cut)
+(White transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)

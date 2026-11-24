@@ -30,7 +30,7 @@ Sayo: The disciplinary committee has no objections with Shirokane-san's proposal
 Sayo: I am certain further input will be given along the way, but I believe the proposal is worth trying as it currently stands.
 Rinko: Th-thank you so much... everyone...!
 Rinko: In that case, I will provide a detailed schedule... at a further date. Thank you for coming...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Front Gate]
@@ -56,14 +56,14 @@ Sayo: What I saw from you today is proof of that.
 Rinko: Hikawa-san... Thank you so much.
 Sayo: No, thank you. Now, then... shall we head to the studio?
 Rinko: Yes... There is still another decision... I have to make waiting for me.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]
 
 Rinko: ... Um... I have a suggestion... regarding the new song.
 Rinko: Please listen to this. Okay... here goes...!
-(Black cut)
+(Black transition)
 Rinko: ... That is all... I can... try to explain... if you'd like...
 Yukina: Don't worry, Rinko. We know what you're getting at.
 Sayo: By toning down the opening, this composition helps to further draw forth the energy of the ending.
@@ -75,4 +75,4 @@ Lisa: More like, we've been ready!
 Ako: You bet we have!
 Sayo: Shirokane-san, if you please.
 Rinko: Everyone... Okay...! Let's do our best...!
-(White cut)
+(White transition)

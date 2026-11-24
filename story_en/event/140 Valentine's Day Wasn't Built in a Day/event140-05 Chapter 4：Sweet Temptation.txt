@@ -24,7 +24,7 @@ Arisa: The shop is on the basement floor of the department store in front of the
 Rimi: Yep. If we leave now, I think we'll get there at the perfect time.
 Kasumi: Then onward to the station building!
 Rimi, Tae, Arisa & Saya: Woo!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Building - Department Store Basement]
@@ -57,7 +57,7 @@ Rimi: (...! A-are those... the chocolate cream puffs from the Valentine's Day ar
 Rimi: (I thought you could only get them in shops far away, so I'd given up hope of trying one. Turns out they sold them here too...)
 Rimi: ...
 Rimi: (It's okay just to buy them, right? Besides, the more sweets we have, the livelier the party will be...)
-(Black cut)
+(Black transition)
 Arisa: There really is a crazy number of people here. O-Tae, Kasumi, are you following us?
 Tae: Uh-huh. I'm staring directly at your back, Arisa, so that no chocolate can enter my line of sight.
 Arisa: Can't you focus on something other than my back? It feels weird...

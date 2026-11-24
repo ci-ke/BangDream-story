@@ -27,7 +27,7 @@ Nanami: Well, there's still time, so it's not like it's something that has to be
 Nanami: Let's all just think about it a bit more first~.
 Toko: True enough. You better think about it, alright, Rui?
 Rui: ... I will return home now. See you tomorrow.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yashio Residence - Rui's Room]
@@ -37,7 +37,7 @@ Rui: (It must be because I see no meaning in inviting her.)
 Rui: (... This reminds me... It should be inside the case in my closet...)
 Rui: Here it is. I have not set eyes on this score since that time. I wonder how many years it has been...
 Rui: (If I recall correctly, the last time Shirokane-san listened to me perform was when I played this song...)
-(White cut)
+(White transition)
 (Background change)
 
 [Music Competition Venue - Large Hall]
@@ -51,7 +51,7 @@ Rui: ...
 Rui: (Wow, Rin-chan got a gold prize again.)
 Rui: She's so lucky...
 Rui: (I want to stand up there, too, someday...)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Music Competition Venue - Lounge]
@@ -88,5 +88,5 @@ Rui: Mom, I'm going to get a gold prize because I want to be number one at the v
 Rui's Mother: I see... Well, it is nice to get first place for something you love.
 Rui's Mother: Good luck. I hope you can get that gold prize.
 Rui: Me too.
-(Black cut)
+(Black transition)
 (Background change)

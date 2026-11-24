@@ -30,7 +30,7 @@ Anon: Tomorin...
 Tomori: ...
 Anon: ... We still have some time before we meet Soyorin and the others, right?
 Tomori: ... What?
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Aquarium - Inside]
@@ -64,9 +64,9 @@ Anon: ... Hehe, ahaha! You're so cute, Tomorin!
 Tomori: ... Eh?
 ???: Nice to meet you again!
 Tomori: Oh... You're from that time...
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 Anon: Wait, wait a minute! Could you possibly be sumimi's Uika --!?
 Anon: ... Oh! Excuse me! You must be in your private time.
@@ -89,5 +89,5 @@ Anon: Ah, but you didn't know Uika-chan, did you? Then it can't be helped~...
 Anon: Hmm? But Uika-chan... Knew Tomorin's name, right?
 Tomori: ...? I didn't ever tell her, I think...
 Anon: Huh? Then why...?
-(Black cut)
+(Black transition)
 (Background change)

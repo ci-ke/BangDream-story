@@ -39,7 +39,7 @@ Hagumi: Ah! It really is Kaoru-kun! Kaoru-kuuun! Over here, over here~!
 Kaoru: Ah, Hagumi. So this is where you were. Sorry, I got delayed— I was surrounded by some little kittens on my way here. I'll be right over.
 Hagumi: Okay! We’ll wait for you here~
 LAYER (Rei): S-She’s really surrounded by fans...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall – General Goods Store]
@@ -58,7 +58,7 @@ Hagumi: Hagumi did~!
 Mashiro: Hey, Nanami-chan... Did you notice?
 Nanami: Yeah, LAYER-senpai’s been trying to call her Hagumin this whole time. Hehe, she always seems so cool, but she has an adorable side too.
 Mashiro: Hehe, totally.
-(Black cut)
+(Black transition)
 (Background change)
 
 [After Shopping]
@@ -77,10 +77,8 @@ LAYER (Rei): A lot of times, my support gigs would clash with the festival, so I
 LAYER (Rei): When you’re only half-involved like that, it’s hard to share that ‘We did it!’ feeling with the classmates who worked their hearts out. You can’t help but feel a bit apart from them.
 LAYER (Rei): I mean, I chose to do support work, and I don’t regret that. But... Not being able to share that same feeling with my classmates— That part... felt a little lonely.
 Nanami: Ah... I think... I know how that feels.
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Middle School Classmate A: Huh? Hiromachi-san, you already finished your assigned tasks?
 Middle School Classmate B: We’re doing the same job, but I’m nowhere near finished yet! Even though I stayed late yesterday too...
@@ -90,10 +88,8 @@ Middle School Classmate A: Haaah—! The festival’s finally over! Great job, e
 Middle School Classmate B: It was tough, but totally worth it! We really gave it our all, didn’t we?
 Nanami: (The festival ended... before I ever felt like I’d truly given it my all.)
 Nanami: (When everyone said, ‘We did it!’— I couldn’t quite share that feeling. And that... left me feeling a little lonely.)
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 LAYER (Rei): Nanami-chan...?
 Nanami: ...Ah, sorry. I kind of spaced out for a moment.

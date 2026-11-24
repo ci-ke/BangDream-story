@@ -28,7 +28,7 @@ Saya: D-don't get your hopes up. I really only learned a little bit...
 Kasumi: Saya-sensei, you are now... Saya the Professional! Teach me how to put it on~!
 Saya: Fufu... Okay, okay, you got it. Alright, why don't we put ours on at the same time? You can do exactly as I do.
 Kasumi: Yes, please!
-(Black cut)
+(Black transition)
 Saya: First of all, you want to keep your back straight.
 Kasumi: Like this?
 Saya: No need to have your legs that far apart. You can keep the space between them a little shorter than shoulder-width length.
@@ -36,7 +36,7 @@ Kasumi: So... like this?
 Saya: Mhm, that's good. Then, of course, you're gonna want to put your arms through the sleeves of the yukata.
 Kasumi: Uhh... Like this, right...?
 Saya: Make sure your back stays straight. After that...
-(Black cut)
+(Black transition)
 Kasumi: N-no good... When I do it, things start getting all bunched up...
 Saya: And you were doing so well.
 Kasumi: I-I'm sorry, Saya. I just couldn't focus all the way through to the end...
@@ -47,12 +47,12 @@ Saya: Y-yeah? Fufu, thanks♪
 Kasumi: You're so lucky~. I wanna look that good in one too~.
 Saya: Okay. I'll put yours on for you.
 Kasumi: Really? Yay~!
-(Black cut)
+(Black transition)
 (Background change)
 Saya: Alright, now for the waistband. And... pull!
 Kasumi: Ngh! C-can't breathe...
 Saya: Should be okay now, I think.
-(Black cut)
+(Black transition)
 (Background change)
 Saya: Yep, all done! Here, take a look.
 Kasumi: Wow wow wow! Looks great! This is exactly what I was trying to do...!

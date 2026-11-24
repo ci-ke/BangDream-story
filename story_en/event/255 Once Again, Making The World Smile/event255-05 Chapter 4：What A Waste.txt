@@ -30,7 +30,7 @@ Charlotte: Huh? Is it you guys again?
 Charlotte: No matter how many times you come here. I'm not going to stop taking revenge.
 Misaki: Ah--, that's not why we're here today...
 Charlotte: ? What is it?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Luxury Hotel - Suite]
@@ -64,20 +64,16 @@ Misaki: That said, if you ask me whether there is anything special about Hanasak
 Misaki: Though, I think having nothing special is special in itself.
 Misaki: Everyday passes by without incident and in a normal way... I think a moderately normal school life isn't so bad.
 Charlotte: ...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Kokoro: I love smiles!
 Kokoro: My dream is to make the whole world full of smiles!
 Kokoro: Of course that's obvious! Let's all have fun together!
 Kokoro: With everyone happy and full of smiles... Wouldn't it be a really wonderful world?
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Charlotte: ... You're just like her.
 Misaki: Eh?
 Charlotte: No, it's nothing. I'm talking to myself.

@@ -33,7 +33,7 @@ Anime story
 沙綾: ま、待って待って。巴はいいよ
 つぐみ: そうだよ。せっかくのお休みなのに悪いよ
 巴: 水くさいこと言うなって。 ほら、早く終わらせないと。今日はこれから雨らしいぞ
-(Black cut)
+(Black transition)
 (Background change)
 
 [羽沢珈琲店]
@@ -58,7 +58,7 @@ Anime story
 沙綾: うーん、天気予報でも雨って言ってたし、 さすがに用意してるんじゃない？
 つぐみ: だといいんだけど…… この間も傘忘れて、困ってたし
 巴: ……
-(Black cut)
+(Black transition)
 (Background change)
 
 [駅前]
@@ -89,12 +89,12 @@ Anime story
 巴: おいおい、そんなにハードル上げて大丈夫か～？
 ひまり: 大丈夫です～！ ふふ、楽しみにしてて！
 巴: おう！　期待してるな！
-(White cut)
+(White transition)
 (Background change): Still
 巴: ……あ、やっと雨上がったみたいだぞ。 ひまり、上見てみろよ
 ひまり: わあ……すっごく綺麗な夕焼け～～～！
 巴: 最高の景色だな……！
 ひまり: 雨上がりの夕焼けって、特別綺麗に見える気がするね
 巴: こんな夕焼けが見られるなら、雨も悪くないな
-(Black cut)
+(Black transition)
 (Background change)

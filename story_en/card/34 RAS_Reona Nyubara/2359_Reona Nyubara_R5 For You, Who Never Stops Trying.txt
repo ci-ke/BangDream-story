@@ -12,7 +12,7 @@ Gacha phrase: ...CHU²-sama, please rest for now.
 PAREO (Reona): Good morning, CHU²-sama!
 PAREO (Reona): ...Oh.
 PAREO (Reona): (No response... Which means...)
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Studio]
@@ -32,7 +32,7 @@ CHU² (Chiyu): Got it... Yaaawn...
 CHU² (Chiyu): ...Oh, right, PAREO. Just so you know, I don't need any vegetables.
 PAREO (Reona): Now, now, don't say that. Leave it to PAREO, the keyboardist maid♪
 CHU² (Chiyu): Don't "now, now" me! I said I don't need any veggies! Listen to me, PAREO-----!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Living Room]
@@ -86,7 +86,7 @@ PAREO (Reona): Yes, right here! I've packed everything you need into your bag!
 CHU² (Chiyu): Thanks.
 CHU² (Chiyu): It'll be faster to take the train than to call a taxi now... I'm heading out.
 PAREO (Reona): CHU²-sama, wait! PAREO has errands too, so I'll go with you to the station!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -99,7 +99,7 @@ PAREO (Reona): Please be careful, and take care!
 PAREO (Reona): CHU²-sama, you really are busy every day...
 PAREO (Reona): (Wow...)
 PAREO (Reona): ...Wait, I can't just stand around! First, I'll pick up dinner and go buy some supplies for CHU²-sama!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Living Room]
@@ -118,7 +118,7 @@ CHU² (Chiyu): For the first song, we need something that grabs the audience and
 PAREO (Reona): (I really wanted CHU²-sama to take a breather, but once it gets like this, nothing can stop her.)
 PAREO (Reona): Understood. Then PAREO will go get dinner ready, so please call me if you need anything.
 CHU² (Chiyu): Yeah...
-(Black cut)
+(Black transition)
 PAREO (Reona): CHU²-sama, dinner is ready! Please put the laptop away for now-
 PAREO (Reona): CHU²-sama...?
 CHU² (Chiyu): Zzz, zzz...
@@ -129,12 +129,12 @@ CHU² (Chiyu): Mmh...
 PAREO (Reona): !
 CHU² (Chiyu): Zzz... zzz...
 PAREO (Reona): Thank goodness... I thought I'd woken you up.
-(White cut)
+(White transition)
 (Background change)
 PAREO (Reona): You've been working nonstop yesterday and today... You really have been working so hard.
 PAREO (Reona): (Chiyu is incredible. Ever since I met her, she's been charging straight toward her dream...)
 PAREO (Reona): (Chiyu... the one who found me in the darkness.)
 PAREO (Reona): (There isn't much I can do as PAREO... but I hope I'm helping, even a little.)
 PAREO (Reona): ...CHU²-sama, please rest for now.
-(White cut)
+(White transition)
 (Background change)

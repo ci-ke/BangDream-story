@@ -32,7 +32,7 @@ Arisa: Anyway, we have a concert next month. Shouldn't we be focusing on that?
 Kasumi: Well, yeah~... But if we don't go, we won't have another chance until next year. Next year!
 Arisa: Come on, I told you to get ready to leave. Right now, we have to practice for next month's concert!
 Kasumi: Arisa~...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]
@@ -47,7 +47,7 @@ Saya: You're right, I wonder what's wrong. Kasumi~! Arisa~! Over here~!
 Kasumi: Hey~, Saya. Listen to this~. You know what Arisa said~?
 Arisa: Hey, why're you saying it like that?! You're making me sound like the bad guy!
 Saya: Okay, okay, guys! First, instead of standing around, why don't we go back to my place and talk about it?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Yamabuki Residence - Saya's Room]

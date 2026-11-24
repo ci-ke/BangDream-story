@@ -39,7 +39,7 @@ Kasumi: Nope! Definitely not!
 Tae: As long as we each come up with something, we'll be okay.
 Saya: We'd better get our thinking caps on, then.
 Kasumi: Come on guys, we can do it! I'll see you after school!
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]
@@ -58,14 +58,14 @@ Kasumi: That makes none of us, then...
 Saya: I think we've reached our limit.
 Tae: I need to guitar these bad feelings out of me.
 Kasumi: Hearing O-Tae's guitar just makes me want to sing!
-(White cut)
-(CG insert: card_normal_7)
+(White transition)
+(Illustration: card_normal_7)
 Kasumi: Twinkle twinkle...
 Saya: Little star...
 Rimi: How I wonder...
 Arisa: ... What you are.
 Tae: Great. We should do that more often.
-(White cut)
+(White transition)
 (Background change)
 Arisa: ... Tch.
 Kasumi: Haha! All of us, twinkle-twinkling♪

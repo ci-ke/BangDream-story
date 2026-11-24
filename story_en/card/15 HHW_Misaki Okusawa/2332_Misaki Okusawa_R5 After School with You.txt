@@ -73,7 +73,7 @@ Misaki: No, no, it’s only because Ichigaya-san and everyone in the student cou
 Misaki: ...Oops, I got carried away chatting. We need to keep working.
 Arisa: Right. Well, with you two, it’ll be done in no time.
 Misaki: Yeah. C’mon, let’s finish up quick and head home.
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -107,7 +107,7 @@ Arisa: Huh? Dinner...?!
 Misaki: What’s wrong?
 Arisa: I forgot! Grandma asked me to go grocery shopping for dinner!
 Misaki: Then should we head to Downtown? I’ve got something I want to buy too, so I’ll come with you.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]

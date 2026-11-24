@@ -10,7 +10,7 @@ CHU² (Chiyu): It's no exaggeration to say this showdown will rock the entire gi
 CHU² (Chiyu): What's more, as you may have seen from our music video, we've got ourselves a melodious new guitarist.
 CHU² (Chiyu): I hope you'll come witness the revolutionary band that never stops charging ahead, RAISE A SUILEN.
 CHU² (Chiyu): ... Wait for us, Roselia! This is it!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Lobby]
@@ -27,7 +27,7 @@ Rinko: So the band that is... more highly anticipated... will become the headlin
 CHU² (Chiyu): Precisely! Sounds like a pretty exciting idea, wouldn't you say?
 PAREO (Reona): Wow~♪ As always, CHU²-sama, you're chock-full of wonderful ideas~♪
 Yukina: I see nothing wrong with that. We will move forward with your plan.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Galaxy - Studio]
@@ -36,7 +36,7 @@ LOCK (Rokka): Thank you again for letting me join your solo practice session!
 MASKING (Masuki): I can play alone whenever I want, and I'd rather play with someone else anyway. I invited Rei too, but she's not comin'. She said somethin' about wantin' to focus on her own.
 LOCK (Rokka): I see... LAYER-san... She seemed a little sad after our last practice...
 MASKING (Masuki): Did she...?
-(White cut)
+(White transition)
 (Background change)
 LAYER (Rei): Hey, Masuki...
 LAYER (Rei): What do you think... about this show we're doing with Roselia?
@@ -47,7 +47,7 @@ LAYER (Rei): And you're okay with that?
 MASKING (Masuki): ... I'd love to go up against Roselia at their best.
 MASKING (Masuki): I wanna find out just how far we can go when we're up against a band like that.
 LAYER (Rei): I see...
-(White cut)
+(White transition)
 (Background change)
 LOCK (Rokka): LAYER-san must be worried about something, right...? Do you know anything, Masuki-san?
 MASKING (Masuki): Don't look at me... By the way, what do you think of our show with Roselia?

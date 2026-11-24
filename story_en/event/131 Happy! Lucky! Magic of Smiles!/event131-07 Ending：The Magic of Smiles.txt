@@ -28,7 +28,7 @@ Kanon: Ah, it's the suit people...! S-so you were right next to us...
 Misaki: Yeah, well, they're always by Kokoro's side...
 Kokoro: I don't really get what's going on, but... we won't know until we try! Everybody, let's go with Misaki's plan!
 Kokoro: Let's put on a magical performance to bring back Lika and Luka's smiles! This is the Hello, Happy World! magical stage!
-(Black cut)
+(Black transition)
 Passerby A: ...? What's that? A street performance?
 Passerby B: Huh, looks kind of interesting! Let's take a look!
 Misaki: Alright. Just as I thought, Kokoro and the others are attracting attention...!
@@ -39,7 +39,7 @@ Lika: O-okay! I've got this...!
 Misaki: Okay, now we just have to find her...
 Lika: ...! Miss! Look over there!
 Misaki: ...? That parent and child... Huh? Is that Luka-chan?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [MAHO DO - Interior]
@@ -80,4 +80,4 @@ Old Lady: Please do. I'd love to hear them.
 Kokoro: It's a very simple, wonder-tastic phrase! Whenever you want to smile, you say this!
 All: Happiness! Happy magical♪
 All: Fufu. Ahaha! Ehehe.
-(White cut)
+(White transition)

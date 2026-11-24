@@ -22,7 +22,7 @@ Moca: Oh, but there is~. You've got rice here and here... Ah, there's even some 
 Ran: I know you're making that up.
 Himari: Huh?! Rain?! That came out of nowhere~!
 Tomoe: We've gotta get outta here! Everybody, grab your stuff!
-(Black cut)
+(Black transition)
 (Background change)
 Tomoe: Man~, it's really coming down.
 Himari: We'll need to dry off with towels when we get back to the classroom! The GBT is right around the corner, and we don't want to catch colds.
@@ -76,4 +76,4 @@ Tsugumi: ... But you know, I feel the same as you. I want us to win the GBT. I w
 Tsugumi: But about our band... about Afterglow, I just don't see it the same way you do.
 Ran: Tsugumi...
 Tsugumi: ... I'm sorry.
-(Black cut)
+(Black transition)

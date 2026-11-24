@@ -43,7 +43,7 @@ Mashiro: Yeah... She said it was hard for her until she got used to Tsukinomori.
 Mashiro: But after following the strict school rules and spending each day the best she could, she naturally became a Tsukinomori student.
 Mashiro: Was I not trying my best...?
 Mashiro: Am I not a Tsukinomori student because I haven't followed the strict school rules...?
-(White cut)
+(White transition)
 (Background change)
 Nanami: ... That's not true, Shiro-chan.
 Nanami: I've been watching by your side this whole time. No... Tsu-chan, Toko-chan, and Rui-rui were watching too.
@@ -52,7 +52,7 @@ Nanami: You've done your best every day, Shiro-chan. The school rules have absol
 Nanami: So, I'll say this as many times as it takes.
 Nanami: That's not true... It's not true at all, Shiro-chan.
 Mashiro: Nanami-chan...
-(White cut)
+(White transition)
 (Background change)
 Tsugumi: Thank you for waiting. Here are the café lattes you ordered.
 Nanami: Ah, Tsugu-senpai. Thank you very much.
@@ -83,5 +83,5 @@ Tsugumi: ... Right. I agree that our desire to win was stronger than any other b
 Nanami: That's just how much Afterglow is staking on the GBT.
 Tsugumi: ... That's also part of it, but...
 Tsugumi: In my case, I think it was because I wanted to treasure the moment.
-(Black cut)
+(Black transition)
 (Background change)

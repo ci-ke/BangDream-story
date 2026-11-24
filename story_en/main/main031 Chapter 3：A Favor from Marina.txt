@@ -16,7 +16,7 @@ Rimi: The fact that she reached out to all of us in a group chat could mean that
 Arisa: I mean, yeah, but I'm guessing it has nothing to do with a 'rabbit party'...
 Tae: You really don't think so?
 Arisa: Don't give me those puppy-dog eyes!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Lobby]
@@ -27,7 +27,7 @@ Haneoka Student A: Hi there~. I'd like to borrow some equipment...
 Marina: No problem! Could you indicate what you need in this book while you wait?
 Marina: {{userName}}-san. Thanks for coming to help! It makes a huge difference having you here.
 Marina: Okay, can you deal with the equipment request? I'll help the customers with reserving studios.
-(Black cut)
+(Black transition)
 Marina: Phew~... Things have finally slowed down a bit. Gotta say, it's nice to have so much business!
 Marina: Remember when you first started here? All that complaining I did about not having enough customers? And yet, here we are.
 Marina: At this rate... Yeah! I think we can pull it off!
@@ -36,7 +36,7 @@ Marina: Kasumi-chan! Your whole band is here! Thanks for coming!
 Arisa: Ah, Ran-chan.
 Ran: Poppin'Party. Marina-san, Afterglow's here too.
 Marina: Oh! One right after the other! I appreciate that! Could I have you guys go to the performance area and wait for me there?
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Stage]

@@ -26,7 +26,7 @@ event234-06 第５話: ましろの決意
 つぐみ: それに、たとえ問題を抱えたままだとしても…… 今を一生懸命がんばれば、きっと解決策が見つかるって信じてる
 つぐみ: だから、私は今を大事にしたいんだ
 ましろ: …………
-(Black cut)
+(Black transition)
 (Background change)
 七深: しろちゃん、つぐ先輩のケーキ美味しかったね。 広町、リピーターになっちゃいそう～
 ましろ: …………
@@ -52,7 +52,7 @@ event234-06 第５話: ましろの決意
 ましろ: あと――ななみちゃんの『そんなことない』って言葉
 ましろ: 力強くて、背中を押してもらっちゃった
 七深: ふふっ、そっか～
-(Black cut)
+(Black transition)
 (Background change)
 
 [倉田家 ましろの部屋]
@@ -66,18 +66,14 @@ event234-06 第５話: ましろの決意
 ましろ: そっか、理事長先生に見せる…… 透子ちゃん今日１日作ってたんだ
 ましろ: （すごいなぁ、透子ちゃんは。 ちゃんと今できることをしてる）
 ましろ: （私も前みたいに 月ノ森に元気になってもらいたいけど――）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 ましろ: もうあの頃の学校には戻らないのかな？ 毎日自由で楽しくて……戻ってほしいな……
 透子: 思ってるだけじゃ意味なくね？ 変えたいなら自分から行動しないと！
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 ましろ: ……そっか、私、もうしたいことあったんだ
-(Black cut)
+(Black transition)
 (Background change)

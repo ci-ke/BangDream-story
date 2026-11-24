@@ -20,14 +20,14 @@ Chisato: I really am sorry. I'll make sure to give my absolute best in the class
 Chisato: ... Speaking of which, I do need to get to my next appointment. I'll see you all later.
 Maya: Chisato-san is so busy...
 Aya: Well, her work is very important to her...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency - Hallway]
 
 Chisato: (I cannot waste my time on projects with no future. That time is much better spent elsewhere, on my real work.)
 Chisato: Excuse me. Do you have a moment to talk?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency - Rehearsal Studio]
@@ -50,13 +50,13 @@ Aya: I'm sorry it's not more interesting... but it's hard work that'll bring us 
 Hina: Huh. Hard work. Not in my vocabulary.
 Aya: Hmm... Well how about we start with practicing some poses? It's important to have something unique to make us each stand out on stage.
 Hina: Okay, that sounds more fun! Give us a demonstration then, Aya-chan. Your boppin' best pose! Ready? 3, 2, 1...!
-(White cut)
-(CG insert: card_normal_63)
+(White transition)
+(Illustration: card_normal_63)
 Aya: I'm Pastel＊Palettes' pretty pink charm, Aya! Hehe♪
 Hina: ......
 Maya: ......
 Eve: Ooh, I think I've seen that stance before in a history book!
-(White cut)
+(White transition)
 (Background change)
 Aya: Wh-what?!
 Maya: It's a very... unique pose, sure.

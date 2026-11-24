@@ -22,17 +22,17 @@ Tae: Next time, please tell me what you think my guitar sounds like!
 Saya: Sayo-senpai, congratulations on your graduation.
 Saya: When we went looking for the sunflower field, you helped us even though you were busy... Thank you very much.
 Saya: Just like you, I'll do my best to be someone who my underclassmen can rely on!
-(Black cut)
+(Black transition)
 (Background change)
 Ako: Sayo-san! Congrats on graduating!
 Ako: I'm sad that you'll become a college student, but as the high school representative of Roselia from now on, I'll become cooler than before!
 Ako: So don't worry and enjoy being in college! I'll catch up to you before you know it!
-(Black cut)
+(Black transition)
 (Background change)
 Eve: Sayo-san, congratulations on your graduation!
 Eve: You are always strict with yourself, kind toward others, and you stick to your beliefs... You represent what bushido is!
 Eve: I hope you will let me continue to learn from your bushido at your side!
-(Black cut)
+(Black transition)
 (Background change)
 Misaki: Sayo-senpai, congratulations on graduating.
 Misaki: I can't thank you enough for dealing with Kokoro and Hagumi at school. I really don't know how to thank you...
@@ -43,7 +43,7 @@ Kokoro: I recently found out it was so that I wouldn't hurt myself or the people
 Hagumi: Sayo-senpai! Congrats on your graduation!
 Hagumi: I finally get why I can't bring an egg to school!
 Hagumi: It's 'cause it has to go in a case so it doesn't break, just like how a guitar has to go in its case, too, right? So next time I bring one, I'll be sure it's in an egg case!
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): ... Do I still have to do this? ... Ugh, fine...
 CHU² (Chiyu): Sayo, congrats on graduating.
@@ -59,7 +59,7 @@ PAREO (Reona): Entering the professional music scene must be serving as a good i
 MASKING (Masuki): Sayo-san, congrats on graduatin'.
 MASKING (Masuki): When I'm at CiRCLE, sometimes I hear guitar sounds from the booth... Thinkin' about how you're also there motivates me to practice harder when I'm goin' solo.
 MASKING (Masuki): I'm sure the professional scene ain't gonna be easy... but I know that you and the rest of Roselia can pave the way to a bright future, so keep doin' your best!
-(Black cut)
+(Black transition)
 (Background change)
 Nanami: Sayo-senpai, congratulations on your graduation~.
 Nanami: Thanks for always dropping by the restaurant with Roselia.
@@ -76,7 +76,7 @@ Rui: Though she may continue to cause you trouble... I would appreciate it if yo
 Toko: Sayo-san~! Congrats on graduating~!
 Toko: I'll practice the guitar even more and become better than you someday, so please keep teaching me~!
 Toko: Oh, yeah! I'll be free tomorrow, so let's go shopping for some clothes together!
-(Black cut)
+(Black transition)
 (Background change)
 Ran: Sayo-san, congratulations on your graduation.
 Ran: I know I've probably said some pretty arrogant things to you... but, um, I've always thought your guitar playing is really cool.
@@ -92,7 +92,7 @@ Himari: You're always so calm and cool~... As Afterglow, we'll keep improving so
 Tsugumi: Sayo-san, congratulations on your graduation!
 Tsugumi: How was high school life? ... Fufu, you don't have to tell me. I already know.
 Tsugumi: I'll always be waiting for you with your favorite tea, so feel free to drop by the café anytime!
-(White cut)
+(White transition)
 (Background change)
 
 

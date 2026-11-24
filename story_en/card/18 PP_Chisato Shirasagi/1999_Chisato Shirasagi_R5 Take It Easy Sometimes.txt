@@ -45,7 +45,7 @@ Kanon: Of course! I can make it while you’re at work, so just tell me what you
 Chisato: Then... Could you make asparagus wrapped in bacon?
 Kanon: Asparagus and bacon? Got it! I’ll make a fantastic bento, so look forward to it.
 Chisato: Fufu, I will. Alright, I should get going now.
-(Black cut)
+(Black transition)
 (Background change)
 
 [One Week Later]
@@ -79,7 +79,7 @@ Chisato: I should properly fulfill the work I’m given.
 Staff: Thank you so much! I’ll go ahead and bring the car around right away!
 Chisato: (It’s okay. There’s still time.)
 Chisato: (I’ll get my work done properly... and still make it in time for the picnic with Kanon.)
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -129,7 +129,7 @@ Chisato: Fufu... Sitting here like this, it almost feels like we’re having a p
 Kanon: You’re right! I think this is my first time having a home picnic. Maybe we should spread out a picnic sheet too!
 Chisato: Fufu, let’s do that after we finish our tea.
 Kanon: Yeah, let’s! Oh, by the way, I saw a segment about an aquarium on the news earlier. There was this huge tank filled with jellyfish—
-(Black cut)
+(Black transition)
 Chisato: Zzz... Zzz...
 Kanon: (Chisato-chan... I knew she was exhausted...)
 Kanon: (Not just today, but this whole week, she’s been working so hard...)
@@ -148,5 +148,5 @@ Chisato: Kanon, thank you for everything.
 Kanon: ...No, I should be the one thanking you, Chisato-chan.
 Kanon: Hey, why don’t we cook dinner together tonight?
 Chisato: That sounds wonderful. What should we make?
-(Black cut)
+(Black transition)
 (Background change)

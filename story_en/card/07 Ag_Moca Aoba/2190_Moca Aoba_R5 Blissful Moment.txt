@@ -63,13 +63,13 @@ Moca: Well, guess there’s no helping it~ Looks like I will have to step up her
 Moca: Alright, it’s settled. I’m definitely dragging everyone along~. So be ready~.
 Himari: E-ehh~!?
 Ran: This is gonna turn into a whole thing, isn’t it...
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -94,7 +94,7 @@ Moca: Exactly, exactly, just like Tomo-chin said~ Looks like a little spark of b
 Tsugumi: Fufu, with all these amazing smells, it makes you want to check out every shop right away.
 Moca: Yep yep, now that everyone’s bread love is rising, it’s time to set off on a whirlwind bread adventure~.
 Himari, Tomoe & Tsugumi: Yeah~!
-(Black cut)
+(Black transition)
 Moca: Yep yep, I’ve secured a whole bunch of loot—My bread life is safe for a while~.
 Moca: I wonder if everyone else is enjoying the “Grand Prix du Pain” too~.
 Tomoe: Wh–what the... Ramen bread!? I tried a sample of this from Saya before, but I didn’t know there were more kinds out there...
@@ -109,7 +109,7 @@ Ran: I mean, I am enjoying it, just in a normal way.
 Moca: “Normal” isn’t enough for me~ In that case, it’s time to bust out the ultimate thing~.
 Moca: Alright then, I gotta take everyone along too~.
 Ran: Wait—what “ultimate thing”? Moca, don’t pull me...!
-(Black cut)
+(Black transition)
 
 ["Grand Prix du Pain" - Bread Buffet Hall]
 
@@ -128,7 +128,7 @@ Ran: You're already eating...
 Moca: ...Of course I am~. Here, I even grabbed some for you too, Ran~.
 Ran: Okay okay... Oh, Moca.
 Moca: What’s up~?
-(White cut)
+(White transition)
 (Background change)
 Ran: ...You’ve got crumbs on your face.
 Moca: Oh, you’re right~ Thanks thanks~ Now, what should I eat next~.
@@ -138,5 +138,5 @@ Ran: ...Yeah, something like that.
 Moca: Then let’s eat it together right away~ Come on, sit down~.
 Ran: Alright, alright.
 Moca: ...Mmm~ So good~~~.
-(White cut)
+(White transition)
 (Background change)

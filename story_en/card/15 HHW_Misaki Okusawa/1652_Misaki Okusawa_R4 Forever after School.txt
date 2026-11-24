@@ -39,7 +39,7 @@ Hagumi: I've got an idea! Mii-kun, Kano-chan-senpai, why don't you come with us?
 Kanon: Okay. Since Kaoru-san is here, I guess I'll join you. I can show you the room for the tea ceremony club.
 Misaki: Well, I'm not really busy with anything either, so I can come with too...
 Hagumi: Alright, then you're coming! We'll all show Kaoru-kun around the school~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Tennis Court]
@@ -67,7 +67,7 @@ Hagumi: I think I might've got the wrong idea.
 Misaki: You what...? Anyway! It's cold, so why don't we head back inside the building now?
 Kokoro: I have a super special place I like to go in the school building! C'mon, guys! Follow me!
 Kanon: Ah, wait, Kokoro-chan!
-(Black cut)
+(Black transition)
 
 
 <What I Want to Do With You Pt. 2>
@@ -119,7 +119,7 @@ Kaoru: Oh my, is that so? How unfortunate it, but alas, 'tis fate's will...
 Hagumi: Mii-kun, leave it to me! I'll show Kaoru-kun all the stuff you would've shown her!
 Misaki: Okay, thanks. Kanon-san, could I get you to lend me a hand...?
 Kanon: Sure, no problem.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Class 2A]
@@ -140,4 +140,4 @@ Misaki: Ah, they're waving their arms like crazy... Good grief...
 Kanon: Fufu, Kokoro-chan and the others are jumping up and down.
 Misaki: Jeez, those three are always making my head spin... There are still so many times when I really can't tell what they're thinking.
 Misaki: But, well... thanks, guys.
-(Black cut)
+(Black transition)

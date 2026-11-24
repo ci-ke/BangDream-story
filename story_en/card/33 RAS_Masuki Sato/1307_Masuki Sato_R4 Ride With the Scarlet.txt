@@ -48,7 +48,7 @@ MASKING (Masuki): And we've gotta get a massive cake!
 PAREO (Reona): I'll be sure to add this celebration party to the calendar when I update our schedule.
 CHU² (Chiyu): Hey, PAREO! Don't decide this all on your own! Other bands do their own thing, but RAS is RAS!
 LOCK & MASKING: Ahahaha!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -133,4 +133,4 @@ LOCK (Rokka): Yes! We should head on in, too!
 LAYER (Rei): I guess now's the time to give it our all more than ever.
 MASKING (Masuki): Ahaha, that's right!
 MASKING (Masuki): Alright, I'm gonna drum it up today! You guys better not fall behind!
-(White cut)
+(White transition)

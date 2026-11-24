@@ -15,7 +15,7 @@ Eve: Oh! But it has the same design as the one that Aya-san found earlier! This 
 Chisato: Okay, I'll read it out loud, then.  It says...
 Chisato: "When nighttime falls, silence calls." ... That's all that's written on here.
 Eve: "When nighttime falls, silence calls"...? What on earth is that supposed to mean? There's still quite a while before night is upon us-
-(Black cut)
+(Black transition)
 (Background change)
 Eve & Chisato: Kya!!
 Eve: The lights went out again!
@@ -35,7 +35,7 @@ Eve: So the next part, "silence calls" would mean...?
 Chisato: Well, we won't know unless we try, but maybe it means we should stay quiet.
 Eve: Staying quiet...? Okay! Let's give it a shot!
 Maya: Yes, we should! Who knows, maybe we'll catch something we didn't notice before! Well, here we go. One... two...!
-(Black cut)
+(Black transition)
 Chisato, Eve & Maya: ...
 Eve: ... H-have you noticed any changes?
 Maya: Nope... Not particularly...
@@ -51,14 +51,14 @@ Maya: Ahh...! Y-you're right... I may have jumped to conclusions but... your log
 Chisato: ...
 Eve: So we have to find this music box, right? I think I hear the sound coming from the far end of the room!
 Chisato: Let's go over there, then!
-(Black cut)
+(Black transition)
 
 [5 Minutes Later]
 
 Eve: Chisato-san! Maya-san! The music box is over here! I think if we just close the lid, the music will stop!
 Chisato: Eve-chan, can you try closing it, then?
 Eve: Okay! Here I go, then... Ready, set...
-(White cut)
+(White transition)
 (Background change)
 Eve: Phew! We have light again!
 Chisato: Whoa, it's bright... Going from pitch black to bright lights is not good for our eyes...

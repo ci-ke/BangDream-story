@@ -18,20 +18,16 @@ event259-03 第２話: 自分を信じるということ
 つくし: 迷惑って言われたこと、 すごくショックみたいだったから……
 七深: うん……そのあとのお昼にも ほとんど手をつけてなかったしね
 つくし: （あのときの、ましろちゃんの目が ずっと気になってる……）
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 つくし: （まるで、少し前の私みたい……）
 つくし: …………私、ましろちゃん捜してくる！
 七深: えっ、つーちゃん！？　どこに行くの～～～！
-(Black cut)
+(Black transition)
 (Background change)
 
 [公園]
@@ -88,16 +84,16 @@ event259-03 第２話: 自分を信じるということ
 瑠唯: その言葉の通り、あなたはどんなことがあっても 最後まで自分を信じ、いろんな困難を乗り越えてきたわ
 瑠唯: だから、今回も自分を信じてあげても いいんじゃないかしら？
 ましろ: みんな……
-(White cut)
+(White transition)
 (Background change)
 ましろ: （この輝き、知ってる…… 私の背中を押して、ステージに導いてくれた輝き……）
 ましろ: （香澄さんが見せてくれた、 青空で輝くたくさんの星の光……温かい、勇気の輝き……）
-(White cut)
+(White transition)
 (Background change)
 ましろ: …………
 ましろ: みんな、ごめん…… また、いっぱい弱音を言っちゃって
 ましろ: でも……もう一度がんばりたい。 月ノ森音楽祭をやりたいから。みんなを元気にしたいから
 つくし: ましろちゃん……！
 ましろ: ありがとう、つくしちゃん。 私も過去の自分に胸を張ってみるよ
-(Black cut)
+(Black transition)
 (Background change)

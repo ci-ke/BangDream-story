@@ -90,7 +90,7 @@ Eve: You take things very seriously, Sayo-san!
 Sayo: Anyway, where are we going today?
 Eve: Tae-san and I were thinking it'd be good to go to the mall!
 Himari: Me too! They've got lots of stuff there!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shopping Mall]
@@ -105,7 +105,7 @@ Sayo: I understand that part.
 Himari: Hm...? So...?
 Sayo: I came here today because I thought we were going to shop and learn about hand care.
 Himari: Ah, yeah, of course~. We know. Why don't we go look for beauty supplies?!
-(Black cut)
+(Black transition)
 Tae: This strawberry crepe is delicious~.
 Himari: I got the chocolate and banana ice cream flavor!
 Eve: They both look good!

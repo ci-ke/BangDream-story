@@ -34,7 +34,7 @@ Himari: Th-that's a very good point! It'd be a great conversation starter during
 Himari: I think I'm starting to get this!
 Himari: Thanks, you three! I have a better idea now of how to emcee~!
 Himari: Can't wait to see what all of you will do at the contest! Good luck!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ichigaya Residence]
@@ -46,7 +46,7 @@ Chisato: They're in the singing contest too?
 Himari: Mm-hmm! All the current contestants are on this list I received, and I made sure to memorize the whole thing since I'm the emcee♪
 Himari: And I've never done interviews like these before, so I thought it'd be best to start with the people I already know, like Mashiro-chan and Kasumi.
 Chisato: That's understandable. After all, it's important to get used to things. Anyway, let's go then, shall we?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ichigaya Residence - Basement]
@@ -77,4 +77,4 @@ Arisa: You totally did!
 Kasumi: Okay, then I take it back! Let's do the karaoke song! You're going to love our duet♪
 Himari: Everyone in Poppin'Party always gets along so well, and you two just showed it... That was some great chemistry...
 Chisato: Th-that's how it appeared to you...?
-(Black cut)
+(Black transition)

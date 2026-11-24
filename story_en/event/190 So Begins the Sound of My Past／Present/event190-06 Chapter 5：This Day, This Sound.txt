@@ -14,7 +14,7 @@ Rui: ... I need to prepare for tomorrow.
 Rui: (Recalling the past is pointless. I should stop doing so.)
 Rui: ...? There is something at the bottom of the case...
 Rui: This is...
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -45,13 +45,13 @@ Rinko: U-um... If you'd like...
 Rinko: Would you like to do a session... with me...?
 Rui: ...
 Rinko: O-only if you would like... of course...
-(Black cut)
+(Black transition)
 (Background change)
 Rui: (Why am I experiencing uncertainty...? What point is there to doing a session with Shirokane-san?)
 Rui: (I know there is none... However, I find myself looking forward to doing so.)
 Rui: (... I should not be swayed by my emotions. What I should do is return home and practice for our concert.)
 Rui: (And yet...)
-(White cut)
+(White transition)
 (Background change)
 
 [Shirokane Residence - Rinko's Room]
@@ -64,8 +64,8 @@ Rinko: Me too... Let's start then...
 Rui & Rinko: ...
 Rui: (The decision I have made is uncharacteristic of me.)
 Rui: (I do not know if the choice I have made is the correct one either.)
-(White cut)
+(White transition)
 Rui: (But for now... Just for now...)
 Rui: (This sound we are weaving together... I...)
-(White cut)
+(White transition)
 (Background change)

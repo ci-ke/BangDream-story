@@ -27,7 +27,7 @@ Gacha phrase: （あの時のレイヤさんみたい……）
 沙綾: うーん……良かったらそこの公園で一緒に食べない？ パンの感想、聞かせてよ
 ロック (六花): あ、でも……
 沙綾: いいからいいから。 ほら、行こう！
-(Black cut)
+(Black transition)
 (Background change)
 
 [公園]

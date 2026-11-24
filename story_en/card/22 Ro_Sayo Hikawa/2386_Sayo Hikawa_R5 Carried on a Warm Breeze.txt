@@ -40,7 +40,7 @@ Sayo: Fufu... You're making a big deal out of it when we're just going to buy st
 Hina: It's not a big deal at all! Because I'll be with you, Sis! I'm super excited!
 Sayo: ...In that case, let's get some rest early tonight so we can take our time getting ready tomorrow.
 Hina: Yeah! Aww man, I can't wait for tomorrow~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Edogawa Music]
@@ -87,7 +87,7 @@ Hina: Mmm... Okay...
 Sayo: I'll take your stuff to your room, so why don't you go take a bath first?
 Hina: Yeah! Thanks, Sis!
 Sayo: Sigh... Honestly, that girl...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hikawa Residence - Sayo's Room]
@@ -103,7 +103,7 @@ Sayo: ...So that's why you were done so fast.
 Hina: Yeah! If we just play a little, I'll go to bed like I'm supposed to~!
 Sayo: ...All right. I'll take a quick bath too, so while I'm gone, dry your hair and change your strings.
 Hina: Okaaay!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hikawa Residence - Living Room]
@@ -122,7 +122,7 @@ Sayo: Come on, sit there.
 Hina: Huh?! Wait, are you gonna dry it for me, Sis?
 Sayo: Yeah. At this rate, you'll end up falling asleep with it still wet.
 Hina: Ehehe, thanks, Sis!
-(White cut)
+(White transition)
 (Background change)
 Sayo: Honestly... You've got such pretty hair, so take better care of it.
 Sayo: Even if you use conditioner, it'll get damaged if you don't dry it properly.
@@ -131,7 +131,7 @@ Sayo: You're not a kid anymore. Learn to do it yourself.
 Hina: Ehh~
 Sayo: ...I'll do it for you sometimes, so don't be so spoiled.
 Hina: Really? Yay~!
-(White cut)
+(White transition)
 (Background change)
 Sayo: All done, Hina.
 Hina: Yeah! Thanks!
@@ -142,5 +142,5 @@ Sayo: You've got work starting early tomorrow, right?
 Hina: I do, but... I wanna hear you play before I go to sleep.
 Sayo: Fufu. Honestly...
 Sayo: I guess I can't say no.
-(White cut)
+(White transition)
 (Background change)

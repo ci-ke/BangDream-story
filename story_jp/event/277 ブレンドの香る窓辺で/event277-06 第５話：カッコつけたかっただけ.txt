@@ -27,7 +27,7 @@ event277-06 第５話: カッコつけたかっただけ
 立希: …………！
 立希: ……ありがとう、ございます……
 つぐみ: …………
-(Black cut)
+(Black transition)
 (Background change)
 
 [商店街 路地裏]
@@ -70,5 +70,5 @@ event277-06 第５話: カッコつけたかっただけ
 立希: ただそれ、接客と関係ないような……
 立希: （けど、何でだろう）
 立希: （そう言われて……悪い気は、しないかも）
-(Black cut)
+(Black transition)
 (Background change)

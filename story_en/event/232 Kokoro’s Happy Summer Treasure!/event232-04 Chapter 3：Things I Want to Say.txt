@@ -17,7 +17,7 @@ Misaki: Don't worry, we didn't get split up or anything. I told them to play ove
 Kanon: They found an open space up ahead and brought Happi-chan with them to explore it.
 Kokoro: Everybody, come quickly! We found something super interesting!
 Kanon: What could it be? Let's take a look.
-(Black cut)
+(Black transition)
 (Background change)
 Misaki: Wow, this really is an open space...
 Kanon: ...?! M-Misaki-chan, that's-
@@ -47,7 +47,7 @@ Misaki: Don't just stare at them! They're flying toward us from every tunnel!
 Kaoru: We must flee for now...! Let us head somewhere safe...!
 Kokoro: Hang on a second, I need to tell Happi something! Happi~!
 Misaki: Kokoro?! What are yo- Ugh, wait up!
-(Black cut)
+(Black transition)
 (Background change)
 Misaki: Pant, pant... At least the butterflies are gone for now...
 Kokoro: Where did Hagumi and the others go? I don't see Happi either.
@@ -85,4 +85,4 @@ Kokoro: Happi, can you tell us which way to go?
 Happi: ... Huh? Umm... We were at the center of the cave... and then it split into different paths...
 Happi: ... Oh no... I don't know the way...
 Misaki: Whaaat?!
-(Black cut)
+(Black transition)

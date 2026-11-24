@@ -33,7 +33,7 @@ Audience Member B: Hello. Ah, are you running the front end today, Saya-chan?
 Saya: Welcome... Ah, did you call in your order earlier? Here you go, one loaf of bread cut into ten slices!
 Saya: Thank you for coming! We hope to see you again!
 Moca: Oho~.
-(Black cut)
+(Black transition)
 Saya: ... Phew. The rush is finally over.
 Moca: Hmm~... That certainly exceeded my expectations~.
 Saya: Is something wrong, Moca?

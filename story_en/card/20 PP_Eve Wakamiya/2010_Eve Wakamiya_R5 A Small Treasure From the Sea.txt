@@ -13,7 +13,7 @@ Eve: (A beach picnic... It's been so long—probably not since I was in Finland.
 Eve: (Come to think of it, Kanon-san mentioned she hasn't been making tea lately.)
 Eve: (I suppose once you step away from a club, it's harder to find chances to engage with tea ceremony...)
 Eve: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hazawa Coffee]
@@ -34,7 +34,7 @@ Eve: Yes, exactly! I was hoping to have Kanon-san perform it!
 Eve: Kanon-san’s tea ceremony is incredible. Her movements are so elegant—they’re something I truly admire, and—
 Tsugumi: W-Whoa, calm down, Eve-chan!
 Tsugumi: It’s okay, there are no customers around right now. Have a seat and tell us everything.
-(Black cut)
+(Black transition)
 Tsugumi: So, you want to have a nodate for Kanon-san, since she's been away from tea lately.
 Eve: Yes. I really admire the way she practices tea ceremony.
 Eve: But when I heard she hadn’t done it in a while, I felt like... she might be drifting away from it...
@@ -68,7 +68,7 @@ Tsugumi: That’s great news, Eve-chan.
 Eve: Yes! Everyone, let’s do our best!
 Eve: Let’s make this surprise for Kanon-san a success!
 Tsukushi & Tsugumi: Yeah-!
-(Black cut)
+(Black transition)
 (Background change)
 
 

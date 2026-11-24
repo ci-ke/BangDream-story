@@ -11,7 +11,7 @@ Mika: Ah! I'm sorry, I made a mistake again...!
 Ako: It's okay, you're fine! That connection there is pretty difficult, isn't it? It might be a good idea to turn with the next step in mind!
 Mika: Yes! I'll try one more time!
 Ako: Yeah! Okay, here we go. One, two, one, two...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown - Office]
@@ -45,7 +45,7 @@ Ako: Thanks everyone~...! Ako was actually a little anxious about mentoring the 
 Ako: But thanks to you all, Ako's feeling better! Ako will definitely make it look cool on stage, so you can count on me!
 Himari: Yes, of course!
 Ako: Alright then, let's talk about what we discussed the other day!
-(Black cut)
+(Black transition)
 Himari: Sigh~, meetings are pretty tiring, aren't they? I need to make sure I get some sugar during the break... What would you like to drink, Tomoe?
 Tomoe: Hmm... I think I'll have tea.
 Himari: Okay. So milk tea for Saya, soda for Ako-chan…and orange juice for Masuki!

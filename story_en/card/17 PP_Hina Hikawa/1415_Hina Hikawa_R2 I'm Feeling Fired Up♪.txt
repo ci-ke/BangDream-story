@@ -50,7 +50,7 @@ Hina: You can take care of stuff like that in a sna-
 Tsugumi: Hina-senpai...?
 Hina: ... Aw man. Okay, fine.
 Tsugumi: Good! Thank you for your cooperation! Now then, these are the documents I'd like you to look through, and...
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -77,5 +77,5 @@ Hina: ... Oh, it's this late already?!
 Hina: The show I'm supposed to watch with my sister is going to start soon!
 Hina: I have to hurry home! Gotta run~.
 Hina: Bye~, {{userName}}-san!
-(Black cut)
+(Black transition)
 (Background change)

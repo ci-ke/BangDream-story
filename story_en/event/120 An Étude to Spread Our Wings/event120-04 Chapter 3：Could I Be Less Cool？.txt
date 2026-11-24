@@ -22,7 +22,7 @@ Toko: Oops, I'll go get them now!
 Nanami: ... Toko-chan's trying real hard.
 Mashiro: I can tell. She's been bringing her guitar with her every day lately.
 Tsukushi: But that's why I'm kind of worried... I hope the sparks don't fly in today's practice again...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hiromachi Residence - Atelier]
@@ -54,10 +54,10 @@ Rui: I have not been keeping it a secret. It is not special training either. It 
 Mashiro: That must be why you're so good at playing, Rui-san.
 Toko: ... She's written down so much stuff on her sheet music.
 Tsukushi: ...? Toko-chan?
-(White cut)
+(White transition)
 (Background change)
 Toko: ... I'm so lame.
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Following Morning]

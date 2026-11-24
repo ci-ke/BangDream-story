@@ -29,7 +29,7 @@ Ran: ... ? Oh, this is Moca's bag. She really doesn't take care of her things.
 Ran: Look at all this stuff hanging out... Sigh.
 Ran: She doodled all over our handouts today, too. If this is all she does during class, then- Hm?
 Ran: This is...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Back in Middle School]
@@ -62,10 +62,10 @@ Moca: I'm not really good at that sorta stuff, y'know~. More importantly, Ran, y
 Ran: ... Sigh. To tell you the truth, there's actually something I've been wanting to try to play...
 Moca: Oooh~, what is it~?
 Ran: Gimme a sec...
-(White cut)
+(White transition)
 (Background change)
 Ran: (There are so many bits and pieces of guitar phrases written here...)
 Ran: (And they're all original creations Moca came up with... It's like all of Moca's passion for guitar is stored here in these sheets...)
 Ran: (Moca... I know there must be some sort of sound you're searching for... One you've been chasing ever since back then...)
 Ran: ... It'd be nice if our new song could be one where Moca could play however she wants.
-(Black cut)
+(Black transition)

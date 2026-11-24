@@ -26,7 +26,7 @@ event211-05 第４話: 原動力
 蘭: まりなさん、こんにちは。 いま部屋空いてますか？
 まりな: え〜っと、たしかいくつか空いてた気がするけど…… でも、巴ちゃんたちと一緒の部屋じゃなくていいの？ もう３人とも練習してるよ？
 蘭・つぐみ: え？　
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE スタジオ]
@@ -70,5 +70,5 @@ event211-05 第４話: 原動力
 蘭: そして……
 蘭: ……勝とう、Roseliaに。 本当のあたしたちだけの道を行くために
 つぐみ・ひまり・モカ・巴: うん！ ああっ！
-(Black cut)
+(Black transition)
 (Background change)

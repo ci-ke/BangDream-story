@@ -50,7 +50,7 @@ Skill name: ギラギラなみんなにウインク♪
 つぐみ: 日・菜・先・輩？
 日菜: ……ちぇー。 はーい、わかりましたー
 つぐみ: はい！　よろしくお願いします！ それでは、見てもらいたい資料がこれで――
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -77,5 +77,5 @@ Skill name: ギラギラなみんなにウインク♪
 日菜: おねーちゃんと一緒に観ようって約束してた 番組の時間になっちゃう！
 日菜: 急いで帰らなきゃ！ それじゃ、あたし行くねー
 日菜: {{userName}}さん、ばいばーい！
-(Black cut)
+(Black transition)
 (Background change)

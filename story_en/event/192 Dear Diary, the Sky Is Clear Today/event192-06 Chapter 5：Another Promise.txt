@@ -10,7 +10,7 @@ Arisa's Grandma: So, you should go and play with those friends that invited you 
 Arisa: I'm not going! Forget it! I don't care about you anymore...!
 Arisa's Grandma: Arisa...
 Arisa: You broke your promise, Grandma... I hate you...!
-(White cut)
+(White transition)
 (Background change)
 Arisa: ...
 Rimi: .. So that's what happened.
@@ -29,7 +29,7 @@ Arisa: ...!
 Arisa: ... Thanks, guys.
 Arisa: ... I wanna apologize to Grandma.
 Kasumi: Then, what are you waiting for? Let's go now!
-(Black cut)
+(Black transition)
 (Background change)
 Arisa's Grandma: ... It should be about time Arisa comes home with everyone.
 Arisa: Grandma!

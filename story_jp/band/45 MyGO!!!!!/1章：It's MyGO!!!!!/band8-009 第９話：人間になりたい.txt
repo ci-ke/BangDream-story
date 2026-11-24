@@ -10,26 +10,26 @@ band8-009 第９話: 人間になりたい
 燈の母: 他にも、石とか葉っぱとか鳥の羽とか。 燈は何かを集めるのが好きみたいね
 燈の母: ただ、この間は集めたダンゴムシを お友達にプレゼントしちゃって大変だったんだから
 燈の母: よかれと思ってしたんだと思うけど、 お友達を泣かせちゃって……
-(White cut)
+(White transition)
 燈: 自分だけ何かが欠けてるみたいで ズレてることが悲しかった
 燈: だから、みんなみたいに 世界からズレないように
-(White cut)
+(White transition)
 (Background change)
 燈: それから、中学生になって……
 友達A: 昨日のドラマ、感動した～！ めっちゃ泣いたんだけど～！
 友達B: 泣いた～！　お母さんも泣いてた～！ 燈ちゃんも見た？
 友達A: ……え？　怖かった？ そんなシーンなかったと思うけど……
 友達B: てか、あれヤバくなかった！？ アイちゃんが――
-(White cut)
+(White transition)
 燈: みんなみたいに友達できたけど みんなといるのに独りみたいな
 燈: みんなみたいに生きたいのに 人間になりたい
-(White cut)
+(White transition)
 (Background change)
 燈: 祥ちゃんと出会ったのはそんな時だった——
-(Black cut)
+(Black transition)
 (Background change)
 ？？？: ダメですわ！！
-(Black cut)
+(Black transition)
 (Background change)
 燈: う……
 祥子: いたた……大丈夫ですの？
@@ -51,7 +51,7 @@ band8-009 第９話: 人間になりたい
 祥子: 大丈夫ですわ。このくらい問題ありませんから。 それでは、ごきげんよう
 燈: ま……待って！ うち、近くだから……
 祥子: え……？
-(Black cut)
+(Black transition)
 (Background change)
 
 [高松家 燈の部屋]
@@ -81,5 +81,5 @@ band8-009 第９話: 人間になりたい
 燈: ……燈……
 祥子: 燈さん…… ひとつ、お願いがありますの
 祥子: 私と、バンドを組んでくださらない？
-(Black cut)
+(Black transition)
 (Background change)

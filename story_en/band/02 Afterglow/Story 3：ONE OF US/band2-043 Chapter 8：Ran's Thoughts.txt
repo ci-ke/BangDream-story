@@ -32,7 +32,7 @@ Saya: Poppin'Party and Afterglow were both in Girls Band Party, so we should hel
 Moca: Saya...
 Moca: Then I'd like a hundred times the points on my card today...!
 Saya: Ahaha, that's going overboard.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]
@@ -54,15 +54,15 @@ Moca: I don't think we've found the answer to the problem we're experiencing yet
 Ran: ...
 Moca: Ran, you haven't said a word about that show we played. Do you not want to talk about it?
 Ran: It's not like that...
-(White cut)
-(CG insert: card_normal_1055)
+(White transition)
+(Illustration: card_normal_1055)
 Moca: Then why don't we talk it over~? Maybe you'll find an answer you can make into lyrics~.
 Moca: I've discounted my consultation fee to one bun, just for you.
 Ran: What are you talking about? You're already carrying a bag full of buns. Do you really want more?
 Moca: I'm half kidding, half serious~.
 Moca: ... If there's something on your mind, I'd be happier if you told me instead of worrying about it by yourself~.
 Moca: After all, there may be something I can do to help~.
-(White cut)
+(White transition)
 (Background change)
 Ran: Moca...
 Moca: Although, I know that doesn't mean much coming from me~.
@@ -79,4 +79,4 @@ Moca: No, it's nothing. You've become strong, Ran.
 Ran: ... Maybe.
 Ran: Anyway, that's enough about me. Are you okay, Moca?
 Moca: Mhm! Hearing what you said has cheered me right up.
-(Black cut)
+(Black transition)

@@ -27,7 +27,7 @@ band4-004 第４話: 消えた演奏
 彩: （苦手なMCだって３年間ずっと練習してきた。 歌わなくていいって言われたけど、今日に向けて 歌詞もちゃんと覚えた。だから、きっと大丈夫……！）
 ライブスタッフ: Pastel＊Palettesさん、まもなく出番でーす！ 袖のほうにお願いしまーす！
 一同: はいっ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [ステージ]
@@ -64,7 +64,7 @@ band4-004 第４話: 消えた演奏
 日菜: ……こうなっちゃしょうがないよね。 一旦はけよう
 麻弥: は、ハイ……！
 彩: ……
-(Black cut)
+(Black transition)
 (Background change)
 
 [楽屋]

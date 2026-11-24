@@ -12,7 +12,7 @@ Sayo: (... Another subpar performance at rehearsal won't be excused. That's why 
 Sayo: ...
 Tomoe: Oh... Sayo-san?
 Sayo: ... Udagawa-san?
-(Black cut)
+(Black transition)
 (Background change)
 Tomoe: ... Uh-uhm, thanks for always looking after Ako.
 Sayo: N-no problem...
@@ -38,7 +38,7 @@ Tomoe: ... But I hope you feel better soon, so I'll be rooting for you.
 Sayo: Tomoe-san...
 Tomoe: Sorry, I know this was kinda sudden. Alright, I have to get to rehearsal.
 Sayo: One and only... sister...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]
@@ -47,7 +47,7 @@ Yukina: Sayo...! You're here pretty early.
 Sayo: ...Yeah. I thought I'd make up for the other day... But... I can't find it.
 Yukina: Sayo...?
 Sayo: I can't find... my sound...
-(Black cut)
+(Black transition)
 Yukina: I see... So that's why things have been off for you lately.
 Sayo: The only thing that let me believe in myself was the fact that I didn't want Hina to be better than me. But because of that, my sound has become nothing... Nothing but lifeless.
 Sayo: I've... I've been using both Hina and music, simply as a tool to allow me to believe in myself and nothing more... I'm awful, aren't I?
@@ -62,15 +62,11 @@ Sayo: Facing it head-on...
 Yukina: ... You don't have to take part in rehearsal today. But it's not that I'm giving up on you. I believe... that you will come up with an answer, and you will return.
 Yukina: ... Sayo. Sure seems hard having a little sister who admires you so much.
 Sayo: Minato-san...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Tomoe: Still... She looks up to me, so I want to consider her feelings, and I don't want to let her down.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Sayo: (The thing I shouldn't be running from and facing head-on is...)

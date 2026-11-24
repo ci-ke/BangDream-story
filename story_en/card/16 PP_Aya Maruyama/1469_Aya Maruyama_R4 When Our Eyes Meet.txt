@@ -23,7 +23,7 @@ Aya: Eve-chan, Maya-chan, thanks. That's really kind of you, but I'm just going 
 Aya: So feel free to return ahead of me!
 Chisato: Tomorrow's our show, so don't push yourself too hard, okay?
 Aya: Got it~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency]
@@ -85,7 +85,7 @@ Chisato: Fufu. I suppose we can.
 Aya: It's a bit embarrassing to repeat something I was just saying to myself... B-but okay!
 Aya: Let's give 110% in tomorrow's show~!
 Chisato & Maya & Eve & Hina: Yeah~!
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -125,15 +125,15 @@ Hina: When they're having just as much fun being at our shows as we are performi
 Eve: Let's keep that view in our hearts and continue working diligently~!
 Aya: Yeah, you said it...!
 Aya: (... For some reason, I'm remembering how I used to be.)
-(White cut)
+(White transition)
 (Background change)
 Aya: (The old me would get so nervous that I couldn't even look at the audience's faces. Having a fun show was the furthest thing from my mind.)
-(White cut)
+(White transition)
 (Background change)
 Aya: (... But now I can tell my old self that the most important thing for me to do is to give the audience a good time.)
 Aya: (I can see everyone's expressions and tell I'm doing shows we both enjoy!)
 Aya: (I want to keep doing my best to give back for everyone's support!)
-(White cut)
+(White transition)
 (Background change)
 Aya: ...!
 Chisato: ... Aya-chan? Aya-chan?
@@ -147,5 +147,5 @@ Aya: I want to go over today's show in my head again while I still hear the fans
 Hina: I don't think you made any mistakes today...
 Chisato: Fufu. Whether you make mistakes or do well, you certainly like to stay behind, don't you?
 Aya: Ehehe♪ I won't be long. You all go on ahead!
-(Black cut)
+(Black transition)
 (Background change)

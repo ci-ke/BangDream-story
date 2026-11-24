@@ -23,17 +23,17 @@ Arisa: (C-come on, Kasumi...!)
 Kasumi: Suuu~... Haaa~...
 Kasumi: ...
 Kasumi: A heart-pounding adventure... That's what this past year has been.
-(White cut)
+(White transition)
 Kasumi: The sparkling sun shining against sakura petals dancing in the wind. That was what I saw when I stepped through the school gate one year ago. Along with a premonition of new beginnings...
 Kasumi: Even now, I remember it like it was only yesterday.
 Kasumi: As a new student, everything seemed to have a radiant glow: the daily school commute by train, the sound of club activities in the gym, exchanging morning greetings with new friends...
-(White cut)
+(White transition)
 (Background change)
 Kasumi: Every place in Hanasakigawa had sparkling, heart-pounding energy.
-(White cut)
+(White transition)
 Kasumi: If I had never come to Hanasakigawa, I wouldn't have met the many precious friends that I have now.
 Kasumi: Because they were by my side, I was introduced to the world of music. A tiny coincidence that came to be precisely because I attended Hanasakigawa.
-(White cut)
+(White transition)
 (Background change)
 Kasumi: Until only recently, I had felt that meeting my friends and discovering that music was a special case.
 Kasumi: But I realized how wrong I was.
@@ -43,9 +43,9 @@ Kasumi: What happened to me can absolutely happen to anyone!
 Kasumi: Even now, those same coincidences are taking place at this very moment. Everyone, let's go and seek them out!
 Kasumi: And when you find one, nurture it! Treasure it! Because the only one who can is you!
 Kasumi: Once those coincidences have grown big enough, then maybe, just maybe... they can become what we call a "miracle"!
-(White cut)
+(White transition)
 Kasumi: Hanasakigawa is a school where miracles can happen. The same miracles that we experienced will certainly happen for the new students who are soon to join us, as well!
-(White cut)
+(White transition)
 Kasumi: As for us who are entering our second year, there are still plenty of little coincidences waiting to happen.
 Kasumi: I want to find them! Nurture them, cherish them until they grow big enough to become miracles!
 Kasumi: Students of Hanasakigawa! Thank you very much for providing me with so many of those beautiful coincidences!
@@ -53,10 +53,10 @@ Kasumi: And thank you very much for the many precious friends that I've been abl
 Kasumi: One last thing...
 Kasumi: I would absolutely love to turn these feelings into a song! So please, everyone! Be sure to come see Poppin'Party's show when we sing it!
 Kasumi: Looks like I got carried away and turned my closing into an advertisement... S-sorry...!
-(Black cut)
+(Black transition)
 Sayo: Fufufu, very impressive. I knew selecting you was the correct choice.
 Kasumi: Y-you really mean that?! What a relief~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Courtyard]
@@ -82,4 +82,4 @@ Tae: Say, why don't we make it a sleepover?
 Kasumi: Good thinking, O-Tae! Alright, we're going to have a sleepover tonight! Don't forget to bring your pajamas~!
 Arisa: I can't believe you guys... Rambling on like you own the place...
 Arisa: How about asking first, huh~?!
-(Black cut)
+(Black transition)

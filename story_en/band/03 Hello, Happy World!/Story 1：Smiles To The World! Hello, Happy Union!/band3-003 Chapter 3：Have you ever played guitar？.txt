@@ -11,7 +11,7 @@ Kokoro and Kanon look for a guitarist to join their band. Who will they meet?
 Kanon: (What a whirlwind that was yesterday. We didn't manage to find any more members, either...)
 Kanon's Classmate: Kanon~. Let's get lunch. Today's menu's supposed to be amazing~.
 Kanon: Okay... Ah!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Hallway]
@@ -27,7 +27,7 @@ Kokoro: Ah! Kanon! You're a sophomore, huh!
 Kanon's Classmates: You know her?!
 Kokoro: This is perfect! We're gonna have the best lunch together, Kanon. I want you to tell me all about being in a band.
 Kanon: Ah... B-but... I...
-(Black cut)
+(Black transition)
 (Background change)
 Kanon: (Oh no... Kokoro-chan just dragged me off to have lunch with her, but... I hope my friends aren't mad I just left them there...)
 Kokoro: The guitarist is like, the main star of the band, right?! At least, that's what I read in this book yesterday. That's why we'll need someone who really stands out!
@@ -44,7 +44,7 @@ Kokoro: No, but I will today! You remember how much fun we had playing together,
 Kanon: Is... is that enough of a reason?
 Kokoro: What other reason is there?  Come on, we're gonna go to this drama show straight after school!
 Kanon: (Ahh~~...)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Gym]
@@ -53,7 +53,7 @@ Kaoru: Blow, winds, and crack your cheeks! Rage! Blow!
 Kanon: (W-wow... Sh-she really is like a prince up there...)
 Student: Kaoru-sama...! ... Ahh~...
 Kokoro: Did you see that, Kanon?! Kaoru's making all these people faint just through her amazing charisma alone! It's got to be her!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Hallway]
@@ -72,8 +72,8 @@ Kaoru: ... I did once play a guitarist on the stage. I'm sure I can still perfor
 Kokoro: Perfect! It's decided, then! I want you to come join my new band!
 Kanon: (K-Kokoro-chan isn't listening to a word Kaoru-san is saying...! There's no way she's going to accept...)
 Kaoru: ... Fufu. This corridor is no place to stand and talk. Let's all go outside and discuss this matter further. Follow me.
-(White cut)
-(CG insert: card_normal_47)
+(White transition)
+(Illustration: card_normal_47)
 Kaoru: As the great bard once said, actions speak louder than words... I have been approached by many a scout in my time, but you, my princess... Fufu. You are a strong one.
 Kokoro: Yeah? Being in a band is really fun, you know! You get to play along to all kinds of songs, do all kinds of things. Kinda like acting, right?
 Kokoro: If you join the band, you'll get to play all kinds of different parts! You can decide it all yourself, too! Isn't that so exciting?!
@@ -81,7 +81,7 @@ Kaoru: ... I see. This may well be just what I need...
 Kaoru: And you, too, must surely need your very own prince, someone to watch over you and help you bring joy to the world... Yes. I shall join your band.
 Kanon: (Huh? ... What?! Did that really just work?!)
 Kokoro: Thank you! This is just perfect!
-(White cut)
+(White transition)
 (Background change)
 Kaoru: Then if you will, allow me to celebrate our fateful meeting by reading a few verses about this world in which we live.
 Kokoro: I'm gonna start thinking of all the great things we can do in this new band of ours!

@@ -81,5 +81,5 @@ event346-02 第１話: Where do we go？
 モカ: はーい
 ひまり: ……巴。ありがとっ
 巴: ああ。任せとけって
-(Black cut)
+(Black transition)
 (Background change)

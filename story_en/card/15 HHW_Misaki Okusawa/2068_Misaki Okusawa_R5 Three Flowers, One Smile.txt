@@ -42,7 +42,7 @@ Kanon: (She’d probably get self-conscious if I brought it up...)
 Kanon: Ah... I’ve got an idea. Hey, Kaoru-san.
 Kaoru: What is it, Kanon?
 Kanon: I just thought of something...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -89,7 +89,7 @@ Misaki: Well~... But I’m not sure... I have a feeling it’s going to be harde
 Misaki: But... well, I’m here anyway, so I guess I’ll buy it.
 Misaki: ...Oh, right. There were a few other kits I was interested in... Is it okay if I look a bit more?
 Kanon: Of course!
-(Black cut)
+(Black transition)
 (Background change)
 Kanon: Fufu. I’m glad you got to buy so much, Misaki-chan.
 Misaki: Ahaha... I kept seeing things I wanted, one after another. Sorry for making you two wait.
@@ -112,7 +112,7 @@ Kaoru: Then it’s settled.
 Kanon: Yep. Misaki-chan, can you lead the way?
 Misaki: Sure thing.
 Misaki: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -143,5 +143,5 @@ Misaki: ...If it’s okay with you two, I’d love to go out like this again som
 Kaoru: Of course it’s okay. If it’s what you want, we’ll go wherever you like.
 Kanon: Yeah! Let’s go out together again.
 Misaki: Oh. But next time, you two have to let me tag along to wherever you want to go too, okay?
-(White cut)
+(White transition)
 (Background change)

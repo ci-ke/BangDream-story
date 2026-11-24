@@ -30,7 +30,7 @@ Kasumi: Roselia's flyers are the best. They're always so cool!
 Yukina: Is that right? Thank you for the compliment.
 Sayo: {{userName}}-san, we were hoping CiRCLE would take these. Would you mind helping me bring them inside?
 Kasumi: I'll give you a hand too!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Lobby]
@@ -47,7 +47,7 @@ Marina: Roselia could write something too, if you girls would like to!
 Sayo: About what...?
 Lisa: C'mon! You just gotta go with the flow! Let your instincts take over!
 Sayo: That doesn't help... But okay...
-(Black cut)
+(Black transition)
 Yukina: ... There. Okay, we'll see you all later.
 Kasumi: Cool as always, that Roselia~.
 Tae: I wonder what they wrote.

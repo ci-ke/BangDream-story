@@ -19,7 +19,7 @@ event343-01 オープニング: 嬉しいお知らせ
 りみ: ？　何かあったの？
 ゆり: 『実はね……』
 りみ: ――ええっ……！？
-(Black cut)
+(Black transition)
 (Background change)
 
 [昼休み]

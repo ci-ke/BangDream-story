@@ -10,7 +10,7 @@ Skill name: Because I Care
 
 Ako: "Hello~, is this thing on~? Wait, is the video not working?"
 Rinko: "Ah, hold on... Give me a second. It's my monitor... How's... this?"
-(Black cut)
+(Black transition)
 (Background change)
 Ako: "Hey hey~, Rin-rin. Can you see me? Can you hear me~?"
 Rinko: "Mhm, no problems. I hear you just fine, Ako-chan... And the video is working."
@@ -22,7 +22,7 @@ Rinko: "Fire Stone of Knotts... I think... that's in Rogolo Mine. The place that
 Ako: "... Oh. Rogolo Mine, huh...?"
 Rinko: "I'm sorry, Ako-chan..."
 Ako: "D-don't worry about it! I'm totally fine! Now, let's get those materials!"
-(Black cut)
+(Black transition)
 (Background change)
 
 [Rogolo Mine]

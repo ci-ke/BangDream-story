@@ -79,5 +79,5 @@ event341-06 第５話: ハイクのこころ
 イッサ: はい！　もちろんです
 イッサの父: 久しぶりに腕が鳴るなぁ
 こころ: さあ、楽しいハイクの時間のはじまりよっ！
-(White cut)
+(White transition)
 (Background change)

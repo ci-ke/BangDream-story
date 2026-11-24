@@ -16,7 +16,7 @@ Misaki: Yeah. To be honest, I wasn't too excited about today, but now that I'm h
 Ako: Hey! Let's go to the play area! Come on, hurry!
 Misaki: Alright, alright. C'mon, Yamato-san.
 Maya: Okay! You know, I think I'm starting to get excited too!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ski Resort - Play Area]
@@ -85,4 +85,4 @@ Hina: Oh, maybe I'll send a picture to my sister too~♪
 Maya: Okay, let's do it! Everyone, gather round!
 Ako: Let me just set the timer...
 Ako: Here we go~!
-(White cut)
+(White transition)

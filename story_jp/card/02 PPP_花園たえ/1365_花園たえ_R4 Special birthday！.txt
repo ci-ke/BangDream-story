@@ -28,9 +28,9 @@ Gacha phrase: ありがとう！ 開けてもいい？
 沙綾: ふふっ、おたえ、うさぎグッズに囲まれて幸せそう。 あ、私カメラ持ってきたし、写真撮ろう！
 たえ: やった！　後で写真もほしいな。 今日の思い出に取っておくんだ
 沙綾: もちろん！　それじゃ笑って～！ ……って言わなくても、もう最高の笑顔だね。 撮るよ～！
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 
 

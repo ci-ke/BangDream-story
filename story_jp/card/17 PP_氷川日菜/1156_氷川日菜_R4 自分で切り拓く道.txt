@@ -59,10 +59,10 @@ Gacha phrase: パスパレは、そういうアイドル じゃないとつま�
 日菜: それじゃあそろそろいこっか……っ！
 千聖: そうね。 そうしましょう
 日菜: いくよー！
-(Black cut)
+(Black transition)
 (Background change)
 日菜・千聖: さいしょはグー！　じゃんけんぽんっ！！
-(Black cut)
+(Black transition)
 
 
 <あたしの目指すアイドル>

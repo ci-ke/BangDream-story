@@ -12,20 +12,20 @@ Ako: Well, of course! After all, I was dead set on clearing it today!
 Rinko: Fufu... Those feelings are important, aren't they...?
 Ako: Yeah... If only our concert would go this way too.
 Rinko: Huh...?
-(Black cut)
+(Black transition)
 (Background change)
 Ako: We went pro after joining the agency, but I can't help but wonder if we really need to change that much.
 Ako: We use all our items and skills to take on challenges with everything we've got. That's what Roselia's all about, right?
-(Black cut)
+(Black transition)
 (Background change)
 Ako: Not getting to do the concert we "want" to just because a whole bunch of people are involved... makes me feel a little weird.
 Ako: Harumi-san, all the staff members... and even the people at the label aren't a debuff.
 Ako: They're supposed to be a super-duper strong buff that helps us.
 Rinko: Ako-chan...
-(Black cut)
+(Black transition)
 (Background change)
 Ako: I wanna try having a concert that feels like we're talking with our audience.
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -50,7 +50,7 @@ Yukina: ...
 ???: Lalala~♪ Lala~♪
 Lisa: Hm? Is that a child's voice...?
 Yukina: ... What a joyful singing voice.
-(Black cut)
+(Black transition)
 (Background change)
 Child 1: Wow~! Hey, hey, sing it again! Sing it one more time!
 Child 2: Let's sing together this time! Here we go. One, two, three!
@@ -61,17 +61,13 @@ Lisa: Ahaha, you might be right! Maybe they'll start a band in the future too.
 Lisa: ... Say, do you think we also looked like they do?
 Yukina: What do you mean...?
 Lisa: Remember? The time me, you, and your dad had that session.
-(Black cut)
-
-(Memory cut-in)
-
+(Black transition)
+(Flashback in)
 (Background change)
 Yukina's Dad: Yukina, do you like songs?
 Yukina: Yes! I love them!
-(Black cut)
-
-(Memory cut-out)
-
+(Black transition)
+(Flashback out)
 (Background change)
 Yukina: ... We might have.
 Lisa: Whenever we had a session, it would always get dark out in no time at all~.

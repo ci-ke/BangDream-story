@@ -7,7 +7,7 @@ event115-01 オープニング: シェーディング・グロウ
 [CiRCLE ステージ]
 
 蘭: ――Afterglowでした！
-(White cut)
+(White transition)
 (Background change)
 
 [CiRCLE 楽屋]
@@ -25,7 +25,7 @@ event115-01 オープニング: シェーディング・グロウ
 つぐみ: （……でも、何だろう……この感じ……？）
 つぐみ: （いいライブだったのは間違いないのに、 なんだか違うような気もしてて……）
 つぐみ: （もしかして、私…… あの時観たRoseliaのライブと、比べちゃってる……？）
-(White cut)
+(White transition)
 (Background change)
 
 [FUTURE WORLD FES.  会場]
@@ -46,7 +46,7 @@ event115-01 オープニング: シェーディング・グロウ
 ひまり: よーし決まり！　それじゃあみんな、いっくよ〜！ えい、えい、おー！！
 蘭・モカ・巴・つぐみ: …………
 ひまり: もー！　今やらないでいつやるの〜〜〜！
-(White cut)
+(White transition)
 (Background change)
 
 [CiRCLE 楽屋]

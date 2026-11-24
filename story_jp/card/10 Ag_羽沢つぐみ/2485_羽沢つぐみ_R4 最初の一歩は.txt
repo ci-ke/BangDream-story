@@ -62,7 +62,7 @@ Gacha phrase: ら……ライブ！ 出てみようよ！
 つぐみ: （私たちも……大切な思い出にしたい。 Afterglowがここにいたって証にするんだ！）
 つくし: でも、どうしてそんな話をしてたんですか？
 つぐみ: 実はね、Afterglowで文化祭ライブに 出ようって話してて……
-(Black cut)
+(Black transition)
 (Background change)
 
 

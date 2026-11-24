@@ -32,7 +32,7 @@ Moca: Nah, not really~. Aren't you guys a little too scared of stuff?
 Tomoe: Nope, you're just fearless, Moca.
 Tsugumi: Well, no haunted mansion for now... Why don't we ride those coffee cups? It looks like a short wait.
 Ran: Sure, why not? Let's go.
-(Black cut)
+(Black transition)
 
 [A Few Minutes Later]
 
@@ -57,7 +57,7 @@ Tomoe: Himari... Do you really hate tests that much?
 Himari: This time they're going to cover too many things~. I'm doomed~.
 Moca: ... Hmm, I just had a fun thought~.
 Ran: Ah, it's our turn next. Let's go.
-(Black cut)
+(Black transition)
 
 [Coffee Cups Ride]
 
@@ -68,7 +68,7 @@ Ran: That's what happens when you spin so much... I'm sure glad I wasn't in your
 Tsugumi: Are you okay? You're both wobbling. Ah! Moca-chan, there's a step there...!
 Moca: Huh? ... Ahhh!
 Tomoe: Moca, watch out!
-(White cut)
+(White transition)
 Tomoe & Moca: ...!!
 Tsugumi: A-are you two okay? You bumped heads pretty hard!
 Himari: That sounded like it really hurt. Are you alright?
@@ -85,4 +85,4 @@ Tomoe: Ugh... Ouch~...
 Moca: What the?! I-I'm standing in front of me! Wait... Am I in Moca's body?!
 Ran: Huh...? Hold on. Does that mean they...
 Ran, Tsugumi, Himari & Moca: Switched bodies~?!
-(White cut)
+(White transition)

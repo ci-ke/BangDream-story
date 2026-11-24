@@ -16,7 +16,7 @@ band8-040 第４０話: It's my go
 立希: ～～～っ！　後で！
 立希: 今度こそちゃんと準備して、 ちゃんとライブしたかったのに……！ 結局これ！？
 愛音: ねぇ、あれで完成だよね？ ほんとにさっきので、新曲できたんだよね～っ！？
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG 舞台袖]
@@ -80,5 +80,5 @@ band8-040 第４０話: It's my go
 燈: ありがとうございます
 香澄: ライブ、がんばってね
 燈: ！　……はい！
-(Black cut)
+(Black transition)
 (Background change)

@@ -18,8 +18,8 @@ Kasumi: Thank you for calling us back up!
 Aya: For our encore, all of us will perform a song that we made together!
 Kokoro: We made this song by combining all the things we think are fun. It's super wonderful!
 Kasumi: Here we go! This is TWiNKLE CiRCLE!
-(White cut)
-(CG insert: card_normal_907)
+(White transition)
+(Illustration: card_normal_907)
 Tsukushi: Huh? This song...
 Nanami: Huh? What is it? What's wrong?
 Toko: Aren't these the notes we wrote at the last concert...?
@@ -28,7 +28,7 @@ Mashiro: Yeah, there's no mistake. These are our thoughts and feelings on the la
 Mashiro: (That's right. This is how I felt at that last concert too...)
 Mashiro: (The whole world was shining, and I could see a bright blue sky full of stars... It's all coming back to me...)
 Mashiro: (This is the feeling that made me want to start a band...!)
-(White cut)
+(White transition)
 (Background change)
 Tsukushi & Toko: Oooh~, that was so cool!!
 Toko: That last song sure was something else! I didn't see that one coming at all!

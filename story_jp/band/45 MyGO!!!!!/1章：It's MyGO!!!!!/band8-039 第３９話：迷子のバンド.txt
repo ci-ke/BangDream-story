@@ -28,7 +28,7 @@ band8-039 第３９話: 迷子のバンド
 そよ: 『ANON TOKYO』……？
 愛音: よくない？
 そよ: ……先にやることあるよね？
-(Black cut)
+(Black transition)
 (Background change)
 
 [数時間後]
@@ -73,8 +73,8 @@ band8-039 第３９話: 迷子のバンド
 愛音: ともりんと初めて水族館行った時のパンフレット！ あの時、なんて書いたか覚えてる？
 燈: 『逃げてもいい』『迷子』……
 愛音: そう！　私たちのバンド名！
-(White cut)
+(White transition)
 (Background change)
 愛音: 『迷子のバンド』！！
-(Black cut)
+(Black transition)
 (Background change)

@@ -15,13 +15,13 @@ LOCK (Rokka): Only the top two bands get to perform at the Budokan, right?
 Marina: I wonder who will make it. Afterglow decided to play at a festival downtown instead, but Roselia and Poppin'Party entered, so I can't wait to see what happens~.
 Yoshiko: Don't forget about RAS.
 LOCK (Rokka): ...!
-(White cut)
+(White transition)
 (Background change)
 CHU² (Chiyu): My condolences... You fail.
-(White cut)
+(White transition)
 (Background change)
 LOCK (Rokka): ... Sigh~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Studio]
@@ -32,7 +32,7 @@ CHU² (Chiyu): Shut up!
 MASKING (Masuki): She's even more worked up than usual.
 LAYER (Rei): That's because the first round of votes are in. Roselia is in first place, while we were second...
 MASKING (Masuki): Why's she so obsessed with Roselia anyway?
-(White cut)
+(White transition)
 (Background change)
 CHU² (Chiyu): Why not?! With me as your producer, you could become the strongest band ever! You could change the world!
 Yukina: I'm sorry, but my answer remains the same.
@@ -41,7 +41,7 @@ CHU² (Chiyu): I finally found the perfect sound...
 Yukina: We are aiming to the top, and we will get there through our own music. We do not need a producer.
 CHU² (Chiyu): Why?! Why?! I don't believe this! I'll never forgive you...
 CHU² (Chiyu): I'll crush bands like you!
-(White cut)
+(White transition)
 (Background change)
 CHU² (Chiyu): What are we missing? Our first performance was perfect! So why...?
 LAYER (Rei): Hey, CHU²... Are we really going to continue without a guitarist?
@@ -49,7 +49,7 @@ LAYER (Rei): What happened to that last girl? Rokka-chan, was it? Weren't you th
 CHU² (Chiyu): I did, but she didn't meet my expectations. More importantly, you need to focus on your lessons. That last concert was-
 LAYER (Rei): ... Hm? It's from Hana-chan. Sorry, I'm going to head out.
 CHU² (Chiyu): No~! I'm not done talking to you~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Park]
@@ -65,7 +65,7 @@ LAYER (Rei): ...
 LAYER (Rei): Ah... That reminds me. That girl who works part-time at Galaxy visited us the other day.
 Tae: Huh? You mean LOCK?
 LAYER (Rei): It was for an audition for our guitarist... You see...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Student Council Room]

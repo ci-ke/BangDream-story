@@ -23,9 +23,9 @@ Gacha phrase: 今年もたくさんみんなに 祝ってもらっちゃった�
 たえ: はい、有咲。これからもよろしくね
 有咲: お、おたえ…… ……って、うさぎ！？ ま、まあ……ありがたく受け取っとくわ……
 沙綾: ほら有咲、記念写真撮るから笑って笑って。 そうそう、いい感じ！　じゃあ、撮るよ～。 はい、チーズ♪
-(White cut)
+(White transition)
 (Background change)
-(White cut)
+(White transition)
 (Background change)
 
 

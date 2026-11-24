@@ -25,7 +25,7 @@ Kokoro: My whole body is starting to feel nice and warm... I wish Michelle could
 Misaki: Ah~... Well, Michelle's a bear, so hot springs are kind of tough for her.
 Kanon: She said she was looking forward to hearing all about it, so let's make sure we tell her everything.
 Kaoru: Then, as we soak, shall we partake in some elegant conversation? Speaking of hot springs, when I was five years old-
-(Black cut)
+(Black transition)
 Misaki: Sigh~... It feels like my whole body and mind are melting away...
 Kanon: Fufu. You look so relaxed, Misaki-chan. Have studying and your student council president duties been wearing you out?
 Misaki: Maybe so~...
@@ -55,7 +55,7 @@ Kokoro: Huh~...? But it feels so nice~...
 Hagumi: Hagumi wants to soak longer~...
 Misaki: No more! Come on, stand up slowly... It's dangerous to get out too quickly!
 Kanon: I-I'll go get some cold water~!
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro, Hagumi & Kaoru: ...Zzz... Zzz...
 Misaki: Phew... They're sleeping quietly in their futons, so they should be okay for now, right?
@@ -73,5 +73,5 @@ Kanon: Yeah, let's do that.
 Misaki: I'll set a timer for dinner... Okay, that should do it.
 Kanon: Thanks, Misaki-chan. Okay, let's rest for a bit. Good night.
 Misaki: Good night... Kanon-san.
-(Black cut)
+(Black transition)
 (Background change)

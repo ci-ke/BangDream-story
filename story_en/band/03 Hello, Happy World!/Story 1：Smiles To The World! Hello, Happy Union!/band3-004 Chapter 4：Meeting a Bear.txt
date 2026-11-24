@@ -11,10 +11,10 @@ Kokoro: So a band needs a bassist too, huh! Thanks, Kanon! I dunno what this ban
 Kanon: Th-that's not... I-I'm just glad you understand...
 Kanon: (I-I think it's just common knowledge, but still... it is nice to be told that you helped someone out...)
 Kokoro: Okay then, let's get searching for a bassist. I think I have an idea already, but I'm gonna need your guys' help!
-(Black cut)
+(Black transition)
 (Background change)
 Misaki: Ahh... Whew... So... heavy...! Day one... and already... too much... Now I know... why this pays so well...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]
@@ -22,10 +22,10 @@ Misaki: Ahh... Whew... So... heavy...! Day one... and already... too much... Now
 Manager: Hello, everyone! Our delightful little shopping street now has its very own mascot! Please welcome the lovable pink bear, Michelle!
 Michelle: (... N-no, please don't... Stay away~... Just take the flyers quietly and go...)
 Passing Kids: Yay~! Michelle, Michelle~! I wanna hug Michelle~!
-(Black cut)
+(Black transition)
 (Background change)
 Misaki: Ugh! Oof! Th-this was not in the job description...! ... Huh? Is that Kokoro Tsurumaki...?
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: It took a while to get things together, but it's finally here! Our new band recruitment poster, featuring guitarist Kaoru Seta!
 Kaoru: It was no easy decision, featuring a close up of me like this. Every photo we took was just so exquisite, it took me three days without sleep just to choose one...
@@ -36,7 +36,7 @@ Kokoro: Calling all bassists, calling all bassists~~!! Come and enjoy a new band
 Kaoru: Come to me, my little kittens. I love each and every one of you, equally...
 Passing Kid: Mommy, what are they doing?
 Passerby: Shh, don't look at them, darling. Come on, let's go and see the bear!
-(Black cut)
+(Black transition)
 Kanon, Kokoro & Kaoru: ......
 Kanon: E-everyone is walking straight past us...
 Kokoro: Weird. Are we doing something wrong?
@@ -47,7 +47,7 @@ Akari: Michelle! Shake my hand please!
 Michelle: ......
 Kokoro: ......
 Michelle: ......!
-(Black cut)
+(Black transition)
 (Background change)
 Misaki: ... Uh-oh. This can't be good. Kokoro Tsurumaki is staring right at me... I... should probably run...
 (Background change)

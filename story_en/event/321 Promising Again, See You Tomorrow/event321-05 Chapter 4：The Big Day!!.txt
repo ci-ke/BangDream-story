@@ -23,7 +23,7 @@ Arisa: That new ice cream. You were dying to try it, weren't you?
 Kasumi: Huh? Are you sure?
 Arisa: Yeah. I kinda wanna try it too...
 Kasumi: Hehe... Yay! Let's go!
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Dig iiiin~!! Chomp...!
 Kasumi: Mmm~! So sweeet!! It feels like my cheeks are gonna melt off~!
@@ -49,7 +49,7 @@ Arisa: ...Whatever. I guess you've got a point...
 Arisa: This might be the best ice cream I've ever had.
 Kasumi: All done! All right, I'm gonna go get seconds!
 Arisa: You ate that fast?!
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Hahh~ I was so nervous about whether I could sing it right~! Hey, hey, what should we sing next?
 Arisa: Also, we've sung way too much! And every single one was a duet. Let me take a break!
@@ -70,5 +70,5 @@ Arisa: Wait, wait! There's no way we can hit all that in one day!
 Kasumi: But~~~! I just wanna have fun with you as much as I can, Arisa!
 Arisa: ...Yeah, I get it, but anyway... Let's pay up first!
 Kasumi: Yeah! All right, let's go to the movie theater!
-(White cut)
+(White transition)
 (Background change)

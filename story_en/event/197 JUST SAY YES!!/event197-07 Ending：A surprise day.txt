@@ -33,13 +33,13 @@ LAYER (Rei): I'm surprised there's no cake today though. You usually pull out al
 MASKING (Masuki): That's 'cause I was told the main course would be sweet potato cake. PAREO said she'd take care of it...
 LOCK (Rokka): About that... Unfortunately, we weren't able to buy any because I couldn't remember where I had the ones I liked...
 PAREO (Reona): No, no, LOCK-san, everything is completely fine.
-(White cut)
-(CG insert: card_normal_1601)
+(White transition)
+(Illustration: card_normal_1601)
 PAREO (Reona): Your special sweet potato cake is... right here♪ Ta-dah~!
 LOCK (Rokka): What?! But I thought...
 PAREO (Reona): Now, now, please have a bite first.
 LOCK (Rokka): O-okay... Thank you. Nom...
-(White cut)
+(White transition)
 (Background change)
 LOCK (Rokka): Mmm~!
 LOCK (Rokka): This soft texture, the way the butter tastes, and this sweet aroma gently spreading inside my mouth...!
@@ -74,7 +74,7 @@ PAREO (Reona): Thank you very much♪ However, this isn't the only surprise~.
 MASKING (Masuki): Go get your guitar, LOCK.
 LOCK (Rokka): My guitar? Does that mean...?
 CHU² (Chiyu): Hurry up. Come on!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Studio]
@@ -94,5 +94,5 @@ MASKING (Masuki): Heh, askin' for it, huh?
 LOCK (Rokka): I won't let you.
 PAREO (Reona): Fufu. Today...
 LOCK & PAREO: I'm gonna impress you all! I will impress you♪
-(White cut)
+(White transition)
 (Background change)

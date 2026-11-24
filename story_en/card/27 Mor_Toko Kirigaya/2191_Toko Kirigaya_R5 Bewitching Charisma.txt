@@ -50,7 +50,7 @@ Toko: Ugh, come on~~!
 Tsukushi: There they go again...
 Nanami: Ahaha, let’s see how this ends today—will Rui-chan cave, or will Toko-chan give up?
 Mashiro: Oh right, about that homework... Did Toko-chan already forget again...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -85,14 +85,14 @@ Nanami: Ahaha...
 Mashiro: All the models looked so cool...!
 Tsukushi: Yeah! I think Toko-chan's up next, right? Ugh... even though it’s not me, I’m getting nervous~...!
 Nanami: ...Oh, she’s coming out!
-(White cut)
+(White transition)
 (Background change)
 Toko: ...
 Mashiro: Wow~...! It’s really Toko-chan...!
 Tsukushi: Whoa... she’s so confident, she totally looks like a real model...
 Nanami: Fufu, her vibe’s totally different from the usual Toko-chan~.
 Mashiro: Yeah, she looks so cool...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -141,5 +141,5 @@ Mashiro: Ahaha...
 Tsukushi: I told you to do it earlier! No way I’m showing you mine!
 Rui: ...I feel the same.
 Toko: No~~!!!
-(Black cut)
+(Black transition)
 (Background change)

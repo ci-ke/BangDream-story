@@ -16,7 +16,7 @@ Ako: Are you sure? You can talk to me if you need to, okay?
 Ako: When you're in trouble, I'll help you out immediately!
 Rinko: Ako-chan...
 Rinko: Alright... If you don't mind, there is something I want to talk about...
-(Black cut)
+(Black transition)
 Rinko: ... So that's what happened... The staff and professional designer had a lot of ideas for our outfits, but...
 Rinko: I couldn't come to a decision...
 Rinko: So I asked them to give me some time... to think about it...
@@ -59,7 +59,7 @@ Ako: That new subquest that got added. The mini-boss is so strong~!
 Ako: I can't take it down on my own! Could you help me?
 Rinko: Fufu... If it's something like that, of course...
 Ako: Yay~! Thanks, Rin-rin!
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -93,5 +93,5 @@ Marina: I see... I'm obviously looking forward to seeing how you play during the
 Rinko: Thank you... I want to make sure we're at our best... when we get up on stage.
 Rinko: Oh... I'm sorry... I've just been talking about myself this whole time... I should probably go now...
 Marina: No need to apologize. Feel free to talk to us whenever you want.
-(Black cut)
+(Black transition)
 (Background change)

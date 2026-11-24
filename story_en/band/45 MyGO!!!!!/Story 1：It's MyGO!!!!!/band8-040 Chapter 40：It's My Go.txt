@@ -16,7 +16,7 @@ Rana: I'm hungry.
 Taki: ...! You can eat later!
 Taki: I really wanted to prepare properly this time and do the live well...! But it ended up like this after all!?
 Anon: Hey, it's complete, right? We really finished our new song, right!?
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG - offstage]
@@ -80,5 +80,5 @@ Kasumi: Here you go! Microphone!
 Tomori: Thank you so much.
 Kasumi: Good luck with the live show!
 Tomori: ! ... Yes!
-(Black cut)
+(Black transition)
 (Background change)

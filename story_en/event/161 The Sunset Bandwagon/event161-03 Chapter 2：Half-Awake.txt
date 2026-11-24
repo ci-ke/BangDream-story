@@ -6,17 +6,17 @@ Ran is asleep at the rest space. When she wakes up, there's no sign of the van..
 
 [Rest Area - Rest Space]
 
-(Black cut)
+(Black transition)
 (Background change)
 Ran: ... Huh...?! Was I... asleep?!
 Ran: How long have I- Gah! I need to get back to the van...!
-(White cut)
+(White transition)
 Ran: (Great, it's gone...)
 Ran: (Did I get left behind?!)
 Ran: Maybe they went without me because I wasn't waking up...
 Ran: Wait, no. They wouldn't do that... But the van is gone...
 Ran: What am I supposed to do now...?
-(Black cut)
+(Black transition)
 Moca: Ah~, there you are~. Hey~, Ran~.
 Ran: ...?! Moca?!
 Tsugumi: What's wrong, Ran-chan? You look a little upset.
@@ -59,4 +59,4 @@ Tsugumi: Are you sure you're okay, though? You still look a little pale...
 Ran: I'll be fine. I just need a bit of sleep once we're on the road. Don't worry, I'll make sure to recover before the concert.
 Marina: Ah, there you girls are! Let's head out~!
 Himari: O-okay, coming~!
-(Black cut)
+(Black transition)

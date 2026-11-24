@@ -19,7 +19,7 @@ Sakiko: ! How could I?!
 Sakiko: ... Do you have any other ideas?
 Mutsumi: I think you can meet on the day of their live show.
 Sakiko: ... When is it?
-(Black cut)
+(Black transition)
 (Background change)
 
 [RiNG Studio]
@@ -50,7 +50,7 @@ Soyo: I didn't mean that way...
 Taki: I can't do it like Sakiko did!!
 Soyo & Anon & Tomori: ...!?
 Taki: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [1 Hour Later]
@@ -64,5 +64,5 @@ Tomori: ... I wonder if she's okay.
 Anon: Well... I may have said a little too much. We definitely left a lot of things to her...
 Tomori: ... Will Taki-chan come tomorrow?
 Soyo & Anon: ............
-(Black cut)
+(Black transition)
 (Background change)

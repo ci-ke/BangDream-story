@@ -36,7 +36,7 @@ Aya: Huh?! I guess I can't just turn you two away when you're counting on me...
 Aya: Okay! We can practice playing until it's time for the show! Let's do our best, Maya-chan, Hina-chan!
 Hina & Maya: Mmhmm♪  Yeah!
 Chisato: ... How are you supposed to practice playing...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Day of the Show]
@@ -51,7 +51,7 @@ Hina: Maya-chan doesn't look that okay, though.
 Maya: Wh-what are you saying, Hina-san? I-I'm also perfectly fine!
 Maya: (I was able to practice thanks to Aya-san. Everything is going to be fine... probably.)
 Maya: Don't be nervous, Maya Yamato. Everything will be okay. Just take a deep breath and... Onward!
-(Black cut)
+(Black transition)
 Child 1: Hey, let's play over there next!
 Child 2: Okay! Maya-chan, Eve-chan, see you later~!
 Maya: See you later!
@@ -66,7 +66,7 @@ Eve: Have they really been by themselves this whole time?! I had not noticed at 
 Eve: I cannot believe you were able to notice them so fast. You are amazing, Maya-san!
 Maya: I-it's nothing, really!
 Maya: Could you come say hi with me? I'd feel better with you at my side, Eve-san.
-(Black cut)
+(Black transition)
 Maya: Hi. Are you resting here?
 Child 3: Hm? Ah... Maya-chan.
 Eve: I am here, too!
@@ -100,7 +100,7 @@ Child 3: It is, but... it's hard to tell everyone what I want to do...
 Maya: I see... I know! Why don't we play flower shop right now?
 Child 3: Is that okay?
 Maya: Yes! Let's go over there to where the flowers are.
-(Black cut)
+(Black transition)
 Maya: Excuse me, I'm looking for a bundle of flowers for a friend~... What's this white flower called?
 Child 3: These are mini marguerites. They're like Paris daisies.
 Eve: What are these tiny red flowers called?
@@ -117,7 +117,7 @@ Child 1: It is? Then I wanna play too~! Excuse me, may I have a really cool flow
 Hina: Hmm, then could I have a really boppin' flower?
 Child 3: Boppin'...?
 Maya: H-Hina-san...
-(Black cut)
+(Black transition)
 
 [30 Minutes Later]
 

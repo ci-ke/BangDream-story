@@ -10,38 +10,30 @@ event288-03 第２話: 網膜に焼き付いて
 
 マスキング (ますき): （思わず逃げちまった。 時間なんていくらでもあったのに……）
 マスキング (ますき): あ～～～、何が『これからちょっと予定が』だよ……！
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 バンドメンバー: あ、もちろんドラムも良かったよ！
-(White cut)
+(White transition)
 (Background change)
 女子学生A: そうそう！　私動画何回も観ちゃってるよ～ あとDJとドラムもかっこいいし、 ギターとキーボードは超可愛い！
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 マスキング (ますき): 『ドラムも』か……
 マスキング (ますき): …………
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 レイヤ (レイ): ――――♪
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 マスキング (ますき): （眩しかったな、あの時の『レイヤ』は……）
 マスキング (ますき): ！？
 マスキング (ますき): レイ……！ なんつータイミングでかけてくるんだよ
 マスキング (ますき): …………はぁ～……
-(Black cut)
+(Black transition)
 (Background change)
 マスキング (ますき): ……なんだよ
 レイヤ (レイ): え、どうしたの？
@@ -65,21 +57,17 @@ event288-03 第２話: 網膜に焼き付いて
 マスキング (ますき): だから拗ねてるわけじゃねえって
 レイヤ (レイ): はいはい。 それじゃまた明日、練習で
 マスキング (ますき): ああ、また明日
-(Black cut)
+(Black transition)
 (Background change)
 マスキング (ますき): あぁ～、だせえ～～～～～……！ 今のじゃ完全にただのガキじゃねえか！
 マスキング (ますき): くそ、ほんと調子狂うな……！
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 レイヤ (レイ): ――――♪
-(Black cut)
+(Black transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 マスキング (ますき): （あのライブ、『レイヤ』に強い光が当たって。 目が眩むみたいだった）
 マスキング (ますき): （その分、色の濃い影が遠くまで伸びてきて――）
 マスキング (ますき): （私はきっと、その中にいた）

@@ -7,18 +7,14 @@ band2-028 第８話: それぞれの想い
 [美竹家 蘭の部屋]
 
 蘭: ……
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 モカ: ううん、蘭は変わった。 あたし達が知らないところに行っちゃった
 モカ: 今の蘭が見えてるもの、あたし達にはまだ見えないんだ
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 蘭: （みんなは今……どこで何を見てるの？）
 蘭: （教えてよ……ねえ……）
 蘭: ん……つぐみから？
@@ -33,7 +29,7 @@ band2-028 第８話: それぞれの想い
 蘭: （あたしはいつも通り歌詞を書いたつもりだった。 どうしてみんなにわかってもらえないのかって考えてたけど）
 蘭: （本当に、あたし達五人のことを考えて 書けてたのかな？）
 蘭: ……わかんないや。全部
-(Black cut)
+(Black transition)
 (Background change)
 
 [数日後]
@@ -48,7 +44,7 @@ band2-028 第８話: それぞれの想い
 モカ: んー……そうですかねー……？
 リサ: やっぱヘンだよ！　さっきから生返事ばっか！
 リサ: 今日あがる時間一緒だよね？　モカ、先帰らないでよ？ 話、聞くからっ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [ファミレス]

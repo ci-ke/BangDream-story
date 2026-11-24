@@ -20,7 +20,7 @@ CHU² (Chiyu): I'll make sure to thank them later. And thank you too.
 CHU² (Chiyu): Alright then...
 LAYER (Rei): CHU², where are you going?
 CHU² (Chiyu): I’ll go pay them a visit.
-(Black cut)
+(Black transition)
 Hayamiya: ......
 CHU² (Chiyu): Hi. Ms. Hayamiya. What did you think of RAISE A SUILEN’s performance?
 Hayamiya: Like a bunch of unruly children. Pretending to be clever while picking fights left and right... even with me.
@@ -40,7 +40,7 @@ CHU² (Chiyu): Well then...!
 Hayamiya: This is a small industry. I’m sure we’ll cross paths again. Try to behave next time.
 CHU² (Chiyu): Yes... Right back at you.
 CHU² (Chiyu): And if we do... we’ll crush you all over again.
-(Black cut)
+(Black transition)
 CHU² (Chiyu): ...Phew.
 PAREO (Reona): CH-CHU²-sama~! Where are you!?
 CHU² (Chiyu): I’m right here. Why are you in such a panic?
@@ -61,5 +61,5 @@ CHU² (Chiyu): Relax. One way or another, years from now they’ll say today’s
 CHU² (Chiyu): No, I will make them say it...!
 CHU² (Chiyu): We’re all going to sprint full speed toward the future we believe in!
 All: Yeah! Let’s go! Yes!
-(White cut)
+(White transition)
 (Background change)

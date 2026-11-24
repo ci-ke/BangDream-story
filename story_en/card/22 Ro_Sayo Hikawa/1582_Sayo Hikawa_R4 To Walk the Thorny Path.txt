@@ -79,7 +79,7 @@ Sayo: ...?
 Ako: Let's do our best with our nationwide tour!
 Sayo: Yes... of course.
 Sayo: Not just with our tour, though, but with everything that lies beyond...
-(White cut)
+(White transition)
 (Background change)
 
 
@@ -120,5 +120,5 @@ Sayo: Thank you very much.
 Sayo: Ah... I apologize for rambling for so long.
 Marina: It's okay. Thanks for sharing something so important with us. It's already dark, so take care on your way back, okay?
 Sayo: I will. See you again at CiRCLE.
-(Black cut)
+(Black transition)
 (Background change)

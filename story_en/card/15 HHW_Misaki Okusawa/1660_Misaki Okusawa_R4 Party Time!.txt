@@ -25,7 +25,7 @@ Misaki: Well, it's not like that, but... I guess I'm wondering if I'm going to b
 Misaki: Wondering how it feels to be a third year...
 Kokoro: Oh, I see! If that's the case, then let's go find out!
 Misaki: Huh? What do you mean, find ou-... H-hey, Kokoro?! Where are you going?! Stop pulling...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Hallway]
@@ -44,7 +44,7 @@ Kokoro: Misaki! This is where we're going to be every day once we become third y
 Kokoro: Look! The inside of this classroom looks great, too! So this is Kanon's class, huh? Let's go in!
 Misaki: H-hold on, quit it...! The other third years are still staring... And keep it down...! Ahhh man, how did things come to this...?
 Kanon: Um... What happened, Misaki-chan...?
-(Black cut)
+(Black transition)
 Kanon: I see, so that's what's going on...
 Misaki: I'm so sorry for bothering you...
 Kanon: Oh, it's no bother at all. Thanks for sharing with me, Misaki-chan.

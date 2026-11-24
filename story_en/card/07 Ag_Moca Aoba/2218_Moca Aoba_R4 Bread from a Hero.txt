@@ -21,7 +21,7 @@ Tomoe: Yeah. It was busier than usual today~.
 Moca: Then how about we throw a little candy party to celebrate all your hard work, Tomo-chin~? I got a bunch of extra chocolates as a bonus~.
 Tomoe: Oh, nice! I was just craving something sweet.
 Moca: Then let’s go chill at that park over there~.
-(Black cut)
+(Black transition)
 (Background change)
 Tomoe: —Ah. Looks like this one’s a dud. munch...
 Moca: Too bad~ Let’s see, mine is~... Ah! This is amazing~...!
@@ -55,22 +55,18 @@ Tomoe: Ahaha, what even is that!? Yeah, I can see how that wouldn’t make much 
 Moca: Well, I sorta got it though—the coolness of heroes.
 Moca: ...But I think I really understood it just recently~.
 Tomoe: Oh yeah?
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Tomoe: What part of this sounds great to you? Is this the kind of coolness you're aiming for? Bottling everything up and gritting your teeth...?!
 Tomoe: You think you're a burden because you're in pain? Not a single one of us thinks that! Only we get to decide how we feel!
-(Black cut)
+(Black transition)
 (Background change)
 Tomoe: Bein' honest with someone means lettin' them know the things you feel the most insecure about, right?
 Tomoe: You can totally get hurt, but I could do it because it was for you guys... my best friends.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Moca: (...The words Tomo-chin told me in that sunset—they were so fiery, yet so kind. And that’s why—...)
 Moca: Guess that means even “oomph” can be cool too~. And hey, I've grown into a cool and beautiful girl since then~
 Tomoe: ? Sometimes I really don’t get you, Moca.

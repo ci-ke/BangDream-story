@@ -37,7 +37,7 @@ Hagumi: Hey, come on, you shouldn't be arguing!
 Tomoe: No way! I can't believe how stubborn she is! I can't work with her anymore!
 MASKING (Masuki): That's my line! From now on, we’re each making our own ramen!
 Tomoe: Fine! Just the way I want it!
-(Black cut)
+(Black transition)
 Tomoe: ...
 Hagumi: Tomo-chin...?
 Tomoe: Huh? Oh, did you think of a great soup idea or something?
@@ -49,7 +49,7 @@ Tomoe: That stubbornness is one of her good traits... but the festival’s comin
 Tomoe: The most important thing is making sure we serve the customers something delicious.
 Tomoe: And with the way things are now, there's no way we’re making the ultimate ramen together.
 Hagumi: B-but...
-(Black cut)
+(Black transition)
 Arisa: So this is the noodle-making machine...
 MASKING (Masuki): Yeah. We make our noodles in-house, so we do that every day here.
 MASKING (Masuki): We adjust things slightly every day depending on the temperature and humidity. The boss usually handles it—it's a tough job.
@@ -61,6 +61,6 @@ MASKING (Masuki): And yet... she goes and says the soup is more important than t
 MASKING (Masuki): She’s always been better at seeing the big picture than me. So why doesn’t she get what really matters?
 MASKING (Masuki): Ugh, now I’m getting pissed again. Fine! We’ll just make the strongest ramen ever without her!
 Arisa: Uh, sure...?
-(Black cut)
+(Black transition)
 Yukina: Seriously...
 Yukina: Do you really think you can create the ultimate ramen with that attitude?

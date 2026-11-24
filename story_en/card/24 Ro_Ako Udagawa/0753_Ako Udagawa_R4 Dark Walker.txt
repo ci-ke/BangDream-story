@@ -15,7 +15,7 @@ Demon Princess Ako (Ako): Disciple of darkness who has faced divine judgment for
 RinRin (Rinko): Stop! The spell won't make it in time! Run, Ako-chan!
 Scenario Boss: Grahhh!!
 Demon Princess Ako & RinRin: Whoa!  Kya!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Departure Village]
@@ -45,7 +45,7 @@ Demon Princess Ako (Ako): Huh... Yeah, you're right. I'm sure we can do it as lo
 RinRin (Rinko): (*゜▽゜)*。_。)*゜▽゜)*。_。) Yeah! I think if we get smart about when to activate spells and how to follow them up, it should go well.
 Demon Princess Ako (Ako): Whoa. Hey, don't you think trying to be smart about how to follow things up is similar to band rehearsal? That sounds fun!
 RinRin (Rinko): Fufu, you're right. Alright, why don't we practice?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Several Hours Later]
@@ -59,9 +59,9 @@ RinRin (Rinko): Rampaging dragon of the wind, hear my call! Whip up a storm with
 Demon Princess Ako (Ako): Rin-rin's so cool~! Alright~, now it's my turn~! Crimson sacrifice offered upon the altar of darkness, I command thee...
 RinRin (Rinko): Dragonic Storm Breath!
 Demon Princess Ako (Ako): Dreadnaught Ritual!
-(White cut)
+(White transition)
 Scenario Boss: Grrr, grahhh!!
-(Black cut)
+(Black transition)
 
 [Several Hours Later]
 

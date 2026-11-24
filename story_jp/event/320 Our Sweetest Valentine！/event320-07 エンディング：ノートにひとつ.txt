@@ -31,7 +31,7 @@ event320-07 エンディング: ノートにひとつ
 つぐみ: そんなに珍しくもないと思うけどな～……？ ねっ、モカちゃん
 モカ: ねー
 モカ・つぐみ: ふふふっ
-(White cut)
+(White transition)
 (Background change)
 
 [数日後]
@@ -55,5 +55,5 @@ event320-07 エンディング: ノートにひとつ
 ひまり: つぐ、モカ～！ スタジオの時間、遅れちゃうよー！
 モカ: はーい、今行きまーす。 つぐ、行こ～
 つぐみ: うんっ！
-(White cut)
+(White transition)
 (Background change)

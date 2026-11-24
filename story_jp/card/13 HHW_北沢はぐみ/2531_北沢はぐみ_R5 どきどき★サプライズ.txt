@@ -61,7 +61,7 @@ Gacha phrase: じゃーん！ サプライズのケーキだよ～！
 はぐみ: あっ、日菜ちゃん！ お店着いた！
 日菜: おっけー。 ちゃちゃっと買って戻ろっか
 はぐみ: うんっ！
-(Black cut)
+(Black transition)
 (Background change)
 
 

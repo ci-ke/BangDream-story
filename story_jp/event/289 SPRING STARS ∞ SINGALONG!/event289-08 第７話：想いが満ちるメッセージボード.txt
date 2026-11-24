@@ -36,7 +36,7 @@ event289-08 第７話: 想いが満ちるメッセージボード
 七深: しろちゃん、書かないの？
 ましろ: ……またあとで書きにくる
 ましろ: その前に、会いたい人ができたから
-(Black cut)
+(Black transition)
 (Background change)
 
 [控室]
@@ -66,18 +66,18 @@ event289-08 第７話: 想いが満ちるメッセージボード
 有咲: 普通は気が引き締まるんだよ。まったく……
 香澄: それじゃあ行ってくるね、モニカのみんな！
 ましろ: はい！　ステージがんばってください……！
-(Black cut)
+(Black transition)
 (Background change)
 ましろ: はぁ……
 つくし: ましろちゃん、あれで良かったの？
 ましろ: うん、今はあれで十分……
-(White cut)
+(White transition)
 (Background change)
 ましろ: ポピパのステージ、すっごくキラキラしてた！ 青空に星がたくさん光ってるみたいだった！
-(White cut)
+(White transition)
 (Background change)
 ましろ: ポピパさんの奏でるキラキラした音が、 お客さんの歓声と合わさって、もっとキラキラしていく……
-(White cut)
+(White transition)
 (Background change)
 ましろ: （遠くで力強く輝く星……）
 ましろ: （その星は何を見て輝いているんだろう）
@@ -104,5 +104,5 @@ event289-08 第７話: 想いが満ちるメッセージボード
 ましろ: うんっ！
 ましろ: （ポピパさんは今日どんな景色を見て、 どんな景色を見せてくれるんだろう……）
 ましろ: （楽しみだな……！）
-(White cut)
+(White transition)
 (Background change)

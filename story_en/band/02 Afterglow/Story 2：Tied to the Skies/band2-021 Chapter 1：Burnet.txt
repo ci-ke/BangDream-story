@@ -18,7 +18,7 @@ Moca: Hello~, put some pep in your step, guys~. If we don't clean up faster, Yam
 Himari: You sure don't change, Moca. Just relax, there's no reason for us to rush. It'll be fine.
 Moca: A second saved is a second earned, and I wanna use my seconds to choose which buns I want~.
 Tomoe: I guess we're doing this. Alright, guys, hustle.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]
@@ -31,11 +31,11 @@ Tomoe: That still doesn't seem like it adds up...
 Ran: Ah...
 Tsugumi: Something wrong, Ran-chan?
 Ran: Sorry, do you guys mind if we stop at this flower shop?
-(Black cut)
+(Black transition)
 Himari: Mmm, smells nice♪ They're all so adorable.
 Tomoe: Which one did you wanna look at, Ran?
-(White cut)
-(CG insert: card_normal_498)
+(White transition)
+(Illustration: card_normal_498)
 Ran: Here... This one.
 Moca: That's pretty funny looking~. It doesn't really say "flower," you know?
 Ran: Either way, it's still a type of rose.
@@ -45,7 +45,7 @@ Ran: It'd be pretty tough to make it the centerpiece of your arrangement, but it
 Himari: Yeah, it does seem like the only thing you'd need to create something more mature!
 Tsugumi: This is my first time hearing about this flower. Of course you'd be able to tell us about it, Ran-chan.
 Ran: I-I mean... that's what happens when you spend more time with flowers than the average person...
-(White cut)
+(White transition)
 (Background change)
 Moca: Once upon a time, you used to avoid them more than the average person.
 Himari: Hey~! You shouldn't say stuff like that, Moca!

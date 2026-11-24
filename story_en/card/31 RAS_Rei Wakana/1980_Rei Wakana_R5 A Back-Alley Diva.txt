@@ -63,7 +63,7 @@ CHU² (Chiyu): We’ve got two weeks until the next live performance. Every song
 MASKING (Masuki): Oh! Leave it to me!
 LOCK (Rokka): I’ll do my best today too!
 LAYER (Rei): Alright then... Not much time left until the real thing. Let’s give it our all, everyone!
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -92,7 +92,7 @@ Rei: (…She praised me… This is fine, right?)
 Rei: (Yeah… A support musician’s job is to make the band members shine.)
 Rei: (That’s why I have to make sure my playing doesn’t get in the way… I have to do it well…)
 Rei: (Just… well enough……)
-(Black cut)
+(Black transition)
 (Background change)
 MASKING (Masuki): ……I… Rei… Wake up.
 LAYER (Rei): Mmm… Huh…? Was I… asleep…?
@@ -103,31 +103,27 @@ LAYER (Rei): I see… Thanks.
 LOCK (Rokka): It’s rare to see you dozing off in a chair, LAYER-san.
 LOCK (Rokka): You’ve been practicing non-stop lately… Are you okay?
 LAYER (Rei): I’m fine, it’s not like I’m feeling sick or anything. I’m just gonna grab a drink real quick.
-(Black cut)
+(Black transition)
 (Background change)
 LAYER (Rei): (It’s been a while since I last had that dream…)
 LAYER (Rei): (Back then, no matter how hard I tried, the spotlight was never on me.)
 LAYER (Rei): (I was always in the shadows of the bands I supported, expected to hide my own presence.)
 LAYER (Rei): (That was the role of a support musician, just a job—I told myself to accept it.)
 LAYER (Rei): (But deep down, I always…)
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 CHU² (Chiyu): I just felt like… someone like her shouldn’t be standing alone in the shadows of a back alley.
 CHU² (Chiyu): She belonged somewhere else, somewhere bigger… That’s the impression I got.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 LAYER (Rei): …………
 CHU² (Chiyu): LAYER.
 LAYER (Rei): CHU²…
 CHU² (Chiyu): It’s almost time. Get ready and stand by.
 LAYER (Rei): Got it. I’m coming now.
-(Black cut)
+(Black transition)
 (Background change)
 (Background change)
 LAYER (Rei): Good evening, we are RAISE A SUILEN!
@@ -150,5 +146,5 @@ LAYER (Rei): (Everyone in this venue—watch me!!)
 LAYER (Rei): Alright, everyone… We’re going all out from the very start!
 LAYER (Rei): Don’t get left behind—come at us with everything you’ve got. First song—R·I·O·T!
 Audience Member: Waaaaaaaaaaaaahhhhhh!!
-(White cut)
+(White transition)
 (Background change)

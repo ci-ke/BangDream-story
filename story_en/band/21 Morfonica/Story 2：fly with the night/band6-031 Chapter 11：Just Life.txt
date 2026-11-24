@@ -48,13 +48,13 @@ Rui: If that is all that awaits me at the end, then there is no reason for me to
 Nanami: ... Rui-rui, do you think you're a normal teenager?
 Rui: "Normal"...? I do not understand what you mean.
 Nanami: I didn't really get it that well before, either. But ever since I joined Morfonica, I've felt like the picture has been getting clearer and clearer...
-(White cut)
+(White transition)
 (Background change)
 Nanami: Happiness, sadness, anger... Worrying, wandering, pain, regret...
 Nanami: Growing to like some things and dislike others...
 Nanami: All of that, smashed together and thrown at you is what life's all about, wouldn't you say?
 Nanami: That's why I think what you're worrying about right now is just life. It's normal for us teenagers.
-(White cut)
+(White transition)
 (Background change)
 Rui: ... I still struggle to understand what you are trying to say.
 Nanami: I'm saying, you don't need to rush to find an answer.
@@ -76,5 +76,5 @@ Rui: I do not need this anymore.
 Nanami: That might be true, but I want you to take a look at it one more time.
 Nanami: I want you to think about the emotions you felt as you wrote this song... and how it felt to enjoy music.
 Rui: ...
-(Black cut)
+(Black transition)
 (Background change)

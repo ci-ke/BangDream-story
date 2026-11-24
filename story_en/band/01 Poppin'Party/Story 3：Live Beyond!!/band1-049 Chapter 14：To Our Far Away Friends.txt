@@ -17,7 +17,7 @@ Marina: I think things have settled down here at the booth, so why don't you all
 Kasumi: Oh, can we?!
 Marina: It should be fine as long as you come back around noon. You can watch all the shows you want until then.
 Kasumi: Yay~! Thanks so much! Let's go, guys!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Rocking Star Festival - Center Stage]
@@ -42,12 +42,12 @@ Announcer: And now, I would like to present to you today's special guest band!
 Saya: Special guest band...?
 Announcer: Representing SPACE, the legendary live house where the great age of girl bands all began, is this band!
 Announcer: Everyone, please turn your attention to the monitor!
-(Black cut)
+(Black transition)
 Yuri: Hello, everyone. We're Glitter*Green!
 Poppin'Party: ...?!
 Kasumi & Rimi: Yuri-senpai?! Sis?!
 Yuri: Thank you for having us! It's been a while since we last performed, but we would like to put on a show for all of you today!
-(Black cut)
+(Black transition)
 Arisa: Wh-what the heck's going on...?
 Owner: Since we were going to be attempting a new kind of concert, I thought it would be interesting to try this as well. It's a little something Yuri and I worked on.
 Rimi: She never said a word...
@@ -59,7 +59,7 @@ Owner: I told you earlier, didn't I? The history of music has been built on tech
 Owner: That said, anything can happen once a show starts... including accidents.
 Kasumi: ...
 Owner: But... that's what makes it a live performance.
-(White cut)
+(White transition)
 Yuri: We're so excited to have been given this opportunity to try this new way of performing for all of you!
 Yuri: We believe in the power of music! And we'd like to send our feelings to all of you in Japan!
 Kasumi: I-it's starting! It's been a while since they last played live, but it doesn't matter if it's online! I just wanna enjoy it!
@@ -69,4 +69,4 @@ Saya: Yeah! Wow~, this is so exciting~!
 Rimi: Sis! Good luck~!
 Yuri: Japan! Are you ready to party?
 Poppin'Party: Yeah~!
-(White cut)
+(White transition)

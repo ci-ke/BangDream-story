@@ -21,7 +21,7 @@ Saya: They're worthy opponents, I'd say.
 Yukina: ... Oh? I do believe that is Ako right over there.
 Arisa: Ah, O-Tae and Rimi are coming too!
 Lisa: Looks like the players are taking their positions. Ako~! Tomoe~! Go get 'em~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Three-Legged Race - Competition]
@@ -48,7 +48,7 @@ Rimi: One, two! One, two!
 Tae: Good, Rimi. Let's try speeding up.
 Rimi: Sure! You know, using the song's rhythm was a great idea, O-Tae-chan. I should've known~.
 Tae: I often do the same when I go jogging. Ah, here comes the hook. Three, two, one...
-(Black cut)
+(Black transition)
 (Background change)
 Arisa: Wh-whoa~... Those two are starting to pull ahead!
 Saya: I was surprised when they fell at the start, but they can catch up with Tomoe and Ako at this rate!
@@ -56,7 +56,7 @@ Kasumi: O-Tae, Rimi-rin~! You can do it~!
 Lisa: Behind you, Ako~! Tae and Rimi are catching up~!
 Yukina: ... How unfortunate. I don't think they can hear you.
 Lisa: Alright, in that case...
-(Black cut)
+(Black transition)
 (Background change)
 Ako: Fufufu, none can stand against the might of Dark Princess Ako and her sister, the Abyssal Juggernaut...
 Tomoe: Ako, don't get careless just because we're in first place~. Something might happen between here and the finish line.
@@ -66,10 +66,10 @@ Ako: Ah, it's Lisa-nee! She's waving and cheering us on, Sis! Hey, Lisa-nee~!
 Tomoe: Whoa, Ako! D-don't move like that, or-... Wah!
 Ako: S-Sis?! Wh-wh-whoa...!
 Tae: Rimi!
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Yes! Yes! Keep going, keep going! Aaand... they finally passed Tomoe-chan's group~! Just a little more, guys~!
-(White cut)
+(White transition)
 (Background change)
 
 [Three-Legged Race - After the Race]

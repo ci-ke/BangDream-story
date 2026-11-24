@@ -79,7 +79,7 @@ Gacha phrase: （その先、一生ギターを 弾き続けるためには―�
 あこ: 全国ツアー、がんばりましょうねっ！
 紗夜: ええ……がんばりましょう
 紗夜: 全国ツアーも、その先も――
-(White cut)
+(White transition)
 (Background change)
 
 
@@ -120,5 +120,5 @@ Gacha phrase: （その先、一生ギターを 弾き続けるためには―�
 紗夜: あ……すみません、つい長話になってしまって
 まりな: ううん、大切な話を聞かせてくれてありがとう。 もう暗いから、気をつけて帰ってね
 紗夜: はい。それではまた、CiRCLEで
-(Black cut)
+(Black transition)
 (Background change)

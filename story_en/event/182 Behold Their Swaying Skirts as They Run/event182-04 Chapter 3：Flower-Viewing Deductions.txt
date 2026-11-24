@@ -33,7 +33,7 @@ Moca: Ahaha~, sorry, sorry. The Great Detective Moca-chan's playful mood got the
 Ran: Some great detective. You just like seeing us get riled up.
 Tomoe: Ahaha... Well, what about this photo? I think this one is probably up on the hill over there.
 Tsugumi: You're probably right. Let's try heading there next.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hill Staircase]
@@ -51,7 +51,7 @@ Moca: Y'know~, just because someone is running way ahead, that doesn't mean they
 Tsugumi: Huh? What does that-
 Himari: My legs are so sore~! I can't go any further~!
 Moca: Hii-chan, we're almost there. Just think of this as part of your diet and keep at it~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Forest Park - Hilltop]

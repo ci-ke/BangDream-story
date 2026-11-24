@@ -25,7 +25,7 @@ Gacha phrase: じゃあ……１回だけ……
 ましろ: い、いいけど……どこに行くの？
 透子: それはー……ついてからのお楽しみっ♪
 ましろ: ま、待ってよ透子ちゃん～
-(Black cut)
+(Black transition)
 (Background change)
 
 [ショッピングモール アパレルショップ]
@@ -59,7 +59,7 @@ Gacha phrase: じゃあ……１回だけ……
 ましろ: …………
 透子: シ～～ロ～～？　先行っちゃうぞ～～？
 ましろ: あっ、透子ちゃん待ってよ～～～
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -78,7 +78,7 @@ Gacha phrase: じゃあ……１回だけ……
 ましろ: ？　何かあったの？
 透子: そーなんだよ！ 超ピンチでさ、あたしのこと助けてくんない？
 ましろ: えっ、助ける……！？
-(Black cut)
+(Black transition)
 (Background change)
 
 [駅前]
@@ -88,7 +88,7 @@ Gacha phrase: じゃあ……１回だけ……
 ましろ: あ、透子ちゃん。 ううん……それより何があったの？　助けてって……
 透子: あー、それなんだけど……説明するからちょっとついて来てっ
 ましろ: えっ、透子ちゃん！？　どこに行くの～？
-(Black cut)
+(Black transition)
 (Background change)
 
 [撮影スタジオ 控室]
@@ -111,7 +111,7 @@ Gacha phrase: じゃあ……１回だけ……
 ましろ: えっ！？　もうやるの！？ まだ心の準備が……
 透子: はい、衣装はこれね！
 ましろ: こ、これって……っ！
-(White cut)
+(White transition)
 (Background change)
 透子: それじゃ撮るよ～
 ましろ: …………
@@ -123,7 +123,7 @@ Gacha phrase: じゃあ……１回だけ……
 ましろ: こ、こうかな……
 透子: おお、いい感じじゃーん！
 ましろ: そ、そう……？　えへへ……
-(White cut)
+(White transition)
 (Background change)
 
 [撮影後]

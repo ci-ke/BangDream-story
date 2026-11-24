@@ -25,7 +25,7 @@ Hina: (They said working with him is really stressful, but this is much more int
 Chisato: I don't mean to be rude, but could you tell me exactly what I'm doing wrong? It's hard to fix the problem when I'm not sure what it is...
 Miyagawa: That's your job, not mine. There's no point if I'm doing your work for you. We'll have a break soon, so take that time to use your brain a little bit.
 Chisato: Y-yes sir...
-(Black cut)
+(Black transition)
 
 [Intermission]
 
@@ -60,7 +60,7 @@ Aya: D-did we say something wrong? We're sorry if we did...
 Chisato: Just leave... Please...
 Hina: Guys, you heard her. Why don't we head back?
 Chisato: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Talent Agency]

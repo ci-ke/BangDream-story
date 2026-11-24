@@ -21,7 +21,7 @@ Aya: Wahhh~, I wanna hear about it! Tell me! What did she do?!
 Chisato: I'm interested as well. However, I'm sure you're all very tired, seeing as how you just got back. Why don't we eat while we talk?
 Eve: Yeah! Let's eat! After all, they do say 'an army marches on its stomach'!
 Maya: Ah-ahaha... This is kind of embarrassing...
-(Black cut)
+(Black transition)
 Aya: All done! The fruits were great! Maya-chan, Hina-chan, Eve-chan, thank you so much!
 Maya: No problem! We're glad we could help! I hope our next mission can go as smoothly as the last one though...
 Eve: Ah, here comes the staff member!
@@ -35,7 +35,7 @@ Chisato: So first we have to figure out which direction is which.
 Hina: I think south is that way! That's what my gut says!
 Chisato: I trust your gut, but we should make sure to think about this carefully. If we make a mistake, it'd be a huge waste of time and we could end up running into trouble.
 Maya: ... Let's start by going outside. We might be able to find a clue out there.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Deserted Island - Forest]
@@ -61,7 +61,7 @@ Chisato: Yeah, it really is. I would have never thought of a method like that on
 Eve: Nothing less from the Pastel＊Palettes survival master! This is when we say, 'You're in a class of your own!' Right?!
 Maya: I-it's no big deal, really...
 Hina: Alrighty, you heard the girl! Let's get to it already! Beginning the hunt for moss~!
-(Black cut)
+(Black transition)
 Aya: We've pretty much checked all of the trees in this area!
 Maya: With all your help, we finished so quickly! Thanks!
 Hina: So did you figure out which way is south?

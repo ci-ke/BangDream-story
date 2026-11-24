@@ -19,7 +19,7 @@ event298-07 エンディング: 『小さいこと』
 レイヤ (レイ): だね
 ロック (六花): 絶対にやってやりましょう、 『Change the world』！
 一同: おうっ！
-(Black cut)
+(Black transition)
 (Background change)
 
 [早朝]
@@ -58,5 +58,5 @@ event298-07 エンディング: 『小さいこと』
 チュチュ (ちゆ): は～。今日もあれをしようこれをしようって うるさいんでしょうね
 パレオ (令王那): きっと今日も楽しい一日になりますよ
 チュチュ (ちゆ): 昨日より大変じゃなければなんでもいいわ
-(White cut)
+(White transition)
 (Background change)

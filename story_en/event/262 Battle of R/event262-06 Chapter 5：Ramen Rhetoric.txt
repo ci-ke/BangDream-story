@@ -17,7 +17,7 @@ MASKING (Masuki): That’s the kind of drummer I want to be—like a noodle with
 Tomoe & MASKING: —That’s why.
 Tomoe & MASKING: I... I...
 Tomoe & MASKING: Most important is—!
-(White cut)
+(White transition)
 Tomoe: Haah, haah... Yelling while drumming is exhausting...
 MASKING (Masuki): Yeah... But I feel a lot better now.
 Tomoe: ...Yeah, me too.
@@ -28,7 +28,7 @@ MASKING (Masuki): I know. Same here.
 MASKING (Masuki): ...Then maybe we’re thinking the same thing now.
 MASKING (Masuki): It’s not about which is more important. We’ll take my noodles and your soup and make the strongest, ultimate ramen.
 Tomoe: Exactly. Let’s make it—the strongest, ultimate ramen!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Galaxy Ramen]
@@ -62,5 +62,5 @@ Tomoe: It’s like trying to play a huge live show when you can’t even satisfy
 MASKING (Masuki): I’m sure our boss would say the same thing. If you say it’s a pass, she’ll probably agree too.
 Yukina: Heh... Understood.
 Yukina: Then let’s skip the small talk. My judgment is—
-(White cut)
+(White transition)
 (Background change)

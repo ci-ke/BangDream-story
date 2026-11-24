@@ -19,7 +19,7 @@ Tomori: Chihaya...san.
 Anon: ... Eh, what?
 Tomori: I'm Tomori Takamatsu. Nice to meet you...
 Anon: Umm, yeah, nice to meet you...
-(Black cut)
+(Black transition)
 Anon: (Oh no, it's already lunchtime...! Who should I be friends with?)
 Anon: (That girl is too hyped... That girl over there is... too serious)
 Tomori: Ah... today's lunch box has furikake on it...
@@ -64,5 +64,5 @@ Mai: Oh, you don't have to worry about it.
 Anon: I'd like to form a band, so I'll try to find members by myself.
 Eri: If you're looking for members, you should check out the bulletin boards of Live Houses. There's a new place called RiNG recently, you should try there.
 Anon: Hmm I see, RiNG, huh? Thanks for letting me know-- !
-(Black cut)
+(Black transition)
 (Background change)

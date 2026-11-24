@@ -14,7 +14,7 @@ Gacha phrase: ...Gotcha!
 Saya: Brr, so cold...!
 Saya: (Sigh... My breath is totally white. And the wind's freezing...)
 Saya: (The forecast said it wouldn't snow, but... it feels like it's gonna be cold all day.)
-(Black cut)
+(Black transition)
 (Background change)
 
 [Recess]
@@ -95,7 +95,7 @@ Kasumi: I gotta go see it!
 Arisa: ...Ugh... I wasn't thinking. If you tell Kasumi there's snow on the ground, of course this is what happens...
 Rimi: Ahaha... She ran off in no time.
 Saya: Well, I get how she feels. Anyway, let's go too.
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Snow~! It's snowing~! Snaaaaw~~!
 Arisa: You're getting way too excited...

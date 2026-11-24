@@ -22,7 +22,7 @@ Sayo: Fufu... That's true.
 Sayo: Before we return to our rooms, should we stop by the souvenir shops? Since we have time now, I'd like to see what kind of souvenirs they have.
 Chisato: Yes, we might have trouble deciding and end up not having enough time to buy anything.
 Kanon: Okay! Let's go, let's go!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hotel - Shopping Area]
@@ -43,7 +43,7 @@ Rinko: Maruyama-san...
 Aya: Wasn't dinner so good~? Especially the Kyoto-style udon! I was so impressed I wanted to cry!
 Kanon: Fufufu, we were just talking about that.
 Chisato: Alright, it's great we're all here now. Let's take our time looking at the souvenirs.
-(Black cut)
+(Black transition)
 
 [Ten Minutes Later]
 

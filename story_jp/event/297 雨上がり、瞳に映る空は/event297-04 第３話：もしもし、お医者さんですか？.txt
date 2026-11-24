@@ -23,7 +23,7 @@ event297-04 第３話: もしもし、お医者さんですか？
 愛音: ……あー、ていうかそよりんは？
 立希: まだ来てない。連絡もない
 燈: …………
-(Black cut)
+(Black transition)
 (Background change)
 
 [若葉家 睦の部屋]
@@ -41,7 +41,7 @@ event297-04 第３話: もしもし、お医者さんですか？
 ？？？: …………
 そよ: ひっ……！
 ？？？: そよちゃん、睦ちゃんを起こして……！
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌日]

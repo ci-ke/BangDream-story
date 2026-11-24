@@ -4,7 +4,7 @@ Morfonica performs at CiRCLE for the third time. They have improved, however...
 
 (Character: Mashiro Kurata, Toko Kirigaya, Nanami Hiromachi, Tsukushi Futaba, Rui Yashio)
 
-(White cut)
+(White transition)
 (Background change)
 Toko: Thanks, everyone~!
 Toko: Ahh, that was awesome! We're the best of the best!
@@ -23,7 +23,7 @@ Mashiro: Um... Please enjoy our show until the very end...! Thank you very much.
 Nanami & Tsukushi: ...
 Rui: That is enough talk. Let us move on to the next song.
 Mashiro: Y-yeah. Please listen to our next song, "Daylight."
-(Black cut)
+(Black transition)
 (Background change)
 
 [Dressing Room]
@@ -69,5 +69,5 @@ Nanami: It might be the first time ever in the history of Tsukinomori...
 Rui: I am simply stating the truth. And I will leave it at that today. If you would excuse me.
 Tsukushi: Huh? Wait, hold on!
 Nanami: C'mon, let's all eat together before we head home~.
-(Black cut)
+(Black transition)
 (Background change)

@@ -21,7 +21,7 @@ Tae: I'm glad I grabbed your hand back then. Me getting to congratulate you like
 Saya: Yukina-senpai, congratulations on graduating.
 Saya: I'm still really grateful you stuck around the whole time while I was trying to find a hobby.
 Saya: I also have a lot more pictures from the last day of Roselia's tour, so I'll send them through chat!
-(Black cut)
+(Black transition)
 (Background change)
 Kokoro: Yukina! Congrats on graduating!
 Kokoro: Both your cool face and thinking face are nice, but I think your smiley face looks the best for you!
@@ -32,12 +32,12 @@ Hagumi: When fall comes, let's all go and write postcards again!
 Misaki: Minato-san, congratulations on your graduation.
 Misaki: Performing with you let me see that you take good care of people around you. You're, well, really nice to your underclassmen, especially.
 Misaki: Balancing college life and being a professional musician might be hard, but good luck. I wish you the best.
-(Black cut)
+(Black transition)
 (Background change)
 Eve: Yukina-san, congratulations on your graduation.
 Eve: I sense great bushido from the serious dedication you always have toward music!
 Eve: Someday, I would like for us to face each other on stage so that our bushido spirits may clash!
-(Black cut)
+(Black transition)
 (Background change)
 LOCK (Rokka): Yukina-senpai, congratulations on your graduation!
 LOCK (Rokka): That moment during your concerts when you start singing and the venue's atmosphere changes always gives me goosebumps!
@@ -50,7 +50,7 @@ Ako: Okay... I-I'll say it...!
 Ako: Yukina-san, congrats on your graduation.
 Ako: Even though I'll be the only one in Roselia who'll still be in high school... I promise not to feel lonely anymore!
 Ako: I'm gonna become a super cool drummer and keep supporting the band, so I hope you'll have high expectations for the second-year me!
-(Black cut)
+(Black transition)
 (Background change)
 CHU² (Chiyu): Like, seriously, what's the point of going to the trouble of recording video messages?!
 PAREO (Reona): CHU²-sama, everyone else has already been recording messages. You should offer words to celebrate the start of her new journey...
@@ -64,7 +64,7 @@ CHU² (Chiyu): Gah~, shut up, already! Stop treating me like a child!
 LAYER (Rei): Fufu... Minato-san, congratulations on your graduation.
 LAYER (Rei): There are so many things I can feel from your singing. Your determination, your love of music...
 LAYER (Rei): As fellow singers, let's keep driving each other to do better.
-(Black cut)
+(Black transition)
 (Background change)
 Nanami: Yukina-senpai, congratulations on your graduation~.
 Nanami: A new cat café opened by the school, so if you'd like, let's go together sometime~.
@@ -81,7 +81,7 @@ Mashiro: I can't become like you... but I want to work hard in my own way to mak
 Rui: Minato-san, congratulations on your graduation.
 Rui: I think I understand what you meant by what you said while flower-viewing a year ago. My band has taught me much too.
 Rui: I hope our bands can maintain positive relations.
-(Black cut)
+(Black transition)
 (Background change)
 Moca: Minato-san~, congrats on graduating.
 Moca: Do you remember the cute kitties at the park from around Valentine's Day? The last time I went, they were sleeping under the bench~.
@@ -98,7 +98,7 @@ Himari: We're going to keep being cool and working hard so that we don't get lef
 Ran: Minato-san, uh... congratulations on graduating.
 Ran: I'll never forget the words you said to me during that joint show.
 Ran: Just so you know, we'll keep coming to bite you with everything we've got.
-(White cut)
+(White transition)
 (Background change)
 
 

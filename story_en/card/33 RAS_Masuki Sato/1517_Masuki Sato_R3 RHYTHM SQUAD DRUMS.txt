@@ -54,7 +54,7 @@ MASKING (Masuki): You know I will. Make sure you're in good shape too, LOCK.
 LOCK (Rokka): Of course!
 MASKING (Masuki): Alright, see ya at CHU²'s studio tomorrow.
 LOCK (Rokka): Yeah, see you tomorrow. Be careful on your way home, Masuki-san~!
-(Black cut)
+(Black transition)
 (Background change)
 
 
@@ -93,5 +93,5 @@ MASKING (Masuki): RAS's rehearsal is in two hours, so I've still got plenty of t
 MASKING (Masuki): I was thinkin' of gettin' to CHU²'s studio early to put in some solo practice. I've gotta work extra hard if I wanna make sure RAS sounds its best.
 MASKING (Masuki): Catch ya later, Marina-san, {{userName}}!
 Marina: Later. Have a good rehearsal!
-(Black cut)
+(Black transition)
 (Background change)

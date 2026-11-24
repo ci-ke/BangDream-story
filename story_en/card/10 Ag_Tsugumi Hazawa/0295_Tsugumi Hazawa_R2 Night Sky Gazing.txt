@@ -12,16 +12,12 @@ Tsugumi: ... And that one over there is Ursa Major!
 Tsugumi: The part of the constellation that looks like a ladle is called the Big Dipper.
 Tsugumi: They're both made up of bright stars, so they're really easy to find!
 Tomoe: Wow... You really know a lot about this star stuff.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 Tsugumi: I really got into it ever since I went stargazing with the others.
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Tsugumi: I've been reading lots of books about it at home too.
 Tomoe: I'm glad to see you're enjoying it.
@@ -38,11 +34,11 @@ Tsugumi: It'd be nice if we could look at everyone's constellations together som
 Tomoe: Yeah. Oh, but like, why is that constellation a ram? Is there a reason for it?
 Tsugumi: Umm, the ram that the Aries is based on comes from Greek mythology.
 Tomoe: Ohh...
-(White cut)
+(White transition)
 (Background change)
 Tsugumi: There was a king whose two children were to be sacrificed. The gods sent a golden ram to them and they were carried on its back to safety.
 Tomoe: Oh, I see. And that ram became the constellation. That's kind of nice.
-(White cut)
+(White transition)
 (Background change)
 Tsugumi: The idea of going to great lengths to help someone reminds me of you, Tomo-chan. Fufufu...
 Tomoe: I had no idea. I'll tell Ako this story when I get home.

@@ -7,18 +7,18 @@ band4-043 第８話: わからない
 [丸山家 彩の部屋]
 
 彩: はぁ……
-(White cut)
+(White transition)
 (Background change)
 みお: え？　全然わかりませんっ！　また盆踊り？ この前のジェスチャーと同じに見えるんですけど……っ
 彩: 違う違う！　よーく見て！ こうやって、こうっ！
 セリナ: やっぱり前回と同じですよ～！ 彩さん、もっとちゃんとヒントくださいっ！！
 彩: ちゃ、ちゃんとやってるよ～っ。 わかんないっ？　こんな感じで……えいっ！！
 志乃: ご、ごめんなさいっ。 わかりません！　彩さんのジェスチャー難しすぎ！
-(Black cut)
+(Black transition)
 (Background change)
 彩: （編集さんすごいな……この時の収録、 みんなのテンションちょっと低かった気がするけど、 全然そんな感じしない……）
 彩: はあ～……
-(White cut)
+(White transition)
 (Background change)
 彩: （私は、ViVidCanvasのみんなと一緒に、 『アイドル』をやりたかっただけなのに……）
 彩: そんな考え方が甘かったのかな……
@@ -28,28 +28,24 @@ band4-043 第８話: わからない
 彩: どうしたらいいんだろ…… わかんないよ……
 彩: こういう時は……
 彩: 『パスパレ』で、検索っと……
-(White cut)
+(White transition)
 (Background change)
 彩: ……ん？　これって……
 彩: 『ビビキャン推せる！　パスパレからの推し変あるぞ』 『パスパレのライブにビビキャン出ないかな～』 『パスパレ、オワコン　時代はビビキャン』
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 千聖: 私達の…… パスパレの居場所が失くなってしまいそうな 気がしてしまって……
-(White cut)
+(White transition)
 日菜: あたし達だっていつ『懐かしのアイドル』になっちゃうか わからないってこと、か
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 彩: 怖い……怖いよ……
 彩: （今のパスパレは、 ファンの人達の目にどう映ってるんだろう……）
 彩: （私はこの先どうしたら――）
 彩: 誰か……教えてよ……
-(Black cut)
+(Black transition)
 (Background change)
 
 [氷川家 リビング]
@@ -88,5 +84,5 @@ band4-043 第８話: わからない
 日菜: さっすがおねーちゃん！ あたしのことよくわかってるー！！
 紗夜: ちょ、ちょっと日菜、抱きつかないでっ。 苦しいじゃないっ
 日菜: ありがとーーー、おねーちゃん！ ホントにホントにホントにホントに大好きーーー！
-(Black cut)
+(Black transition)
 (Background change)

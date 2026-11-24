@@ -27,7 +27,7 @@ Rimi: Yeah!
 Maya: Oh, I really appreciate it! You see, this is what I need help with...
 Kasumi: Hm? Isn't that a CD?
 Maya: Why don't you listen to it first? I'll explain later.
-(Black cut)
+(Black transition)
 Maya: ... And that's what we're doing.
 Kasumi: Gotcha~. Well, like you said, Maya-san, it's a really good song!
 Kasumi: But this is my first time hearing it... How about you, Rimi-rin? Have you heard this song before?
@@ -45,7 +45,7 @@ Yukina: My apologies, but I must be leaving. I have practice soon.
 Maya: Ah, that's right! I completely lost track of time...!
 Yukina: Fufu. Thank you for introducing me to such a lovely song. I hope you find some sort of clue as to its origin.
 Maya: Thank you! I hope so too!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Lobby]

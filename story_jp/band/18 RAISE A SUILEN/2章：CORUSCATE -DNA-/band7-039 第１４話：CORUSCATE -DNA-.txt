@@ -34,7 +34,7 @@ band7-039 第１４話: CORUSCATE -DNA-
 チュチュ (ちゆ): （ただ、今のワタシは――）
 チュチュ (ちゆ): （最強のバンド、 RAISE A SUILENのプロデューサー！）
 チュチュ (ちゆ): いくわよ！！！！！
-(Black cut)
+(Black transition)
 (Background change)
 
 [休憩中]
@@ -48,7 +48,7 @@ band7-039 第１４話: CORUSCATE -DNA-
 ロック (六花): チュチュさんが手を入れてくれたおかげで、 一音一音により熱がこもった感じしますよね
 マスキング (ますき): ん？　そういやレイとチュチュは？
 パレオ (令王那): お二人はまだスタジオにいらっしゃいますね。 なにかお話しされてましたけど……
-(Black cut)
+(Black transition)
 (Background change)
 
 [チュチュのマンション スタジオ]
@@ -66,11 +66,11 @@ band7-039 第１４話: CORUSCATE -DNA-
 チュチュ (ちゆ): coruscateは『光り輝く』という意味
 レイヤ (レイ): 光り……輝く……
 チュチュ (ちゆ): あの時のレイヤ、 ワタシにはそう見えたわ……
-(White cut)
-(CG insert: card_normal_1374)
+(White transition)
+(Illustration: card_normal_1374)
 レイヤ (レイ): チュチュ！ 世界を変えるのはあなたの番だよ！！
 レイヤ (レイ): Change the world！！！！
-(White cut)
+(White transition)
 (Background change)
 レイヤ (レイ): ……ありがとチュチュ
 チュチュ (ちゆ): なに言ってるの？ ワタシ達はまだなにも成し遂げてないわよ

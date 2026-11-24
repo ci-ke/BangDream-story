@@ -13,7 +13,7 @@ Sayo: Hazawa-san... Well, first, I have no idea where I'm supposed to start...
 Tsugumi: That's okay! Like I mentioned before, the first thing is to try making the cookie dough! If you can do that, then all that'll be left is cutting and baking them!
 Tsugumi: Making cookies isn't too difficult. I'll also be right by your side, so if you don't understand something, you can ask me right away!
 Sayo: Hazawa-san, thank you. Alright, I'll give it a try.
-(Black cut)
+(Black transition)
 Sayo: (... First, I have to mix the butter in this bowl until it becomes white, right? I'm pretty sure that's what Hazawa-san's mom was saying before we started, but...)
 Sayo: ... I don't get it.
 Tsugumi: Sayo-san? You stopped mixing the butter. Is something wrong?
@@ -27,7 +27,7 @@ Sayo: Uhm... What color is this? I would say it's a cream color right now...
 Tsugumi: Ah, uhm... Y-yeah! So let's try mixing it a little bit more!
 Sayo: U-understood. I'll do it a little longer.
 Tsugumi: (Sigh... I couldn't explain myself... I really am useless after all...)
-(Black cut)
+(Black transition)
 Sayo: ... Phew... I still can't call this white.
 Sayo: (It's certainly more white than it was before, but... There's no one who would ever say this is white.)
 Tsugumi: ... Ah, Sayo-san! That's a good color for the butter, so you can stop mixing now!
@@ -40,14 +40,14 @@ Tsugumi: That's right! Let's give it a try!
 Sayo: Understood. How long should I stir for?
 Tsugumi: L-let's see... Try mixing until everything is blended together, please.
 Sayo: Until everything is blended... right? Okay, I'll try.
-(Black cut)
+(Black transition)
 Sayo: ... Phew.
 Sayo: (... Blended together...? Surely, this could be called 'blended together,' right?)
 Tsugumi: Ah, Sayo-san. That's about the right amount for mixing the dough.
 Sayo: I see. So, everything being blended together means about this firm, right? I'll keep that in mind.
 Tsugumi: Next, we want to put all of the dough together and let in chill in the refrigerator for 30 minutes.
 Sayo: 30 minutes, correct? Great. That's easy to understand. Okay, I'll go place it in the refrigerator.
-(Black cut)
+(Black transition)
 Tsugumi: Uhm... Sayo-san. I'm sorry. I haven't been doing a very good job explaining how to do things...
 Sayo: No, that's not true. You were there to tell me when the butter and the dough were mixed just right.
 Sayo: Your mom's teaching style was also very friendly and easy to understand. However...

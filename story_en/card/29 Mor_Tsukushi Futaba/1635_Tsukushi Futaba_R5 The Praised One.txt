@@ -20,7 +20,7 @@ Nanami: Hey~, can I lend you a hand with your quests? Rui-rui, let's help togeth
 Rui: ... Well, I do not mind as long as they are quests that need to be completed to activate the next event.
 Tsukushi: Really?! You would be helping me so much~!
 Nanami: Well then, let's start the quests~.
-(Black cut)
+(Black transition)
 (Background change)
 
 [After Some Time]
@@ -38,7 +38,7 @@ Tsukushi: I've tried this quest many times, but there's a reason why I haven't c
 Rui: Do you mean to say that you cannot find the honey?
 Tsukushi: No, it's not that... It might be faster if I actually show you. Follow me, it's over here.
 Nanami & Rui: ...?
-(Black cut)
+(Black transition)
 Tsukushi: There. It's on that tree...
 Nanami: Whoa, that's a huge beehive~. It looks like it's almost as big as you.
 Nanami: And it's dripping with so much honey... I know it's just part of the game, but I can almost smell the sweetness in the air~.

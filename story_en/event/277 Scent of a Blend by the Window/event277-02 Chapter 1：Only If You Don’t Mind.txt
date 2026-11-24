@@ -31,16 +31,12 @@ Tsugumi: We’ve got a big group reservation, but Eve-chan’s off that day, and
 Himari: None of us could make it, and we were wondering what to do.
 Taki: (Hazawa-senpai’s family shop... Hazawa Coffee... Me, working there...?)
 Taki: (W-Wait, wait, wait... Get it together, me...!)
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Anon: Eh~. You’re way too uninterested in your customers! And come on, your attitude’s seriously cold~!
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Taki: (I would just cause trouble for them...!)
 Ran: I think Taki works at the RiNG café too, right? With Kasumi and Saya.
@@ -57,7 +53,7 @@ Tsugumi: What do you think, Taki-chan...? No pressure, of course...
 Taki: Uh... um...
 Ran: It’s really okay to say no. Don’t worry about it.
 Taki: ............
-(Black cut)
+(Black transition)
 (Background change)
 
 [A Few Days Later]
@@ -69,5 +65,5 @@ Tsugumi: Wow, Taki-chan, thanks so much for coming!
 Taki: ...I’ll do my best.
 Taki: (...I should’ve just said “I can’t.”)
 Taki: (...Why did I agree to this...?)
-(Black cut)
+(Black transition)
 (Background change)

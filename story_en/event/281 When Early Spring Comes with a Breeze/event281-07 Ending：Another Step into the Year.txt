@@ -32,7 +32,7 @@ Saya: “Neighbors have been coming up to me saying it’s a wonderful photo.”
 Saya: “Thank you again so much for being my model!”
 Saya: ...I wonder if I’ve still got a little time.
 Saya: Let’s see—
-(Black cut)
+(Black transition)
 (Background change)
 
 [Shirokane Residence - Rinko's Room]
@@ -54,13 +54,13 @@ Rinko: (Now it’s a message from Ako-chan...)
 Ako: “Rin-rin, wanna head out a little early and stop by a café? They’ve got a special New Year parfait with mochi and mandarin oranges!”
 Rinko: Fufu... “Sure, let’s go. I’m heading out now.”...
 Rinko: Oh, right... I need to reply to Yamabuki-san too...
-(Black cut)
+(Black transition)
 (Background change)
 Rinko: “I know it’s a bit late, but here’s to another great year.”
 Saya: “Same to you! Looking forward to it!”
 Saya & Rinko: Fufufu...
-(White cut)
+(White transition)
 (Background change)
 Saya & Rinko: I’m off! Heading out now...
-(White cut)
+(White transition)
 (Background change)

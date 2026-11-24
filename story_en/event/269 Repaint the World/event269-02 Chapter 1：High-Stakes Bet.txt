@@ -18,7 +18,7 @@ LAYER (Rei): Yeah... they announced our withdrawal today.
 Lisa: They said it was a mutual decision, but what happened...?
 Lisa: RAS worked so hard to prepare for JRF...
 LAYER (Rei): Well... actually—
-(Black cut)
+(Black transition)
 Lisa: What...!? That’s awful!
 Lisa: Ah, sorry...! You all have every right to be angry.
 LAYER (Rei): No... hearing you say that makes me feel a bit lighter. Thank you.
@@ -32,7 +32,7 @@ LAYER (Rei): I-Is that how I came off? That’s kind of embarrassing now...
 Lisa: Fufu, sorry. I know things will be tough for a while, but if you ever need us, we’re here for you.
 Lisa: RAS is a strong band. But if there’s anything we can do, don’t hesitate.
 LAYER (Rei): Lisa-san... thank you.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Café]
@@ -54,7 +54,7 @@ Toko: You definitely did! Come on, talk to me!
 CHU² (Chiyu): No thanks. Telling you won’t solve anything.
 Toko: You won’t know unless you try! C’mon, c’mon~.
 CHU² (Chiyu): Sigh~...
-(Black cut)
+(Black transition)
 Toko: I didn’t get all the details, but that Hayamiya person sounds super shady!
 CHU² (Chiyu): I keep telling you, that’s not the point.
 Toko: Maybe not~, but still... hmm~...
@@ -69,7 +69,7 @@ Toko: —And then we had a fashion show too... huh? CHU²?
 CHU² (Chiyu): No time for this...!
 Toko: Huh?
 CHU² (Chiyu): Here’s the money for the latte!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Living Room]

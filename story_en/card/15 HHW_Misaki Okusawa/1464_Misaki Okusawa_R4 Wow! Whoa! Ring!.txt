@@ -39,7 +39,7 @@ Kanon: Fue, Misaki-chan! Look at the time...!
 Misaki: Huh? Oh, no! The shop is gonna close if we don't get a move on!
 Kokoro: I almost forgot! We're here to buy paint!
 Misaki: Geez, even I forgot why we came here in the first place...! Step on it, guys...!
-(Black cut)
+(Black transition)
 (Background change)
 
 [One Hour Later]
@@ -71,7 +71,7 @@ Kanon: Fufufu, come on, Misaki-chan, hurry! We all have to race.
 Misaki: You're in on this too, Kanon-san?! Geez, I guess I have no choice~...
 Kokoro: Misaki~!
 Misaki: Yeah, yeah, I'm coming!
-(Black cut)
+(Black transition)
 
 
 <Exclusively for My Band>

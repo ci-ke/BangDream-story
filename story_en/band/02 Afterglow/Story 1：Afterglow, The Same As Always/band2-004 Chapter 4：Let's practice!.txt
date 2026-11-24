@@ -22,7 +22,7 @@ Tomoe: Don't push yourself too hard, Tsugu. I know you like to give 110% with th
 Tsugumi: I'm not pushing too hard~... Everyone else is still doing more than me. Part time jobs, and band, and clubs... I've got to do better, too...!
 Himari: I just love that about you, Tsugu! I feel like I get all this motivation just watching you! I'm gonna ace my tennis practice today, too!
 Tsugumi: Himari-chan...! Thank you! We can do it!
-(Black cut)
+(Black transition)
 (Background change)
 
 [After School]
@@ -33,7 +33,7 @@ Student A: Right, we should get those documents ready...
 Tsugumi: Ah, I-I'll do it!
 Student A: Thanks, that'll really help. I need you to sort and collect up this data here. There's a lot of it, but do you think you can get it done today?
 Tsugumi: O-of course!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Tennis Court]
@@ -50,22 +50,18 @@ Student B: Why do you take on all these different tasks like this, Himari...?
 Himari: I just like it when people count of me for stuff~! Ahh~, what do I do~?!
 Tomoe: Hey, Himari! ... Is something wrong? You look pretty upset.
 Himari: Tomoe~! Help me~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]
 
 Ran: ......
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 Ran's Dad: Do you understand what that means, to take over the School of Flowers?
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 Ran: ......
 Ran: (I'm not focused at all. I haven't got a single idea for a song...)
@@ -82,7 +78,7 @@ Moca: Shouldn't you get that?
 Ran: No. It's just my dad.
 Moca: ... Huh. Okay...
 Ran: I'm ready.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walk Home]

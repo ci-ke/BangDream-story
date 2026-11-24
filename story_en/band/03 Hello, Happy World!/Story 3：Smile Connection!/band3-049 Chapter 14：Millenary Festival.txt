@@ -19,7 +19,7 @@ Misaki: It has...?
 Hagumi: Ah, look, look! There was a shooting star just now!
 Kanon: Yeah. I saw it too. Ah, there's another one.
 Misaki: Uhh, is it normal for there to be this many shooting stars...?
-(White cut)
+(White transition)
 (Background change)
 Kanon: Wow, the sky is filled with shooting stars...
 Kokoro: It's so beautiful! It really does look like it's raining stars!
@@ -28,7 +28,7 @@ Kaoru: It is deeply moving to think that someone else must have been gazing at t
 Hagumi: Ah! Let's make wishes! There are so many stars, so I'm sure they'll make lots of wishes come true!
 Misaki: I feel like with this many, it might actually have the opposite effect.
 Hagumi: Hey, hey, Nico-rin! What're you gonna wish for? I'm gonna wish for-
-(White cut)
+(White transition)
 (Background change)
 Nicolina: ...
 Hagumi: Nico-rin?
@@ -53,8 +53,8 @@ Misaki: Good luck, Nicolina-san...!
 Kokoro: You'll be fine. I know you can do it, Nicolina.
 Kokoro: Because the current you is a little bit like the current Kanon!
 Misaki: Right. In that case, I'm sure it'll be fine.
-(White cut)
-(CG insert: card_normal_1118)
+(White transition)
+(Illustration: card_normal_1118)
 Misaki: ... Um, Kokoro.
 Kokoro: What?
 Misaki: Remember that time you told me about the Hello, Happy World! constellation?
@@ -63,7 +63,7 @@ Kokoro: ...? How so?
 Misaki: I mean, if we are stars that always twinkle in the same place, we can't be here together with the shooting stars, can we?
 Misaki: So if you're a shooting star, then so are we. If you're going to fly across the night sky, we'll be right there, flying along with you.
 Kokoro: Misaki...
-(White cut)
+(White transition)
 (Background change)
 Misaki: Although, I'm sure it'll be tiring keeping up with you. But even so...
 Kanon: It's the six of us that make Hello, Happy World! ... Right?!

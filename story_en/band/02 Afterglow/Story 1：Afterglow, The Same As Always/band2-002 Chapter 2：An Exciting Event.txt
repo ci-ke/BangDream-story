@@ -13,7 +13,7 @@ Studio Staff: Ah, Himari-chan! Everyone's already in room B.
 Himari: I'm the last one here?! I've gotta hurry...!
 Studio Staff: Oh, Himari-chan. Before you go in, there's something I wanted to talk to you about.
 Himari: ... Really?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]
@@ -30,15 +30,15 @@ Tomoe: A lot of popular bands started out at Girl Jam. I've been to watch it a f
 Tomoe: All the events we've played so far have been small-time, for student bands. Girl Jam is on a whole other level of intensity...
 Tomoe: It's nice of the staff to say they'll recommend us, but I'm just not sure how well we'd do up on that stage...
 All: ......
-(White cut)
-(CG insert: card_normal_39)
+(White transition)
+(Illustration: card_normal_39)
 Tsugumi: ... Let's do it!
 Himari: Tsugu?!
 Tsugumi: We.. we should do it! We have to do it!
 Tsugumi: We all said we wanted to do another live show, right? Th-this is just the kind of challenge we need! Let's do it!
 All: ......
 Tsugumi: A-ahh... D-did I say something wrong...?! I... I'm sorry...
-(White cut)
+(White transition)
 (Background change)
 Tomoe: Fufu... hahaha! Not at all, Tsugu. You're completely right.
 Moca: That was so cool, Tsugu~.
@@ -67,7 +67,7 @@ Ran: Let's go from two phrases before...
 Tomoe: Those two were quick to get back to it.
 Tsugumi: I've got to start practicing, too...!
 Himari: Yeah! Let's do it!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio Reception]

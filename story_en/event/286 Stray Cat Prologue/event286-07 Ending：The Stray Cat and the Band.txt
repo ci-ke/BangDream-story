@@ -33,7 +33,7 @@ Owner: So that in the end, you can say you gave it everything you had.
 Rana: ?
 Rana: Got it.
 Owner: Geez... not sure I believe that.
-(Black cut)
+(Black transition)
 (Background change)
 
 [The Next Day]
@@ -68,5 +68,5 @@ Taki: Alright, get ready. We finally managed to book a live slot.
 Taki: You too, Rana. Don’t just stand there.
 Rana: Okay.
 Rana: Let's play band.
-(Black cut)
+(Black transition)
 (Background change)

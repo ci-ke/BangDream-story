@@ -17,7 +17,7 @@ Yukina: ... That's fine, I suppose. Sayo, Rinko, would you like to go?
 Sayo: Only for a brief moment...
 Rinko: I... can go.
 Lisa: Yay! Then let's get to cleaning already!
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Café]
@@ -25,18 +25,18 @@ Lisa: Yay! Then let's get to cleaning already!
 Ako: Today's practice was a blast~! Right, Rin-rin?!
 Rinko: Mhm... We should see some improvement after that rehearsal...
 Lisa: Which reminds me. Hey, Sayo. You know how we were talking about making cookies...?
-(White cut)
-(CG insert: card_normal_441)
+(White transition)
+(Illustration: card_normal_441)
 Ako: What?! Sayo-san, Lisa-nee! You're making cookies together?!
 Sayo: I-Imai-san...! I thought I asked you to keep quiet about this!
 Lisa: Oh, did you...? Sorry, my bad. Well, should be fine now since your secret is out, shouldn't it?
 Yukina: Whenever we have your cookies, I feel like we're all able to perform better. I'll be looking forward to whatever you two make.
 Lisa: You can count on me!
-(White cut)
+(White transition)
 (Background change)
 ？？？: Excuse me, are you girls from Roselia?
 Yukina: That is correct. Can we help you...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Walking Home]
@@ -45,20 +45,16 @@ Rinko: ... That was... a pretty big deal...
 Lisa: Sweet Music Shower... That's what it was called, right? I did a little bit of searching on the internet. Seems like this event is crazy huge...
 Yukina: Many bands that have played at Future World Fes have also performed there.
 Rinko: To think... someone would come talk to us... about something that amazing...
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 ？？？: Excuse me, are you girls from Roselia?
 Yukina: That is correct. Can we help you...?
 Staff: I work for the company that manages the music event known as Sweet Music Shower.
 Staff: I came here today hoping that you'd all be interested in performing at the next one.
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 Ako: I always knew Roselia was super-duper cool! That's the only reason they would go out of their way to talk to us, right?
 Sayo: The junior division... We'd only be opening for the pros to follow, but the event rivals Future World Fes itself. We have to get focused and prepare ourselves.
 Yukina: Certainly. Let's make this a performance that'll bring us closer to Future World Fes.

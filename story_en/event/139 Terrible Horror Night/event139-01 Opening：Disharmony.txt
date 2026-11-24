@@ -39,7 +39,7 @@ Yukina: In any case, would it be alright for us to enter the studio?
 Marina: Sorry for the wait. The people before you left early, so it's fine for you to start setting up your instruments.
 Sayo: Thank you very much.
 Ako: Ah! Sayo-san, Yukina-san, wait!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Studio]
@@ -72,4 +72,4 @@ Lisa: R-really...?
 Sayo: I do not believe there is anything to worry about. Long hair and red clothing are fairly common features.
 Ako: That ghost story is just a rumor. It's okay, Lisa-nee!
 Lisa: You're right... Sorry, I was just thinking about it too much. You're right. A rumor is just a rumor!
-(Black cut)
+(Black transition)

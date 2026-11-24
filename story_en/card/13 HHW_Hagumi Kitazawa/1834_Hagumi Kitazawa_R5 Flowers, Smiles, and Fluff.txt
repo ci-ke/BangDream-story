@@ -52,14 +52,14 @@ Kokoro: Let's start with this one! I'll put it on for you!
 Kokoro: And this one too! This pink hair accessory is so pretty!
 Hagumi: Whoa, whoa! This many?!
 Kokoro: There's more! You've gotta try out this yellow one too!
-(White cut)
+(White transition)
 (Background change)
 Kokoro: All done! Look in the mirror!
 Hagumi: Wow...!
 Kokoro: It looks like you're wearing a flower crown. How cute! Do you like it?
 Hagumi: ...
 Hagumi: Ahaha, there's too many~.
-(White cut)
+(White transition)
 (Background change)
 Kokoro: Oh, really? They suit you so well!
 Kokoro: I could immediately tell you liked these hair accessories! You gave me the loveliest smile because you're wearing things you really like and being who you wanna be!
@@ -79,5 +79,5 @@ Hagumi: ...! Mhm! Then I'll get this white floral one!
 Hagumi: Ehehe, maybe I'll shop while wearing this today~♪
 Kokoro: Sounds great! I wonder what other lovely things we'll find next!
 Hagumi: I can't wait too, Kokoron!
-(White cut)
+(White transition)
 (Background change)

@@ -48,7 +48,7 @@ Toko: All right~, looks like it's decided then! Let's hurry and clean up! You to
 Tsukushi: Well... I suppose taking a break every now and then can't hurt!
 Mashiro: Yes, I'm so excited.
 Nanami: Hooray~! We're going out together~!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Outdoor Ice Rink]
@@ -94,7 +94,7 @@ Nanami: Ahaha, maybe not. Let's go fall together then~.
 Mashiro: Fufu, ahahaha. I've never heard anyone say something like that.
 Nanami: Then today's full of firsts, huh~? Now, give me your hand. Let's join everyone!
 Mashiro: Okay. Let's do our best!
-(Black cut)
+(Black transition)
 Mashiro: I want to go back...!
 Nanami: Why? You're standing on the ice.
 Mashiro: But I'm scared... And I don't know what to do from here.
@@ -120,7 +120,7 @@ Nanami: Ah, we're fine! How nice of you to ask, Rui-rui~.
 Mashiro: You just skated like a professional, Rui-san... You really can do anything, can't you...?
 Rui: This is not the place to discuss such matters. You should get up so that we do not get in the way of other skaters.
 Nanami: Right. Let's go over to where Tsu-chan is, Shiro-chan!
-(Black cut)
+(Black transition)
 
 [Break]
 
@@ -142,8 +142,8 @@ Nanami: Sure, coming~!
 Tsukushi: All right~, I'm going to do my best to skate properly this time~!
 Rui: It would be prudent to keep your enthusiasm in check, Futaba-san.
 Mashiro: Um, Nanami-chan. I'm still a little scared, so... Do you think we could, maybe... skate together again...?
-(White cut)
+(White transition)
 (Background change)
 Nanami: Of course! All right, let's go~.
-(White cut)
+(White transition)
 (Background change)

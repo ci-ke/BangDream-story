@@ -11,11 +11,11 @@ Ran's Father: Let me see.., Oh, it's a guitar. It's broken. Someone must've thro
 Ran's Father: Even if you bring this home, it still might not be able to play music.
 Ran: It will be alright if we fix it.
 Ran: Please, Father. I will take good care of it.
-(Black cut)
+(Black transition)
 (Background change)
 ???: ... up... Hey~...! ... I said, wake...
 ???: How long are you gonna keep dreaming!
-(Black cut)
+(Black transition)
 (Background change)
 Ran: Ah...!
 Toko: You're finally awake~! If you didn't wake up after two more tries, I was gonna pop you on the forehead!
@@ -25,7 +25,7 @@ Ran: No, it was the dream I always have. Anyway, do you need me for something?
 Toko: I'm bored! I'm so bored it's killing me! Let's do something fun!
 Ran: Pass. I've got things to do.
 Toko: Huh? Buy we're off duty to- H-hey~! Where are you going~?!
-(Black cut)
+(Black transition)
 (Background change)
 Toko: Hmm~, so today you're really gonna take down the Music Devouring Devil~.
 Toko: That's that one devil, right? It's like big bad final boss devil, right? I've heard a whole bunch of people have been eaten by it~.
@@ -40,7 +40,7 @@ Ran: ... So, what are we going to do?
 Toko: We've gotta play our guitars! We're gonna play a killer surprise show to see who has the best guitar techniques!
 Toko: How about we call the event... "The Super TOKO Competition"?! We can say "TO-COMP" for short! Doesn't that sound awesome?!
 Toko: So, let's get this show started!
-(Black cut)
+(Black transition)
 (Background change)
 Rimi: I think the report said they were at this park... Ah, I found them! There's Ran-san and Toko-san~!
 Ran & Toko: ...!
@@ -61,7 +61,7 @@ Rui: Left unattended to, they will harm the townspeople.
 Toko: Wait, you lil' buggers! Don't you leave this park~!
 Ran: Darn it... I'm going after them! Hey, Rimi, you're coming with!
 Rimi: Wh-wh-whaaat~?! But I don't have anything to do with this~!
-(Black cut)
+(Black transition)
 (Background change)
 Toko & Ran: Wait~!
 Rimi: Huff... Huff... Ran-san, Toko-san, wait for me~...!
@@ -80,7 +80,7 @@ Rimi: Huh? Do you mean those tiny devils over there...? They're making funny fac
 Ran: ... You two follow the presence of the devil. I'll go get rid of those little runts.
 Toko: Ahaha, you must be really mad at them for sticking their tongues out at you, huh~?
 Rimi: R-Ran-san! We need to get permission to enter- ... Ran-san~!
-(Black cut)
+(Black transition)
 (Background change)
 Ran: Huff... Huff...
 Ran: ... Weird. They should've gone this way...
@@ -89,7 +89,7 @@ Toko: Ah, there she is~! Ran, how did you like punishing those mini de-
 Ran: Ahhh!
 Toko: No way~! She was pulled into the well?! What's going on? Is this school haunted?!
 Toko: Yo~, Ran! Ran~!
-(Black cut)
+(Black transition)
 (Background change)
 Ran: O-ouch...
 Ran: Sigh... Great. I got yelled at because of Toko, had to run who knows how many kilometers, got made fun of by some pint-sized devils, and then fell into a well...
@@ -98,4 +98,4 @@ Ran: Why is this all happening to me in the first place...?
 Ran: ...! This voice...
 ???: Ran! You shouldn't be here. Go back now.
 Ran: Tsugumi, Himari~!
-(Black cut)
+(Black transition)

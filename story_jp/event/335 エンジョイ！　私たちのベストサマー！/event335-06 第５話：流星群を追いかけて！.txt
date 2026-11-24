@@ -39,7 +39,7 @@ event335-06 第５話: 流星群を追いかけて！
 香澄: え？　それはもちろん、見たかったけど……
 こころ: だったら、見に行けばいいのよ！
 香澄・あこ・マスキング・七深: ？
-(Black cut)
+(Black transition)
 (Background change)
 
 [弦巻家プライベートジェット機内]
@@ -49,7 +49,7 @@ event335-06 第５話: 流星群を追いかけて！
 マスキング (ますき): まさかプライベートジェットで移動するとはな……
 七深: あはは……なんだか『最高の夏』の規模が変わってきましたね～
 香澄: うぅ〜〜……無事に着きますように〜〜〜
-(Black cut)
+(Black transition)
 (Background change)
 
 [南の島 山道]
@@ -78,8 +78,8 @@ event335-06 第５話: 流星群を追いかけて！
 マスキング (ますき): ははっ、だったらこのメンバーでお菓子パーティでもやるか
 香澄: おお、いいね～！
 こころ: ！　みんな、着いたみたいよ！
-(Black cut)
+(Black transition)
 (Background change)
 こころ: ほら見て、星がいっぱい――
-(White cut)
+(White transition)
 (Background change)

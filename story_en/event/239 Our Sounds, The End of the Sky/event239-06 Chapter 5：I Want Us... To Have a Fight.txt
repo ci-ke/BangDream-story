@@ -23,7 +23,7 @@ Ran: ... Huh...?
 Moca: I dunno what'll happen... but I'm gonna thrash my sound against yours with everything I've got.
 Ran: Moca...
 Ran: ... Okay, let's go all out.
-(White cut)
+(White transition)
 (Background change)
 Ran: Inhale~... Exhale~...
 Moca: ...
@@ -44,11 +44,11 @@ Tsugumi: (Moca-chan... It's almost like she's trying to drown out Ran-chan's gui
 Ran: ...♪
 Moca: (Whether the next day is sunny or rainy, I'll still love Afterglow, all the same.)
 Moca: (If I can see sunsets with everyone, then I know I'll love them no matter what color they are.)
-(White cut)
+(White transition)
 (Background change)
 Tomoe: Then, it's decided! That will be our band name!
 Moca: Afterglow... I think that makes things official.
-(White cut)
+(White transition)
 (Background change)
 Moca: (... Afterglow will always be precious to me because I love being in this band more than anything.)
 Ran: ...♪
@@ -75,5 +75,5 @@ Ran: Huff... Huff...
 Ran: (Moca's feelings cut deep.)
 Ran: (I can't keep what I've been thinking from them any longer.)
 Ran: (It's time for me to face Moca and the others.)
-(Black cut)
+(Black transition)
 (Background change)

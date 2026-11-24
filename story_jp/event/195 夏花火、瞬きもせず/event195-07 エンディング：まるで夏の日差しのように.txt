@@ -56,9 +56,9 @@ event195-07 エンディング: まるで夏の日差しのように
 彩: 私だって、負けないよっ
 千聖: ええ、こっちこそ
 麻弥: みなさん、準備はいいですか？ それじゃいきますよー！　ワン、ツー、スリー――
-(White cut)
+(White transition)
 (Background change)
 千聖: （――みんなで一緒に。 一歩ずつのぼっていきましょう）
 千聖: （まぶしいぐらいに輝く、夢の階段を）
-(White cut)
+(White transition)
 (Background change)

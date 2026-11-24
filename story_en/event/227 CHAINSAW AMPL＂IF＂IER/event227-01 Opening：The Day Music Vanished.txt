@@ -22,9 +22,9 @@ Ran: Huff... Huff... It wasn't this one either...
 ???: ... Yes, the area is secure now. She is only a civilian, but there is a girl here who defeated the devil.
 ???: ... I cannot believe she faced a devil on her own...
 ???: Bring this girl to me...
-(Black cut)
+(Black transition)
 (Background change)
-(Black cut)
+(Black transition)
 (Background change)
 Tomoe: We played pretty good just now, didn't we?
 Himari: We did! We were perfectly in sync! That's the amazing power of childhood friends, don't you think?
@@ -36,7 +36,7 @@ Moca: Ran blessed us with a "same as always~." But what she should've said was, 
 Ran: You know I mean that even when I don't say it. Now, come on, let's play again.
 Tomoe: Alright, here we go. One, two, three...
 Ran: (All I wanted was for us to stay... the same as always.)
-(Black cut)
+(Black transition)
 (Background change)
 Himari: Kyaaa~! What is that?!
 Tsugumi: I-it can't be. That's a...
@@ -49,11 +49,11 @@ Ran: (If only the five of us could've stayed the same as always...)
 Moca: Ran, don't look back.
 Ran: But...
 Tsugumi: Ran-chan, run!
-(Black cut)
+(Black transition)
 (Background change)
 Ran: (All we were doing was enjoying music...)
 Ran: (Things should've stayed... the same as always...)
-(Black cut)
+(Black transition)
 (Background change)
 Ran: ... It's so bright...
 Ran: What is this...? Where am I...?
@@ -91,4 +91,4 @@ Sayo: What is your name?
 Ran: ... Ran.
 Sayo: Ran, make your decision now. Will you fight with us? Or fight alone?
 Ran: ... I...
-(White cut)
+(White transition)

@@ -15,14 +15,14 @@ Misaki: Phew~... Finally done~. Why do grade-level assemblies have to be so exha
 Misaki: Anyway... Since Kokoro already went home to take care of some family stuff, guess I'll also head home. Time to meet up with Hagumi...
 Hagumi: Greetings, Misaki... Let us return home, shall we?
 Misaki: ... Huh?
-(Black cut)
+(Black transition)
 Misaki: Oh~, I see... I know we were told during the grade-level assembly to try to behave properly as third-years, but...
 Hagumi: It is but that... I simply thought that doing so would bring more smiles... uh, fleetingness, to the school.
 Misaki: Trying to copy Kaoru-san won't magically make you a model third-year though.
 Hagumi: The only way to find out is to try, would you not say? Let us go then. Our fleeting journey to search for proper third-year conduct awaits!
 Hagumi: ...! Ah... Forgive me. Fufu, how unfleeting of me... As a third-year, I should be walking elegantly, not running.
 Misaki: Uh, Hagumi, hey...?! Sigh, looks like there's no convincing her, but I can't exactly abandon her either...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Hanasakigawa Girls' Academy - Hallway]
@@ -45,7 +45,7 @@ Arisa: Uh, it's alright... This is my bag, so...
 Hagumi: I see... How fleeting. Until we meet again then. Adieu!
 Misaki: ... There you have it... So, yeah, see you, Ichigaya-san.
 Arisa: S-sure... What the heck did I just see...?
-(Black cut)
+(Black transition)
 (Background change)
 
 [Downtown]
@@ -63,7 +63,7 @@ Misaki: That wasn't very Kanon-san... Besides, you don't need to pretend, Hagumi
 Kid: Wahhh~!
 Misaki: Hm? Sounds like a child's crying.
 Hagumi: Oh, over there...! They tripped! Oh no, we gotta go help!
-(Black cut)
+(Black transition)
 Hagumi: Here you go. All good now~! Be more careful from now on, okay?
 Kid: I will! Thank you! Bye~!
 Hagumi: Phew~! I'm so happy she's smiling again... Oh no! I'm back to my usual self!

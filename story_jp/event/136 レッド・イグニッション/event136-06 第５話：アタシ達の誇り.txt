@@ -15,18 +15,14 @@ event136-06 第５話: アタシ達の誇り
 つぐみ: ……二人になった時、巴ちゃん言ってた
 ひまり: なんて……？
 つぐみ: Afterglowに泥塗って、ごめんって……
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 つぐみ: そ、そんなっ！ 巴ちゃんのせいじゃないよ……！
 巴: いや、アタシのせいだ。 アタシのせいで、みんなまで……
 巴: ごめん。ちょっと頭冷やしてくる。 先に戻っててくれ
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 モカ: ……相当きてるね。 トモちん、ああ見えて引きずるタイプだからな～
 ひまり: 別に巴が悪いわけじゃないのに……
@@ -83,4 +79,4 @@ event136-06 第５話: アタシ達の誇り
 つぐみ: でも、ワクワクしたっ！ 巴ちゃんの言葉、すっごく熱くて……！
 蘭: Afterglowの音楽を全員に認めさせる、か。 いいじゃん。悪くないよ
 つぐみ: やっぱり巴ちゃんはカッコいいな～
-(White cut)
+(White transition)

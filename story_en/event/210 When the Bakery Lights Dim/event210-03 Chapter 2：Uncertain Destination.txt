@@ -25,7 +25,7 @@ Saya: ...!
 Saya's Dad: Your mother and I will manage the bakery. Think about it properly in the meantime. You don't need to help out until you've figured things out.
 Saya: What's that supposed to mean...? Forget it!
 Saya's Dad: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [Station Entrance]
@@ -44,7 +44,7 @@ Saya: ... Well...
 Rimi: And that's your bakery apron, isn't it...? Did something happen...?
 Saya: Rimi-rin... Sob...
 Rimi: S-Saya-chan?!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Ushigome Residence - Rimi's Room]
@@ -83,4 +83,4 @@ Saya: Alright... Thanks, Rimi-rin.
 Rimi: We wouldn't want to lose all this warmth we got from taking a bath, so we should probably go to bed. I'm turning off the lights, okay?
 Saya: Sure... Good night, Rimi-rin.
 Rimi: Good night, Saya-chan.
-(Black cut)
+(Black transition)

@@ -25,7 +25,7 @@ Happi: It's my first time inviting anyone here. You aren't the bad people I thou
 Happi: I scared you a lot... I'm sorry.
 Kaoru: There is no need to apologize...  You merely faced us bravely to protect what you held dear. Isn't that so?
 Happi: ... Thank you. We're getting closer to my treasure.
-(Black cut)
+(Black transition)
 
 [Ancient Ruins - Temple]
 
@@ -51,7 +51,7 @@ Misaki: Well, that's not a bad idea coming from you.
 Kanon: If it's okay with Happi-chan, we should do it. What do you think, Happi-chan?
 Happi: I-it's okay...! Can I join in too...?
 Kokoro: Of course! Since we're all set, let's start collecting shells!
-(Black cut)
+(Black transition)
 Hagumi: Look, look! I found a heart-shaped shell! Let's put this one in front of the doll!
 Kanon: There's a piece of coral over here. It probably washed up from somewhere.
 Kaoru: Oh... It appears this shell is the dwelling of a hermit crab. My apologies for startling you.
@@ -74,4 +74,4 @@ Kokoro: Yeah! But it's not over yet! Let's have a lot of fun so Happi will smile
 Happi: Mhm! I want to play with you all more too! Let's go, Kokoro!
 Kanon: Fufu, it looks like our adventure is gonna go on for a little longer.
 Misaki: Yeah. We'd better go after them so we don't get split up again.
-(White cut)
+(White transition)

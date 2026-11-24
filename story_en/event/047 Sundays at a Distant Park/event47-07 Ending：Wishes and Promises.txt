@@ -49,7 +49,7 @@ Kasumi: Ah, hey, Hagu! How about we go to the amusement park together sometime? 
 Hagumi: Yippee~! That's my Kaa-kun! What a great idea!
 Kasumi: Arisa, Saya, you guys are coming too, right? We should also invite Rimi-rin and O-Tae. Hello, Happy World! should come too!
 Hagumi: Yay~! I can't wait~!
-(Black cut)
+(Black transition)
 (Background change)
 Kasumi: Hey, Haa-chan. Do you know what you're gonna wish for~? I do~.
 Hagumi: Mhm! Me too! "I wanna go to the amusement park..."
@@ -62,4 +62,4 @@ Hagumi: Hey, Kasumi-chan! Let's stay friends forever, even when we grow up!
 Kasumi: Yeah! Best friends forever~! Come on, let's pinky swear!
 Hagumi: Yeah!
 Kasumi & Hagumi: Cross my heart and hope to die, stick a needle in my eye!
-(Black cut)
+(Black transition)

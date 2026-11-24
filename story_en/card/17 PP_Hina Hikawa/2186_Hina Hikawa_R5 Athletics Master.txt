@@ -22,7 +22,7 @@ Hina: Here! I brought you a souvenir—Baumkuchen! Let’s eat it together later
 Sayo: You went out of your way to get this for me? Thank you.
 Sayo: Then I’ll go ahead and slice it while you tidy up.
 Hina: Thanks!
-(Black cut)
+(Black transition)
 Hina & Sayo: Let's eat~! Let's eat.
 Sayo: This is... really delicious. It smells wonderful too.
 Hina: I’m glad you like it, sis~.
@@ -67,7 +67,7 @@ Sayo: Yes, yes. Should I rent a car too? I heard Yamato-san drove you today.
 Hina: Yeah! We mostly walked, but it seems like there are areas you can drive through inside the park too.
 Sayo: I see. Then we might be able to see the places you didn’t get to visit today.
 Hina: Fufu, I can’t wait to ride with you driving, sis~♪ Oh! Speaking of driving, Maya-chan today—
-(Black cut)
+(Black transition)
 (Background change)
 
 

@@ -13,17 +13,13 @@ event254-06 第５話: 結論
 有咲: はぁ…… 進路調査票……なんて書こう
 有咲: ……やっぱ四ツ葉女子、かな
 有咲: 四ツ葉女子バンドの人たち、 すげー楽しそうだったし…… やっぱポピパはああいう感じでいたいっていうか……
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 先生: 市ヶ谷さんの進みたい未来について、 しっかり考えておいてね
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 有咲: ……しっかり、考えてるっつーの……
 有咲の祖母: 有咲、帰ってたのかい？　なあに電気もつけないで。 おやつあるけど、食べるでしょ
 有咲: あ、うん……
@@ -35,21 +31,17 @@ event254-06 第５話: 結論
 有咲: （慶鵬の推薦もらえそうって言ったら きっとばあちゃん喜ぶよな……）
 有咲: （そもそも生徒会始めたのだって、 こういう話をもらえると思ったからで……）
 有咲: （見学に行った時もすごくいい雰囲気だったし、 学力的に考えたら……やっぱり慶鵬を選ぶべきで……）
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-in)
-
+(Flashback in)
 香澄: うんっ！ 最高の曲、みんなで作ろう！
 有咲・たえ・沙綾・りみ: おーっ！！
-(White cut)
+(White transition)
 (Background change)
-
-(Memory cut-out)
-
+(Flashback out)
 有咲: （でも、もし慶鵬にいくのが私１人だったら……？　 そんなの……）
 有咲: いやだ……
-(Black cut)
+(Black transition)
 (Background change)
 
 [数十分後]
@@ -90,7 +82,7 @@ event254-06 第５話: 結論
 有咲: （『どんなことがあってもポピパはポピパ』……か）
 有咲: （……だから。ポピパはずっと一緒にいなきゃだよな）
 有咲: （……うん、なら私は……）
-(Black cut)
+(Black transition)
 (Background change)
 有咲: （『第一志望、四ツ葉女子大学』）
-(Black cut)
+(Black transition)

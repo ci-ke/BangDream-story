@@ -28,7 +28,7 @@ Sayo: Surely, turmoil will arise. Likely even more than Udagawa-san herself imag
 Yukina: Even so, this is Ako’s decision.
 Sayo: ...Yes.
 Yukina: —Come, let’s go too.
-(Black cut)
+(Black transition)
 (Background change)
 Himari: Hey, did you see that just now!? That was incredible!
 Ran: Their playing has become one, hitting us full force...
@@ -39,11 +39,11 @@ Tomoe: Yeah... she really is amazing...
 Tomoe: In a venue this big, playing drums so boldly, riling up the crowd...
 Tomoe: ...Ako really is a pro.
 Tomoe: But still...
-(White cut)
+(White transition)
 (Background change)
 Ako: Sis, I know you’ll become the best drummer in the world!
 Ako: —I’m gonna become a cool drummer just like sis!
-(White cut)
+(White transition)
 (Background change)
 Tomoe: Even so, from now on, as her sister—...
 Yukina: ...Thank you for coming. Did you enjoy our performance?
@@ -65,5 +65,5 @@ Ako: I won’t look up to anyone anymore.
 Ako: And—
 Ako: I’m going to become the best drummer in the world.
 Tomoe: ............
-(White cut)
+(White transition)
 (Background change)

@@ -26,7 +26,7 @@ Sayo: Then the insignia must be at this marked point on the map.
 Lisa: Wow~! Yukina, way to go! With this, we're way closer to clearing this mission!
 Yukina: Is that so? I don't know what I did, but if you're all happy, then something good must have happened, right?
 Sayo: We still have fifteen minutes. We must hurry!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Town Outskirts]
@@ -36,7 +36,7 @@ Lisa: Hm... According to the map, it looks like our destination's right around t
 Rinko: Is that it...? That... enormous door...
 Ako: Whoa, it is huge. I wonder if it's made for giants.
 Sayo: We might as well take a look.
-(Black cut)
+(Black transition)
 Ako: No good~, it won't budge~! And the sign is covered in that weird writing, too... Did we mess up somewhere~?
 Rinko: I don't think so... I believe this route was... our only option.
 Lisa: Is it just me, or is Rinko in full-on gamer mode?

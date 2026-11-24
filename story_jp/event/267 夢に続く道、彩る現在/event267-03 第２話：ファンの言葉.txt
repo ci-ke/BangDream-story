@@ -57,11 +57,11 @@ event267-03 第２話: ファンの言葉
 彩: ありがとう、千聖ちゃん
 彩: ……あのね、千聖ちゃん
 千聖: なに？
-(White cut)
+(White transition)
 (Background change)
 彩: 私にとっても千聖ちゃんはとっても大切な存在だよ
 彩: いつも私を支えてくれて、一緒にがんばってくれて、 大事なことに気づかせてくれて―― 本当にありがとう！
 千聖: 彩ちゃん……
 千聖: どういたしまして
-(White cut)
+(White transition)
 (Background change)

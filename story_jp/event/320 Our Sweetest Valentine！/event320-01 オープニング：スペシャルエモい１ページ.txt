@@ -18,7 +18,7 @@ event320-01 オープニング: スペシャルエモい１ページ
 モカ: さ、お会計、お会計～
 つぐみ: あっ、行っちゃった……
 つぐみ: 今の……なんだったんだろう？
-(Black cut)
+(Black transition)
 (Background change)
 
 [翌日 昼休み]
@@ -60,16 +60,12 @@ event320-01 オープニング: スペシャルエモい１ページ
 モカ: 一生忘れられない、 超絶スペシャルエモい１ページを刻むチャンスなのです～！
 蘭: いや、本当になに？
 つぐみ: あっ……！！
-(White cut)
-
-(Memory cut-in)
-
+(White transition)
+(Flashback in)
 (Background change)
 モカ: ――つぐたちもびっくりするだろうな～
-(White cut)
-
-(Memory cut-out)
-
+(White transition)
+(Flashback out)
 (Background change)
 つぐみ: （もしかしてモカちゃん――）
 つぐみ: （バレンタインにサプライズを……！？）

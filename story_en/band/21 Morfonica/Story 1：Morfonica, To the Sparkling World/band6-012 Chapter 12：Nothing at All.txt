@@ -12,7 +12,7 @@ Mashiro: Yashio-san...
 Rui: Practice should already have started by now. I am also currently on my way to the classroom.
 Mashiro: I'm not going to practice. I'm quitting the band...
 Rui: What are you talking about?
-(Black cut)
+(Black transition)
 Rui: ... I see. I believe I understand the situation now.
 Mashiro: I guess I wasn't cut out for band life after all...
 Mashiro: Why did I ever think I could perform like the bands I saw at CiRCLE anyway?
@@ -24,8 +24,8 @@ Rui: It sounds to me like you would have continued to be in the band if they had
 Rui: How childish.
 Rui: You are the one responsible for your actions. You should not seek a reason to stay from others.
 Mashiro: B-but...
-(Black cut)
-(CG insert: card_normal_911)
+(Black transition)
+(Illustration: card_normal_911)
 Rui: That being said, I don't think you were wrong to quit the band. There is no point in continuing something you see no future in.
 Rui: It is much better to spend your time on something you know you can win than waste it on something you know you will lose.
 Rui: My parents told me that, and I agree with them.
@@ -38,7 +38,7 @@ Rui: I knew someone very good at the piano. If I was like her, perhaps things wo
 Rui: ... But in any case, I believe it is far more efficient to make use of my existing talents than to pursue an area in which I have none.
 Rui: Not that you necessarily need to do the same. I am not going to force you either way.
 Mashiro: ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [CiRCLE - Lobby]

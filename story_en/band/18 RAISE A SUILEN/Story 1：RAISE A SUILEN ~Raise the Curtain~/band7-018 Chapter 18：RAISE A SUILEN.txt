@@ -20,7 +20,7 @@ MASKING (Masuki): ... Fine! That leaves us, LOCK! Let's go!
 LOCK (Rokka): Go?! Go where?!
 MASKING (Masuki): Ain't it obvious?! We're gonna find PAREO!
 LAYER (Rei): ...
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Living Room]
@@ -38,7 +38,7 @@ CHU² (Chiyu): So why...?
 LAYER (Rei): CHU²... Are you in there?
 CHU² (Chiyu): ...?!
 LAYER (Rei): I'm coming in.
-(Black cut)
+(Black transition)
 (Background change)
 LAYER (Rei): ... Are you hiding in the closet again?
 LAYER (Rei): Masuki and LOCK left to look for PAREO. You should come too, CHU².
@@ -66,8 +66,8 @@ CHU² (Chiyu): I...
 LAYER (Rei): I won't let this happen. I don't want RAS to end!
 LAYER (Rei): Let's go!
 CHU² (Chiyu): ...?!
-(White cut)
-(CG insert: card_normal_1025)
+(White transition)
+(Illustration: card_normal_1025)
 MASKING (Masuki): We're comin' for ya, PAREO!
 LOCK (Rokka): I-I know that's what we're trying to do, but...!
 MASKING (Masuki): Huh?! I can't hear you~!
@@ -76,4 +76,4 @@ MASKING (Masuki): We're just gonna have to convince her!
 LOCK (Rokka): That's not what I mean~! We're on a motorcycle! We can't fit three people! How are we going to bring her back?!
 MASKING (Masuki): Shut up~! Now where's PAREO's house?!
 LOCK (Rokka): Whaaat?!
-(White cut)
+(White transition)

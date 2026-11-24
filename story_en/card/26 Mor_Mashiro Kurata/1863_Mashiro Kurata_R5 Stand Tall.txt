@@ -23,7 +23,7 @@ Nanami: All the time~. Hey, Rui-rui, why don't you study with us?
 Rui: No, thank you. I have a book I would like to finish reading.
 Nanami: Oh? Okay.
 Tsukushi: Let's get started. Mashiro-chan, please open to the first page...
-(Black cut)
+(Black transition)
 Tsukushi: ... So, that's the gist of it. How's that? Do you think you've got it?
 Mashiro: Y-yes, maybe...
 Toko: Morning~! Whoa, you guys are here already.
@@ -41,7 +41,7 @@ Toko: I'll throw some questions at you, so give me all the right answers!
 Mashiro: Huh?! I-I can't do that...!
 Toko: If you get one wrong, you'll get punished! You'll have to~... take a picture of yourself making a funny face~!
 Mashiro: Whaaat~?!
-(Black cut)
+(Black transition)
 
 [Ten Minutes Later]
 
@@ -81,7 +81,7 @@ Mashiro: But I think I feel a little more confident after being tested.
 Tsukushi: Fufu, good.
 Rui: Are you finished? It is time to begin.
 Mashiro: Yes, we're done. Let's start practice.
-(Black cut)
+(Black transition)
 (Background change)
 
 

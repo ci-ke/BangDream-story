@@ -10,7 +10,7 @@ Kasumi: It's such a shame to see fun times like these end so fast... But the fac
 Kasumi: O-Tae, Arisa, Rimi-rin, Saya! I'm so glad I'm in Poppin'Party with all of you!
 LOCK: (Everything's sparkling... I'm having so much fun...)
 LOCK: I... I really do love you, Poppin'Party~...!
-(White cut)
+(White transition)
 (Background change)
 LOCK (Rokka): ... Ah!
 LOCK (Rokka): I got lost in my memories of Poppin'Party's concert again! This happens every time I hear their songs... What time is it...?
@@ -19,7 +19,7 @@ LOCK (Rokka): Let's see, my keys are right here... As for my bag... Okay, got it
 LOCK (Rokka): My guitar...
 LOCK (Rokka): Sigh~...
 LOCK (Rokka): I wish... I was in a band.
-(Black cut)
+(Black transition)
 (Background change)
 
 [Haneoka Girls' Academy - Class 1A]
@@ -39,7 +39,7 @@ LOCK (Rokka): No, no, absolutely not! Ever since I saw them play at SPACE's last
 Asuka: You want to play in a band though, right? You've been saying so since spring.
 LOCK (Rokka): A band... Of course I want to join one...
 LOCK (Rokka): I want to play music, and I don't want to quit... But...
-(Black cut)
+(Black transition)
 (Background change)
 
 [CHU²'s Penthouse - Studio]

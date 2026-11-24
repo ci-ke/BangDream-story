@@ -24,7 +24,7 @@ Arisa: Th-that was ages ago, alright?! Anyway, where are we going?
 Kasumi: Oh, right! Where to, people?
 Saya: How about karaoke? I found a new karaoke place nearby.
 Tae: Nice! Let's do that!
-(Black cut)
+(Black transition)
 (Background change)
 
 [Main Street]
@@ -76,5 +76,5 @@ Rimi: (This flyer... "High School Study Abroad...")
 Rimi: (... Maybe I'll take a copy...)
 Kasumi: Rimi-rin~! What're you doing? Come on~!
 Rimi: O-okay! Coming~!
-(Black cut)
+(Black transition)
 (Background change)
