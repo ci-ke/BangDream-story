@@ -1,0 +1,100 @@
+2427_Rui Yashio_R4 A Heart Seen Through
+
+Skill name: A Question to Unravel the Heart
+Gacha phrase: I wonder if you've found your answer.
+
+<What Comes to Mind>
+
+(Character: Nanami Hiromachi, Rui Yashio)
+
+[Hiromachi Residence - Atelier]
+
+Nanami: Oh, Rui-rui, welcome~. Looks like you're the first one here today~.
+Rui: ...Your sketchbook is out. Did I arrive too early?
+Nanami: Nope, I haven't drawn anything yet, so you're fine~. I was just spacing out and thinking about what I should draw~.
+Rui: I see. That's good, then.
+Nanami: ...Oh, right. Hey, Rui-rui.
+Rui: What is it?
+Nanami: Thanks. For what you did the other day. I feel like I never properly thanked you.
+Rui: I didn't do anything worthy of gratitude. But I'm glad if I was able to help.
+Nanami: Hehe. I really appreciate it.
+Nanami: ...Oh, right! Rui-rui, was there anything you were planning to do before practice?
+Rui: Nothing I needed to take care of right away. Why?
+Nanami: If you've got time, I was hoping maybe you could try drawing something too.
+Rui: ...Me?
+Nanami: Yeah. I thought it'd be nice to see what you're usually thinking about through a picture~.
+Rui: ...I'm sorry, but I don't think I can meet your expectations.
+Rui: I'm not blessed with such a rich sensibility that I can express my emotions through art the way you do.
+Nanami: Huh...? I don't think that's true.
+Nanami: I mean, remember that song Shiro-chan showed us the other day? I could feel all kinds of emotions from you in it.
+Rui: ...I see.
+Nanami: Well, let's set the complicated stuff aside. Why not just give it a try?
+Nanami: You might unexpectedly find some inspiration for composing, you know?
+Rui: ...I'm not sure what basis you have for saying that.
+Rui: ...But you're right. Trying to decide before I even do anything is a bad habit of mine.
+Rui: Like I said earlier, I doubt I'll be able to meet your expectations, but I'll try drawing something.
+Nanami: Yay, I can't wait to see what you draw, Rui-rui.
+Rui & Nanami: ...
+Rui: ...So, what should I draw?
+Nanami: Huh? Anything's fine~. Maybe start with, like, feeling out what color you wanna use?
+Rui: ...Vague instructions like that are what I struggle with most.
+Nanami: True, being told to draw whatever you want~ right off the bat might've been a little too much.
+Rui: ...I remember having trouble with this same assignment in art class a long time ago.
+Nanami: Sorry, sorry. In that case... how about whatever comes to mind first?
+Rui: ...That doesn't seem too different from your first suggestion.
+Nanami: Urgh... True... What should we do, then...?
+Rui: ...
+Nanami: Hmm~... I feel bad making you draw if you don't want to, so maybe we can try again some other-
+Rui: ...No, one thing did come to mind.
+Nanami: Really?! Then go right ahead.
+(Black transition)
+Rui: ...I'm finished.
+Nanami: Ooh~. So you're the type who works fast once you get started, Rui-rui.
+Nanami: Can I see?
+Rui: Go ahead. That's what I drew it for.
+Nanami: Thanks! Let's see~.
+Nanami: Whoa~! It's all of Morfonica's instruments!
+Rui: I originally considered drawing portraits of you all, but decided I could depict the instruments more accurately.
+Nanami: You don't have to worry about accuracy with stuff like this~. ...Fufu.
+Rui: ...? What are you laughing about?
+Nanami: Oh, nothing. I was just thinking about how the first thing that came to mind for you was us, Rui-rui~.
+Rui: ...I think that was only because we have practice after this.
+Nanami: Fufu. I'm still happy about it~.
+Rui: ...I see.
+Nanami: Oh, since we're talking about it, next time everyone gets together, wanna try a portrait-drawing challenge?
+Rui: ...I'll think about it.
+
+
+<Expressing the World>
+
+(Character: Rui Yashio)
+
+[Shopping Mall]
+
+Marina: Lunch was so good~. ...Oh, isn't that Rui-chan in the bookstore?
+Marina: Hi, Rui-chan!
+Rui: Tsukishima-san, {{userName}}-san. Hello.
+Marina: Did a book catch your eye?
+Rui: Yes. I was looking through a collection of works by a contemporary artist.
+Marina: Let's see... Wow, these paintings are beautiful!
+Rui: Yes. Very much so.
+Rui: Since Hiromachi-san submitted a painting to a contest the other day, I've been more interested in things like this than I used to be.
+Marina: Oh, I heard about that! She showed me the painting too, and it was really lovely~.
+Rui: Yes. It was a painting with not only technique, but something you could feel in it.
+Marina: Yeah, yeah. I think I get what you mean.
+Rui: I'm sure people like Hiromachi-san are what we call "artists."
+Rui: Inside her mind, a free world is always spreading out before her. I can't even imagine such a thing.
+Marina: You're right. I'm sure Nanami-chan sees a totally different world from the one we do~.
+Marina: But I think you're amazing too, Rui-chan.
+Rui: Me?
+Marina: Well, you compose Morfonica's songs, don't you?
+Rui: Yes.
+Marina: To me, composing is like choosing sounds one by one from so many possibilities, then carefully weaving them together.
+Marina: That has to be just as free as painting a picture, and just as much about giving shape to your own world.
+Marina: So I think you're expressing your own world too, Rui-chan, just like Nanami-chan!
+Rui: ...Hiromachi-san said something similar.
+Marina: I knew it! Whether it's art or music, not just anyone can create it.
+Rui: I see... Thank you.
+Rui: Well then, I'll be going now. It's time for my violin practice.
+Marina: Fufu, you're so dedicated. Thanks for talking with me, Rui-chan!
+Rui: No, thank you as well. I'll see you later.
